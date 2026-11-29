@@ -208,5 +208,23 @@
   "town-c3",
   "town-c4",
   "town-c5"
+ ],
+ "water": [
+  "water-c1",
+  "water-c2",
+  "water-c3",
+  "water-c4",
+  "water-c5"
+ ],
+ "bicycle": [
+  "bicycle-c1",
+  "bicycle-c2",
+  "bicycle-c3"
+ ],
+ "franklin": [
+  "franklin-c1",
+  "franklin-c2",
+  "franklin-c3",
+  "franklin-c4"
  ]
 }
