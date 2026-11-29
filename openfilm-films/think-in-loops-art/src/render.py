@@ -106,7 +106,7 @@ def ass():
     out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           "Style: Cap,EB Garamond Medium,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0.3,0,1,0,2.5,5,200,200,0,1",
+           "Style: Cap,EB Garamond,60,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H50000000,0,0,0,0,100,100,0.3,0,1,1.4,2.5,5,200,200,0,1",
            "Style: Acc,Pinyon Script,200,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,0,3,5,100,100,0,1",
            "Style: Num,Bodoni Moda,120,&H00C0DCE9,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
            "Style: Title,Bodoni Moda,32,&H00C0DCE9,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,13,0,1,0,0,5,300,300,0,1",
