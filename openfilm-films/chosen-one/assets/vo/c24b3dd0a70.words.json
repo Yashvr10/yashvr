@@ -1,0 +1,62 @@
+[
+{
+"word": "Jung",
+"start": 0.0,
+"end": 0.24
+},
+{
+"word": "would",
+"start": 0.24,
+"end": 0.44
+},
+{
+"word": "say",
+"start": 0.44,
+"end": 0.66
+},
+{
+"word": "that",
+"start": 0.66,
+"end": 0.84
+},
+{
+"word": "the",
+"start": 0.84,
+"end": 0.98
+},
+{
+"word": "voice",
+"start": 0.98,
+"end": 1.2
+},
+{
+"word": "of",
+"start": 1.2,
+"end": 1.46
+},
+{
+"word": "doubt",
+"start": 1.46,
+"end": 1.8
+},
+{
+"word": "is",
+"start": 1.8,
+"end": 2.32
+},
+{
+"word": "not",
+"start": 2.32,
+"end": 2.62
+},
+{
+"word": "your",
+"start": 2.62,
+"end": 2.88
+},
+{
+"word": "enemy.",
+"start": 2.88,
+"end": 3.2
+}
+]

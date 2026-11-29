@@ -1,0 +1,62 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "can",
+"start": 0.14,
+"end": 0.3
+},
+{
+"word": "keep",
+"start": 0.3,
+"end": 0.56
+},
+{
+"word": "sitting",
+"start": 0.56,
+"end": 0.86
+},
+{
+"word": "in",
+"start": 0.86,
+"end": 1.1
+},
+{
+"word": "the",
+"start": 1.1,
+"end": 1.22
+},
+{
+"word": "waiting",
+"start": 1.22,
+"end": 1.44
+},
+{
+"word": "room,",
+"start": 1.44,
+"end": 1.84
+},
+{
+"word": "listening",
+"start": 2.52,
+"end": 2.82
+},
+{
+"word": "for",
+"start": 2.82,
+"end": 3.12
+},
+{
+"word": "your",
+"start": 3.12,
+"end": 3.24
+},
+{
+"word": "name.",
+"start": 3.24,
+"end": 3.48
+}
+]

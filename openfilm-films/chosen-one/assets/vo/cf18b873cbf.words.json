@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "girl",
+"start": 0.18,
+"end": 0.38
+},
+{
+"word": "from",
+"start": 0.38,
+"end": 0.68
+},
+{
+"word": "the",
+"start": 0.68,
+"end": 0.84
+},
+{
+"word": "poor",
+"start": 0.84,
+"end": 1.08
+},
+{
+"word": "district",
+"start": 1.08,
+"end": 1.56
+},
+{
+"word": "who",
+"start": 1.56,
+"end": 1.8
+},
+{
+"word": "volunteers",
+"start": 1.8,
+"end": 2.4
+},
+{
+"word": "in",
+"start": 2.4,
+"end": 2.82
+},
+{
+"word": "her",
+"start": 2.82,
+"end": 2.98
+},
+{
+"word": "sister's",
+"start": 2.98,
+"end": 3.6
+},
+{
+"word": "place.",
+"start": 3.6,
+"end": 3.84
+}
+]

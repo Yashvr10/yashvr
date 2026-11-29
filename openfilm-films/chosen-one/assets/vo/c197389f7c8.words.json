@@ -1,0 +1,62 @@
+[
+{
+"word": "That",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "is",
+"start": 0.18,
+"end": 0.32
+},
+{
+"word": "the",
+"start": 0.32,
+"end": 0.52
+},
+{
+"word": "secret",
+"start": 0.52,
+"end": 0.86
+},
+{
+"word": "the",
+"start": 0.86,
+"end": 1.08
+},
+{
+"word": "stories",
+"start": 1.08,
+"end": 1.4
+},
+{
+"word": "have",
+"start": 1.4,
+"end": 1.62
+},
+{
+"word": "been",
+"start": 1.62,
+"end": 1.78
+},
+{
+"word": "telling",
+"start": 1.78,
+"end": 2.04
+},
+{
+"word": "us",
+"start": 2.04,
+"end": 2.34
+},
+{
+"word": "all",
+"start": 2.34,
+"end": 2.7
+},
+{
+"word": "along.",
+"start": 2.7,
+"end": 3.12
+}
+]

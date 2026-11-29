@@ -1,0 +1,57 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "farm",
+"start": 0.16,
+"end": 0.44
+},
+{
+"word": "boy",
+"start": 0.44,
+"end": 0.78
+},
+{
+"word": "staring",
+"start": 0.78,
+"end": 1.26
+},
+{
+"word": "at",
+"start": 1.26,
+"end": 1.5
+},
+{
+"word": "two",
+"start": 1.5,
+"end": 1.72
+},
+{
+"word": "suns",
+"start": 1.72,
+"end": 2.3
+},
+{
+"word": "on",
+"start": 2.3,
+"end": 2.42
+},
+{
+"word": "a",
+"start": 2.42,
+"end": 2.58
+},
+{
+"word": "desert",
+"start": 2.58,
+"end": 2.82
+},
+{
+"word": "planet.",
+"start": 2.82,
+"end": 3.28
+}
+]

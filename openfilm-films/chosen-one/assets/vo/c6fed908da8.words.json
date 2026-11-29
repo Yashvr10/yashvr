@@ -1,0 +1,77 @@
+[
+{
+"word": "It's",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "something",
+"start": 0.5,
+"end": 0.7
+},
+{
+"word": "you",
+"start": 0.7,
+"end": 1.04
+},
+{
+"word": "build,",
+"start": 1.04,
+"end": 1.44
+},
+{
+"word": "one",
+"start": 1.44,
+"end": 1.92
+},
+{
+"word": "action",
+"start": 1.92,
+"end": 2.4
+},
+{
+"word": "at",
+"start": 2.4,
+"end": 2.6
+},
+{
+"word": "a",
+"start": 2.6,
+"end": 2.76
+},
+{
+"word": "time,",
+"start": 2.76,
+"end": 3.18
+},
+{
+"word": "until",
+"start": 3.18,
+"end": 3.6
+},
+{
+"word": "it",
+"start": 3.6,
+"end": 3.76
+},
+{
+"word": "becomes",
+"start": 3.76,
+"end": 4.12
+},
+{
+"word": "who",
+"start": 4.12,
+"end": 4.4
+},
+{
+"word": "you",
+"start": 4.4,
+"end": 4.58
+},
+{
+"word": "are.",
+"start": 4.58,
+"end": 4.9
+}
+]

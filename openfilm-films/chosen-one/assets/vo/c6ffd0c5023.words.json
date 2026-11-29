@@ -1,0 +1,67 @@
+[
+{
+"word": "More",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "than",
+"start": 0.16,
+"end": 0.3
+},
+{
+"word": "two",
+"start": 0.3,
+"end": 0.55
+},
+{
+"word": "thousand",
+"start": 0.55,
+"end": 0.8
+},
+{
+"word": "years",
+"start": 0.8,
+"end": 0.96
+},
+{
+"word": "ago,",
+"start": 0.96,
+"end": 1.4
+},
+{
+"word": "Aristotle",
+"start": 1.92,
+"end": 2.18
+},
+{
+"word": "said",
+"start": 2.18,
+"end": 2.64
+},
+{
+"word": "almost",
+"start": 2.64,
+"end": 3.1
+},
+{
+"word": "exactly",
+"start": 3.1,
+"end": 3.64
+},
+{
+"word": "the",
+"start": 3.64,
+"end": 3.88
+},
+{
+"word": "same",
+"start": 3.88,
+"end": 4.12
+},
+{
+"word": "thing.",
+"start": 4.12,
+"end": 4.48
+}
+]
