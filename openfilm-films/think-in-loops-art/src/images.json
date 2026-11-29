@@ -168,5 +168,45 @@
   "phone-c3",
   "phone-c4",
   "phone-c5"
+ ],
+ "science": [
+  "science-c1",
+  "science-c2",
+  "science-c3",
+  "science-c4",
+  "science-c5",
+  "science-c6",
+  "science-c7",
+  "science-c8"
+ ],
+ "attention": [
+  "attention-c1",
+  "attention-c2",
+  "attention-c3",
+  "attention-c4",
+  "attention-c5",
+  "attention-c6"
+ ],
+ "media": [
+  "media-c1",
+  "media-c2",
+  "media-c3",
+  "media-c4",
+  "media-c5"
+ ],
+ "road": [
+  "road-c1",
+  "road-c2",
+  "road-c3",
+  "road-c4",
+  "road-c5",
+  "road-c6"
+ ],
+ "town": [
+  "town-c1",
+  "town-c2",
+  "town-c3",
+  "town-c4",
+  "town-c5"
  ]
 }
