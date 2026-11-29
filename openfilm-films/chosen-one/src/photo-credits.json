@@ -350,5 +350,917 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/131194",
   "kind": "lithograph"
+ },
+ "waiting-c1": {
+  "title": "Portrait of King Charles II of England",
+  "artist": "Philippe de Champaigne (French, 1602\u20131674)",
+  "date": "1653",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.38",
+  "kind": "Painting"
+ },
+ "waiting-c2": {
+  "title": "Frieze of Dancers",
+  "artist": "Edgar Degas (French, 1834\u20131917)",
+  "date": "c. 1895",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1946.83",
+  "kind": "Painting"
+ },
+ "waiting-c3": {
+  "title": "An Omnibus Waiting Room",
+  "artist": "Honor\u00e9 Daumier (French, 1808\u20131879)",
+  "date": "1862, printed 1920",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1921.1490",
+  "kind": "Print"
+ },
+ "waiting-c4": {
+  "title": "Smelting Works at Denver",
+  "artist": "Thomas Moran (American, born England, 1837\u20131926)",
+  "date": "1892",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1938.56",
+  "kind": "Drawing"
+ },
+ "waiting-c5": {
+  "title": "Study No. 4:  Waiting",
+  "artist": "John Copley (British, 1875\u20131950)",
+  "date": "1924",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1941.473",
+  "kind": "Print"
+ },
+ "waiting-c6": {
+  "title": "Waiting for a Bite",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1874",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2005.286",
+  "kind": "Print"
+ },
+ "waiting-c7": {
+  "title": "View from the Battery toward the City",
+  "artist": "Christoffer Wilhelm Eckersberg (Danish, 1783\u20131853)",
+  "date": "1836",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2020.225",
+  "kind": "Drawing"
+ },
+ "waiting-c8": {
+  "title": "Early Morning After a Storm at Sea",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1900\u20131903",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.195",
+  "kind": "Painting"
+ },
+ "waiting-c9": {
+  "title": "Hunting near Hartenfels Castle",
+  "artist": "Lucas Cranach the Elder (German, 1472\u20131553)",
+  "date": "1540",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1958.425",
+  "kind": "Painting"
+ },
+ "waiting-c10": {
+  "title": "A Fisherman's Daughter",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1873",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1943.660",
+  "kind": "Drawing"
+ },
+ "waiting-c11": {
+  "title": "Two Dancers in the Wings",
+  "artist": "Edgar Degas (French, 1834\u20131917)",
+  "date": "1879\u201380",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2026.52",
+  "kind": "Print"
+ },
+ "waiting-c12": {
+  "title": "Waiting",
+  "artist": "Mary Cassatt",
+  "date": "1879\u201380",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27404",
+  "kind": "print"
+ },
+ "road-c1": {
+  "title": "The Seed Received among the Thorns, from the Parable of the Sower",
+  "artist": "Gerard P. van Groningen (Netherlandish, active late 1500s)",
+  "date": "c. 1573",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2012.4",
+  "kind": "Drawing"
+ },
+ "road-c2": {
+  "title": "Supper at Emmaus",
+  "artist": "Israhel van Meckenem (German, c. 1440\u20131503)",
+  "date": "c. 1480",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.512",
+  "kind": "Print"
+ },
+ "road-c3": {
+  "title": "The Beggar Boy (The Young Pilgrim)",
+  "artist": "Giovanni Battista Piazzetta",
+  "date": "1738\u201339",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/6009",
+  "kind": "oil on canvas"
+ },
+ "road-c4": {
+  "title": "The Pilgrims at Emmaus",
+  "artist": "Maurice Denis",
+  "date": "1895",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/80606",
+  "kind": "lithograph"
+ },
+ "road-c5": {
+  "title": "'The Man Sweeping the Interpreter's Parlour,' from Bunyan's Pilgrim's progress",
+  "artist": "William Blake",
+  "date": "1820\u201322",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/83881",
+  "kind": "relief etching"
+ },
+ "road-c6": {
+  "title": "Pilgrim in the Woods",
+  "artist": "Carl Blechen",
+  "date": "1825",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/129373",
+  "kind": "lithograph"
+ },
+ "road-c7": {
+  "title": "Chapel and Pilgrim's Hospice at Harambeltz (Basses-Pyrenees)",
+  "artist": "Odilon Redon",
+  "date": "1866",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79219",
+  "kind": "etching"
+ },
+ "road-c8": {
+  "title": "Kneeling Pilgrim with Cross and Book",
+  "artist": "Johann Friedrich Overbeck",
+  "date": "1826",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/141444",
+  "kind": "etching"
+ },
+ "road-c9": {
+  "title": "The Two Pilgrims, plate three from The Beggars",
+  "artist": "Jacques Callot",
+  "date": "c. 1622",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/18017",
+  "kind": "etching"
+ },
+ "road-c10": {
+  "title": "Landscape with the Pilgrim at Prayer, from Vedute",
+  "artist": "Canaletto",
+  "date": "1735/44",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/84298",
+  "kind": "etching"
+ },
+ "road-c11": {
+  "title": "Landscape with the Pilgrim at Prayer, from Vedute",
+  "artist": "Canaletto",
+  "date": "1735/44",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/159743",
+  "kind": "etching"
+ },
+ "road-c12": {
+  "title": "Pilgrim of the Sublunary World, plate 5 of 6",
+  "artist": "Odilon Redon",
+  "date": "1891",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/106614",
+  "kind": "lithograph"
+ },
+ "road-c13": {
+  "title": "Psyche Wandering, plate 28 from Cupid and Psyche",
+  "artist": "Max Klinger",
+  "date": "1880",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/35743",
+  "kind": "etching"
+ },
+ "road-c14": {
+  "title": "The Wanderer and His Dog",
+  "artist": "Anthonie Waterloo",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/109085",
+  "kind": "etching"
+ },
+ "burden-c1": {
+  "title": "Lion of the Atlas Mountains",
+  "artist": "Eug\u00e8ne Delacroix (French, 1798\u20131863)",
+  "date": "1829",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1938.1",
+  "kind": "Print"
+ },
+ "burden-c2": {
+  "title": "Europe in an uproar over the son of a miller",
+  "artist": "Romeyn de Hooghe (Dutch, 1645\u20131708)",
+  "date": "c. 1688\u201389",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2026.21",
+  "kind": "Print"
+ },
+ "burden-c3": {
+  "title": "Three Images from Millin's Atlas, plate XII",
+  "artist": "Aubin-Louis Millin",
+  "date": "1807\u20131808",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/57626",
+  "kind": "etching"
+ },
+ "burden-c4": {
+  "title": "Three Images from Millin's Atlas, plate XII",
+  "artist": "Aubin-Louis Millin",
+  "date": "1807\u201308",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/39799",
+  "kind": "lithograph"
+ },
+ "burden-c5": {
+  "title": "Souvenir of Tuscany",
+  "artist": "Jean Baptiste Camille Corot",
+  "date": "c. 1845",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28",
+  "kind": "etching"
+ },
+ "burden-c6": {
+  "title": "Portrait of Edouard Mol\u00e9",
+  "artist": "Robert Nanteuil",
+  "date": "1653",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/24",
+  "kind": "engraving"
+ },
+ "burden-c7": {
+  "title": "View of Ponte Lugano on the Anio, from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1763, published 1800\u201307",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/19",
+  "kind": "etching"
+ },
+ "burden-c8": {
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "date": "1877",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20684",
+  "kind": "oil on canvas"
+ },
+ "burden-c9": {
+  "title": "Washerwomen",
+  "artist": "Auguste Louis Lep\u00e8re (French, 1849\u20131918)",
+  "date": "1893",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1955.451",
+  "kind": "Print"
+ },
+ "burden-c10": {
+  "title": "Magician Making a Prediction to an Emperor (recto); Male Nude Carrying a Load (verso)",
+  "artist": "Unknown Italian",
+  "date": "17th century",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/113052",
+  "kind": "drawings (visual works)"
+ },
+ "voice-c1": {
+  "title": "The Power of Music",
+  "artist": "William Sidney Mount (American, 1807\u20131868)",
+  "date": "1847",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1991.110",
+  "kind": "Painting"
+ },
+ "voice-c2": {
+  "title": "Listening Angel",
+  "artist": "Unknown",
+  "date": "16th century",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1916.965",
+  "kind": "Painting"
+ },
+ "voice-c3": {
+  "title": "At the Concert Parisien",
+  "artist": "Georges Seurat (French, 1859\u20131891)",
+  "date": "1887\u201388",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1958.344",
+  "kind": "Drawing"
+ },
+ "voice-c4": {
+  "title": "The Ghost Story",
+  "artist": "Walter MacEwen (American, 1860\u20131943)",
+  "date": "1887",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1923.416",
+  "kind": "Painting"
+ },
+ "voice-c5": {
+  "title": "Fairy of the Alps",
+  "artist": "Henri Fantin-Latour (French, 1836\u20131904)",
+  "date": "c. 1885",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2019.225",
+  "kind": "Drawing"
+ },
+ "voice-c6": {
+  "title": "Jurors Listening to Counsel, Supreme Court, New City Hall, New York",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1869",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1942.1292",
+  "kind": "Print"
+ },
+ "voice-c7": {
+  "title": "Blind Man's Bluff",
+  "artist": "Alexandre Lunois (French, 1863\u20131916)",
+  "date": "1897",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2016.218",
+  "kind": "Print"
+ },
+ "voice-c8": {
+  "title": "Sappho Listening to Love",
+  "artist": "Francesco Bartolozzi",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/55215",
+  "kind": "engraving"
+ },
+ "voice-c9": {
+  "title": "Saint Jerome Listening to the Trumpet of the Last Judgment",
+  "artist": "Jusepe de Ribera",
+  "date": "1622\u201325",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49271",
+  "kind": "etching"
+ },
+ "voice-c10": {
+  "title": "\u201c- Listen... I saw a hare over there... - Was that a long time ago? - Not at all... it was less than three months ago...,\u201d plate 2 from Croquis De Chasse",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1857",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/3376",
+  "kind": "lithograph"
+ },
+ "work-c1": {
+  "title": "Sweeping Snow",
+  "artist": "Childe Hassam (American, 1859\u20131935)",
+  "date": "1890s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1938.42",
+  "kind": "Painting"
+ },
+ "work-c2": {
+  "title": "Rocky, Wooded Landscape with a Dell and Weir",
+  "artist": "Thomas Gainsborough (British, 1727\u20131788)",
+  "date": "c. 1782\u20131783",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1984.59",
+  "kind": "Painting"
+ },
+ "work-c3": {
+  "title": "Trees on a Rocky Hillside",
+  "artist": "Asher B. Durand (American, 1796\u20131886)",
+  "date": "c. 1849",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1968.21",
+  "kind": "Painting"
+ },
+ "work-c4": {
+  "title": "Farmhouse on the Slope of a Hill",
+  "artist": "Fra Bartolommeo (Italian, 1472\u20131517)",
+  "date": "c. 1508",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1957.498",
+  "kind": "Drawing"
+ },
+ "work-c5": {
+  "title": "The Valley of the Tyne, My Native Country near Henshaw",
+  "artist": "John Martin (British, 1789\u20131854)",
+  "date": "1842",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1997.138",
+  "kind": "Drawing"
+ },
+ "work-c6": {
+  "title": "The Ruby Range, Nevada",
+  "artist": "Thomas Moran (American, born England, 1837\u20131926)",
+  "date": "1879",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1938.67",
+  "kind": "Drawing"
+ },
+ "work-c7": {
+  "title": "Italian Landscape",
+  "artist": "Claude Lorrain (French, 1604\u20131682)",
+  "date": "c. 1630",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1946.73",
+  "kind": "Painting"
+ },
+ "work-c8": {
+  "title": "A View from Moel Cynwich: Looking Over the Vale of Afon Mawddach and Toward Cader Idris",
+  "artist": "William Turner (British, 1789\u20131862)",
+  "date": "c. 1850",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2010.147",
+  "kind": "Drawing"
+ },
+ "work-c9": {
+  "title": "Chloe",
+  "artist": "Carl Wilhelm I Kolbe (German, 1757\u20131835)",
+  "date": "1805",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2024.49",
+  "kind": "Print"
+ },
+ "work-c10": {
+  "title": "Portrait of a Woman",
+  "artist": "Gerard ter Borch (Dutch, 1617\u20131681)",
+  "date": "c. 1665",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1944.93",
+  "kind": "Painting"
+ },
+ "work-c11": {
+  "title": "Simon Vouet",
+  "artist": "Robert van Voerst",
+  "date": "1630/36",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/100",
+  "kind": "engraving"
+ },
+ "work-c12": {
+  "title": "Saint Francis Receiving the Stigmata",
+  "artist": "Niccolo Boldrini (Italian, c. 1500\u2013after 1566)",
+  "date": "1535\u201345",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1960.160",
+  "kind": "Print"
+ },
+ "kind-c1": {
+  "title": "The Good Samaritan",
+  "artist": "Rodolphe Bresdin (French, 1822\u20131885)",
+  "date": "1861",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1928.750",
+  "kind": "Print"
+ },
+ "kind-c2": {
+  "title": "The Good Samaritan",
+  "artist": "Gustave Moreau (French, 1826\u20131898)",
+  "date": "c. 1865\u201370",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2024.32",
+  "kind": "Drawing"
+ },
+ "kind-c3": {
+  "title": "The Good Samaritan",
+  "artist": "Alexandre-Gabriel Decamps (French, 1803\u20131860)",
+  "date": "c. 1842",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1980.253",
+  "kind": "Painting"
+ },
+ "kind-c4": {
+  "title": "The Parable of the Good Samaritan: The Good Samaritan Putting the Traveler on His Donkey",
+  "artist": "Heinrich Aldegrever (German, 1502\u20131555/61)",
+  "date": "1554",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1923.758",
+  "kind": "Print"
+ },
+ "kind-c5": {
+  "title": "The Good Samaritan",
+  "artist": "Alphonse Legros (French, 1837\u20131911)",
+  "date": "c. 1857\u20131911",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1920.604",
+  "kind": "Print"
+ },
+ "kind-c6": {
+  "title": "The Good Samaritan Paying the Innkeeper",
+  "artist": "Jan van de Velde II (Dutch, 1593\u20131641)",
+  "date": "1615\u201341",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.322",
+  "kind": "Print"
+ },
+ "vanity-c1": {
+  "title": "Saint Jerome",
+  "artist": "Jusepe de Ribera (Spanish, 1591\u20131652)",
+  "date": "c. 1638\u201340",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1961.219",
+  "kind": "Painting"
+ },
+ "vanity-c2": {
+  "title": "The Toilet, from The Rape of the Lock by Alexander Pope",
+  "artist": "Aubrey Beardsley (British, 1872\u20131898)",
+  "date": "c. 1895\u201396",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1953.136",
+  "kind": "Drawing"
+ },
+ "vanity-c3": {
+  "title": "Seaside (July: Specimen of a Portrait)",
+  "artist": "James Tissot (French, 1836\u20131902)",
+  "date": "1878",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1980.288",
+  "kind": "Painting"
+ },
+ "vanity-c4": {
+  "title": "Vanity Fair: A Symphony",
+  "artist": "Leslie Matthew (Spy) Ward (British, 1851\u20131922)",
+  "date": "1878",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2010.655",
+  "kind": "Print"
+ },
+ "vanity-c5": {
+  "title": "Vanity Fair: Statesman, No. 128  \"Newcastle-on-Tyne\"",
+  "artist": "James Tissot (French, 1836\u20131902)",
+  "date": "1872",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2014.253",
+  "kind": "Print"
+ },
+ "vanity-c6": {
+  "title": "Coat of Arms with a Skull",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "1503",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1953.9",
+  "kind": "Print"
+ },
+ "vanity-c7": {
+  "title": "Vanity Fair: \"Modern Poetry\"",
+  "artist": "Carlo (Ape) Pellegrini (Italian, 1839\u20131889)",
+  "date": "1875",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2014.281",
+  "kind": "Print"
+ },
+ "vanity-c8": {
+  "title": "Vanity Fair: \"Italian Music\"",
+  "artist": "Th\u00e9obald Chartran (French, 1849\u20131907)",
+  "date": "1879",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2014.289",
+  "kind": "Print"
+ },
+ "vanity-c9": {
+  "title": "Vanity Fair: \"Emotional Music\"",
+  "artist": "Th\u00e9obald Chartran (French, 1849\u20131907)",
+  "date": "1879",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2014.290",
+  "kind": "Print"
+ },
+ "vanity-c10": {
+  "title": "Vanity Fair: Statesman, No. 71 \"One of the Lambs of the Political Fold\"",
+  "artist": "Carlo (Ape) Pellegrini (Italian, 1839\u20131889)",
+  "date": "1871",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2014.277",
+  "kind": "Print"
+ },
+ "dark-c1": {
+  "title": "Jonah Cast Out by the Whale onto the Shore of Nineveh",
+  "artist": "Maarten van Heemskerck (Dutch, 1498\u20131574)",
+  "date": "1566",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2024.28",
+  "kind": "Drawing"
+ },
+ "dark-c2": {
+  "title": "A Tub for the Whale!",
+  "artist": "James Gillray",
+  "date": "published March 14, 1806",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/61429",
+  "kind": "etching"
+ },
+ "dark-c3": {
+  "title": "Jonah Outside Ninevah (recto); Habakkuk Carrying Bread to Reapers (verso)",
+  "artist": "Hans Holbein, the younger",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/26709",
+  "kind": "woodcut"
+ },
+ "dark-c4": {
+  "title": "Beached Sperm Whale at Noordwijk",
+  "artist": "Esaias van den Velde, I",
+  "date": "c. 1614, printed 1645",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/264835",
+  "kind": "etching"
+ },
+ "dark-c5": {
+  "title": "A Sperm Whale Beached near Katwijk",
+  "artist": "Jacob Matham",
+  "date": "1598",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/266995",
+  "kind": "engraving"
+ },
+ "dark-c6": {
+  "title": "The Prophet Jonah, from Landscapes with Biblical Subjects and Saints",
+  "artist": "Johannes van Doetecum",
+  "date": "c. 1562",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/268121",
+  "kind": "etching"
+ },
+ "dark-c7": {
+  "title": "Lame Beggar Asking for Alms, from T is al verwart-gaern (It's already confusing)",
+  "artist": "Pieter Jansz. Quast",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/81",
+  "kind": "engraving"
+ },
+ "dark-c8": {
+  "title": "Queen Mab's Cave",
+  "artist": "Joseph Mallord William Turner (British, 1775\u20131851)",
+  "date": "after 1846",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1916.1036",
+  "kind": "Painting"
+ },
+ "dark-c9": {
+  "title": "Vesuvius and the Bay of Naples from a Cave",
+  "artist": "Adolf von Heydeck (German, 1787\u20131856)",
+  "date": "1820",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1968.69",
+  "kind": "Drawing"
+ },
+ "dark-c10": {
+  "title": "The Cave",
+  "artist": "Herman van Swanevelt (Dutch, c. 1600\u20131655)",
+  "date": "c. 1652\u201354",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1987.92.4",
+  "kind": "Print"
+ },
+ "dark-c11": {
+  "title": "The Deities: Demogorgon in the Cave of Eternity",
+  "artist": "Hendrick Goltzius (Dutch, 1558\u20131617)",
+  "date": "1588\u201390",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1952.204",
+  "kind": "Print"
+ },
+ "dark-c12": {
+  "title": "St. Jerome in a Cave",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "1512",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1949.529",
+  "kind": "Print"
+ },
+ "dawn-c1": {
+  "title": "Manana Islands",
+  "artist": "Frank Wilcox (American, 1887\u20131964)",
+  "date": "1925",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1952.82",
+  "kind": "Drawing"
+ },
+ "dawn-c2": {
+  "title": "Sunrise",
+  "artist": "Ernest Haskell (American, 1876\u20131925)",
+  "date": "c. 1900\u20131925",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1949.121",
+  "kind": "Drawing"
+ },
+ "dawn-c3": {
+  "title": "Landscape: Sunrise",
+  "artist": "Alphonse Legros (French, 1837\u20131911)",
+  "date": "c. 1857\u20131911",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1945.311",
+  "kind": "Print"
+ },
+ "dawn-c4": {
+  "title": "Sunrise in the Clearing",
+  "artist": "George Percival Gaskell (British, 1868\u20131934)",
+  "date": "1883\u20131934",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1951.471",
+  "kind": "Print"
+ },
+ "dawn-c5": {
+  "title": "Parisian Service (Haviland service): Sunrise (no. 12)",
+  "artist": "F\u00e9lix Bracquemond (French, 1833\u20131914)",
+  "date": "1875",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1922.412.12",
+  "kind": "Print"
+ },
+ "dawn-c6": {
+  "title": "The Song of the Lark",
+  "artist": "Jules Breton",
+  "date": "1884",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/94841",
+  "kind": "oil on canvas"
+ },
+ "dawn-c7": {
+  "title": "Sunrise",
+  "artist": "Charles Fran\u00e7ois Daubigny",
+  "date": "1850",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/43259",
+  "kind": "etching"
+ },
+ "dawn-c8": {
+  "title": "Sunrise\u2014The Pond, East Hampton",
+  "artist": "Thomas Moran",
+  "date": "1883",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/156297",
+  "kind": "etching"
+ },
+ "dawn-c9": {
+  "title": "Cliffs on the Sea Coast: Small Beach, Sunrise (Falaise au bord de la mer, vu Petite Plage, soleil levant)",
+  "artist": "Gustave Courbet",
+  "date": "1865",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/153993",
+  "kind": "oil on canvas"
+ },
+ "dawn-c10": {
+  "title": "Sunrise",
+  "artist": "Charles Fran\u00e7ois Daubigny",
+  "date": "1850",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/43263",
+  "kind": "etching"
+ },
+ "dawn-c11": {
+  "title": "Mt. Rigi at Dawn",
+  "artist": "Frank Short (British, 1857\u20131945)",
+  "date": "1910",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2010.583",
+  "kind": "Print"
+ },
+ "dawn-c12": {
+  "title": "Landscape with Two Poplars",
+  "artist": "Vasily Kandinsky",
+  "date": "1912",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/8980",
+  "kind": "painting"
+ },
+ "sage-c1": {
+  "title": "Aristotle and Philis",
+  "artist": "Master MZ (German, active c. 1500)",
+  "date": "1500\u201303",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1928.636",
+  "kind": "Print"
+ },
+ "sage-c2": {
+  "title": "Tarocchi",
+  "artist": "Master of the E-Series Tarocchi (Italian, active 1460s)",
+  "date": "before 1467",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.432",
+  "kind": "Print"
+ },
+ "sage-c3": {
+  "title": "Aristotle and Phyllis",
+  "artist": "Master MZ",
+  "date": "c. 1500",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20121",
+  "kind": "engraving"
+ },
+ "sage-c4": {
+  "title": "Phyllis and Aristotle",
+  "artist": "Hans Brosamer",
+  "date": "c. 1545",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/8141",
+  "kind": "engraving"
+ },
+ "sage-c5": {
+  "title": "A Philosopher",
+  "artist": "Walter Gay (American, 1856\u20131937)",
+  "date": "1882",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1915.686",
+  "kind": "Painting"
+ },
+ "sage-c6": {
+  "title": "The Philosopher",
+  "artist": "Alphonse Legros (French, 1837\u20131911)",
+  "date": "c. 1857\u20131911",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1918.87",
+  "kind": "Print"
+ },
+ "sage-c7": {
+  "title": "The Alchymist, in Search of the Philosopher's Stone, Discovers Phosphorus, and Prays for the Successful Conclusion of his Operation, as was the Custom of the An",
+  "artist": "William Pether (British, c. 1738\u20131821)",
+  "date": "1775",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1995.2",
+  "kind": "Print"
+ },
+ "sage-c8": {
+  "title": "Various Caprices:  The Philosopher Holding a Book",
+  "artist": "Giovanni Battista Tiepolo (Italian, 1696\u20131770)",
+  "date": "1735\u201350",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1964.466",
+  "kind": "Print"
+ },
+ "crowd-c1": {
+  "title": "Sketch for \"Mrs. Pottles Can't Abide a Crowd\"",
+  "artist": "John Leech (British, 1817\u20131864)",
+  "date": "1856",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.1004",
+  "kind": "Drawing"
+ },
+ "crowd-c2": {
+  "title": "The Crucifixion of Saint Andrew",
+  "artist": "Caravaggio (Italian, 1571\u20131610)",
+  "date": "1606\u20137",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1976.2",
+  "kind": "Painting"
+ },
+ "crowd-c3": {
+  "title": "Processional Cross",
+  "artist": "Master of Santa Chiara (Italian)",
+  "date": "c. 1320",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1943.280",
+  "kind": "Painting"
+ },
+ "crowd-c4": {
+  "title": "Wineglass and a Bowl of Fruit",
+  "artist": "Willem Kalf (Dutch, 1619\u20131693)",
+  "date": "1663",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1962.292",
+  "kind": "Painting"
+ },
+ "crowd-c5": {
+  "title": "The Continence of Scipio",
+  "artist": "Giovanni Antonio Pellegrini (Italian, 1675\u20131741)",
+  "date": "c. 1710",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1968.207",
+  "kind": "Painting"
+ },
+ "crowd-c6": {
+  "title": "The Crowd",
+  "artist": "George Bellows (American, 1882\u20131925)",
+  "date": "1923",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1936.594",
+  "kind": "Print"
+ },
+ "crowd-c7": {
+  "title": "Saint Martin with His Horse on a Ship",
+  "artist": "Johannes I van Doetecum (d. 1605)",
+  "date": "c. 1561",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2020.99",
+  "kind": "Print"
+ },
+ "crowd-c8": {
+  "title": "A Sacrifice Interrupted",
+  "artist": "John Hamilton Mortimer (British, 1740\u20131779)",
+  "date": "1770s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1978.20",
+  "kind": "Drawing"
  }
 }
