@@ -454,5 +454,85 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/16554",
   "kind": "oil on canvas"
+ },
+ "calendar-c1": {
+  "title": "The Four Seasons:  Summer",
+  "artist": "Pieter van der Heyden (Netherlandish, c. 1530\u2013after 1572)",
+  "date": "1570",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1995.16",
+  "kind": "Print"
+ },
+ "calendar-c2": {
+  "title": "Labourers",
+  "artist": "George Stubbs",
+  "date": "January 1, 1789",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/210864",
+  "kind": "etching"
+ },
+ "calendar-c3": {
+  "title": "The Four Seasons: Autumn",
+  "artist": "Abraham Bosse (French, 1602\u20131676)",
+  "date": "1635",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.830.3",
+  "kind": "Print"
+ },
+ "calendar-c4": {
+  "title": "The Seasons:  Spring",
+  "artist": "Wenceslaus Hollar (Bohemian, 1607\u20131677)",
+  "date": "1643\u201344",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.317.1",
+  "kind": "Print"
+ },
+ "calendar-c5": {
+  "title": "The Seasons:  Summer",
+  "artist": "Wenceslaus Hollar (Bohemian, 1607\u20131677)",
+  "date": "1643\u201344",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.317.2",
+  "kind": "Print"
+ },
+ "calendar-c6": {
+  "title": "The Seasons:  Autumn",
+  "artist": "Wenceslaus Hollar (Bohemian, 1607\u20131677)",
+  "date": "1643\u201344",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.317.3",
+  "kind": "Print"
+ },
+ "calendar-c7": {
+  "title": "The Four Seasons",
+  "artist": "Henry Picou (French, 1824\u20131895)",
+  "date": "1850",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1980.263",
+  "kind": "Painting"
+ },
+ "calendar-c8": {
+  "title": "The Seasons",
+  "artist": "Wenceslaus Hollar (Bohemian, 1607\u20131677)",
+  "date": "1643\u201344",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1959.317",
+  "kind": "Print"
+ },
+ "calendar-c9": {
+  "title": "A Holiday",
+  "artist": "Edward Henry Potthast",
+  "date": "c. 1915",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/71573",
+  "kind": "painting"
+ },
+ "calendar-c10": {
+  "title": "Stacks of Wheat (End of Day, Autumn)",
+  "artist": "Claude Monet",
+  "date": "1890\u201391",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/14624",
+  "kind": "oil on canvas"
  }
 }
