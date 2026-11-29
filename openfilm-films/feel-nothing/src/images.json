@@ -120,5 +120,100 @@
   "rain-c10",
   "rain-c11",
   "rain-c12"
+ ],
+ "street": [
+  "street-c1",
+  "street-c2",
+  "street-c3",
+  "street-c4",
+  "street-c5",
+  "street-c6",
+  "street-c7",
+  "street-c8",
+  "street-c9",
+  "street-c10"
+ ],
+ "mirror": [
+  "mirror-c1",
+  "mirror-c2",
+  "mirror-c3",
+  "mirror-c4",
+  "mirror-c5",
+  "mirror-c6",
+  "mirror-c7",
+  "mirror-c8"
+ ],
+ "scale": [
+  "scale-c1",
+  "scale-c2",
+  "scale-c3",
+  "scale-c4",
+  "scale-c5"
+ ],
+ "road": [
+  "road-c1",
+  "road-c2",
+  "road-c3",
+  "road-c4",
+  "road-c5",
+  "road-c6"
+ ],
+ "dawn": [
+  "dawn-c1",
+  "dawn-c2",
+  "dawn-c3",
+  "dawn-c4",
+  "dawn-c5",
+  "dawn-c6",
+  "dawn-c7",
+  "dawn-c8",
+  "dawn-c9",
+  "dawn-c10",
+  "dawn-c11",
+  "dawn-c12",
+  "dawn-c13",
+  "dawn-c14",
+  "dawn-c15",
+  "dawn-c16",
+  "dawn-c17",
+  "dawn-c18"
+ ],
+ "people": [
+  "people-c1",
+  "people-c2",
+  "people-c3",
+  "people-c4",
+  "people-c5",
+  "people-c6",
+  "people-c7",
+  "people-c8",
+  "people-c9",
+  "people-c10"
+ ],
+ "alone": [
+  "alone-c1",
+  "alone-c2",
+  "alone-c3",
+  "alone-c4",
+  "alone-c5",
+  "alone-c6",
+  "alone-c7",
+  "alone-c8",
+  "alone-c9",
+  "alone-c10",
+  "alone-c11",
+  "alone-c12",
+  "alone-c13",
+  "alone-c14"
+ ],
+ "life": [
+  "life-c1",
+  "life-c2",
+  "life-c3",
+  "life-c4",
+  "life-c5",
+  "life-c6",
+  "life-c7",
+  "life-c8"
  ]
 }
