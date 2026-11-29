@@ -5318,5 +5318,295 @@
   "colour": false,
   "source": "https://archive.org/details/ItsEvery1954",
   "license": "Public domain (Prelinger Archives)"
+ },
+ "wright-v1": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 289.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v2": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 160.8,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v3": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 34.8,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v4": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 55.0,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v5": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 273.0,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v6": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 137.3,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v7": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 191.5,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v8": {
+  "film": "WrightBrothersFlight1909",
+  "title": "Wright Brothers' Flight, 1909",
+  "year": 1909,
+  "at": 91.6,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/WrightBrothersFlight1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v9": {
+  "film": "FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "title": "First inflight film footage from Wright flight in Italy 1909",
+  "year": 1909,
+  "at": 13.2,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v10": {
+  "film": "FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "title": "First inflight film footage from Wright flight in Italy 1909",
+  "year": 1909,
+  "at": 19.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v11": {
+  "film": "FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "title": "First inflight film footage from Wright flight in Italy 1909",
+  "year": 1909,
+  "at": 10.7,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v12": {
+  "film": "FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "title": "First inflight film footage from Wright flight in Italy 1909",
+  "year": 1909,
+  "at": 1.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v13": {
+  "film": "FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "title": "First inflight film footage from Wright flight in Italy 1909",
+  "year": 1909,
+  "at": 7.2,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/FirstInflightFilmFootageFromWrightFlightInItaly1909",
+  "license": "Public domain (Public Domain Mark, Internet Archive)"
+ },
+ "wright-v14": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 1333.8,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v15": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 940.9,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v16": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 1397.5,
+  "len": 3.17,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v17": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 659.0,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v18": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 146.8,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v19": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 820.5,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v20": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 802.3,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v21": {
+  "film": "gov.dod.dimoc.604273",
+  "title": "WRIGHT BROTHERS ON HUFFMAN PRAIRIE",
+  "year": null,
+  "at": 394.4,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.604273",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v22": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 631.7,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v23": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 1157.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v24": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 540.8,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v25": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 1170.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v26": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 580.5,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v27": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 1040.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v28": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 198.1,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
+ },
+ "wright-v29": {
+  "film": "gov.dod.dimoc.21582",
+  "title": "WRIGHT BROTHERS - PART III",
+  "year": null,
+  "at": 1297.7,
+  "len": 4.0,
+  "colour": false,
+  "source": "https://archive.org/details/gov.dod.dimoc.21582",
+  "license": "CC0 (U.S. Department of Defense, DIMOC)"
  }
 }
