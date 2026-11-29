@@ -13,18 +13,18 @@ The farm boy, the orphan, the hobbit, the shepherd. They began ordinary, unsure 
 Joseph Campbell's hero's journey and the refusal of the call. Hans Vaihinger's Philosophy of "As If". William James on acting before you feel. Aristotle: we become brave by doing brave acts. Daryl Bem: we learn who we are by watching what we do. Carl Jung on vocation, "the voice of the inner man". And an honest look at the counterfeit chosen one, and at what the power-pose research really found.
 
 In this video:
-00:00 None of them felt chosen
-— The waiting room
-— What the chosen one really is
-— The philosophy of "as if"
-— You become what you do
-— The voice of the inner man (Carl Jung)
-— How a chosen one acts
-— The counterfeit chosen one
-— When the doubt comes
-— Living it, starting tomorrow
-— How long will you wait
-(Chapter timestamps get filled in from the final render.)
+0:00 None of them felt chosen
+2:22 The waiting room
+4:24 What the chosen one really is
+7:00 The philosophy of "as if"
+9:14 You become what you do
+11:26 The voice of the inner man
+13:23 How a chosen one acts
+15:44 The counterfeit chosen one
+17:58 When the doubt comes
+20:01 Living it, starting tomorrow
+21:54 How long will you wait
+(Timestamps from OpenFilm's render plan, 23:49 total. Check them against the final file.)
 
 Referenced: Joseph Campbell, The Hero with a Thousand Faces (1949); C. G. Jung, "The Development of Personality" (1934); Hans Vaihinger, The Philosophy of "As If" (1911); William James, "The Gospel of Relaxation" (1899); Aristotle, Nicomachean Ethics II.1; Daryl Bem, self-perception theory (1972); Epictetus, Discourses 3.23 and Enchiridion 51; Ranehill et al. (2015), power-pose replication.
 
