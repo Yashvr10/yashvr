@@ -2,11 +2,11 @@
 {
 "word": "Goals",
 "start": 0.0,
-"end": 0.3
+"end": 0.28
 },
 {
 "word": "ask",
-"start": 0.3,
+"start": 0.28,
 "end": 0.54
 },
 {
@@ -17,11 +17,11 @@
 {
 "word": "to",
 "start": 0.78,
-"end": 0.88
+"end": 0.92
 },
 {
 "word": "leap.",
-"start": 0.88,
-"end": 1.1
+"start": 0.92,
+"end": 1.14
 }
 ]

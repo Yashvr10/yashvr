@@ -1,0 +1,57 @@
+[
+{
+"word": "Some",
+"start": 0.0,
+"end": 0.24
+},
+{
+"word": "come",
+"start": 0.24,
+"end": 0.48
+},
+{
+"word": "from",
+"start": 0.48,
+"end": 0.7
+},
+{
+"word": "inside",
+"start": 0.7,
+"end": 1.08
+},
+{
+"word": "you,",
+"start": 1.08,
+"end": 1.44
+},
+{
+"word": "like",
+"start": 1.66,
+"end": 1.76
+},
+{
+"word": "your",
+"start": 1.76,
+"end": 1.94
+},
+{
+"word": "energy",
+"start": 1.94,
+"end": 2.3
+},
+{
+"word": "or",
+"start": 2.3,
+"end": 2.76
+},
+{
+"word": "your",
+"start": 2.76,
+"end": 2.88
+},
+{
+"word": "mood.",
+"start": 2.88,
+"end": 3.22
+}
+]

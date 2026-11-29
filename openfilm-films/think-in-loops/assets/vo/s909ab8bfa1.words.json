@@ -1,0 +1,67 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "faster",
+"start": 0.18,
+"end": 0.52
+},
+{
+"word": "the",
+"start": 0.52,
+"end": 0.82
+},
+{
+"word": "signal",
+"start": 0.82,
+"end": 1.14
+},
+{
+"word": "arrives,",
+"start": 1.14,
+"end": 1.76
+},
+{
+"word": "the",
+"start": 1.98,
+"end": 2.04
+},
+{
+"word": "better,",
+"start": 2.04,
+"end": 2.3
+},
+{
+"word": "because",
+"start": 2.62,
+"end": 3.04
+},
+{
+"word": "faster",
+"start": 3.04,
+"end": 3.54
+},
+{
+"word": "feedback",
+"start": 3.54,
+"end": 4.06
+},
+{
+"word": "means",
+"start": 4.06,
+"end": 4.5
+},
+{
+"word": "more",
+"start": 4.5,
+"end": 4.84
+},
+{
+"word": "rounds.",
+"start": 4.84,
+"end": 5.26
+}
+]

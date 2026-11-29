@@ -2,26 +2,26 @@
 {
 "word": "Loops",
 "start": 0.0,
-"end": 0.3
+"end": 0.26
 },
 {
 "word": "ask",
-"start": 0.3,
-"end": 0.5
+"start": 0.26,
+"end": 0.46
 },
 {
 "word": "you",
-"start": 0.5,
-"end": 0.7
+"start": 0.46,
+"end": 0.68
 },
 {
 "word": "to",
-"start": 0.7,
-"end": 0.82
+"start": 0.68,
+"end": 0.78
 },
 {
 "word": "walk.",
-"start": 0.82,
-"end": 1.08
+"start": 0.78,
+"end": 1.06
 }
 ]

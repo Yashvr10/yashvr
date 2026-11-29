@@ -1,0 +1,72 @@
+[
+{
+"word": "One",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "single",
+"start": 0.22,
+"end": 0.6
+},
+{
+"word": "repeating",
+"start": 0.6,
+"end": 1.06
+},
+{
+"word": "day,",
+"start": 1.06,
+"end": 1.66
+},
+{
+"word": "improved",
+"start": 1.66,
+"end": 2.46
+},
+{
+"word": "again",
+"start": 2.46,
+"end": 2.82
+},
+{
+"word": "and",
+"start": 2.82,
+"end": 2.94
+},
+{
+"word": "again",
+"start": 2.94,
+"end": 3.26
+},
+{
+"word": "until",
+"start": 3.26,
+"end": 3.58
+},
+{
+"word": "it",
+"start": 3.58,
+"end": 3.74
+},
+{
+"word": "became",
+"start": 3.74,
+"end": 4.02
+},
+{
+"word": "a",
+"start": 4.02,
+"end": 4.2
+},
+{
+"word": "good",
+"start": 4.2,
+"end": 4.36
+},
+{
+"word": "life.",
+"start": 4.36,
+"end": 4.7
+}
+]

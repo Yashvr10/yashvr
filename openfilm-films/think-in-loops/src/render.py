@@ -119,10 +119,10 @@ def shots():
         if os.path.exists(f): continue
         n = round(s["len"] * FPS)
         if s["k"] is None:
-            r = sh("ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s=960x540:r={FPS}", "-frames:v", str(n), "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", f)
+            r = sh("ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s=960x540:r={FPS}", "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", f)
         else:
             r = sh("ffmpeg", "-y", "-v", "error", "-ss", f"{s['off']:.2f}", "-i", f"assets/clips/{s['k']}.mp4", "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=1",
-                   "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", f)
+                   "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", f)
         if r.returncode: raise SystemExit(f"shot {i}: {r.stderr[-400:]}")
     open(f"{R}/shots.txt", "w").write("\n".join(lst) + "\n")
     print(len(lst), "shots cut")

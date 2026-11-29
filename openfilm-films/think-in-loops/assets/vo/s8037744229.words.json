@@ -1,0 +1,62 @@
+[
+{
+"word": "Do",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "you",
+"start": 0.14,
+"end": 0.28
+},
+{
+"word": "feel",
+"start": 0.28,
+"end": 0.44
+},
+{
+"word": "worse",
+"start": 0.44,
+"end": 0.76
+},
+{
+"word": "on",
+"start": 0.76,
+"end": 1.04
+},
+{
+"word": "days",
+"start": 1.04,
+"end": 1.42
+},
+{
+"word": "you",
+"start": 1.42,
+"end": 1.66
+},
+{
+"word": "read",
+"start": 1.66,
+"end": 1.78
+},
+{
+"word": "the",
+"start": 1.78,
+"end": 1.92
+},
+{
+"word": "news",
+"start": 1.92,
+"end": 2.18
+},
+{
+"word": "before",
+"start": 2.18,
+"end": 2.64
+},
+{
+"word": "breakfast?",
+"start": 2.64,
+"end": 3.06
+}
+]

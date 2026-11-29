@@ -1,0 +1,62 @@
+[
+{
+"word": "And",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "the",
+"start": 0.16,
+"end": 0.26
+},
+{
+"word": "next",
+"start": 0.26,
+"end": 0.54
+},
+{
+"word": "morning",
+"start": 0.54,
+"end": 0.9
+},
+{
+"word": "he",
+"start": 0.9,
+"end": 1.2
+},
+{
+"word": "wakes",
+"start": 1.2,
+"end": 1.46
+},
+{
+"word": "up",
+"start": 1.46,
+"end": 1.7
+},
+{
+"word": "on",
+"start": 1.7,
+"end": 1.96
+},
+{
+"word": "exactly",
+"start": 1.96,
+"end": 2.54
+},
+{
+"word": "the",
+"start": 2.54,
+"end": 2.88
+},
+{
+"word": "same",
+"start": 2.88,
+"end": 3.1
+},
+{
+"word": "day.",
+"start": 3.1,
+"end": 3.42
+}
+]

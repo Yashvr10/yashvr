@@ -1,0 +1,52 @@
+[
+{
+"word": "Some",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "signals",
+"start": 0.22,
+"end": 0.54
+},
+{
+"word": "are",
+"start": 0.54,
+"end": 0.74
+},
+{
+"word": "numbers,",
+"start": 0.74,
+"end": 1.14
+},
+{
+"word": "like",
+"start": 1.14,
+"end": 1.56
+},
+{
+"word": "sales,",
+"start": 1.56,
+"end": 1.98
+},
+{
+"word": "sign-ups",
+"start": 1.98,
+"end": 2.62
+},
+{
+"word": "or",
+"start": 2.62,
+"end": 2.86
+},
+{
+"word": "hours",
+"start": 2.86,
+"end": 3.18
+},
+{
+"word": "slept.",
+"start": 3.18,
+"end": 3.5
+}
+]

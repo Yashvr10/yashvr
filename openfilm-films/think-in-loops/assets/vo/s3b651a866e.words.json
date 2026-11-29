@@ -1,0 +1,82 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "can",
+"start": 0.14,
+"end": 0.3
+},
+{
+"word": "control",
+"start": 0.3,
+"end": 0.8
+},
+{
+"word": "whether",
+"start": 0.8,
+"end": 1.1
+},
+{
+"word": "you",
+"start": 1.1,
+"end": 1.32
+},
+{
+"word": "send",
+"start": 1.32,
+"end": 1.56
+},
+{
+"word": "the",
+"start": 1.56,
+"end": 1.72
+},
+{
+"word": "proposal,",
+"start": 1.72,
+"end": 2.2
+},
+{
+"word": "publish",
+"start": 2.56,
+"end": 2.82
+},
+{
+"word": "the",
+"start": 2.82,
+"end": 3.06
+},
+{
+"word": "video,",
+"start": 3.06,
+"end": 3.44
+},
+{
+"word": "or",
+"start": 3.68,
+"end": 3.9
+},
+{
+"word": "go",
+"start": 3.9,
+"end": 4.14
+},
+{
+"word": "for",
+"start": 4.14,
+"end": 4.36
+},
+{
+"word": "the",
+"start": 4.36,
+"end": 4.48
+},
+{
+"word": "walk.",
+"start": 4.48,
+"end": 4.76
+}
+]
