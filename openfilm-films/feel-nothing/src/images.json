@@ -76,5 +76,35 @@
   "window-c12",
   "window-c13",
   "window-c14"
+ ],
+ "room": [
+  "room-c1",
+  "room-c2",
+  "room-c3",
+  "room-c4",
+  "room-c5",
+  "room-c6",
+  "room-c7",
+  "room-c8",
+  "room-c9",
+  "room-c10",
+  "room-c11",
+  "room-c12"
+ ],
+ "river": [
+  "river-c1",
+  "river-c2",
+  "river-c3",
+  "river-c4",
+  "river-c5",
+  "river-c6",
+  "river-c7",
+  "river-c8",
+  "river-c9",
+  "river-c10",
+  "river-c11",
+  "river-c12",
+  "river-c13",
+  "river-c14"
  ]
 }
