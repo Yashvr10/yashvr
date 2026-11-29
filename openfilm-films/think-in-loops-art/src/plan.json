@@ -1,0 +1,3658 @@
+{
+"film": 1876.8333333333333,
+"shots": [
+{
+"at": 0.0,
+"len": 0.4,
+"k": null
+},
+{
+"at": 0.4,
+"len": 5.733333333333333,
+"k": "road-c3",
+"th": [
+"flight",
+"bicycle"
+],
+"move": "left"
+},
+{
+"at": 6.133333333333334,
+"len": 6.766666666666667,
+"k": "flight-c9",
+"th": [
+"flight",
+"bicycle"
+],
+"move": "left"
+},
+{
+"at": 12.9,
+"len": 3.0,
+"k": "d:b-sleep-c2",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 15.9,
+"len": 4.433333333333334,
+"k": "workshop-c5",
+"th": [
+"workshop"
+],
+"move": "in"
+},
+{
+"at": 20.333333333333332,
+"len": 6.9,
+"k": "flight-c4",
+"th": [
+"flight"
+],
+"move": "out"
+},
+{
+"at": 27.233333333333334,
+"len": 5.533333333333333,
+"k": "writing-c4",
+"th": [
+"flight",
+"writing"
+],
+"move": "out"
+},
+{
+"at": 32.766666666666666,
+"len": 5.2,
+"k": "writing-c9",
+"th": [
+"flight",
+"writing"
+],
+"move": "in"
+},
+{
+"at": 37.96666666666667,
+"len": 4.833333333333333,
+"k": "water-c5",
+"th": [
+"flight",
+"bicycle"
+],
+"move": "in"
+},
+{
+"at": 42.8,
+"len": 7.8,
+"k": "flight-c11",
+"th": [
+"flight",
+"bicycle"
+],
+"move": "left"
+},
+{
+"at": 50.6,
+"len": 3.533333333333333,
+"k": "loop-c18",
+"th": [
+"flight",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 54.13333333333333,
+"len": 3.6,
+"k": "loop-c28",
+"th": [
+"flight",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 57.733333333333334,
+"len": 5.033333333333333,
+"k": "workshop-c12",
+"th": [
+"flight",
+"workshop"
+],
+"move": "left"
+},
+{
+"at": 62.766666666666666,
+"len": 5.533333333333333,
+"k": "loop-c19",
+"th": [
+"flight",
+"workshop"
+],
+"move": "right"
+},
+{
+"at": 68.3,
+"len": 3.0,
+"k": "d:j-nature-c1",
+"th": [
+"water"
+],
+"move": "up"
+},
+{
+"at": 71.3,
+"len": 3.7,
+"k": "science-c3",
+"th": [
+"science"
+],
+"move": "out"
+},
+{
+"at": 75.0,
+"len": 5.2,
+"k": "money-c4",
+"th": [
+"money"
+],
+"move": "out"
+},
+{
+"at": 80.2,
+"len": 4.466666666666667,
+"k": "flight-c7",
+"th": [
+"flight",
+"water"
+],
+"move": "out"
+},
+{
+"at": 84.66666666666667,
+"len": 4.833333333333333,
+"k": "d:j-nature-c2",
+"th": [
+"water",
+"clock"
+],
+"move": "up"
+},
+{
+"at": 89.5,
+"len": 4.533333333333333,
+"k": "loop-c15",
+"th": [
+"water",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 94.03333333333333,
+"len": 4.833333333333333,
+"k": "d:b-nature-c3",
+"th": [
+"flight",
+"water"
+],
+"move": "in"
+},
+{
+"at": 98.86666666666666,
+"len": 3.1,
+"k": "d:b-alone-c5",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 101.96666666666667,
+"len": 5.7,
+"k": "loop-c22",
+"th": [
+"science",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 107.66666666666667,
+"len": 5.7,
+"k": "d:j-flood-c1",
+"th": [
+"science",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 113.36666666666666,
+"len": 3.3666666666666667,
+"k": "d:b-judge-c8",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 116.73333333333333,
+"len": 4.066666666666666,
+"k": "loop-c16",
+"th": [
+"calendar",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 120.8,
+"len": 4.033333333333333,
+"k": "d:j-child-c5",
+"th": [
+"calendar",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 124.83333333333333,
+"len": 5.666666666666667,
+"k": "d:b-alone-c11",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 130.5,
+"len": 6.333333333333333,
+"k": "loop-c12",
+"th": [
+"calendar"
+],
+"move": "left"
+},
+{
+"at": 136.83333333333334,
+"len": 6.366666666666666,
+"k": "d:j-nature-c1",
+"th": [
+"calendar"
+],
+"move": "in"
+},
+{
+"at": 143.2,
+"len": 6.333333333333333,
+"k": "loop-c3",
+"th": [
+"calendar"
+],
+"move": "right"
+},
+{
+"at": 149.53333333333333,
+"len": 3.933333333333333,
+"k": "calendar-c3",
+"th": [
+"calendar"
+],
+"move": "in"
+},
+{
+"at": 153.46666666666667,
+"len": 4.066666666666666,
+"k": "d:j-nature-c5",
+"th": [
+"calendar"
+],
+"move": "in"
+},
+{
+"at": 157.53333333333333,
+"len": 4.8,
+"k": "media-c3",
+"th": [
+"calendar",
+"media"
+],
+"move": "in"
+},
+{
+"at": 162.33333333333334,
+"len": 5.833333333333333,
+"k": "office-c9",
+"th": [
+"workshop",
+"office"
+],
+"move": "in"
+},
+{
+"at": 168.16666666666666,
+"len": 4.366666666666666,
+"k": "d:b-crowd-c7",
+"th": [
+"sport",
+"people"
+],
+"move": "out"
+},
+{
+"at": 172.53333333333333,
+"len": 3.933333333333333,
+"k": "science-c7",
+"th": [
+"learning"
+],
+"move": "out"
+},
+{
+"at": 176.46666666666667,
+"len": 4.7,
+"k": "calendar-c10",
+"th": [
+"clock",
+"town"
+],
+"move": "right"
+},
+{
+"at": 181.16666666666666,
+"len": 4.8,
+"k": "clock-c1",
+"th": [
+"clock",
+"town"
+],
+"move": "in"
+},
+{
+"at": 185.96666666666667,
+"len": 4.8,
+"k": "people-c10",
+"th": [
+"clock",
+"town"
+],
+"move": "in"
+},
+{
+"at": 190.76666666666668,
+"len": 4.266666666666667,
+"k": "money-c2",
+"th": [
+"office"
+],
+"move": "out"
+},
+{
+"at": 195.03333333333333,
+"len": 3.533333333333333,
+"k": "loop-c3",
+"th": [
+"calendar"
+],
+"move": "right"
+},
+{
+"at": 198.56666666666666,
+"len": 4.033333333333333,
+"k": "d:b-sage-c6",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 202.6,
+"len": 4.0,
+"k": "d:b-judge-c5",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 206.6,
+"len": 4.266666666666667,
+"k": "calendar-c7",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 210.86666666666667,
+"len": 4.233333333333333,
+"k": "clock-c12",
+"th": [
+"clock"
+],
+"move": "out"
+},
+{
+"at": 215.1,
+"len": 4.933333333333334,
+"k": "d:b-sleep-c3",
+"th": [
+"office",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 220.03333333333333,
+"len": 2.6,
+"k": null
+},
+{
+"at": 222.63333333333333,
+"len": 2.933333333333333,
+"k": "d:b-child-c3",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 225.56666666666666,
+"len": 6.5,
+"k": "d:j-sage-c3",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 232.06666666666666,
+"len": 6.5,
+"k": "d:j-sage-c1",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 238.56666666666666,
+"len": 6.5,
+"k": "d:fire-c2",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 245.06666666666666,
+"len": 3.933333333333333,
+"k": "flight-c10",
+"th": [
+"flight",
+"workshop"
+],
+"move": "out"
+},
+{
+"at": 249.0,
+"len": 4.7,
+"k": "office-c12",
+"th": [
+"bicycle",
+"money"
+],
+"move": "right"
+},
+{
+"at": 253.7,
+"len": 4.033333333333333,
+"k": "clock-c11",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 257.73333333333335,
+"len": 3.7333333333333334,
+"k": "loop-c17",
+"th": [
+"workshop",
+"office"
+],
+"move": "right"
+},
+{
+"at": 261.46666666666664,
+"len": 3.6666666666666665,
+"k": "loop-c23",
+"th": [
+"workshop",
+"office"
+],
+"move": "up"
+},
+{
+"at": 265.1333333333333,
+"len": 4.866666666666666,
+"k": "d:b-judge-c4",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 270.0,
+"len": 4.833333333333333,
+"k": "d:b-mirror-c4",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 274.8333333333333,
+"len": 6.8,
+"k": "calendar-c5",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 281.6333333333333,
+"len": 6.3,
+"k": "loop-c8",
+"th": [
+"workshop"
+],
+"move": "up"
+},
+{
+"at": 287.93333333333334,
+"len": 3.9,
+"k": "water-c3",
+"th": [
+"flight",
+"writing"
+],
+"move": "right"
+},
+{
+"at": 291.8333333333333,
+"len": 6.6,
+"k": "writing-c6",
+"th": [
+"flight",
+"writing"
+],
+"move": "in"
+},
+{
+"at": 298.43333333333334,
+"len": 6.4,
+"k": "d:b-judge-c2",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 304.8333333333333,
+"len": 6.4,
+"k": "d:faith-c1",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 311.23333333333335,
+"len": 4.366666666666666,
+"k": "clock-c15",
+"th": [
+"clock"
+],
+"move": "out"
+},
+{
+"at": 315.6,
+"len": 4.166666666666667,
+"k": "loop-c26",
+"th": [
+"clock"
+],
+"move": "up"
+},
+{
+"at": 319.76666666666665,
+"len": 6.9,
+"k": "loop-c25",
+"th": [
+"science",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 326.6666666666667,
+"len": 4.133333333333334,
+"k": "d:b-judge-c9",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 330.8,
+"len": 5.0,
+"k": "learning-c5",
+"th": [
+"money",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 335.8,
+"len": 4.4,
+"k": "clock-c7",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 340.2,
+"len": 4.366666666666666,
+"k": "loop-c13",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 344.56666666666666,
+"len": 3.033333333333333,
+"k": "d:b-kind-c8",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 347.6,
+"len": 5.833333333333333,
+"k": "money-c5",
+"th": [
+"office"
+],
+"move": "out"
+},
+{
+"at": 353.43333333333334,
+"len": 5.866666666666666,
+"k": "money-c1",
+"th": [
+"money",
+"learning"
+],
+"move": "up"
+},
+{
+"at": 359.3,
+"len": 7.8,
+"k": "science-c2",
+"th": [
+"calendar",
+"learning"
+],
+"move": "up"
+},
+{
+"at": 367.1,
+"len": 4.9,
+"k": "loop-c14",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 372.0,
+"len": 3.2,
+"k": "d:b-light-c8",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 375.2,
+"len": 4.333333333333333,
+"k": "loop-c30",
+"th": [
+"workshop",
+"calendar"
+],
+"move": "left"
+},
+{
+"at": 379.53333333333336,
+"len": 4.266666666666667,
+"k": "loop-c5",
+"th": [
+"workshop",
+"calendar"
+],
+"move": "out"
+},
+{
+"at": 383.8,
+"len": 6.1,
+"k": "d:b-alone-c13",
+"th": [
+"road"
+],
+"move": "up"
+},
+{
+"at": 389.9,
+"len": 3.8333333333333335,
+"k": "d:b-sleep-c7",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 393.73333333333335,
+"len": 4.0,
+"k": "d:war-c1",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 397.73333333333335,
+"len": 4.366666666666666,
+"k": "loop-c1",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 402.1,
+"len": 4.333333333333333,
+"k": "d:b-child-c4",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 406.43333333333334,
+"len": 4.2,
+"k": "money-c7",
+"th": [
+"office",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 410.6333333333333,
+"len": 4.266666666666667,
+"k": "loop-c13",
+"th": [
+"office",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 414.9,
+"len": 3.7,
+"k": "d:b-crowd-c18",
+"th": [
+"writing",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 418.6,
+"len": 6.2,
+"k": "d:b-kind-c10",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 424.8,
+"len": 6.2,
+"k": "d:b-kind-c2",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 431.0,
+"len": 4.766666666666667,
+"k": "d:b-mask-c11",
+"th": [
+"clock",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 435.76666666666665,
+"len": 4.766666666666667,
+"k": "d:b-storm-c2",
+"th": [
+"clock",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 440.53333333333336,
+"len": 3.8,
+"k": "workshop-c2",
+"th": [
+"workshop"
+],
+"move": "in"
+},
+{
+"at": 444.3333333333333,
+"len": 3.8,
+"k": "d:empire-c4",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 448.1333333333333,
+"len": 3.7333333333333334,
+"k": "d:war-c9",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 451.8666666666667,
+"len": 4.166666666666667,
+"k": "writing-c12",
+"th": [
+"calendar",
+"office"
+],
+"move": "out"
+},
+{
+"at": 456.03333333333336,
+"len": 4.166666666666667,
+"k": "loop-c4",
+"th": [
+"calendar",
+"office"
+],
+"move": "right"
+},
+{
+"at": 460.2,
+"len": 4.4,
+"k": "d:empire-c1",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 464.6,
+"len": 4.366666666666666,
+"k": "d:b-crowd-c19",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 468.96666666666664,
+"len": 5.566666666666666,
+"k": "office-c7",
+"th": [
+"office",
+"science"
+],
+"move": "left"
+},
+{
+"at": 474.53333333333336,
+"len": 4.0,
+"k": "office-c5",
+"th": [
+"office",
+"science"
+],
+"move": "in"
+},
+{
+"at": 478.53333333333336,
+"len": 4.033333333333333,
+"k": "money-c4",
+"th": [
+"office",
+"science"
+],
+"move": "in"
+},
+{
+"at": 482.56666666666666,
+"len": 3.3666666666666667,
+"k": "d:madness-c7",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 485.93333333333334,
+"len": 3.4,
+"k": "clock-c5",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 489.3333333333333,
+"len": 6.1,
+"k": "d:b-crowd-c15",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 495.43333333333334,
+"len": 6.166666666666667,
+"k": "d:j-nature-c4",
+"th": [
+"calendar",
+"money"
+],
+"move": "left"
+},
+{
+"at": 501.6,
+"len": 3.3666666666666667,
+"k": "d:b-road-c5",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 504.96666666666664,
+"len": 4.0,
+"k": "d:faith-c5",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 508.96666666666664,
+"len": 4.066666666666666,
+"k": "d:b-light-c9",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 513.0333333333333,
+"len": 4.166666666666667,
+"k": "office-c1",
+"th": [
+"workshop",
+"writing"
+],
+"move": "right"
+},
+{
+"at": 517.2,
+"len": 4.233333333333333,
+"k": "workshop-c6",
+"th": [
+"workshop",
+"writing"
+],
+"move": "left"
+},
+{
+"at": 521.4333333333333,
+"len": 4.666666666666667,
+"k": "office-c3",
+"th": [
+"calendar",
+"money"
+],
+"move": "right"
+},
+{
+"at": 526.1,
+"len": 4.233333333333333,
+"k": "d:j-dream-c9",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 530.3333333333334,
+"len": 3.466666666666667,
+"k": "d:b-gold-c2",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 533.8,
+"len": 3.8333333333333335,
+"k": "road-c6",
+"th": [
+"bicycle",
+"money"
+],
+"move": "in"
+},
+{
+"at": 537.6333333333333,
+"len": 2.6,
+"k": null
+},
+{
+"at": 540.2333333333333,
+"len": 4.166666666666667,
+"k": "office-c6",
+"th": [
+"writing",
+"media"
+],
+"move": "left"
+},
+{
+"at": 544.4,
+"len": 7.6,
+"k": "writing-c11",
+"th": [
+"writing",
+"media"
+],
+"move": "left"
+},
+{
+"at": 552.0,
+"len": 7.6,
+"k": "attention-c6",
+"th": [
+"writing",
+"media"
+],
+"move": "out"
+},
+{
+"at": 559.6,
+"len": 3.0,
+"k": "d:b-storm-c3",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 562.6,
+"len": 6.766666666666667,
+"k": "d:b-alone-c10",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 569.3666666666667,
+"len": 3.1666666666666665,
+"k": "attention-c1",
+"th": [
+"calendar",
+"media"
+],
+"move": "left"
+},
+{
+"at": 572.5333333333333,
+"len": 4.133333333333334,
+"k": "calendar-c6",
+"th": [
+"science",
+"clock"
+],
+"move": "up"
+},
+{
+"at": 576.6666666666666,
+"len": 7.1,
+"k": "loop-c2",
+"th": [
+"science",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 583.7666666666667,
+"len": 5.866666666666666,
+"k": "d:b-mask-c1",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 589.6333333333333,
+"len": 3.7666666666666666,
+"k": "loop-c29",
+"th": [
+"calendar"
+],
+"move": "in"
+},
+{
+"at": 593.4,
+"len": 6.533333333333333,
+"k": "loop-c9",
+"th": [
+"clock"
+],
+"move": "up"
+},
+{
+"at": 599.9333333333333,
+"len": 3.533333333333333,
+"k": "people-c3",
+"th": [
+"media",
+"attention"
+],
+"move": "out"
+},
+{
+"at": 603.4666666666667,
+"len": 3.7,
+"k": "media-c4",
+"th": [
+"media",
+"attention"
+],
+"move": "up"
+},
+{
+"at": 607.1666666666666,
+"len": 3.8666666666666667,
+"k": "office-c10",
+"th": [
+"office",
+"phone"
+],
+"move": "in"
+},
+{
+"at": 611.0333333333333,
+"len": 7.433333333333334,
+"k": "money-c3",
+"th": [
+"office"
+],
+"move": "in"
+},
+{
+"at": 618.4666666666667,
+"len": 4.0,
+"k": "d:j-dream-c13",
+"th": [
+"people",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 622.4666666666667,
+"len": 4.033333333333333,
+"k": "d:j-dream-c3",
+"th": [
+"people",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 626.5,
+"len": 7.9,
+"k": "money-c8",
+"th": [
+"office",
+"money"
+],
+"move": "left"
+},
+{
+"at": 634.4,
+"len": 6.066666666666666,
+"k": "road-c5",
+"th": [
+"office",
+"town"
+],
+"move": "out"
+},
+{
+"at": 640.4666666666667,
+"len": 4.033333333333333,
+"k": "d:b-crowd-c8",
+"th": [
+"calendar",
+"people"
+],
+"move": "in"
+},
+{
+"at": 644.5,
+"len": 5.033333333333333,
+"k": "town-c2",
+"th": [
+"calendar",
+"people"
+],
+"move": "out"
+},
+{
+"at": 649.5333333333333,
+"len": 5.033333333333333,
+"k": "d:b-crowd-c16",
+"th": [
+"calendar",
+"people"
+],
+"move": "in"
+},
+{
+"at": 654.5666666666667,
+"len": 3.9,
+"k": "office-c4",
+"th": [
+"office"
+],
+"move": "left"
+},
+{
+"at": 658.4666666666667,
+"len": 4.333333333333333,
+"k": "d:b-storm-c1",
+"th": [
+"workshop",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 662.8,
+"len": 4.366666666666666,
+"k": "workshop-c4",
+"th": [
+"workshop",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 667.1666666666666,
+"len": 4.366666666666666,
+"k": "d:j-portrait-c3",
+"th": [
+"workshop",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 671.5333333333333,
+"len": 4.233333333333333,
+"k": "science-c5",
+"th": [
+"learning"
+],
+"move": "right"
+},
+{
+"at": 675.7666666666667,
+"len": 4.233333333333333,
+"k": "science-c1",
+"th": [
+"learning"
+],
+"move": "left"
+},
+{
+"at": 680.0,
+"len": 3.3666666666666667,
+"k": "clock-c12",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 683.3666666666667,
+"len": 4.5,
+"k": "workshop-c10",
+"th": [
+"workshop",
+"calendar"
+],
+"move": "out"
+},
+{
+"at": 687.8666666666667,
+"len": 3.8333333333333335,
+"k": "calendar-c1",
+"th": [
+"workshop",
+"calendar"
+],
+"move": "in"
+},
+{
+"at": 691.7,
+"len": 6.5,
+"k": "d:j-sage-c6",
+"th": [
+"learning",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 698.2,
+"len": 6.466666666666667,
+"k": "d:b-shadow-c1",
+"th": [
+"learning",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 704.6666666666666,
+"len": 5.7,
+"k": "clock-c8",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 710.3666666666667,
+"len": 5.7,
+"k": "d:b-mirror-c7",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 716.0666666666667,
+"len": 5.933333333333334,
+"k": "loop-c11",
+"th": [
+"workshop"
+],
+"move": "in"
+},
+{
+"at": 722.0,
+"len": 4.333333333333333,
+"k": "attention-c3",
+"th": [
+"phone",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 726.3333333333334,
+"len": 4.3,
+"k": "d:j-light-c8",
+"th": [
+"phone",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 730.6333333333333,
+"len": 6.633333333333334,
+"k": "phone-c2",
+"th": [
+"writing",
+"phone"
+],
+"move": "in"
+},
+{
+"at": 737.2666666666667,
+"len": 6.6,
+"k": "phone-c1",
+"th": [
+"writing",
+"phone"
+],
+"move": "left"
+},
+{
+"at": 743.8666666666667,
+"len": 4.3,
+"k": "science-c6",
+"th": [
+"science"
+],
+"move": "left"
+},
+{
+"at": 748.1666666666666,
+"len": 4.3,
+"k": "writing-c1",
+"th": [
+"phone"
+],
+"move": "left"
+},
+{
+"at": 752.4666666666667,
+"len": 4.333333333333333,
+"k": "phone-c5",
+"th": [
+"phone"
+],
+"move": "out"
+},
+{
+"at": 756.8,
+"len": 3.433333333333333,
+"k": "attention-c5",
+"th": [
+"phone",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 760.2333333333333,
+"len": 3.533333333333333,
+"k": "loop-c21",
+"th": [
+"phone",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 763.7666666666667,
+"len": 3.7,
+"k": "d:b-kind-c7",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 767.4666666666667,
+"len": 7.466666666666667,
+"k": "d:j-dream-c1",
+"th": [
+"learning",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 774.9333333333333,
+"len": 7.5,
+"k": "d:j-dream-c12",
+"th": [
+"learning",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 782.4333333333333,
+"len": 4.1,
+"k": "science-c1",
+"th": [
+"science"
+],
+"move": "right"
+},
+{
+"at": 786.5333333333333,
+"len": 4.066666666666666,
+"k": "science-c5",
+"th": [
+"science"
+],
+"move": "right"
+},
+{
+"at": 790.6,
+"len": 3.7333333333333334,
+"k": "writing-c8",
+"th": [
+"calendar",
+"office"
+],
+"move": "in"
+},
+{
+"at": 794.3333333333334,
+"len": 4.1,
+"k": "writing-c3",
+"th": [
+"calendar",
+"office"
+],
+"move": "in"
+},
+{
+"at": 798.4333333333333,
+"len": 4.666666666666667,
+"k": "d:b-nature-c2",
+"th": [
+"calendar",
+"office"
+],
+"move": "right"
+},
+{
+"at": 803.1,
+"len": 7.3,
+"k": "loop-c27",
+"th": [
+"calendar",
+"office"
+],
+"move": "up"
+},
+{
+"at": 810.4,
+"len": 3.566666666666667,
+"k": "d:b-nature-c4",
+"th": [
+"calendar"
+],
+"move": "left"
+},
+{
+"at": 813.9666666666667,
+"len": 7.266666666666667,
+"k": "clock-c9",
+"th": [
+"calendar",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 821.2333333333333,
+"len": 4.033333333333333,
+"k": "d:b-nature-c1",
+"th": [
+"calendar",
+"office"
+],
+"move": "out"
+},
+{
+"at": 825.2666666666667,
+"len": 4.4,
+"k": "calendar-c9",
+"th": [
+"calendar",
+"office"
+],
+"move": "in"
+},
+{
+"at": 829.6666666666666,
+"len": 3.466666666666667,
+"k": "d:j-nature-c7",
+"th": [
+"calendar",
+"office"
+],
+"move": "out"
+},
+{
+"at": 833.1333333333333,
+"len": 3.533333333333333,
+"k": "flight-c3",
+"th": [
+"flight",
+"office"
+],
+"move": "in"
+},
+{
+"at": 836.6666666666666,
+"len": 4.7,
+"k": "d:b-alone-c9",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 841.3666666666667,
+"len": 2.6,
+"k": null
+},
+{
+"at": 843.9666666666667,
+"len": 5.633333333333334,
+"k": "d:b-alone-c23",
+"th": [
+"office",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 849.6,
+"len": 5.633333333333334,
+"k": "d:b-mirror-c3",
+"th": [
+"office",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 855.2333333333333,
+"len": 5.633333333333334,
+"k": "d:b-sleep-c8",
+"th": [
+"office",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 860.8666666666667,
+"len": 3.3333333333333335,
+"k": "loop-c7",
+"th": [
+"calendar"
+],
+"move": "right"
+},
+{
+"at": 864.2,
+"len": 4.133333333333334,
+"k": "d:b-crowd-c5",
+"th": [
+"calendar",
+"people"
+],
+"move": "right"
+},
+{
+"at": 868.3333333333334,
+"len": 6.1,
+"k": "loop-c24",
+"th": [
+"calendar",
+"people"
+],
+"move": "in"
+},
+{
+"at": 874.4333333333333,
+"len": 6.1,
+"k": "loop-c1",
+"th": [
+"calendar",
+"people"
+],
+"move": "right"
+},
+{
+"at": 880.5333333333333,
+"len": 5.933333333333334,
+"k": "loop-c10",
+"th": [
+"sport",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 886.4666666666667,
+"len": 6.466666666666667,
+"k": "sport-c8",
+"th": [
+"writing",
+"sport"
+],
+"move": "left"
+},
+{
+"at": 892.9333333333333,
+"len": 4.933333333333334,
+"k": "office-c11",
+"th": [
+"writing",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 897.8666666666667,
+"len": 5.933333333333334,
+"k": "learning-c10",
+"th": [
+"sport",
+"learning"
+],
+"move": "left"
+},
+{
+"at": 903.8,
+"len": 4.7,
+"k": "sport-c4",
+"th": [
+"sport",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 908.5,
+"len": 4.066666666666666,
+"k": "people-c9",
+"th": [
+"sport",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 912.5666666666667,
+"len": 4.766666666666667,
+"k": "workshop-c1",
+"th": [
+"workshop",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 917.3333333333334,
+"len": 4.633333333333334,
+"k": "d:fire-c1",
+"th": [
+"workshop",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 921.9666666666667,
+"len": 7.2,
+"k": "calendar-c4",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 929.1666666666666,
+"len": 6.366666666666666,
+"k": "clock-c3",
+"th": [
+"learning",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 935.5333333333333,
+"len": 3.5,
+"k": "people-c2",
+"th": [
+"workshop",
+"people"
+],
+"move": "in"
+},
+{
+"at": 939.0333333333333,
+"len": 4.233333333333333,
+"k": "workshop-c3",
+"th": [
+"workshop",
+"people"
+],
+"move": "up"
+},
+{
+"at": 943.2666666666667,
+"len": 3.3333333333333335,
+"k": "people-c10",
+"th": [
+"workshop",
+"people"
+],
+"move": "left"
+},
+{
+"at": 946.6,
+"len": 5.566666666666666,
+"k": "town-c4",
+"th": [
+"people",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 952.1666666666666,
+"len": 6.466666666666667,
+"k": "clock-c10",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 958.6333333333333,
+"len": 5.033333333333333,
+"k": "d:b-sage-c3",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 963.6666666666666,
+"len": 4.333333333333333,
+"k": "learning-c9",
+"th": [
+"learning",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 968.0,
+"len": 4.333333333333333,
+"k": "clock-c15",
+"th": [
+"learning",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 972.3333333333334,
+"len": 4.233333333333333,
+"k": "town-c3",
+"th": [
+"town"
+],
+"move": "left"
+},
+{
+"at": 976.5666666666667,
+"len": 4.233333333333333,
+"k": "town-c2",
+"th": [
+"town"
+],
+"move": "left"
+},
+{
+"at": 980.8,
+"len": 3.8666666666666667,
+"k": "calendar-c8",
+"th": [
+"people",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 984.6666666666666,
+"len": 7.333333333333333,
+"k": "d:b-crowd-c6",
+"th": [
+"people",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 992.0,
+"len": 7.333333333333333,
+"k": "loop-c16",
+"th": [
+"people",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 999.3333333333334,
+"len": 7.366666666666666,
+"k": "d:b-crowd-c11",
+"th": [
+"people",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1006.7,
+"len": 7.333333333333333,
+"k": "loop-c18",
+"th": [
+"people",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1014.0333333333333,
+"len": 3.1,
+"k": "d:j-dream-c6",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1017.1333333333333,
+"len": 3.1,
+"k": "loop-c6",
+"th": [
+"calendar"
+],
+"move": "up"
+},
+{
+"at": 1020.2333333333333,
+"len": 3.6666666666666665,
+"k": "calendar-c2",
+"th": [
+"calendar",
+"money"
+],
+"move": "right"
+},
+{
+"at": 1023.9,
+"len": 6.0,
+"k": "loop-c20",
+"th": [
+"calendar",
+"money"
+],
+"move": "out"
+},
+{
+"at": 1029.9,
+"len": 5.1,
+"k": "people-c5",
+"th": [
+"attention"
+],
+"move": "up"
+},
+{
+"at": 1035.0,
+"len": 7.666666666666667,
+"k": "attention-c6",
+"th": [
+"phone",
+"money"
+],
+"move": "in"
+},
+{
+"at": 1042.6666666666667,
+"len": 4.033333333333333,
+"k": "writing-c2",
+"th": [
+"writing",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1046.7,
+"len": 3.3,
+"k": "clock-c2",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1050.0,
+"len": 4.2,
+"k": "people-c1",
+"th": [
+"clock",
+"attention"
+],
+"move": "left"
+},
+{
+"at": 1054.2,
+"len": 7.366666666666666,
+"k": "money-c10",
+"th": [
+"office",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1061.5666666666666,
+"len": 3.8,
+"k": "clock-c6",
+"th": [
+"clock",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1065.3666666666666,
+"len": 4.133333333333334,
+"k": "people-c7",
+"th": [
+"people",
+"clock"
+],
+"move": "out"
+},
+{
+"at": 1069.5,
+"len": 3.966666666666667,
+"k": "d:b-crowd-c10",
+"th": [
+"people",
+"clock"
+],
+"move": "out"
+},
+{
+"at": 1073.4666666666667,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1076.0666666666666,
+"len": 2.6,
+"k": "workshop-c9",
+"th": [
+"workshop"
+],
+"move": "in"
+},
+{
+"at": 1078.6666666666667,
+"len": 3.066666666666667,
+"k": "d:empire-c8",
+"th": [
+"workshop",
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1081.7333333333333,
+"len": 7.733333333333333,
+"k": "d:empire-c7",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1089.4666666666667,
+"len": 6.333333333333333,
+"k": "d:dream-c6",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1095.8,
+"len": 6.1,
+"k": "water-c2",
+"th": [
+"flight"
+],
+"move": "in"
+},
+{
+"at": 1101.9,
+"len": 6.2,
+"k": "media-c1",
+"th": [
+"writing",
+"media"
+],
+"move": "right"
+},
+{
+"at": 1108.1,
+"len": 4.6,
+"k": "d:b-crowd-c11",
+"th": [
+"workshop",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1112.7,
+"len": 4.533333333333333,
+"k": "clock-c4",
+"th": [
+"workshop",
+"clock"
+],
+"move": "up"
+},
+{
+"at": 1117.2333333333333,
+"len": 6.633333333333334,
+"k": "workshop-c7",
+"th": [
+"workshop",
+"clock"
+],
+"move": "out"
+},
+{
+"at": 1123.8666666666666,
+"len": 3.6,
+"k": "office-c2",
+"th": [
+"calendar",
+"writing"
+],
+"move": "out"
+},
+{
+"at": 1127.4666666666667,
+"len": 5.6,
+"k": "writing-c7",
+"th": [
+"calendar",
+"writing"
+],
+"move": "left"
+},
+{
+"at": 1133.0666666666666,
+"len": 5.633333333333334,
+"k": "calendar-c10",
+"th": [
+"calendar",
+"writing"
+],
+"move": "in"
+},
+{
+"at": 1138.7,
+"len": 4.5,
+"k": "science-c8",
+"th": [
+"phone",
+"science"
+],
+"move": "out"
+},
+{
+"at": 1143.2,
+"len": 3.6,
+"k": "office-c5",
+"th": [
+"office"
+],
+"move": "up"
+},
+{
+"at": 1146.8,
+"len": 4.633333333333334,
+"k": "sport-c6",
+"th": [
+"sport"
+],
+"move": "in"
+},
+{
+"at": 1151.4333333333334,
+"len": 6.3,
+"k": "d:b-light-c4",
+"th": [
+"science",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1157.7333333333333,
+"len": 3.533333333333333,
+"k": "d:fire-c7",
+"th": [
+"calendar",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1161.2666666666667,
+"len": 7.833333333333333,
+"k": "learning-c4",
+"th": [
+"money",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1169.1,
+"len": 5.433333333333334,
+"k": "d:madness-c2",
+"th": [
+"calendar",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1174.5333333333333,
+"len": 5.4,
+"k": "d:j-book-c5",
+"th": [
+"calendar",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1179.9333333333334,
+"len": 4.8,
+"k": "d:door-c1",
+"th": [
+"clock",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1184.7333333333333,
+"len": 4.833333333333333,
+"k": "d:b-light-c1",
+"th": [
+"clock",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1189.5666666666666,
+"len": 7.733333333333333,
+"k": "writing-c6",
+"th": [
+"office",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1197.3,
+"len": 3.566666666666667,
+"k": "loop-c12",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1200.8666666666666,
+"len": 4.366666666666666,
+"k": "d:b-crowd-c9",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1205.2333333333333,
+"len": 5.866666666666666,
+"k": "office-c4",
+"th": [
+"office",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1211.1,
+"len": 5.6,
+"k": "office-c6",
+"th": [
+"calendar",
+"office"
+],
+"move": "in"
+},
+{
+"at": 1216.7,
+"len": 4.4,
+"k": "writing-c3",
+"th": [
+"office"
+],
+"move": "right"
+},
+{
+"at": 1221.1,
+"len": 4.366666666666666,
+"k": "money-c8",
+"th": [
+"office"
+],
+"move": "left"
+},
+{
+"at": 1225.4666666666667,
+"len": 5.9,
+"k": "loop-c14",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1231.3666666666666,
+"len": 3.066666666666667,
+"k": "d:b-storm-c6",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1234.4333333333334,
+"len": 5.166666666666667,
+"k": "science-c4",
+"th": [
+"money",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1239.6,
+"len": 5.766666666666667,
+"k": "d:b-mask-c8",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1245.3666666666666,
+"len": 3.2333333333333334,
+"k": "d:faith-c6",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1248.6,
+"len": 6.333333333333333,
+"k": "d:b-sage-c1",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1254.9333333333334,
+"len": 4.266666666666667,
+"k": "workshop-c11",
+"th": [
+"workshop",
+"office"
+],
+"move": "right"
+},
+{
+"at": 1259.2,
+"len": 4.233333333333333,
+"k": "loop-c7",
+"th": [
+"workshop",
+"office"
+],
+"move": "left"
+},
+{
+"at": 1263.4333333333334,
+"len": 6.566666666666666,
+"k": "d:b-mask-c3",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1270.0,
+"len": 6.6,
+"k": "d:empire-c2",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1276.6,
+"len": 5.866666666666666,
+"k": "d:b-mask-c5",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1282.4666666666667,
+"len": 6.1,
+"k": "writing-c4",
+"th": [
+"writing",
+"office"
+],
+"move": "in"
+},
+{
+"at": 1288.5666666666666,
+"len": 4.866666666666666,
+"k": "attention-c2",
+"th": [
+"media",
+"office"
+],
+"move": "out"
+},
+{
+"at": 1293.4333333333334,
+"len": 6.433333333333334,
+"k": "media-c2",
+"th": [
+"media"
+],
+"move": "left"
+},
+{
+"at": 1299.8666666666666,
+"len": 3.6333333333333333,
+"k": "people-c6",
+"th": [
+"sport",
+"people"
+],
+"move": "in"
+},
+{
+"at": 1303.5,
+"len": 5.166666666666667,
+"k": "people-c8",
+"th": [
+"sport"
+],
+"move": "left"
+},
+{
+"at": 1308.6666666666667,
+"len": 4.666666666666667,
+"k": "d:b-shadow-c3",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1313.3333333333333,
+"len": 3.8,
+"k": "d:b-crowd-c20",
+"th": [
+"office",
+"people"
+],
+"move": "in"
+},
+{
+"at": 1317.1333333333334,
+"len": 4.2,
+"k": "workshop-c8",
+"th": [
+"workshop",
+"office"
+],
+"move": "in"
+},
+{
+"at": 1321.3333333333333,
+"len": 4.166666666666667,
+"k": "loop-c15",
+"th": [
+"workshop",
+"office"
+],
+"move": "out"
+},
+{
+"at": 1325.5,
+"len": 6.333333333333333,
+"k": "d:b-mirror-c2",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1331.8333333333333,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1334.4333333333334,
+"len": 6.0,
+"k": "d:war-c3",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1340.4333333333334,
+"len": 3.3666666666666667,
+"k": "d:b-crowd-c13",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1343.8,
+"len": 3.2,
+"k": "d:b-cage-c5",
+"th": [
+"office",
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1347.0,
+"len": 3.1333333333333333,
+"k": "attention-c4",
+"th": [
+"phone",
+"attention"
+],
+"move": "left"
+},
+{
+"at": 1350.1333333333334,
+"len": 3.933333333333333,
+"k": "people-c4",
+"th": [
+"phone",
+"attention"
+],
+"move": "left"
+},
+{
+"at": 1354.0666666666666,
+"len": 3.7333333333333334,
+"k": "phone-c3",
+"th": [
+"phone",
+"attention"
+],
+"move": "in"
+},
+{
+"at": 1357.8,
+"len": 3.966666666666667,
+"k": "sport-c3",
+"th": [
+"office",
+"sport"
+],
+"move": "in"
+},
+{
+"at": 1361.7666666666667,
+"len": 4.0,
+"k": "sport-c5",
+"th": [
+"office",
+"sport"
+],
+"move": "out"
+},
+{
+"at": 1365.7666666666667,
+"len": 3.7,
+"k": "town-c5",
+"th": [
+"people"
+],
+"move": "in"
+},
+{
+"at": 1369.4666666666667,
+"len": 5.9,
+"k": "d:j-alchemy-c7",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1375.3666666666666,
+"len": 4.566666666666666,
+"k": "d:j-child-c3",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1379.9333333333334,
+"len": 5.9,
+"k": "d:b-kind-c3",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1385.8333333333333,
+"len": 5.5,
+"k": "d:b-alone-c14",
+"th": [
+"clock",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1391.3333333333333,
+"len": 6.233333333333333,
+"k": "d:b-kind-c6",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1397.5666666666666,
+"len": 4.033333333333333,
+"k": "d:b-cage-c4",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1401.6,
+"len": 4.033333333333333,
+"k": "d:b-gold-c1",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1405.6333333333334,
+"len": 7.666666666666667,
+"k": "attention-c5",
+"th": [
+"clock",
+"attention"
+],
+"move": "left"
+},
+{
+"at": 1413.3,
+"len": 4.1,
+"k": "calendar-c7",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1417.4,
+"len": 4.1,
+"k": "calendar-c5",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1421.5,
+"len": 4.5,
+"k": "d:b-crowd-c14",
+"th": [
+"people",
+"learning"
+],
+"move": "right"
+},
+{
+"at": 1426.0,
+"len": 4.533333333333333,
+"k": "d:b-crowd-c9",
+"th": [
+"people",
+"learning"
+],
+"move": "out"
+},
+{
+"at": 1430.5333333333333,
+"len": 3.966666666666667,
+"k": "d:b-road-c3",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1434.5,
+"len": 4.6,
+"k": "d:b-judge-c6",
+"th": [
+"clock",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1439.1,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1441.7,
+"len": 7.6,
+"k": "writing-c11",
+"th": [
+"writing"
+],
+"move": "in"
+},
+{
+"at": 1449.3,
+"len": 3.433333333333333,
+"k": "loop-c2",
+"th": [
+"workshop",
+"writing"
+],
+"move": "left"
+},
+{
+"at": 1452.7333333333333,
+"len": 7.433333333333334,
+"k": "d:b-crowd-c12",
+"th": [
+"flight",
+"people"
+],
+"move": "right"
+},
+{
+"at": 1460.1666666666667,
+"len": 4.233333333333333,
+"k": "d:fire-c6",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1464.4,
+"len": 4.233333333333333,
+"k": "d:b-sleep-c4",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1468.6333333333334,
+"len": 3.1666666666666665,
+"k": "clock-c9",
+"th": [
+"writing",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1471.8,
+"len": 3.6666666666666665,
+"k": "d:madness-c5",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1475.4666666666667,
+"len": 4.933333333333334,
+"k": "calendar-c4",
+"th": [
+"calendar",
+"writing"
+],
+"move": "out"
+},
+{
+"at": 1480.4,
+"len": 4.9,
+"k": "writing-c12",
+"th": [
+"writing"
+],
+"move": "up"
+},
+{
+"at": 1485.3,
+"len": 3.7666666666666666,
+"k": "calendar-c8",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1489.0666666666666,
+"len": 6.466666666666667,
+"k": "d:b-alone-c22",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1495.5333333333333,
+"len": 6.433333333333334,
+"k": "d:b-child-c6",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1501.9666666666667,
+"len": 5.133333333333334,
+"k": "learning-c7",
+"th": [
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1507.1,
+"len": 5.966666666666667,
+"k": "loop-c6",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1513.0666666666666,
+"len": 3.3333333333333335,
+"k": "d:b-light-c3",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1516.4,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1519.0,
+"len": 7.966666666666667,
+"k": "d:war-c5",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1526.9666666666667,
+"len": 6.0,
+"k": "franklin-c2",
+"th": [
+"clock",
+"franklin"
+],
+"move": "in"
+},
+{
+"at": 1532.9666666666667,
+"len": 5.166666666666667,
+"k": "franklin-c1",
+"th": [
+"franklin"
+],
+"move": "left"
+},
+{
+"at": 1538.1333333333334,
+"len": 4.7,
+"k": "d:empire-c5",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1542.8333333333333,
+"len": 3.433333333333333,
+"k": "loop-c5",
+"th": [
+"writing",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1546.2666666666667,
+"len": 3.6333333333333333,
+"k": "office-c7",
+"th": [
+"writing",
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1549.9,
+"len": 3.566666666666667,
+"k": "loop-c25",
+"th": [
+"clock",
+"attention"
+],
+"move": "in"
+},
+{
+"at": 1553.4666666666667,
+"len": 3.566666666666667,
+"k": "loop-c24",
+"th": [
+"clock",
+"attention"
+],
+"move": "in"
+},
+{
+"at": 1557.0333333333333,
+"len": 7.666666666666667,
+"k": "d:b-child-c2",
+"th": [
+"clock",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1564.7,
+"len": 6.433333333333334,
+"k": "franklin-c3",
+"th": [
+"calendar",
+"franklin"
+],
+"move": "in"
+},
+{
+"at": 1571.1333333333334,
+"len": 6.9,
+"k": "office-c10",
+"th": [
+"writing"
+],
+"move": "up"
+},
+{
+"at": 1578.0333333333333,
+"len": 5.666666666666667,
+"k": "d:b-gold-c5",
+"th": [
+"clock",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1583.7,
+"len": 5.666666666666667,
+"k": "office-c11",
+"th": [
+"writing"
+],
+"move": "in"
+},
+{
+"at": 1589.3666666666666,
+"len": 5.633333333333334,
+"k": "writing-c9",
+"th": [
+"writing"
+],
+"move": "left"
+},
+{
+"at": 1595.0,
+"len": 6.2,
+"k": "loop-c9",
+"th": [
+"workshop",
+"office"
+],
+"move": "out"
+},
+{
+"at": 1601.2,
+"len": 6.2,
+"k": "loop-c23",
+"th": [
+"workshop",
+"office"
+],
+"move": "left"
+},
+{
+"at": 1607.4,
+"len": 3.2333333333333334,
+"k": "clock-c4",
+"th": [
+"clock"
+],
+"move": "up"
+},
+{
+"at": 1610.6333333333334,
+"len": 5.2,
+"k": "d:b-cage-c1",
+"th": [
+"clock",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1615.8333333333333,
+"len": 4.3,
+"k": "d:b-child-c8",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1620.1333333333334,
+"len": 5.266666666666667,
+"k": "d:empire-c3",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1625.4,
+"len": 5.933333333333334,
+"k": "d:b-sleep-c6",
+"th": [
+"clock",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1631.3333333333333,
+"len": 5.933333333333334,
+"k": "d:b-shadow-c11",
+"th": [
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1637.2666666666667,
+"len": 4.8,
+"k": "d:b-alone-c18",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1642.0666666666666,
+"len": 3.8666666666666667,
+"k": "d:j-portrait-c4",
+"th": [
+"clock",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1645.9333333333334,
+"len": 3.7666666666666666,
+"k": "d:b-mask-c10",
+"th": [
+"clock",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1649.7,
+"len": 4.433333333333334,
+"k": "learning-c6",
+"th": [
+"calendar",
+"learning"
+],
+"move": "up"
+},
+{
+"at": 1654.1333333333334,
+"len": 4.233333333333333,
+"k": "learning-c1",
+"th": [
+"calendar",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1658.3666666666666,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1660.9666666666667,
+"len": 4.1,
+"k": "d:b-gold-c4",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1665.0666666666666,
+"len": 4.133333333333334,
+"k": "d:war-c8",
+"th": [
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1669.2,
+"len": 5.7,
+"k": "d:b-mirror-c5",
+"th": [
+"office",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1674.9,
+"len": 5.2,
+"k": "money-c3",
+"th": [
+"office"
+],
+"move": "in"
+},
+{
+"at": 1680.1,
+"len": 3.433333333333333,
+"k": "d:b-light-c5",
+"th": [
+"workshop",
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1683.5333333333333,
+"len": 6.066666666666666,
+"k": "d:b-alone-c16",
+"th": [
+"attention",
+"road"
+],
+"move": "out"
+},
+{
+"at": 1689.6,
+"len": 6.866666666666666,
+"k": "d:j-nature-c8",
+"th": [
+"calendar",
+"road"
+],
+"move": "in"
+},
+{
+"at": 1696.4666666666667,
+"len": 7.333333333333333,
+"k": "d:empire-c6",
+"th": [
+"loop"
+],
+"move": "in"
+},
+{
+"at": 1703.8,
+"len": 7.366666666666666,
+"k": "d:b-mirror-c8",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1711.1666666666667,
+"len": 5.333333333333333,
+"k": "d:b-alone-c20",
+"th": [
+"road"
+],
+"move": "in"
+},
+{
+"at": 1716.5,
+"len": 4.266666666666667,
+"k": "d:b-alone-c19",
+"th": [
+"clock",
+"road"
+],
+"move": "right"
+},
+{
+"at": 1720.7666666666667,
+"len": 3.1,
+"k": "d:b-road-c1",
+"th": [
+"clock",
+"road"
+],
+"move": "in"
+},
+{
+"at": 1723.8666666666666,
+"len": 2.6,
+"k": null
+},
+{
+"at": 1726.4666666666667,
+"len": 4.933333333333334,
+"k": "phone-c4",
+"th": [
+"phone",
+"clock"
+],
+"move": "out"
+},
+{
+"at": 1731.4,
+"len": 3.533333333333333,
+"k": "road-c4",
+"th": [
+"town"
+],
+"move": "up"
+},
+{
+"at": 1734.9333333333334,
+"len": 3.566666666666667,
+"k": "town-c1",
+"th": [
+"town"
+],
+"move": "out"
+},
+{
+"at": 1738.5,
+"len": 7.933333333333334,
+"k": "loop-c4",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1746.4333333333334,
+"len": 7.933333333333334,
+"k": "loop-c26",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1754.3666666666666,
+"len": 4.333333333333333,
+"k": "d:b-kind-c4",
+"th": [
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1758.7,
+"len": 4.366666666666666,
+"k": "d:fire-c4",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1763.0666666666666,
+"len": 3.533333333333333,
+"k": "learning-c2",
+"th": [
+"money",
+"learning"
+],
+"move": "right"
+},
+{
+"at": 1766.6,
+"len": 3.3666666666666667,
+"k": "learning-c8",
+"th": [
+"money",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1769.9666666666667,
+"len": 4.633333333333334,
+"k": "road-c1",
+"th": [
+"clock",
+"town"
+],
+"move": "in"
+},
+{
+"at": 1774.6,
+"len": 5.166666666666667,
+"k": "calendar-c1",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1779.7666666666667,
+"len": 3.8333333333333335,
+"k": "loop-c21",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1783.6,
+"len": 5.466666666666667,
+"k": "calendar-c3",
+"th": [
+"clock"
+],
+"move": "in"
+},
+{
+"at": 1789.0666666666666,
+"len": 4.2,
+"k": "d:b-mask-c4",
+"th": [
+"office",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1793.2666666666667,
+"len": 4.433333333333334,
+"k": "d:b-road-c6",
+"th": [
+"clock",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1797.7,
+"len": 4.433333333333334,
+"k": "d:b-shadow-c7",
+"th": [
+"clock",
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1802.1333333333334,
+"len": 3.6666666666666665,
+"k": "clock-c8",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1805.8,
+"len": 4.166666666666667,
+"k": "clock-c3",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1809.9666666666667,
+"len": 6.733333333333333,
+"k": "road-c2",
+"th": [
+"road"
+],
+"move": "in"
+},
+{
+"at": 1816.7,
+"len": 4.766666666666667,
+"k": "d:b-alone-c15",
+"th": [
+"road",
+"loop"
+],
+"move": "left"
+},
+{
+"at": 1821.4666666666667,
+"len": 4.833333333333333,
+"k": "d:b-storm-c4",
+"th": [
+"clock",
+"loop"
+],
+"move": "up"
+},
+{
+"at": 1826.3,
+"len": 5.8,
+"k": "money-c10",
+"th": [
+"office"
+],
+"move": "in"
+},
+{
+"at": 1832.1,
+"len": 3.3666666666666667,
+"k": "office-c2",
+"th": [
+"writing"
+],
+"move": "in"
+},
+{
+"at": 1835.4666666666667,
+"len": 4.333333333333333,
+"k": "loop-c8",
+"th": [
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1839.8,
+"len": 4.066666666666666,
+"k": "d:b-mirror-c1",
+"th": [
+"loop"
+],
+"move": "right"
+},
+{
+"at": 1843.8666666666666,
+"len": 3.3,
+"k": "loop-c28",
+"th": [
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1847.1666666666667,
+"len": 5.533333333333333,
+"k": "loop-c30",
+"th": [
+"writing",
+"clock"
+],
+"move": "right"
+},
+{
+"at": 1852.7,
+"len": 5.533333333333333,
+"k": "clock-c11",
+"th": [
+"writing",
+"clock"
+],
+"move": "left"
+},
+{
+"at": 1858.2333333333333,
+"len": 5.9,
+"k": "learning-c10",
+"th": [
+"money",
+"learning"
+],
+"move": "in"
+},
+{
+"at": 1864.1333333333334,
+"len": 5.433333333333334,
+"k": "writing-c1",
+"th": [
+"office"
+],
+"move": "left"
+},
+{
+"at": 1869.5666666666666,
+"len": 3.2666666666666666,
+"k": "d:b-shadow-c4",
+"th": [
+"clock",
+"loop"
+],
+"move": "out"
+},
+{
+"at": 1872.8333333333333,
+"len": 4.0,
+"k": null
+}
+]
+}

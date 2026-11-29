@@ -60,8 +60,17 @@ def plan():
             if cand: cuts.append(min(cand, key=lambda c: abs(c - want)))
         cuts.append(end)
         for a, b in zip(cuts, cuts[1:]):
-            prev = dict(at=q(a), len=q(b - a), k=pick(s["th"]), move=rnd.choice(["in", "in", "out", "left", "right", "up"]))
+            prev = dict(at=q(a), len=q(b - a), k=pick(s["th"]), th=s["th"], move=rnd.choice(["in", "in", "out", "left", "right", "up"]))
             shots.append(prev)
+    if shots and shots[0]["at"] > 0: shots.insert(0, dict(at=0.0, len=shots[0]["at"], k=None))   # the film starts at 0
+    out = []                                                   # no picture stays up longer than about 8 s
+    for s in shots:
+        n = int(s["len"] // 8) + 1 if s["k"] else 1
+        if n == 1: out.append(s); continue
+        for j in range(n):
+            a = q(s["at"] + s["len"] * j / n); b = q(s["at"] + s["len"] * (j + 1) / n)
+            out.append(dict(s, at=a, len=q(b - a), k=s["k"] if j == 0 else pick(s["th"]), move=rnd.choice(["in", "out", "left", "right"])))
+    shots = out
     film = L["film"]
     json.dump(dict(film=film, shots=shots), open("src/plan.json", "w"), indent=0)
     pics = [s for s in shots if s["k"]]; used = {s["k"] for s in pics}
