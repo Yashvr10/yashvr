@@ -1,0 +1,4865 @@
+{
+ "scenes": [
+  {
+   "id": "s4d08552936",
+   "text": "In the autumn of 1900, two brothers who ran a bicycle shop in Dayton, Ohio, carried a glider onto the sand dunes of Kitty Hawk, North Carolina.",
+   "th": [
+    "flight",
+    "bicycle"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2eaebd645d",
+   "text": "They flew it.",
+   "th": [
+    "flight"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2008f93bdb",
+   "text": "They watched how it behaved in the wind.",
+   "th": [
+    "loop"
+   ],
+   "big": "wind",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa3fceffa33",
+   "text": "Then they packed it up, went home to their shop, and changed it.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s8a38eb6fd2",
+   "text": "Wilbur and Orville Wright didn't have a grand plan for conquering the sky.",
+   "th": [
+    "flight"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf59250916c",
+   "text": "They had a loop.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se11ffae5b6",
+   "text": "At one point they began to suspect that the published tables everyone relied on were wrong, that the numbers promised more lift than a wing really gave.",
+   "th": [
+    "flight",
+    "writing"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7004e4bdc4",
+   "text": "So they built a small wind tunnel in the back of the bicycle shop, and tested around two hundred different wing shapes, one after another.",
+   "th": [
+    "flight",
+    "bicycle"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se7fb195407",
+   "text": "With that data they built a better glider.",
+   "th": [
+    "flight",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc3ef7f9696",
+   "text": "In 1902 they flew it hundreds of times, adjusting the wings and the rudder between flights.",
+   "th": [
+    "flight",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc735297c22",
+   "text": "By the time they bolted an engine onto their 1903 machine, they had tested, failed and adjusted more times than anyone else in the race.",
+   "th": [
+    "flight",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2c6ee6fd40",
+   "text": "Now compare that to Samuel Langley.",
+   "th": [
+    "water"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4f7b91ef23",
+   "text": "He was one of the most respected scientists in America.",
+   "th": [
+    "science"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd82d591f7f",
+   "text": "He had money, a staff, and funding from the United States government.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4006d14227",
+   "text": "Langley tried to fly his full-sized machine exactly twice.",
+   "th": [
+    "flight",
+    "water"
+   ],
+   "big": "twice",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0f1ef3ba5d",
+   "text": "Both times it was launched from a houseboat on the Potomac River.",
+   "th": [
+    "water",
+    "clock"
+   ],
+   "big": "potomac",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb84af014f8",
+   "text": "And both times, his crew ended up fishing it out of the water.",
+   "th": [
+    "water",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sae34fa8cb3",
+   "text": "Nine days after Langley's second crash, the Wright brothers flew.",
+   "th": [
+    "flight",
+    "water"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3105f5c0cd",
+   "text": "The people with the biggest goal didn't win.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sdbaab2597f",
+   "text": "The people with the fastest loop did.",
+   "th": [
+    "science",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s63438ba231",
+   "text": "Think back to January.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8f2521df98",
+   "text": "You probably set a big goal.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s080a8c6646",
+   "text": "More money.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s974e45db45",
+   "text": "Finish the book.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sbb5c048105",
+   "text": "Get in the best shape of your life.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se300e6c02b",
+   "text": "And if you're honest, you stopped thinking about it somewhere around March.",
+   "th": [
+    "calendar",
+    "loop"
+   ],
+   "big": "march",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s42952c7015",
+   "text": "Now the year is nearly over.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s03f2c7b65d",
+   "text": "Either you're disappointed because you missed it, or strangely flat because you hit it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sbe6e18af4d",
+   "text": "And either way, you're already starting to think about next year's goals.",
+   "th": [
+    "calendar"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0d319d92fe",
+   "text": "I lived like that for a long time.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s023f01623d",
+   "text": "Every January I set targets.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf048143226",
+   "text": "Subscribers.",
+   "th": [
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3fdb3c1a26",
+   "text": "Videos published.",
+   "th": [
+    "writing",
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4fd4b308b1",
+   "text": "Money earned.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd9169ecb46",
+   "text": "I'd hit some and miss others.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "see9de8a6c8",
+   "text": "And every December I'd end up right back where I started, with no idea what to do except set bigger targets.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sbfeebe4485",
+   "text": "I've watched creators get noticeably better every single month.",
+   "th": [
+    "calendar",
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s36f6489294",
+   "text": "I've watched founders build serious businesses while working fewer and fewer hours.",
+   "th": [
+    "workshop",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1b13a6113a",
+   "text": "I've watched friends become healthier as they get older.",
+   "th": [
+    "sport",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa5af143492",
+   "text": "And not one of them ever talked about their goals.",
+   "th": [
+    "learning"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1b0faee293",
+   "text": "When I asked how they did it, the answer was almost always about what they do every week, and what they noticed and changed along the way.",
+   "th": [
+    "clock",
+    "town"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3a55d2274c",
+   "text": "They think in loops.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc690babc50",
+   "text": "So I started doing the same.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s747d961a6e",
+   "text": "In most of my work, and in more and more of my life.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s8195fb3ed0",
+   "text": "I stopped asking, where do I want to be a year from now?",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sec1e802046",
+   "text": "And I started asking three smaller questions.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2132d19d3b",
+   "text": "What will I do this week?",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb964260f0b",
+   "text": "How will I know if it worked?",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s094061f002",
+   "text": "And what will I change next week?",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2df908bf6e",
+   "text": "It has made me more effective.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8d8ddb5799",
+   "text": "It has made me calmer at night.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sdd4ad1578f",
+   "text": "And, to my real surprise, it has made me enjoy my work again.",
+   "th": [
+    "office",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "Goals Versus Loops",
+   "len": 4.4
+  },
+  {
+   "id": "s97e9ed008b",
+   "text": "A goal is a result you want to happen.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s240a2bc3a6",
+   "text": "A loop is something you do over and over, in a cycle.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6c7d6dc273",
+   "text": "You take an action.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa3dce86ef2",
+   "text": "You look at what happened.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s18d0832bb5",
+   "text": "You make a judgment.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s91d22cabc6",
+   "text": "You change what you do.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5fe4f71d3c",
+   "text": "And then you go round again.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s24962f7844",
+   "text": "That's it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf7ea118c8c",
+   "text": "It's how scientists run experiments.",
+   "th": [
+    "science"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "saa63cce762",
+   "text": "It's how engineers build things that work.",
+   "th": [
+    "flight",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3fbeec3bd0",
+   "text": "It's how every one of us learned to walk, to talk, to ride a bike.",
+   "th": [
+    "bicycle",
+    "money"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s35bf51d233",
+   "text": "We tried, we fell, we adjusted, we tried again.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s923be3013b",
+   "text": "And then, right when it matters most, when we're choosing a career or building a business, we forget all of it.",
+   "th": [
+    "workshop",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s99a6facf84",
+   "text": "Probably because somewhere along the way we were told that serious adults set goals.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s92f3d2fb7c",
+   "text": "I'm not the first person to question goals.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb376fc80c8",
+   "text": "The cartoonist Scott Adams once argued that goals are for losers, and systems are for winners.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s68acc3e5ca",
+   "text": "James Clear, in Atomic Habits, made the case for building systems instead of chasing targets.",
+   "th": [
+    "workshop"
+   ],
+   "big": "systems",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s012aea90b4",
+   "text": "And Anne-Laure Le Cunff writes about running small experiments instead of following straight lines.",
+   "th": [
+    "flight",
+    "writing"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7e6e40c4a5",
+   "text": "What I want to add is the turn of the wheel.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1365a479f6",
+   "text": "After every round, you look at what happened, and you change one thing.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s782e78e593",
+   "text": "So why do loops beat goals?",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9c8cafe723",
+   "text": "Here is why.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sff4201e7ab",
+   "text": "First, a goal measures you against a gap.",
+   "th": [
+    "science",
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6df9c78178",
+   "text": "There's where you are, and there's where you want to be, and most of the time that gap makes you feel like you're losing.",
+   "th": [
+    "clock"
+   ],
+   "big": "losing",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s26a3b3d6ec",
+   "text": "A loop measures you against your last lap.",
+   "th": [
+    "science",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb0c61e5cd2",
+   "text": "Did you learn something?",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3e30a7c255",
+   "text": "Did you use it?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf8cce0b866",
+   "text": "Then you're winning, even when things are going badly.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0ba1f3cfcb",
+   "text": "You can almost always learn something, even from terrible results.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sec36df6d99",
+   "text": "Which means you can win every single week, even in a long run of bad weeks.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5e93264aca",
+   "text": "Second, goals are all or nothing.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6977caf05f",
+   "text": "You hit it, or you didn't.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc109c343b5",
+   "text": "Do the best work of your life and fall ten percent short, and on paper you failed.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc48d135379",
+   "text": "Get lucky, learn nothing, and hit the number, and on paper you succeeded.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0869698bff",
+   "text": "Do that for enough years and you train yourself to value luck over skill.",
+   "th": [
+    "calendar",
+    "learning"
+   ],
+   "big": "luck",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1c6ed47898",
+   "text": "Third, goals end.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s33e7991716",
+   "text": "You make the sale, you get the promotion, you cross the finish line.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4eb8eb6ece",
+   "text": "And for a little while, you're happy.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb82e78e4fd",
+   "text": "Then one morning you wake up and realise you spent years building toward a single moment, and that moment is already behind you.",
+   "th": [
+    "workshop",
+    "calendar"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf4f57be007",
+   "text": "Now you have no direction at all.",
+   "th": [
+    "road"
+   ],
+   "big": "direction",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0af45a8c94",
+   "text": "A loop never trained you for a moment.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sce4a67d648",
+   "text": "So there's no cliff to fall off at the end.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sdd3b6486bd",
+   "text": "Fourth, goals are very often someone else's goals.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa393644320",
+   "text": "You end up playing another person's game, by their rules, hoping to win their prize.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "scb87afeaa4",
+   "text": "Fifth, loops are light.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s39d8c07929",
+   "text": "All you need is an action you repeat, a way to see if it's working, a regular time to check, and the willingness to adjust.",
+   "th": [
+    "office",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s14e94561d6",
+   "text": "You could write a loop on a sticky note.",
+   "th": [
+    "writing",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "seeb92217f1",
+   "text": "Sixth, and this is the honest part, loops are not glamorous.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "scffe5255ff",
+   "text": "Goals let you dream big.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s7d0bc62810",
+   "text": "Loops ask you to show up.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sefb22b5382",
+   "text": "Goals promise a prize at the end.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s675038ac17",
+   "text": "Loops ask you to keep playing for a long time, with no end in sight.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se6348f30e2",
+   "text": "Goals ask you to leap.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s880431109b",
+   "text": "Loops ask you to walk.",
+   "th": [
+    "sport",
+    "learning"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s93dd3a23e4",
+   "text": "Goals promise you the light at the end of the tunnel.",
+   "th": [
+    "workshop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s13317cfd2d",
+   "text": "Loops ask you to enjoy the view along the way.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa2178cb29f",
+   "text": "Seventh, goals don't tell you what to do.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s06ce326e4d",
+   "text": "If my goal is to earn half a million this year, that tells me nothing about what to do when I sit down at my desk tomorrow morning.",
+   "th": [
+    "calendar",
+    "office"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s52a9dc9478",
+   "text": "A loop always tells you what to do next.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s88870de3dc",
+   "text": "Because you designed it to.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0a9f45470a",
+   "text": "Eighth, goals make you fragile.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc314b23441",
+   "text": "If your identity depends on hitting a number, then every setback, a client who leaves, a launch nobody cares about, feels like an attack on who you are.",
+   "th": [
+    "office",
+    "science"
+   ],
+   "big": "identity",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc1c88d5a41",
+   "text": "Setbacks still hurt in a loop.",
+   "th": [
+    "people",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s371f21693a",
+   "text": "But setbacks are the whole point of a loop.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se586a1479c",
+   "text": "They're the information you feed back in.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s01958f0c69",
+   "text": "Ninth, goals put happiness off until later.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd1c2ce9295",
+   "text": "I'll be happy when I make it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s26b089d3bc",
+   "text": "I know wealthy, exhausted people who have been saying that sentence for twenty years.",
+   "th": [
+    "calendar",
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s68d7c430c1",
+   "text": "Loops don't make you wait to be happy.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc934504e5c",
+   "text": "Tenth, goals give you a reason to plan instead of act.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc73e3bb50f",
+   "text": "Loops give you a reason to act instead of plan.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd699e8412a",
+   "text": "You can't improve a post you never wrote, an email you never sent, a call you never made, or a product you never shipped.",
+   "th": [
+    "workshop",
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6d3a2b486f",
+   "text": "And finally, goals give you about two chances a year to learn.",
+   "th": [
+    "calendar",
+    "money"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2489644c57",
+   "text": "Once when you set them, and once when you check them.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s62a6ed6bd0",
+   "text": "Loops give you as many chances as you want.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se09308587d",
+   "text": "And loops aren't just for learning to ride a bike.",
+   "th": [
+    "bicycle",
+    "money"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Loops For Your Work",
+   "len": 4.4
+  },
+  {
+   "id": "s5ee319ff29",
+   "text": "If you make things and put them out into the world, writing, videos, music, you can run a publishing loop.",
+   "th": [
+    "writing",
+    "media"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s25317a0fe4",
+   "text": "Publish on a regular rhythm.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd5304ad9b6",
+   "text": "Then pay close attention.",
+   "th": [
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s485b9589f6",
+   "text": "What do people quote back to you?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0629072057",
+   "text": "What gets shared?",
+   "th": [
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sfdaec4f5e2",
+   "text": "What brings new people in?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s090730ef3b",
+   "text": "And what did you actually enjoy making?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3d45a8e5bb",
+   "text": "Carry those answers into the next piece.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4f68ec597b",
+   "text": "The usual way is to treat it as a goal.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s59032bbb77",
+   "text": "Fifty thousand subscribers by December.",
+   "th": [
+    "calendar",
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se6a71cf1bd",
+   "text": "And then you check the number every morning, and your mood goes up and down with it, even though that number tells you very little.",
+   "th": [
+    "science",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s084e5f49c1",
+   "text": "The loop asks better questions.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9d2856b11f",
+   "text": "Which openings kept people watching?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sbf3fa1fb72",
+   "text": "Which ideas made people reply?",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6699eef3c0",
+   "text": "What could I happily make for the next ten years?",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3690629684",
+   "text": "Over time you find out what you have to say, who you're saying it to, and how you like to say it.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sda34d40ab4",
+   "text": "And the subscriber count goes up anyway, as a side effect of paying attention to the right things.",
+   "th": [
+    "media",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb838b9fca3",
+   "text": "If you sell a service, you can run a client loop.",
+   "th": [
+    "office",
+    "phone"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7372f3412f",
+   "text": "At the end of every project, ask your client three things.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6b798128f1",
+   "text": "What worked?",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf95e8db7ea",
+   "text": "What didn't?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8ff354e849",
+   "text": "And what would make you hire me again, or recommend me to a friend?",
+   "th": [
+    "people",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3414255959",
+   "text": "Write down their exact words.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc6f45d033b",
+   "text": "Then adjust your offer, your process or your price before the next job.",
+   "th": [
+    "office",
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s332afe43f0",
+   "text": "Almost nobody does this.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8b68b2c473",
+   "text": "Most freelancers finish a job, send the invoice, and rush on to the next one.",
+   "th": [
+    "office",
+    "town"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s608c1dae13",
+   "text": "But the ones who do run this loop for a couple of years end up with an offer people say yes to almost without being sold.",
+   "th": [
+    "calendar",
+    "people"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "seae0ac8832",
+   "text": "Their clients told them what to promise.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s42c290d3e4",
+   "text": "Their clients told them what to cut.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s40fb742680",
+   "text": "Their clients even told them they could charge more.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s958a99ac28",
+   "text": "If you make a product, whether it's software, a course, or something you can hold in your hand, you can run a product loop.",
+   "th": [
+    "workshop",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sea9131c580",
+   "text": "Make a small version.",
+   "th": [
+    "loop"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2c59dd3140",
+   "text": "Put it in front of real people.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa45b9b6e3d",
+   "text": "Talk to the ones who use it the most, and to the ones who gave up on it.",
+   "th": [
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc878e967aa",
+   "text": "Make one change.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf93f18734a",
+   "text": "Repeat.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1717795598",
+   "text": "Picture the usual way of making a course.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s411da6a9c9",
+   "text": "You build the whole thing in secret for a year, launch it with a big announcement, and then wonder why nobody finishes it.",
+   "th": [
+    "workshop",
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7b8012c1b9",
+   "text": "The loop way: teach the first lesson live to ten people.",
+   "th": [
+    "learning",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd61560d521",
+   "text": "Watch where they get stuck.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s876f9ef031",
+   "text": "Fix those parts.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf7a890fc7d",
+   "text": "Then teach the next lesson.",
+   "th": [
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2514c7094b",
+   "text": "You'll launch later.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sbb0fd7cd93",
+   "text": "But you'll launch something better, with a group of people already telling others about it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s882aa74d70",
+   "text": "Keep these loops short.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s20d04708d3",
+   "text": "Days or weeks, not months.",
+   "th": [
+    "calendar",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s856b5cf3bb",
+   "text": "People who are good at this would rather ship one rough feature than polish ten.",
+   "th": [
+    "workshop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2552416ded",
+   "text": "If you sell anything at all, you can run a sales loop.",
+   "th": [
+    "phone",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc8e96b8170",
+   "text": "Write a message.",
+   "th": [
+    "writing",
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb8c1053d9d",
+   "text": "Send it to a small group of people.",
+   "th": [
+    "loop"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf0bd5a7492",
+   "text": "Look at who replied, who booked a call, and who bought.",
+   "th": [
+    "writing",
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5f59ea7b16",
+   "text": "Change the message.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se6cec36adb",
+   "text": "Send it to the next small group.",
+   "th": [
+    "loop"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf93f18734a",
+   "text": "Repeat.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4b164745d1",
+   "text": "Most people in sales never do this.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s7acf846742",
+   "text": "When they miss their numbers, they assume they didn't send enough.",
+   "th": [
+    "science"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s05700710cf",
+   "text": "So they send more of the same message.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se5f4784b05",
+   "text": "Usually they don't have a volume problem.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s63e55c728d",
+   "text": "They have a message problem.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5d5b472f25",
+   "text": "The ones who loop change just one part of their message at a time, so they can see what made the difference.",
+   "th": [
+    "phone",
+    "clock"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4d126f320c",
+   "text": "They keep a record of every version and how it did.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s05fd657e74",
+   "text": "And if you want to get better at a skill, you can run a skill loop.",
+   "th": [
+    "learning",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s238aeb0a34",
+   "text": "Pick one specific skill.",
+   "th": [
+    "learning"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s97ca0c8470",
+   "text": "Writing headlines.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2bbe6677c6",
+   "text": "Running meetings.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc13814640f",
+   "text": "Reading a balance sheet.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3cc0f0e1ad",
+   "text": "Practise it.",
+   "th": [
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0f5064b745",
+   "text": "Get feedback from someone who knows, or measure the result.",
+   "th": [
+    "science"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s163a404903",
+   "text": "Adjust.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s946bd6f8c6",
+   "text": "Practise again.",
+   "th": [
+    "learning",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa54877578b",
+   "text": "Most professionals stop improving a few years into their careers, and then mistake time served for growth.",
+   "th": [
+    "calendar",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1b251fb620",
+   "text": "Imagine someone who has been in the same job for ten years, and still does everything exactly the way they did in their first month.",
+   "th": [
+    "calendar",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd28524d20e",
+   "text": "The speaker Jim Rohn had a line for this.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sacc010f3f5",
+   "text": "That person doesn't have ten years of experience.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s062c606642",
+   "text": "They have one year of experience, repeated ten times.",
+   "th": [
+    "calendar",
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4103df7146",
+   "text": "Now imagine someone else.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s13499988ee",
+   "text": "Every few months, they choose one skill to work on, find a way to practise it in their everyday work, and keep asking for honest feedback, the thing most people quietly avoid.",
+   "th": [
+    "calendar",
+    "office"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5cb39d4f2a",
+   "text": "That person keeps growing for their entire career.",
+   "th": [
+    "flight",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s73df8f2631",
+   "text": "And from the outside, it just looks like natural talent.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "Loops For Your Life",
+   "len": 4.4
+  },
+  {
+   "id": "sac37ff9e3c",
+   "text": "Loops aren't only for work.",
+   "th": [
+    "office",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9fe9e473eb",
+   "text": "I'd argue they matter even more outside of work, because almost nobody runs them there.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1191bfafb6",
+   "text": "Take health.",
+   "th": [
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa822d97b95",
+   "text": "Most people approach it with a goal.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9f82c6e960",
+   "text": "Run a marathon.",
+   "th": [
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4237dd510b",
+   "text": "Lift a certain weight.",
+   "th": [
+    "flight"
+   ],
+   "big": "lift",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s85a1e2b1bd",
+   "text": "Fit into those old jeans by summer.",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sea27d29c11",
+   "text": "They start strong, slip a couple of times, quit by March, and feel bad about themselves until the next January.",
+   "th": [
+    "calendar",
+    "people"
+   ],
+   "big": "march",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf4b1dae92e",
+   "text": "Try a health loop instead.",
+   "th": [
+    "sport",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s47a5fa52f8",
+   "text": "Pick something you can honestly repeat.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0e723532ba",
+   "text": "A twenty-minute walk every morning.",
+   "th": [
+    "sport",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s866ebaa7a1",
+   "text": "Strength training three times a week.",
+   "th": [
+    "sport",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd32c0d5a1a",
+   "text": "Notice how you feel afterwards.",
+   "th": [
+    "town"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf420b0fa72",
+   "text": "Each day, write down a couple of words about your sleep, your energy and your mood.",
+   "th": [
+    "writing",
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5fd6dd4e21",
+   "text": "Once a week, read back over your notes and change one thing.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa208f7a981",
+   "text": "Maybe you notice you're always rushing in the morning, so you move the walk to the afternoon.",
+   "th": [
+    "sport",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se5ed797590",
+   "text": "Maybe the walk has got easy, so you make it twenty-five minutes.",
+   "th": [
+    "sport",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf766b9d67b",
+   "text": "People who treat health as a loop keep going for decades.",
+   "th": [
+    "sport",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc231027e5e",
+   "text": "Not because they have more willpower than everyone else, but because they built something realistic that fits around their actual life.",
+   "th": [
+    "workshop",
+    "loop"
+   ],
+   "big": "willpower",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7cf23564ee",
+   "text": "And when they have a terrible week, it's not a reason to quit.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5fccb80e33",
+   "text": "The loop expects terrible weeks.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2b68ac85f4",
+   "text": "A bad week teaches you just as much as a good one.",
+   "th": [
+    "learning",
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1fc1feb4ee",
+   "text": "Then there are relationships.",
+   "th": [
+    "workshop",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se88bde100e",
+   "text": "Most of us don't think carefully about our relationships until something breaks, and by then it can be too late.",
+   "th": [
+    "workshop",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se9b224741b",
+   "text": "So try a relationship loop with your partner.",
+   "th": [
+    "workshop",
+    "people"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0108ac721a",
+   "text": "Once a week, sit down together for twenty minutes.",
+   "th": [
+    "people",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd2ced7dd28",
+   "text": "Take turns.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s172ce5f7a0",
+   "text": "Each of you names one thing that went well between you this week, and one thing you'd like to change.",
+   "th": [
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8c11544ca1",
+   "text": "Then each of you agrees on one small thing to do differently.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc32b34f469",
+   "text": "Next week, you talk about how it went.",
+   "th": [
+    "learning",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3cd5c65357",
+   "text": "You can run a friendship loop too.",
+   "th": [
+    "workshop",
+    "people"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2fb2272965",
+   "text": "Reach out to a few friends every month.",
+   "th": [
+    "calendar",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa3f10bd018",
+   "text": "Notice who answers warmly, who makes plans, who leaves you feeling better.",
+   "th": [
+    "town"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc0018edf9f",
+   "text": "Put more into those friendships.",
+   "th": [
+    "workshop",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf44a07542d",
+   "text": "And over time you'll have friends you actually chose, instead of friends who just happened to stay around.",
+   "th": [
+    "people",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s93f1f525b3",
+   "text": "Then there's money.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s75513ec9b6",
+   "text": "Money goals are usually numbers.",
+   "th": [
+    "money",
+    "science"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd9b1c133af",
+   "text": "Pay off this loan by this date.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9398013cf3",
+   "text": "Save this much.",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9ea4bdd98f",
+   "text": "Retire at this age.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s415517339d",
+   "text": "So run a money loop.",
+   "th": [
+    "money",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf51a2676f6",
+   "text": "Once a month, sit down for an hour.",
+   "th": [
+    "calendar",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1cfa635c4d",
+   "text": "What did you earn?",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2460bc3cf5",
+   "text": "What did you spend?",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s03ba00dcec",
+   "text": "What did you save?",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sddf122f08d",
+   "text": "Which purchases do you regret?",
+   "th": [
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5d4ab9666b",
+   "text": "Which ones genuinely made you happy?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9755586b16",
+   "text": "What will you do differently next month?",
+   "th": [
+    "calendar"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1ecfdba969",
+   "text": "Keep that up for a few years and you'll understand your money better than any adviser ever could.",
+   "th": [
+    "calendar",
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sfb297f6296",
+   "text": "And finally, attention.",
+   "th": [
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2f256893f3",
+   "text": "Most of us never stop to look at where our attention actually goes.",
+   "th": [
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sdd4c90970c",
+   "text": "We wake up, reach for the phone, and spend the rest of the day reacting.",
+   "th": [
+    "phone",
+    "money"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sfe16add883",
+   "text": "So try an attention loop.",
+   "th": [
+    "attention",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0cba468239",
+   "text": "Each evening, write down what you did and how you felt.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s71be3610ea",
+   "text": "At the end of the week, look for patterns.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s8037744229",
+   "text": "Do you feel worse on days you read the news before breakfast?",
+   "th": [
+    "clock",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6e96c08a96",
+   "text": "More alive on days you start with an hour of focused work?",
+   "th": [
+    "office",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6a48e9b042",
+   "text": "What could you try next week?",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sed7519c6a1",
+   "text": "People who run this loop slowly take their days back.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s98f4a762b0",
+   "text": "Not in one heroic act, but week by week, noticing what helps and what hurts, and changing one thing at a time.",
+   "th": [
+    "people",
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "How To Build A Loop",
+   "len": 4.4
+  },
+  {
+   "id": "s8f65b1db09",
+   "text": "So how do you actually build one?",
+   "th": [
+    "workshop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s33936435b8",
+   "text": "You can build a loop around almost anything.",
+   "th": [
+    "workshop",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s658ee30cad",
+   "text": "Here's a simple version in five parts.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s8527b2c5a0",
+   "text": "Part one.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s803487377b",
+   "text": "Choose an action you control.",
+   "th": [
+    "loop"
+   ],
+   "big": "control",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5b3cb4f783",
+   "text": "It has to be something you can repeat, and something that's actually in your hands.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s954b544231",
+   "text": "You can't control whether someone subscribes, buys, or gives you glowing feedback.",
+   "th": [
+    "flight"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3b651a866e",
+   "text": "You can control whether you send the proposal, publish the video, or go for the walk.",
+   "th": [
+    "writing",
+    "media"
+   ],
+   "big": "control",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7b7ccdfbec",
+   "text": "Loops built on things you can't control lead to frustration.",
+   "th": [
+    "workshop",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s4a8978454c",
+   "text": "Loops built on things you can control give you a feeling of power, because every round starts with something you can do today.",
+   "th": [
+    "workshop",
+    "clock"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se1e3e71a5f",
+   "text": "And make it small.",
+   "th": [
+    "loop"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2209efdd96",
+   "text": "I would much rather you write three hundred words every morning than dream of writing a whole book this year.",
+   "th": [
+    "calendar",
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sccf8c3d2cc",
+   "text": "Part two.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s32d036dd82",
+   "text": "Choose a signal you can read.",
+   "th": [
+    "science"
+   ],
+   "big": "signal",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5ffb9f7a71",
+   "text": "This is how you'll know how it went.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s071cd06581",
+   "text": "Some signals are numbers, like sales, sign-ups or hours slept.",
+   "th": [
+    "phone",
+    "science"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc221cf6218",
+   "text": "Some come from other people, like a client's feedback.",
+   "th": [
+    "office"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sda4ccc73bc",
+   "text": "Some come from inside you, like your energy or your mood.",
+   "th": [
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s909ab8bfa1",
+   "text": "The faster the signal arrives, the better, because faster feedback means more rounds.",
+   "th": [
+    "science",
+    "loop"
+   ],
+   "big": "signal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sdf836e2657",
+   "text": "Feedback once a year means one round a year.",
+   "th": [
+    "calendar",
+    "loop"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se373756410",
+   "text": "Feedback every day or every week, now you're really learning.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": "feedback",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf5049ae5f0",
+   "text": "Short loops also make you braver.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sce6228f04c",
+   "text": "If you only get one round a year, that round feels enormous.",
+   "th": [
+    "calendar",
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sdaceca722d",
+   "text": "You agonise over it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s652e364291",
+   "text": "You put it off.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa9655090ec",
+   "text": "You protect it from criticism.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2b8833e6bc",
+   "text": "If you get a round every week, no single round matters that much.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf57fe915ae",
+   "text": "So you take more chances.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb3429145eb",
+   "text": "You try strange things.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s18d16bc85e",
+   "text": "And sometimes the strange things work.",
+   "th": [
+    "office",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6e6b009ca8",
+   "text": "Part three.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s58cd884b33",
+   "text": "Set a time to look.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4be644e5f6",
+   "text": "If you don't make time to reflect, you won't reflect.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s55f5be0260",
+   "text": "You'll keep doing things, but you won't get any better at them.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf6274b204d",
+   "text": "I review my work loops on Friday afternoons, and my life loops on Sunday evenings.",
+   "th": [
+    "office",
+    "clock"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s18c0bb2507",
+   "text": "Both are blocked out in my calendar, and I treat them as seriously as any meeting.",
+   "th": [
+    "calendar",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0bc49f0295",
+   "text": "Honestly, they're worth more than most meetings.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1dcfa42ec4",
+   "text": "Keep the review short.",
+   "th": [
+    "loop"
+   ],
+   "big": "review",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sbfb0dc355e",
+   "text": "About half an hour per loop is plenty.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s82ec8a7c9a",
+   "text": "If it takes you hours, you're probably measuring too much.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s289cd50953",
+   "text": "Part four.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8ae44ef36b",
+   "text": "Change one thing per round.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s870befa96f",
+   "text": "Decide what you'll do with what you learned, and change just one thing.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s396e433034",
+   "text": "If you change five things and it gets better, you'll never know which change did it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s7bf8a58a45",
+   "text": "Change one thing, and you'll know.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s993f3f3d96",
+   "text": "People who change too much at once get confused.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2a923c04c2",
+   "text": "People who change nothing get stuck.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s14ca2f1718",
+   "text": "People who change one thing per round slowly build a real sense of what works for them.",
+   "th": [
+    "workshop",
+    "office"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s18bd6e6eda",
+   "text": "And write it down.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s31ed78c171",
+   "text": "For every loop I keep three columns.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s509c845800",
+   "text": "What I did.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa414efd43a",
+   "text": "What happened.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa655824c7f",
+   "text": "What I'll do next time.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0724e848e1",
+   "text": "Part five.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s88fedb8aac",
+   "text": "Let one loop feed another.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s4234298e47",
+   "text": "Once you're running a few loops, look for the places where one can power the next.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s01db911948",
+   "text": "When I publish what I'm thinking, people get to know me, and some of them end up working with me.",
+   "th": [
+    "writing",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa8a1371a37",
+   "text": "When the work goes well, I have more interesting things to make videos about.",
+   "th": [
+    "media",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd30ea5ce4a",
+   "text": "And better videos bring more people in.",
+   "th": [
+    "media"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s2c4cf5d350",
+   "text": "It works in your personal life too.",
+   "th": [
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s02ca7934e7",
+   "text": "When you sleep well, you're more patient with the people you love.",
+   "th": [
+    "sport",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb574d106de",
+   "text": "When you're patient with them, you worry less, and you sleep even better.",
+   "th": [
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s55bde3ec6d",
+   "text": "This is why some people seem to get outsized results.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s54e3e1e49a",
+   "text": "A friend somehow has a never-ending line of clients.",
+   "th": [
+    "office",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sfebf4abf81",
+   "text": "Someone you know builds a company while seeming to work less than everyone else.",
+   "th": [
+    "workshop",
+    "office"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sbfdea771ca",
+   "text": "It looks like talent, or luck.",
+   "th": [
+    "loop"
+   ],
+   "big": "luck",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s36f01fe1b4",
+   "text": "But often what you're really seeing is a set of loops, quietly feeding each other.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "The Loops You're Already In",
+   "len": 4.4
+  },
+  {
+   "id": "s74a9ac6949",
+   "text": "Here's the uncomfortable truth.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sfc2ad90fd5",
+   "text": "You're already running loops, all day, every day.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s26b720693c",
+   "text": "You just didn't choose most of them.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6b86aae8f6",
+   "text": "And some of them are working against you.",
+   "th": [
+    "office",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sbfb73a910a",
+   "text": "You feel bored, so you pick up your phone.",
+   "th": [
+    "phone",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc0dc447208",
+   "text": "It gives you a quick hit of something new, which leaves you more bored, so you pick up your phone again.",
+   "th": [
+    "phone",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf876ac53a1",
+   "text": "You work late to catch up, so you sleep badly, so you work slowly the next day, so you work late to catch up.",
+   "th": [
+    "office",
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb5f78bf94d",
+   "text": "You feel hurt by your partner, so you pull away.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s59e6f2167d",
+   "text": "They feel shut out, so they pull away too.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9c5f230531",
+   "text": "Which hurts you even more.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3ab27dc4a3",
+   "text": "People caught in loops like these think they need more willpower.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa4308dacfc",
+   "text": "But willpower wins single battles.",
+   "th": [
+    "loop"
+   ],
+   "big": "willpower",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3ced59d67d",
+   "text": "A loop comes back every day.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s36d643c29e",
+   "text": "You will run out of willpower long before the loop runs out of days.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sfbbef41290",
+   "text": "So treat a bad loop the same way you'd treat a good one.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf5b6b6f538",
+   "text": "Name it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s0a1d21cde2",
+   "text": "Write it down.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2daac4618a",
+   "text": "Then find the place where you can step in and change something.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sbb763e53ff",
+   "text": "Bored, and reaching for your phone?",
+   "th": [
+    "phone",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9f590b7bed",
+   "text": "Leave it in another room during the hours you most want to focus.",
+   "th": [
+    "clock",
+    "attention"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s085d848472",
+   "text": "Working late, and sleeping badly?",
+   "th": [
+    "office",
+    "sport"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa14a223a4a",
+   "text": "Set a hard finishing time, and accept that some things will wait until tomorrow.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa73b3b0233",
+   "text": "Pulling away when you're hurt?",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s536ba3997d",
+   "text": "Agree on a simple signal that means, I'm hurt, but I want to talk about this later.",
+   "th": [
+    "people",
+    "learning"
+   ],
+   "big": "signal",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s22cf9570ab",
+   "text": "One change won't fix everything.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa72e3720d9",
+   "text": "But every round weakens the old pattern a little more.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb198fce4cd",
+   "text": "Until one day you've looped your way into something better.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Become Who You Pretend To Be",
+   "len": 4.4
+  },
+  {
+   "id": "s448b53e900",
+   "text": "Let's say you want to be a writer.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s663ee066c6",
+   "text": "So you have a writer's goals.",
+   "th": [
+    "writing"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s658187a212",
+   "text": "A book with a big publisher.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s90197efce7",
+   "text": "A hardcover your friends can pick up in a bookshop.",
+   "th": [
+    "workshop",
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sd193b4f1d8",
+   "text": "Glowing reviews, praise on the cover, readers who love you.",
+   "th": [
+    "flight",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sc2051370fb",
+   "text": "Those are the dreams of a good writer.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5e73688c7f",
+   "text": "But almost all of them are out of your hands.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf03a6121a8",
+   "text": "Now loop it instead.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2e45234ccd",
+   "text": "Every morning, you write a little.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s9e73a92a18",
+   "text": "Every week, you reread what you wrote.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s064d21b23d",
+   "text": "And every round, you improve one thing.",
+   "th": [
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s248bb60735",
+   "text": "A few months later you have a pile of pages and a notebook full of lessons.",
+   "th": [
+    "calendar",
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sda7bdde8f2",
+   "text": "And you see yourself as a writer, because now you have proof.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5114aeaa06",
+   "text": "A goal asks you to become someone else, someday.",
+   "th": [
+    "clock"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sed8dce3004",
+   "text": "A loop lets you be that person right now.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "saf673a53c1",
+   "text": "And again tomorrow.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s8e5375cae1",
+   "text": "And the day after that.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf3dee5e764",
+   "text": "You don't have to wait for the results.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2ca68cf097",
+   "text": "You just keep going round.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0b5dbfee9b",
+   "text": "And once you see yourself that way, you don't need to talk yourself into it anymore.",
+   "th": [
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5f786dc1db",
+   "text": "On the days you don't feel like it, which for most of us is most days, you still do it.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s044c4dee8a",
+   "text": "Because that's simply who you are.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "The Weekly Review",
+   "len": 4.4
+  },
+  {
+   "id": "s7d3bdbfa0d",
+   "text": "If you're just starting out, begin with one loop above all the others.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc0f74f2ef9",
+   "text": "A weekly review.",
+   "th": [
+    "clock"
+   ],
+   "big": "weekly",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s45cf465d49",
+   "text": "One of the most famous weekly reviews in history belonged to Benjamin Franklin.",
+   "th": [
+    "clock",
+    "franklin"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s85b03c2314",
+   "text": "As a young man, Franklin chose thirteen virtues he wanted to live by.",
+   "th": [
+    "franklin"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s77eeb0e771",
+   "text": "Things like temperance, order, frugality and silence.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5def363f4a",
+   "text": "He made a little book with a page for each virtue, and on each page a column for every day of the week.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": "virtue",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se5191b98a1",
+   "text": "Each week he focused on one virtue, and every time he fell short, he marked a small black dot.",
+   "th": [
+    "clock",
+    "attention"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb4ac918b8b",
+   "text": "After thirteen weeks he'd reached the end of the list, so he started again.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s7489db26fc",
+   "text": "Four rounds a year.",
+   "th": [
+    "calendar",
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6f3133ad1a",
+   "text": "Years later, in his autobiography, he admitted he never reached the perfection he'd hoped for.",
+   "th": [
+    "calendar",
+    "franklin"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s2672a9140d",
+   "text": "But he wrote that the effort made him a better and a happier man than he would otherwise have been.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1a27ede145",
+   "text": "So once your loops are running, review them every week.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s96283716f6",
+   "text": "Give yourself an hour.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sdef0ca0d0c",
+   "text": "Open a notebook, or a blank page on your computer, and ask yourself a few questions.",
+   "th": [
+    "writing"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sefe3fd1169",
+   "text": "Which loops am I running?",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s7528f091e6",
+   "text": "At the start you should only have a few.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1f7206e648",
+   "text": "Maybe one for your health, one for your work, and one for a relationship that matters.",
+   "th": [
+    "workshop",
+    "office"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s89a0156dd5",
+   "text": "For each loop: what did I do?",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se9ef659a9f",
+   "text": "What happened?",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa93ebc2089",
+   "text": "What did I learn?",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1d135acda6",
+   "text": "And what will I do differently next week?",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5a1efc14c8",
+   "text": "Based on all that, which loops will you keep, start, or stop next week?",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "scc6584dd0a",
+   "text": "Be ruthless about cutting the ones that no longer matter to you.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s192022ef67",
+   "text": "If there's room left after that, consider starting something new.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5ad3a8d8e9",
+   "text": "And for every loop you keep, what is the very first thing you'll do on Monday morning?",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s56a8d738ae",
+   "text": "Make it so specific that you don't have to think about it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sa70d78da8b",
+   "text": "Why weekly?",
+   "th": [
+    "clock"
+   ],
+   "big": "weekly",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s32b5700b92",
+   "text": "First, because it stops your loops from multiplying out of control.",
+   "th": [
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sf7f0f0f516",
+   "text": "Without a regular review it's easy to keep adding loops without ever asking if they're still worth your time.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se9dbf6ba0a",
+   "text": "And second, because over the months your reviews become a detailed map of your own experiments, results and lessons.",
+   "th": [
+    "calendar",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "Goals As A Compass",
+   "len": 4.4
+  },
+  {
+   "id": "see9deadb56",
+   "text": "Now, I haven't thrown goals away completely.",
+   "th": [
+    "loop"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb19bc297fb",
+   "text": "I just use them differently.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s95e2c999c1",
+   "text": "I use them for direction.",
+   "th": [
+    "road"
+   ],
+   "big": "direction",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb37886fc6a",
+   "text": "If I want my work to grow, I need to know, roughly, which way to point my loops.",
+   "th": [
+    "office",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5ee3440328",
+   "text": "So I might set a goal of working with more people in one particular field.",
+   "th": [
+    "office"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s222cd3a2bf",
+   "text": "And then I build loops around that.",
+   "th": [
+    "workshop",
+    "loop"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb4369a9ce8",
+   "text": "But once a goal has given me a direction, I put it on the shelf and focus on the loops.",
+   "th": [
+    "attention",
+    "road"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se4ca5729e3",
+   "text": "I check back every few months, just to make sure I'm still heading roughly the right way.",
+   "th": [
+    "calendar",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sdd0e0e69fe",
+   "text": "Used like that, a goal stops being a target.",
+   "th": [
+    "loop"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "se5e6d8bfe8",
+   "text": "It becomes a compass.",
+   "th": [
+    "road"
+   ],
+   "big": "compass",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6d8dc3cfe7",
+   "text": "It points the way.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s6c0d51c153",
+   "text": "It doesn't decide what you're worth.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3b912deadc",
+   "text": "There's no pass or fail.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf6c3a21e06",
+   "text": "And people who use goals this way have both direction and peace of mind.",
+   "th": [
+    "road"
+   ],
+   "big": "goals",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s394998cae5",
+   "text": "They know where they're heading, they know what they'll do tomorrow, and they actually like it there.",
+   "th": [
+    "clock",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "The Same Day, Again",
+   "len": 4.4
+  },
+  {
+   "id": "s70785df1b2",
+   "text": "There's a film from 1993 called Groundhog Day.",
+   "th": [
+    "phone",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "se73326b78c",
+   "text": "A cynical television weatherman is sent to a small town in Pennsylvania to cover a winter festival.",
+   "th": [
+    "town"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb3a3d8fa93",
+   "text": "And the next morning he wakes up on exactly the same day.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s5abd32970d",
+   "text": "And the next morning.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s23a8f4f61a",
+   "text": "And the next.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s0723a78e88",
+   "text": "At first he tries to cheat the day.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s1b23d66507",
+   "text": "Then he tries to escape it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s31ad6350f6",
+   "text": "Both fail, badly.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s77a18826e6",
+   "text": "Eventually he gives in, and starts to use it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1820a4739e",
+   "text": "He learns the piano.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sfaf88719f5",
+   "text": "He learns to carve ice.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s39287c144a",
+   "text": "He learns the name of everyone in town, and what each of them needs, and exactly when they'll need it.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s3aee8f43e8",
+   "text": "Every afternoon, a boy falls out of the same tree in the same park.",
+   "th": [
+    "clock",
+    "town"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sb73c9318e1",
+   "text": "And every afternoon, he's standing in the right place to catch him.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s501a62f0e7",
+   "text": "He keeps refining that one day until, finally, he lives it so well that he wakes up to a new morning.",
+   "th": [
+    "clock"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s5cb5c320b4",
+   "text": "That's the trick.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sba7987ee37",
+   "text": "He stopped chasing an escape, and started working the loop.",
+   "th": [
+    "office",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3568063433",
+   "text": "One single repeating day, improved again and again until it became a good life.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1fbbde49c1",
+   "text": "Your week is your repeating day.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "repeating",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc75a0b31d1",
+   "text": "It probably isn't very different from last week.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sc5642010d5",
+   "text": "And next week probably won't be very different either.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sb286d8e22c",
+   "text": "So instead of staring at your goal, wondering how on earth you'll ever reach it, use it as a compass.",
+   "th": [
+    "road"
+   ],
+   "big": "goal",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s24f9fb2079",
+   "text": "Keep the direction it gives you, and stop measuring yourself against it.",
+   "th": [
+    "road",
+    "loop"
+   ],
+   "big": "direction",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s3359b09791",
+   "text": "Then set up a loop for the coming week that points the same way.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s009fdc4be4",
+   "text": "Think of one difficult thing at work, and one difficult thing outside of work.",
+   "th": [
+    "office"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s461d657fd7",
+   "text": "For each one, write down three things.",
+   "th": [
+    "writing"
+   ],
+   "big": "one",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s6674e9ac10",
+   "text": "Something you can influence that you'll do differently this week.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s57cfe6d39d",
+   "text": "A sign that will tell you whether the change made a difference.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "sa826f1be8c",
+   "text": "And a time when you'll sit down and look.",
+   "th": [
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s1ff73889b5",
+   "text": "When that time comes, write down what you did, what happened, and what you'll do differently next.",
+   "th": [
+    "writing",
+    "clock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sd42b76f832",
+   "text": "And that's it.",
+   "th": [
+    "loop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "seb28e434ff",
+   "text": "You've just run a loop.",
+   "th": [
+    "loop"
+   ],
+   "big": "loop",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "s7daffe9222",
+   "text": "Fifty weeks from now, you'll have run fifty loops, and learned fifty things about yourself.",
+   "th": [
+    "money",
+    "learning"
+   ],
+   "big": "loops",
+   "red": false,
+   "gap": 0.4
+  },
+  {
+   "id": "s40841f7e01",
+   "text": "You'll have taken real control of your work, your habits and your life.",
+   "th": [
+    "office"
+   ],
+   "big": "control",
+   "red": false,
+   "gap": 0.86
+  },
+  {
+   "id": "sf314d37c2b",
+   "text": "You'll have perfected your repeating day.",
+   "th": [
+    "clock",
+    "loop"
+   ],
+   "big": "repeating",
+   "red": false,
+   "gap": 0.86
+  }
+ ]
+}
