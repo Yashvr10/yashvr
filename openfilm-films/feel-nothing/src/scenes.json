@@ -1,0 +1,3883 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "The message",
+   "len": 4.6
+  },
+  {
+   "id": "n9b7f6cf19b",
+   "text": "The day they finally come back is often the day you realise you've already gone.",
+   "th": [
+    "night"
+   ],
+   "big": "gone",
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "ncecb5299cf",
+   "text": "It might be a message, late at night, after months of silence.",
+   "th": [
+    "phone",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n6192bd5542",
+   "text": "\"Hey.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n02019d2170",
+   "text": "I've been thinking about you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n1dd46d6844",
+   "text": "It might be a face across a room.",
+   "th": [
+    "door",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "nd5f1a607f0",
+   "text": "A voice on the phone.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n37abd2cf85",
+   "text": "An old friend, an ex, a parent, a person who once had the power to make or ruin your whole week.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "nbc89a912dd",
+   "text": "And for so long you imagined this moment.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n5371d7656f",
+   "text": "You rehearsed it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n136ea0908b",
+   "text": "What you would say.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "na7d63837a6",
+   "text": "How they would finally understand.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "nc38b137ad8",
+   "text": "How it would feel to hear them admit they were wrong, or that they missed you, or that you mattered more than they ever showed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "n631d1fea1e",
+   "text": "And now it's here.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "nf245401039",
+   "text": "And you wait for the storm.",
+   "th": [
+    "rain",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n8c4a0650ce",
+   "text": "The racing heart, the knot in the stomach, the old rush of hope or anger.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "nfd1a41a3c0",
+   "text": "But nothing comes.",
+   "th": [
+    "night"
+   ],
+   "big": "nothing",
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "ncfec290d24",
+   "text": "You read the message once.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n1f6bd33eb4",
+   "text": "You put the phone down.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n320f2eac8b",
+   "text": "You notice that you are calm.",
+   "th": [
+    "dawn"
+   ],
+   "big": "calm",
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "nbc24e53aec",
+   "text": "Not pretending to be calm.",
+   "th": [
+    "dawn"
+   ],
+   "big": "calm",
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "na8e807f20f",
+   "text": "Actually calm.",
+   "th": [
+    "dawn"
+   ],
+   "big": "calm",
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n5b7b2f3c99",
+   "text": "A little curious, maybe.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n9b8106735e",
+   "text": "A little sad, perhaps, in a quiet way.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n307eaa3736",
+   "text": "But the thing that used to grip you, the pull, the ache, the need, is simply not there.",
+   "th": [
+    "rain"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "n388674369e",
+   "text": "And that can be strangely unsettling.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n4e6125f653",
+   "text": "Because you remember how much this person once meant.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "ncf41f4da90",
+   "text": "You remember crying over them, or waiting for them, or shaping your whole life around their approval.",
+   "th": [
+    "rain",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "ncd834a9cee",
+   "text": "How can all of that just disappear?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "nc4e7c854c0",
+   "text": "Is something wrong with you?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n5b91c7860a",
+   "text": "Have you become cold?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "nb76271f9f5",
+   "text": "This video is about that moment.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n0a4979acc2",
+   "text": "And about one idea that Carl Jung understood better than almost anyone.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n5b8dbebb22",
+   "text": "When someone who once had power over you comes back and you feel nothing, it is not coldness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n74e3759ab3",
+   "text": "It is proof that you have taken back something you once placed in them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.52
+  },
+  {
+   "id": "n9fd538d579",
+   "text": "And that, quietly, without noticing, you became someone new.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.09
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Why the nothing feels wrong",
+   "len": 4.6
+  },
+  {
+   "id": "nf421c6056a",
+   "text": "Let's start with why this moment confuses us so much.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "n12d264d168",
+   "text": "Most of us grow up with a certain idea about feelings.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n564ce0b192",
+   "text": "That deep love lasts forever.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n6ad56cf0fe",
+   "text": "That real pain never fully heals.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "nc098d6f4d5",
+   "text": "That if someone mattered to you once, they should always matter in the same way.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n3b3c2c46a0",
+   "text": "Songs tell us this.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "neaee1e9198",
+   "text": "Films tell us this.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n588d3820d6",
+   "text": "We are taught that the strength of a feeling is a measure of how true it is.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "n54fb3188fb",
+   "text": "So when the feeling vanishes, we suspect ourselves.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "nb6467ca5ee",
+   "text": "If I loved them, shouldn't I still feel something?",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n945895a96e",
+   "text": "If they hurt me that badly, shouldn't I still be angry?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "nad7d032521",
+   "text": "Maybe I never really cared.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n6f236801a9",
+   "text": "Maybe I'm broken.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n6a3f4b484f",
+   "text": "Maybe I've become the kind of person who doesn't feel things anymore.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "n40438f48c5",
+   "text": "Some people even feel guilty.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n99497083bf",
+   "text": "Especially when the person who comes back is sorry.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n5a7dd90a46",
+   "text": "They apologise.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n090a0e260f",
+   "text": "They say they've changed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n431c98209e",
+   "text": "And you can see that they mean it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "ne8bc880bbc",
+   "text": "And still you feel nothing.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "na1905e49e5",
+   "text": "And you wonder what kind of person feels nothing in front of someone else's regret.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "nf6d0af7f1d",
+   "text": "But there is another way to understand this moment.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n35d9867b8f",
+   "text": "Jung spent his life studying why certain people take hold of us so strongly.",
+   "th": [
+    "sage",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "ncfe07faaa3",
+   "text": "Why we can be consumed by someone, unable to stop thinking about them, unable to let go.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.52
+  },
+  {
+   "id": "n7427f28fa3",
+   "text": "And his answer changes everything about how we should read the silence that comes later.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "n7008320f26",
+   "text": "Because if you understand why they had such power over you in the first place, you will understand why that power is gone.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.09
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "What you were really in love with",
+   "len": 4.6
+  },
+  {
+   "id": "ncc48ea8469",
+   "text": "Jung noticed something about the people we become obsessed with.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n05bec91ae7",
+   "text": "The strength of our feeling for them is often far greater than anything they actually do.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "n1dc9bd2579",
+   "text": "Think about it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "ne987f298ba",
+   "text": "Someone texts you back an hour late, and your whole evening collapses.",
+   "th": [
+    "phone",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n48dea259ff",
+   "text": "Someone gives you a moment of attention, and you feel lifted for days.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n411f2cdb7c",
+   "text": "Someone leaves, and it feels as if a part of your own body has been torn away.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n5e20309235",
+   "text": "Their actions are small.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n41083b2bd7",
+   "text": "Your reaction is enormous.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "nbeadf17c01",
+   "text": "Jung's explanation was projection.",
+   "th": [
+    "mirror",
+    "people"
+   ],
+   "big": "projection",
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n6434b2923d",
+   "text": "When there is something inside us we have not yet discovered, or not yet allowed ourselves to be, we tend to find it outside us first, in another person.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n847514ed9b",
+   "text": "We place it on them, like a picture projected onto a screen.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "naf0c680a41",
+   "text": "And then we fall in love with the picture.",
+   "th": [
+    "mirror",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "nbb120e1d54",
+   "text": "Maybe you saw in them a confidence you didn't yet have.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n88d8cda5f6",
+   "text": "A freedom you didn't dare to live.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n53ac81c485",
+   "text": "A warmth you were never given as a child.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n8cfb950b17",
+   "text": "A strength, a beauty, a certainty about life.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n3399103972",
+   "text": "Some of it may really have been theirs.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n73841f990f",
+   "text": "But much of what made them shine so brightly was something of yours, cast onto them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "nd6d9696671",
+   "text": "Jung wrote that projections change the world into a copy of one's own unknown face.",
+   "th": [
+    "mirror",
+    "sage"
+   ],
+   "big": "projection",
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n1bf24fb12e",
+   "text": "Your own unknown face.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "ne3243e4f0d",
+   "text": "That is what makes certain people feel so magnetic.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "nc48a7b6629",
+   "text": "You are not only drawn to them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n5775af3279",
+   "text": "You are drawn to a part of yourself that you can only see, for now, reflected in them.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "n78bc3251e6",
+   "text": "And this is why losing them can feel so devastating.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "ne92e9c41af",
+   "text": "You are not just losing a person.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "ne03b6219b5",
+   "text": "You feel as if you are losing that part of yourself.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n1ae9baf9fd",
+   "text": "The confidence, the freedom, the warmth.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.52
+  },
+  {
+   "id": "n8154247c1e",
+   "text": "Without them, it seems to be gone.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.09
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "The spell breaks",
+   "len": 4.6
+  },
+  {
+   "id": "n738866b7ef",
+   "text": "Now here is what happens next, if you let it.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "nb8bd9acd92",
+   "text": "Over months, sometimes years, something slow and painful takes place.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n9239ac3ebf",
+   "text": "You go through the loss.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n489c77c654",
+   "text": "You miss them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n556407cbcf",
+   "text": "You replay everything.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "ne61611d556",
+   "text": "And then, gradually, without a single dramatic moment, you begin to build in yourself the very thing you thought only they could give you.",
+   "th": [
+    "scale"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "na2aa6be1f6",
+   "text": "You learn to comfort yourself in the way you wanted them to comfort you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "nd7a50c250b",
+   "text": "You find your own confidence, piece by piece.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n5886145740",
+   "text": "You give yourself the attention you were always waiting for.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n09547b87db",
+   "text": "You become, in some small but real way, the thing you once saw in them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "na3461cc822",
+   "text": "Jung called this kind of process the withdrawal of projections.",
+   "th": [
+    "phone",
+    "mirror"
+   ],
+   "big": "projection",
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n9a48d7a289",
+   "text": "It is one of the most important steps in growing up psychologically.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "nfe57062311",
+   "text": "The picture you placed on the other person slowly returns to where it came from.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n42ab6fb0ff",
+   "text": "To you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n6f415dc895",
+   "text": "And when it does, the other person becomes what they always were.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n3d51751c66",
+   "text": "Just a person.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n36f472e6c9",
+   "text": "Ordinary.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n8f3ceab72d",
+   "text": "Human.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "nf123538df1",
+   "text": "With their own faults and their own gifts.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "ne82dd2cf23",
+   "text": "No longer a god.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n0974b36820",
+   "text": "No longer a cure.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "nabdf857f15",
+   "text": "No longer the key to your worth.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "nf741a50063",
+   "text": "So when they come back and you feel nothing, it is not because you have stopped being able to love.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "ne3545fbbbc",
+   "text": "It is because the spell is broken.",
+   "th": [
+    "night"
+   ],
+   "big": "spell",
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n52efbde2f3",
+   "text": "They are no longer carrying something of yours.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n7bfb4b400b",
+   "text": "There is nothing of you left out there for them to hold over you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "nebd5457cf9",
+   "text": "That is not emptiness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n94080f4f09",
+   "text": "That is reclaiming yourself.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "n71f4c420b8",
+   "text": "The intensity you used to feel was never only about them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n839385450a",
+   "text": "It was the pull of an unknown part of you, calling you home.",
+   "th": [
+    "phone",
+    "door"
+   ],
+   "big": "home",
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n0fec5424c4",
+   "text": "And now you have come home.",
+   "th": [
+    "door",
+    "dawn"
+   ],
+   "big": "home",
+   "red": false,
+   "chap": 4,
+   "gap": 0.52
+  },
+  {
+   "id": "n1c675cb515",
+   "text": "So there is no more pull.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.09
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Where the energy went",
+   "len": 4.6
+  },
+  {
+   "id": "n1d1c6ec42c",
+   "text": "There is another way Jung described this, and it helps explain why the feeling seems to disappear so suddenly.",
+   "th": [
+    "scale",
+    "people"
+   ],
+   "big": "suddenly",
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "n347c444036",
+   "text": "Jung thought of the psyche as having its own kind of energy.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n4560177be8",
+   "text": "He used the word libido, but he didn't mean it only in a sexual sense, as Freud had.",
+   "th": [
+    "people",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n3fabaed41e",
+   "text": "For Jung, it meant psychic energy in general.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n6035fb7622",
+   "text": "Desire, interest, attention, life force.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nf502c0c70e",
+   "text": "The energy that flows toward whatever matters to us.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "n92ec7df950",
+   "text": "When someone has a hold on you, a huge amount of that energy flows toward them.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n5dfda873c8",
+   "text": "You think about them when you wake.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nb26a04b781",
+   "text": "You check your phone.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nfd9568d905",
+   "text": "You imagine conversations.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "na9531859ca",
+   "text": "You build your plans around them.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n3bbdfee395",
+   "text": "All of that is energy, flowing out of you and into one person.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "n1c4a152d41",
+   "text": "And energy, Jung noticed, does not simply vanish.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nfbc7fea667",
+   "text": "It moves.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nde320f16f6",
+   "text": "When it leaves one place, it goes somewhere else.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n5d9402af33",
+   "text": "Sometimes, after a loss, it sinks inward for a while.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nd6ad4e2e3a",
+   "text": "You feel tired, withdrawn, flat.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n3531393ee6",
+   "text": "You want to be alone.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n2d6c94ceba",
+   "text": "That period often feels like the worst part.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n3fdd8dd541",
+   "text": "But Jung saw it as a kind of turning inward, where the energy goes back down into the depths to do some quiet work.",
+   "th": [
+    "dawn",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "n630185b867",
+   "text": "And then, slowly, it comes back up.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n55c7fd9143",
+   "text": "And it flows somewhere new.",
+   "th": [
+    "river",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "neb3df8b4e0",
+   "text": "Into your work.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n405d101bbc",
+   "text": "Your body.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "na92cabb47f",
+   "text": "Your friendships.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n851726d317",
+   "text": "Your own life.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "nccdd3c2b52",
+   "text": "Into the person you are becoming.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "n37972388f9",
+   "text": "So when they return, the reason you feel nothing is very simple.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "n7e38049e79",
+   "text": "The energy that once flowed toward them is now flowing somewhere else.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "ne0ba4eabb7",
+   "text": "It has been invested in your own life.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "ne8a4464b64",
+   "text": "And there is no longer a channel open for it to rush back through.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.52
+  },
+  {
+   "id": "na7fac19302",
+   "text": "The river has changed its course.",
+   "th": [
+    "river"
+   ],
+   "big": "course",
+   "red": false,
+   "chap": 5,
+   "gap": 1.09
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Why it feels so sudden",
+   "len": 4.6
+  },
+  {
+   "id": "na67bccc1d5",
+   "text": "But if all of this happens slowly, why does it feel so sudden?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n65f3744e8d",
+   "text": "Why does it seem as if one day you cared deeply, and the next day, nothing?",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "n0c3ef094b9",
+   "text": "In Ernest Hemingway's novel The Sun Also Rises, a character is asked how he went bankrupt.",
+   "th": [
+    "scale",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n0fa70daf03",
+   "text": "And he answers, two ways.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n78592bd449",
+   "text": "Gradually, and then suddenly.",
+   "th": [
+    "scale"
+   ],
+   "big": "suddenly",
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "n2b7143d11e",
+   "text": "That is how inner change works too.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "na343358597",
+   "text": "For months, the work is happening out of sight.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n63bc0daf6a",
+   "text": "Every day you don't reach out, every evening you spend building your own life, every time you catch yourself replaying the past and gently stop, something shifts by a tiny amount.",
+   "th": [
+    "night",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n2f456b7c94",
+   "text": "You can't feel it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n9e08db85ad",
+   "text": "It seems as if nothing is changing at all.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n85e8191986",
+   "text": "You still think about them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n03c734a7e4",
+   "text": "You still feel the old ache.",
+   "th": [
+    "rain"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "na36e0b9c62",
+   "text": "And then one day, a threshold is crossed.",
+   "th": [
+    "scale"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n284a781f23",
+   "text": "The weight that was slowly moving from one side of the scale to the other finally tips it.",
+   "th": [
+    "scale"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nd28359b359",
+   "text": "And it seems to happen all at once.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n223621c61a",
+   "text": "You wake up and the ache is gone.",
+   "th": [
+    "rain",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nca6ce4ef2d",
+   "text": "Or, more often, you don't even notice it's gone, until they come back and you see that the old feeling isn't there to greet them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "n22f22e013c",
+   "text": "Jung borrowed a word from Heraclitus for something like this.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n3110b7b3ea",
+   "text": "Enantiodromia.",
+   "th": [
+    "night"
+   ],
+   "big": "enantiodromia",
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n542a334bf3",
+   "text": "It means running into the opposite.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nc2c6d64464",
+   "text": "Jung used it to describe how, when one side of the psyche is pushed too far for too long, the other side eventually rises up and takes over.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nd2631441b9",
+   "text": "A person who has given everything outward, poured all their energy into someone else, will one day find the current reversing.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n4f0fa50248",
+   "text": "The energy turns back toward themselves.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nde13b63f01",
+   "text": "And when it turns, it often turns completely.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "n7edff61263",
+   "text": "So if you're confused by how sudden it feels, understand this.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nc24909445d",
+   "text": "It wasn't sudden at all.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n0524d279d1",
+   "text": "It was the visible end of a long, invisible process.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n9a74a33096",
+   "text": "Every quiet choice you made added up.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n9cf5468904",
+   "text": "The suddenness is just the moment you finally noticed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "n4f8c6e60a3",
+   "text": "And there's something else hidden in that suddenness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n3460f48609",
+   "text": "Often, the moment the feeling disappears is the moment you stopped waiting.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "nb11f2b3233",
+   "text": "As long as part of you was still waiting for them, still hoping they'd come back and make it right, the energy was still pointed at them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n0cece2a408",
+   "text": "Then one day, without deciding to, you stopped waiting.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n1a6579998e",
+   "text": "You started living.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.52
+  },
+  {
+   "id": "n681d16f92d",
+   "text": "And the past lost its grip, because you were no longer holding the door open for it.",
+   "th": [
+    "door"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.09
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "Not the same river, not the same man",
+   "len": 4.6
+  },
+  {
+   "id": "nf5b682b1c7",
+   "text": "There is an old idea, going back to the Greek philosopher Heraclitus, that you cannot step into the same river twice.",
+   "th": [
+    "river",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n08880bafcb",
+   "text": "Plato quotes him saying it.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n6323c127ca",
+   "text": "And later writers added the line that completes it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nd92936c6cd",
+   "text": "Because it is not the same river, and you are not the same person.",
+   "th": [
+    "river"
+   ],
+   "big": "not the same",
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "nf426cc069c",
+   "text": "That is exactly what is happening when they come back.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nd270d32ce2",
+   "text": "They are knocking on the door of someone who no longer lives there.",
+   "th": [
+    "door"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "n21c56a45f5",
+   "text": "The version of you who waited for that message, who would have dropped everything to answer it, is gone.",
+   "th": [
+    "phone",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nf063d1e7e9",
+   "text": "Not killed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nf8bcb75d6e",
+   "text": "Not hardened.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n6d19ce8340",
+   "text": "Simply grown into someone else.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "naf034f0d08",
+   "text": "And the new you does not have the same needs, the same wounds, the same hunger.",
+   "th": [
+    "rain",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "ne4baa7e807",
+   "text": "So the message lands differently.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nca2ca202bd",
+   "text": "It arrives in a different house.",
+   "th": [
+    "door"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "nfe28547421",
+   "text": "Seneca, writing to his friend Lucilius, said that people who travel to escape their troubles are wasting their time.",
+   "th": [
+    "road",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n9f4c404196",
+   "text": "You need a change of soul, he wrote, not a change of sky.",
+   "th": [
+    "road",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n3267984acf",
+   "text": "Wherever you go, you take yourself with you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n057f224caa",
+   "text": "And so the only real escape from an old pain is to become a different person inside.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "ne3e0f6c090",
+   "text": "This is what you did, perhaps without even noticing.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n03bf987f5b",
+   "text": "You didn't run away from them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "nb6daa58631",
+   "text": "You changed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n133e1a21b4",
+   "text": "And the change was so gradual that you only see how far you've come when the past walks back into the room and finds you are not where it left you.",
+   "th": [
+    "door"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "n61853ca18d",
+   "text": "Marcus Aurelius wrote often about change.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n66bf682ab3",
+   "text": "He told himself to observe constantly that everything comes about by change, and to get used to the thought that nature loves nothing so much as to change what is, and make new things like it.",
+   "th": [
+    "dawn",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n6a180b204e",
+   "text": "He was writing about the whole universe.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n746e6f05cb",
+   "text": "But it is true of you, too.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "ndb17613e12",
+   "text": "Your feelings were never meant to be fixed.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.52
+  },
+  {
+   "id": "n787cc2f4b1",
+   "text": "Neither were you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.09
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "Peace or numbness",
+   "len": 4.6
+  },
+  {
+   "id": "n317cc876ef",
+   "text": "Now, before we go further, there is something important to be honest about.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n6ead170516",
+   "text": "Because not all nothing is the same.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "nde59ad2fc6",
+   "text": "There is the nothing of peace.",
+   "th": [
+    "dawn"
+   ],
+   "big": "peace",
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nd97c65bcbc",
+   "text": "And there is the nothing of numbness.",
+   "th": [
+    "night"
+   ],
+   "big": "numbness",
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nbfc94976da",
+   "text": "From the outside, they can look identical.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n7d25bc4eef",
+   "text": "On the inside, they are completely different.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "n034ed2cfe0",
+   "text": "The nothing of peace is specific.",
+   "th": [
+    "dawn"
+   ],
+   "big": "peace",
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n523d8b6000",
+   "text": "You feel nothing about this person, this old story.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n2f15c5734f",
+   "text": "But you still feel plenty about your life.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n81e4d27c48",
+   "text": "You feel joy at a good meal, warmth with friends, excitement about your work.",
+   "th": [
+    "people",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n01d83d6acf",
+   "text": "Your heart still opens to music, to nature, to new people.",
+   "th": [
+    "dawn",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nb443c4a720",
+   "text": "It's just that this one door has quietly closed.",
+   "th": [
+    "door",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "nbb49f235e7",
+   "text": "The nothing of numbness is general.",
+   "th": [
+    "night"
+   ],
+   "big": "numbness",
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n71e4869da9",
+   "text": "It isn't just this one person.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nb4ba0a6b43",
+   "text": "It's everything.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n0cbfa12fe5",
+   "text": "Food tastes flat.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nc46b84cb28",
+   "text": "Friends feel distant.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nff9cc3f118",
+   "text": "Nothing excites you, nothing moves you.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nb7114b7f3d",
+   "text": "You feel as if you are watching your life from behind glass.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n461f86f7d6",
+   "text": "That is not healing.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nb10749ce72",
+   "text": "That can be a sign of exhaustion, of grief that hasn't been allowed out, or of depression.",
+   "th": [
+    "rain",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n0a22869b19",
+   "text": "And Jung would say it means your energy hasn't come back up yet.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nacfc75f7af",
+   "text": "It has gone down, and it is still down there.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "n3fbb6bc45c",
+   "text": "If that second description sounds like you, please don't tell yourself it's strength.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n399d17645d",
+   "text": "It isn't a failure either.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n628134256c",
+   "text": "It's a signal.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n88849acb72",
+   "text": "Something in you needs care, rest, and perhaps help.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n0cdbdddf59",
+   "text": "Talking to someone you trust, or to a professional, is not weakness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "nede051b965",
+   "text": "It's how energy finds its way back up.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "need1498aff",
+   "text": "But if it's the first kind, if it's just this one person, this one old chapter, then what you are feeling is something rare and good.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "ndebc2e1277",
+   "text": "It is the quiet after a long storm.",
+   "th": [
+    "rain",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.52
+  },
+  {
+   "id": "n0069807f79",
+   "text": "And you are allowed to trust it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 1.09
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "The ones who come back sorry",
+   "len": 4.6
+  },
+  {
+   "id": "n4ed75781ac",
+   "text": "What makes this hardest is when the person who comes back is truly sorry.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "n1f3b63686f",
+   "text": "They tell you they understand now what they did.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nfcfafe1280",
+   "text": "They've grown.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n6209f0ddc4",
+   "text": "They've been through things.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nf027f645f2",
+   "text": "They wish they'd treated you better.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n39651bac68",
+   "text": "And they might be completely sincere.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "n5a4cc84e21",
+   "text": "There's a temptation, when this happens, to force a feeling.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "ndf5821be4d",
+   "text": "To act more moved than you are, so you won't seem heartless.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nd6bdf9f089",
+   "text": "Or the opposite, to use the moment for a little revenge.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n7c978e6b91",
+   "text": "To show them how little they mean now.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n1828b0de49",
+   "text": "To make them feel what you felt.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "n66648abc98",
+   "text": "The Stoics would gently suggest a third way.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "n7c6b6f7cb4",
+   "text": "Marcus Aurelius wrote that the best revenge is not to be like that.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n4d1b834d1a",
+   "text": "Not to become the kind of person who wounded you.",
+   "th": [
+    "rain"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n607e4ce7f4",
+   "text": "You don't need to punish them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n3058c57e8b",
+   "text": "And you don't need to perform feelings you no longer have.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "ndbeb2b8fee",
+   "text": "You can simply be honest, and kind, at the same time.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "nf4836de1e4",
+   "text": "You can say, in your own words, something like: I'm glad you're doing better.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nc030eb4c39",
+   "text": "I hope life is good to you.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n5b91ccebe6",
+   "text": "And mean it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n637708e03b",
+   "text": "Because when the projection is gone, it often becomes possible to wish someone well in a way that wasn't possible before.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n59d8f7e735",
+   "text": "You can see them clearly.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n4f7fdc4a61",
+   "text": "Not as a villain.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nbba36dd21d",
+   "text": "Not as a saviour.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n067137fa61",
+   "text": "Just as a person who did the best they could with what they knew at the time, which sometimes wasn't very good.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "nf532f79bd9",
+   "text": "Epictetus taught his students never to say about anything, \"I have lost it,\" but instead, \"I have given it back.",
+   "th": [
+    "sage"
+   ],
+   "big": "given back",
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n9fc8ab2c44",
+   "text": "A person who leaves your life is, in a sense, returned.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "ne856195b96",
+   "text": "To themselves.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n3717eb21e1",
+   "text": "To their own path.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "ne86a2c2c52",
+   "text": "And when they come back, you don't owe them the old version of you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n6b26c9d858",
+   "text": "That person, too, has been given back.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "nac8914a37c",
+   "text": "Forgiveness, in this light, isn't something you force.",
+   "th": [
+    "dawn",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nf4aa5349eb",
+   "text": "It's what naturally remains when the spell is gone.",
+   "th": [
+    "night"
+   ],
+   "big": "spell",
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "nf54c335167",
+   "text": "Not a decision to pretend nothing happened.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.52
+  },
+  {
+   "id": "n20b54d539a",
+   "text": "Just the absence of the need for them to pay.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.09
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "What the nothing is made of",
+   "len": 4.6
+  },
+  {
+   "id": "naabdbef4c3",
+   "text": "So let's look more closely at what this nothing really is.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n8252add925",
+   "text": "Because once you see it clearly, you'll realise it isn't empty at all.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "n21a0224d5e",
+   "text": "It is made of every night you spent alone, learning to sit with yourself instead of reaching for them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n1bdfd0115d",
+   "text": "Every morning you got up anyway.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n13744aad84",
+   "text": "Every time you stopped yourself from sending that message.",
+   "th": [
+    "phone"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n74fe044868",
+   "text": "Every small promise you made to yourself, and kept.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "n034963f5c8",
+   "text": "It is made of all the parts of you that you took back.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "ndee64ccd96",
+   "text": "The confidence you once borrowed from them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n607700a9eb",
+   "text": "The worth you once waited for them to give you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n1f76f12f13",
+   "text": "The attention you once begged for, and now give yourself.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "nf06cf88c5a",
+   "text": "It is made of the energy that used to flow toward them, and now flows into your own life.",
+   "th": [
+    "river",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "nb2bc71f2e4",
+   "text": "Into your work, your body, your friends, your future.",
+   "th": [
+    "people",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "n28a7efd822",
+   "text": "Jung believed that the purpose of a human life is to become whole.",
+   "th": [
+    "sage",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "na5fe2dbc38",
+   "text": "To gather up all the scattered pieces of ourselves, the ones we've hidden, the ones we've projected onto others, the ones we never knew we had.",
+   "th": [
+    "mirror",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n1404b3c2c9",
+   "text": "He called this individuation.",
+   "th": [
+    "phone"
+   ],
+   "big": "whole",
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "nec766bddb3",
+   "text": "And one of the clearest signs that it's happening is exactly this.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n853e4ceb9e",
+   "text": "The people who once had the power to scatter you no longer can.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "naf49ceabc8",
+   "text": "Because the pieces are no longer out there.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "nd3164ff72f",
+   "text": "They are back with you.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "n04a380c625",
+   "text": "That is why the nothing can feel so strange.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n1ceec3b2b2",
+   "text": "It doesn't feel like winning.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "neefe383216",
+   "text": "There's no fireworks, no triumph.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n8ad21c39e0",
+   "text": "It just feels like being home.",
+   "th": [
+    "door",
+    "dawn"
+   ],
+   "big": "home",
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n36f472e6c9",
+   "text": "Ordinary.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n8aa997eba5",
+   "text": "Quiet.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.52
+  },
+  {
+   "id": "n7c78d53195",
+   "text": "Yourself.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 1.09
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "When the past knocks",
+   "len": 4.6
+  },
+  {
+   "id": "n68184b187d",
+   "text": "Let's come back to that late night message.",
+   "th": [
+    "phone",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "n6192bd5542",
+   "text": "\"Hey.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n46488d6314",
+   "text": "I've been thinking about you.\"",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "nd56cc37c51",
+   "text": "There was a time when those words would have pulled you right back in.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n4fc17e8298",
+   "text": "When they would have opened every old wound, and every old hope, all at once.",
+   "th": [
+    "rain"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n886d023ffb",
+   "text": "When your whole night, maybe your whole month, would have rearranged itself around them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "nd4a5026153",
+   "text": "And now you read them, and you feel nothing much.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n4f19c6d491",
+   "text": "A little curiosity.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nfe9b03c8cc",
+   "text": "A quiet wish that they're okay.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nc165466b75",
+   "text": "And then you go back to your evening.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nf4df597fc9",
+   "text": "Your book.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nabb2b5f582",
+   "text": "Your training.",
+   "th": [
+    "rain",
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "neeab310f32",
+   "text": "Your plans.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nbf17c36108",
+   "text": "Your life.",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "nc7d6f22bc5",
+   "text": "That is not coldness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nec480c1e35",
+   "text": "It is not damage.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "nd7b9c83e8b",
+   "text": "It is not proof that you never cared.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "ncd6f709034",
+   "text": "It is proof that you cared so much that you had to go through a kind of death and rebirth to get through it.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n4a25cede1d",
+   "text": "That you took back everything you once placed in them.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n80aa5e6ee4",
+   "text": "That the river of your life changed its course.",
+   "th": [
+    "river",
+    "life"
+   ],
+   "big": "course",
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n097e19aa3c",
+   "text": "That you became someone new.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "n51923ad370",
+   "text": "They are knocking on the door of a person who doesn't live there anymore.",
+   "th": [
+    "door"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n549c44f1bc",
+   "text": "And the person who does live there is calmer, stronger, and more whole than the one they left behind.",
+   "th": [
+    "door",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "n95c2df8359",
+   "text": "So when it happens, don't panic about the nothing.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n2436490fca",
+   "text": "Don't force a feeling you don't have.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "na43199b037",
+   "text": "Just notice it, and let it tell you the truth.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "n59c2b88e49",
+   "text": "You didn't lose your heart.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.52
+  },
+  {
+   "id": "n68a9c572fa",
+   "text": "You got it back.",
+   "th": [
+    "night"
+   ],
+   "big": "back",
+   "red": false,
+   "chap": 11,
+   "gap": 1.09
+  },
+  {
+   "id": "nc8ab1febb8",
+   "text": "Now I'm curious.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.52
+  },
+  {
+   "id": "n1bd749ffec",
+   "text": "Has someone ever come back into your life after you'd already moved on?",
+   "th": [
+    "life"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.52
+  },
+  {
+   "id": "n8a5d8670f0",
+   "text": "What did you feel in that moment?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.52
+  },
+  {
+   "id": "n977c5ba6fa",
+   "text": "Write one word in the comments.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.52
+  },
+  {
+   "id": "n2a89bc8cfa",
+   "text": "Nothing, peace, sadness, relief, whatever it really was.",
+   "th": [
+    "dawn"
+   ],
+   "big": "peace",
+   "red": false,
+   "chap": 12,
+   "gap": 0.52
+  },
+  {
+   "id": "ne6a1c06df7",
+   "text": "Your word might help someone who's still waiting for that day to come.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 1.09
+  }
+ ]
+}
