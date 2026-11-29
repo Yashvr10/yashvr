@@ -766,5 +766,101 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/9021",
   "kind": "oil on canvas"
+ },
+ "rain-c1": {
+  "title": "Street at Evening in the Rain",
+  "artist": "Pierre Bonnard (French, 1867\u20131947)",
+  "date": "1899",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1948.156.11",
+  "kind": "Print"
+ },
+ "rain-c2": {
+  "title": "Branch Hill Pond, Hampstead",
+  "artist": "John Constable (British, 1776\u20131837)",
+  "date": "1828",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1972.48",
+  "kind": "Painting"
+ },
+ "rain-c3": {
+  "title": "Rain",
+  "artist": "Paul B. Travis (American, 1891\u20131975)",
+  "date": "1928",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1928.217",
+  "kind": "Drawing"
+ },
+ "rain-c4": {
+  "title": "Rain Effect",
+  "artist": "Camille Pissarro (French, 1830\u20131903)",
+  "date": "1879",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1974.20",
+  "kind": "Print"
+ },
+ "rain-c5": {
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "date": "1877",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20684",
+  "kind": "oil on canvas"
+ },
+ "rain-c6": {
+  "title": "The Diligence",
+  "artist": "Nicolas Toussaint Charlet",
+  "date": "c. 1820\u201323",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/24681",
+  "kind": "oil on canvas"
+ },
+ "rain-c7": {
+  "title": "Cherry Blossom Rain",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/77601",
+  "kind": "woodcut"
+ },
+ "rain-c8": {
+  "title": "In the Rain",
+  "artist": "Helen Hyde",
+  "date": "1898",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/192288",
+  "kind": "prints and drawing"
+ },
+ "rain-c9": {
+  "title": "Christ in the Storm",
+  "artist": "Heinrich Jansen",
+  "date": "c. 1650",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/40507",
+  "kind": "oil on panel"
+ },
+ "rain-c10": {
+  "title": "Early Morning After a Storm at Sea",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1900\u20131903",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.195",
+  "kind": "Painting"
+ },
+ "rain-c11": {
+  "title": "Storm in the Mountains",
+  "artist": "Frederic Edwin Church (American, 1826\u20131900)",
+  "date": "1847",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1969.52",
+  "kind": "Painting"
+ },
+ "rain-c12": {
+  "title": "A Rishi Stirring Up a Storm",
+  "artist": "John La Farge (American, 1835\u20131910)",
+  "date": "1897",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1939.267",
+  "kind": "Drawing"
  }
 }
