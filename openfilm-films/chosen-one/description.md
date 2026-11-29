@@ -16,15 +16,15 @@ Joseph Campbell's hero's journey and the refusal of the call. Hans Vaihinger's P
 In this video:
 0:00 None of them felt chosen
 2:22 The waiting room
-4:23 What the chosen one really is
-6:59 The philosophy of "as if"
-9:13 You become what you do
-11:25 The voice of the inner man (Carl Jung)
+4:24 What the chosen one really is
+7:00 The philosophy of "as if"
+9:14 You become what you do
+11:26 The voice of the inner man (Carl Jung)
 13:23 How a chosen one acts
 15:44 The counterfeit chosen one
-17:57 When the doubt comes
-20:00 Living it, starting tomorrow
-21:53 How long will you wait
+17:58 When the doubt comes
+20:01 Living it, starting tomorrow
+21:54 How long will you wait
 
 Referenced: Joseph Campbell, The Hero with a Thousand Faces (1949); C. G. Jung, "The Development of Personality" (1934); Hans Vaihinger, The Philosophy of "As If" (1911); William James, "The Gospel of Relaxation" (1899); Aristotle, Nicomachean Ethics II.1; Daryl Bem, self-perception theory (1972); Epictetus, Discourses 3.23 and Enchiridion 51; Ranehill et al. (2015), power-pose replication.
 
@@ -54,7 +54,6 @@ Narration: the creator's own voice, generated with a voice model (tick YouTube's
 - The Valley of the Tyne, My Native Country near Henshaw, John Martin (British, 1789–1854), 1842. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1997.138
 - Saint Francis Receiving the Stigmata, Niccolo Boldrini (Italian, c. 1500–after 1566), 1535–45. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1960.160
 - Interior of St. Mark's, Venice, David Dalhoff Neal, 1869. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/9
-- Portrait of a Woman, Gerard ter Borch (Dutch, 1617–1681), c. 1665. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1944.93
 - The Old Road to the Sea, William Merritt Chase (American, 1849–1916), c. 1893. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1938.333
 - Odysseus and Eurycleia, Andrea Appiani, the elder, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/54927
 - The Wanderer and His Dog, Anthonie Waterloo, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/109085
@@ -131,94 +130,95 @@ Narration: the creator's own voice, generated with a voice model (tick YouTube's
 - The Seed Received among the Thorns, from the Parable of the Sower, Gerard P. van Groningen (Netherlandish, active late 1500s), c. 1573. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2012.4
 - The Parable of the Good Samaritan: The Good Samaritan Putting the Traveler on His Donkey, Heinrich Aldegrever (German, 1502–1555/61), 1554. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1923.758
 - Landscape with the Pilgrim at Prayer, from Vedute, Canaletto, 1735/44. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/159743
-- Chapel and Pilgrim's Hospice at Harambeltz (Basses-Pyrenees), Odilon Redon, 1866. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/79219
-- Portrait of King Charles II of England, Philippe de Champaigne (French, 1602–1674), 1653. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1959.38
-- Psyche Wandering, plate 28 from Cupid and Psyche, Max Klinger, 1880. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/35743
-- Marguerite at the Spinning Wheel, Eugène Delacroix, 1828. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/7416
-- The Sower, Jean François Millet, 1851. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/49846
+- Solitude, Joshua Shaw, 1818. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/183293
+- A View from Moel Cynwich: Looking Over the Vale of Afon Mawddach and Toward Cader Idris, William Turner (British, 1789–1862), c. 1850. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2010.147
+- Remembrance of Italy, Jean Baptiste Camille Corot, c. 1866. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/27
+- Woman Spinning, Jacques Adrien Lavieille, 1853, after drawing made in 1852. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/49800
+- Farmhouse on the Slope of a Hill, Fra Bartolommeo (Italian, 1472–1517), c. 1508. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1957.498
+- Martin Vanden Bogaert Desjardins, Gérard Edelinck, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/111
+- Portrait of an Old Man, Giulio Campi (Italian, c. 1500–1572), mid-1500s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1916.794
+- A Sacrifice Interrupted, John Hamilton Mortimer (British, 1740–1779), 1770s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1978.20
 - Landscape with Winding Road, Thomas Doughty (American, 1793–1856), 1833. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1996.225
 - The Philosopher, Alphonse Legros (French, 1837–1911), c. 1857–1911. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1918.87
-- Caricature of Man Writing, Carlo Marchionni, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/86097
-- Wanderer Resting in the Forest, Martin von Molitor, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/149546
-- Maine Coast, Rockwell Kent (American, 1882–1971), 1907. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.1132
-- Views:  A Pilgrim at Prayer, Antonio Canaletto (Italian, 1697–1768), 1735–1746. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1925.1239.24
-- Jurors Listening to Counsel, Supreme Court, New City Hall, New York, Winslow Homer (American, 1836–1910), 1869. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.1292
-- Mercury Orders Calypso to Allow Ulysses Depart, Gerard de Lairesse (Flemish, 1641–1711), c. 1670. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2023.210
-- Saint Martin with His Horse on a Ship, Johannes I van Doetecum (d. 1605), c. 1561. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2020.99
-- The Large Plane Trees (Road Menders at Saint-Rémy), Vincent van Gogh (Dutch, 1853–1890), 1889. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1947.209
-- A Philosopher, Walter Gay (American, 1856–1937), 1882. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1915.686
-- Martin Vanden Bogaert Desjardins, Gérard Edelinck, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/111
-- St. George Killing the Dragon, Albrecht Dürer (German, 1471–1528), 1500s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.248
-- Abigail Chesebrough (Mrs. Alexander Grant), Joseph Blackburn, 1754. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/102777
-- The Seed Received among the Thorns, from the Parable of the Sower, Gerard P. van Groningen (Netherlandish, active late 1500s), c. 1573. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2012.4
+- Aristotle and Philis, Master MZ (German, active c. 1500), 1500–03. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1928.636
+- The Ghost Story, Walter MacEwen (American, 1860–1943), 1887. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1923.416
+- Adam and Eve, Albrecht Dürer (German, 1471–1528), 1504. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1944.473
+- The Continence of Scipio, Giovanni Antonio Pellegrini (Italian, 1675–1741), c. 1710. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1968.207
 - Autumn, a Wood Path, Sanford Robinson Gifford (American, 1823–1880), 1876. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.220
-- Melancholy, Odilon Redon (French, 1840–1916), c. 1868. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1927.299
-- The Sunlight, Ture Nikolaus Cederström (Swedish, 1843–1924), 1890s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1996.274
-- Chloe, Carl Wilhelm I Kolbe (German, 1757–1835), 1805. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2024.49
-- Aurora and Cephalus, Anne-Louis Girodet de Roucy-Trioson (French, 1767–1824), c.1810. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2002.101
-- Kneeling Pilgrim with Cross and Book, Johann Friedrich Overbeck, 1826. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/141444
-- The Seed Falling by the Wayside, Philip Galle (Flemish, 1537–1612), 1574. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2023.128.1
-- The Four Seasons:  Summer, Pieter van der Heyden (Netherlandish, c. 1530–after 1572), 1570. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1995.16
-- The Sower, Winslow Homer (American, 1836–1910), 1878. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.1430
-- The Pilgrims at Emmaus, Maurice Denis, 1895. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/80606
-- Lion of the Atlas Mountains, Eugène Delacroix (French, 1798–1863), 1829. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1938.1
-- Magician Making a Prediction to an Emperor (recto); Male Nude Carrying a Load (verso), Unknown Italian, 17th century. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/113052
-- La Salute: Dawn, James McNeill Whistler, 1879/80. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/15170
-- The Good Samaritan, Alphonse Legros (French, 1837–1911), c. 1857–1911. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1920.604
+- "Old Pat," The Independent Beggar, Samuel Lovett Waldo (American, 1783–1861), c. 1819. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1916.998
+- The Seed Received among the Thorns, from the Parable of the Sower, Gerard P. van Groningen (Netherlandish, active late 1500s), c. 1573. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2012.4
+- Five Landsknechte and an Oriental Man on Horseback, Albrecht Dürer, c. 1495. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/111843
+- Woman Standing among the Friars (recto) Sketches of Heads (verso, left); Two Women (verso, right), John Brown (British, 1752–1787), c. 1770–75. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1969.28
 - ...You Widow'd Solitary Thing, Thomas Bewick, 1833. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/83463
-- Remembrance of Italy, Jean Baptiste Camille Corot, c. 1866. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/27
-- Interior of a Church, Emanuel de Witte (Dutch, c. 1617–1692), c. 1680. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1971.1
-- St. George on Foot, Albrecht Dürer (German, 1471–1528), c. 1504–5. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1934.337
+- Psyche Wandering, plate 28 from Cupid and Psyche, Max Klinger, 1880. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/35743
+- Chloe, Carl Wilhelm I Kolbe (German, 1757–1835), 1805. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2024.49
+- Waiting for a Bite, Winslow Homer (American, 1836–1910), 1874. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2005.286
+- The Four Seasons: Autumn, Abraham Bosse (French, 1602–1676), 1635. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1924.830.3
+- Mt. Rigi at Dawn, Frank Short (British, 1857–1945), 1910. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2010.583
+- Figures on a Winding Road, Salvator Rosa (Italian, 1615–1673), mid-1600s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1975.17
+- Water Lily Pond, Claude Monet, 1917–19. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/97933
+- The Seasons:  Autumn, Wenceslaus Hollar (Bohemian, 1607–1677), 1643–44. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1959.317.3
+- The Sower, Winslow Homer (American, 1836–1910), 1878. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.1430
+- The Old Road to the Sea, William Merritt Chase (American, 1849–1916), c. 1893. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1938.333
+- Saint George Slaying the Dragon, Lucas Cranach the Elder (German, 1472–1553), c. 1510–1515. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1999.47
+- Laban Searching for His Stolen Gods, Augustin de Saint-Aubin (French, 1736–1807), 1753. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1965.548
+- Sunrise, Charles François Daubigny, 1850. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/43263
+- The Lovers Surprised by Death, Hans Burgkmair (German, 1473–1531), 1510. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1952.533
+- Chapel and Pilgrim's Hospice at Harambeltz (Basses-Pyrenees), Odilon Redon, 1866. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/79219
+- The Pilgrims at Emmaus, Maurice Denis, 1895. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/80606
+- Smelting Works at Denver, Thomas Moran (American, born England, 1837–1926), 1892. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1938.56
+- Lady on Horseback and Landsknecht, Albrecht Dürer, c. 1497. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/28253
 - Remembrance of Italy, Jean Baptiste Camille Corot, c. 1866. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/27
 - Figures in Masquerade on the Loggia of the Ducal Palace, Venice, Italico Brass (Italian, 1870–1943), 1925. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1954.656
-- The Seasons:  Spring, Wenceslaus Hollar (Bohemian, 1607–1677), 1643–44. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1959.317.1
-- The Fall of the Giants, Salvator Rosa, 1663. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/16
-- Adam and Eve, Albrecht Dürer (German, 1471–1528), 1504. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1944.473
-- Evening at the Window, Alphonse Legros (French, 1837–1911), 1884. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1944.516
+- Saint Peter Repentant, Georges de La Tour (French, 1593–1652), 1645. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1951.454
+- Mercury Orders Calypso to Allow Ulysses Depart, Gerard de Lairesse (Flemish, 1641–1711), c. 1670. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2023.210
+- Wanderer Resting in the Forest, Martin von Molitor, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/149546
+- St. George on Foot, Albrecht Dürer (German, 1471–1528), c. 1504–5. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1934.337
 - The French Blacksmith, Théodore Géricault (French, 1791–1824), 1822. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1961.149
-- The Masked Ball, Paul Gavarni, 1834. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/13586
-- Figures on a Winding Road, Salvator Rosa (Italian, 1615–1673), mid-1600s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1975.17
-- Scenes of Witchcraft: Day, Salvator Rosa (Italian, 1615–1673), c. 1645–49. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1977.37.2
-- Saint Jerome, Jusepe de Ribera (Spanish, 1591–1652), c. 1638–40. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1961.219
-- Christ Carrying the Cross, Martin Schongauer (German, c. 1450–1491), 1475–90. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1941.389
-- Vanity Fair: "Emotional Music", Théobald Chartran (French, 1849–1907), 1879. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2014.290
-- Solitude, George Bellows (American, 1882–1925), 1917. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1936.580
-- Phyllis and Aristotle, Hans Brosamer, c. 1545. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/8141
-- The Old Road to the Sea, William Merritt Chase (American, 1849–1916), c. 1893. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1938.333
-- Rocky, Wooded Landscape with a Dell and Weir, Thomas Gainsborough (British, 1727–1788), c. 1782–1783. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1984.59
-- The Dance House: Nocturne, James McNeill Whistler, 1889. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/138008
-- A Rishi Stirring Up a Storm, John La Farge (American, 1835–1910), 1897. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1939.267
-- A Sperm Whale Beached near Katwijk, Jacob Matham, 1598. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/266995
-- The Diligence, Nicolas Toussaint Charlet, c. 1820–23. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/24681
-- Nocturne:  Furnace, James McNeill Whistler (American, 1834–1903), 1886. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1949.141
-- Nocturne, Salute, James McNeill Whistler (American, 1834–1903), 1879–80. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.454
-- Branch Hill Pond, Hampstead, John Constable (British, 1776–1837), 1828. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1972.48
-- Early Morning After a Storm at Sea, Winslow Homer (American, 1836–1910), 1900–1903. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1924.195
-- Nocturne:  Palaces, James McNeill Whistler (American, 1834–1903), 1879–80. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.461
-- Compositional Study? (possibly for "Poussin’s Deluge") (verso), Théodore Géricault (French, 1791–1824), c. 1816. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2008.378.b
-- Nocturne: Palaces, James McNeill Whistler, 1879/80. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/109213
-- Nocturne, from Venice, a Series of Twelve Etchings (the "First Venice Set"), James McNeill Whistler, 1879–80. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/109193
-- Nocturne: Blue and Gold—Southampton Water, James McNeill Whistler, 1872. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/56905
-- The Nocturnal Review, Denis Auguste Marie Raffet, 1836, published 1837. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/110720
-- Nocturne: Palaces, James McNeill Whistler, 1879/80. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/80143
-- The Storm, James McNeill Whistler (American, 1834–1903), 1861. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1924.47
-- Sunrise, Ernest Haskell (American, 1876–1925), c. 1900–1925. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1949.121
-- Sunrise, Charles François Daubigny, 1850. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/43259
-- A Tub for the Whale!, James Gillray, published March 14, 1806. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/61429
-- Brig on the Water, Gustave Le Gray, 1856. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/126479
-- Laban Searching for His Stolen Gods, Augustin de Saint-Aubin (French, 1736–1807), 1753. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1965.548
-- Saint George Slaying the Dragon, Lucas Cranach the Elder (German, 1472–1553), c. 1510–1515. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1999.47
-- The Power of Music, William Sidney Mount (American, 1807–1868), 1847. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1991.110
-- The Annunciation, Albert Bouts (Netherlandish, 1451/55–1549), c. 1480. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.635
-- At the Concert Parisien, Georges Seurat (French, 1859–1891), 1887–88. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1958.344
-- Solitude, George Bellows (American, 1882–1925), 1917. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1936.580
-- Interior, Gwen John (British, 1876–1939), 1915. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1982.6
+- Landscape with the Ruins of the Castle of Egmond, Jacob van Ruisdael, 1650–55. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/60755
+- The Large Plane Trees (Road Menders at Saint-Rémy), Vincent van Gogh (Dutch, 1853–1890), 1889. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1947.209
 - Houses of Parliament, London, Claude Monet, 1900–1. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/16584
-- The Annunciation, Albert Bouts (Netherlandish, 1451/55–1549), c. 1480. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.635
-- Three Dancing Mummers including a Jester, from The Masquerades, Jacques de Gheyn, II, 1595-96. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/268001
-- The Dawn, plate fourteen from Le Long de la Seine et des Boulevards, Louis Auguste Lepère, 1890, published 1910. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/79207
-- Wood Interior, Emil Carlsen (American, born Denmark, 1848–1932), c. 1910. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1926.488
-- A View from Moel Cynwich: Looking Over the Vale of Afon Mawddach and Toward Cader Idris, William Turner (British, 1789–1862), c. 1850. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2010.147
-- St. George on Horseback, Killing the Dragon, Master Allaert Claesz, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/4190
-- Knights on Horseback, Charles Parrocel, n.d.. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/81392
+- Vanity Fair: "Emotional Music", Théobald Chartran (French, 1849–1907), 1879. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2014.290
+- Saint Martin with His Horse on a Ship, Johannes I van Doetecum (d. 1605), c. 1561. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2020.99
+- The Comedy of Death, Rodolphe Bresdin (French, 1822–1885), 1854. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1945.352
+- The Fall of the Giants, Salvator Rosa, 1663. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/16
+- Phyllis and Aristotle, Hans Brosamer, c. 1545. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/8141
+- Kneeling Pilgrim with Cross and Book, Johann Friedrich Overbeck, 1826. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/141444
+- Smithy, study for "Das Gericht", Samuel H. Crone (American, 1858–1913), c.1883. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1999.38
+- St. Jerome in a Cave, Albrecht Dürer (German, 1471–1528), 1512. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1949.529
+- The Deluge, Dirk Vellert (Netherlandish, 1480/85–1547), 1544. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1929.54
+- The Nocturnal Review, Denis Auguste Marie Raffet, 1837. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/48517
+- Compositional Study? (possibly for "Poussin’s Deluge") (verso), Théodore Géricault (French, 1791–1824), c. 1816. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2008.378.b
+- The Dance House: Nocturne, James McNeill Whistler, 1889. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/138008
+- A Tub for the Whale!, James Gillray, published March 14, 1806. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/61429
+- Review at Night, Auguste Raffet (French, 1804–1860), 1816. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1925.968
+- The Nocturnal Review, Denis Auguste Marie Raffet, 1836, published 1837. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/110720
+- Quais de Seine en nocturne, Armand Point (French, 1861–1932), c. 1890. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2022.95
+- Cherry Blossom Rain, Helen Hyde, 1905. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/77601
+- Storm in the Mountains, Frederic Edwin Church (American, 1826–1900), 1847. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1969.52
+- View of Schroon Mountain, Essex County, New York, After a Storm, Thomas Cole (American, born England,1801–1848), 1838. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1917.1335
+- Jonah Cast Out by the Whale onto the Shore of Nineveh, Maarten van Heemskerck (Dutch, 1498–1574), 1566. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2024.28
+- Branch Hill Pond, Hampstead, John Constable (British, 1776–1837), 1828. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1972.48
+- The Dance House: Nocturne, James McNeill Whistler, 1889. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/19718
+- Queen Mab's Cave, Joseph Mallord William Turner (British, 1775–1851), after 1846. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1916.1036
+- Solitude, George Bellows (American, 1882–1925), 1917. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1936.580
+- Sunrise—The Pond, East Hampton, Thomas Moran, 1883. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/156297
+- Aurora and Cephalus, Anne-Louis Girodet de Roucy-Trioson (French, 1767–1824), c.1810. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2002.101
+- Christ in the Storm, Heinrich Jansen, c. 1650. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/40507
+- The Blacksmith, James McNeill Whistler (American, 1834–1903), 1895. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1924.2
+- St. George and the Dragon, Francesco Salviati (Italian, 1510–1563), c. 1530s. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1992.60
+- Portrait of Edouard Molé, Robert Nanteuil, 1653. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/24
+- Strandgade, Sunshine, Vilhelm Hammershøi (Danish, 1864–1916), c. 1906. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2023.38
+- A View of Naples through a Window, Franz Ludwig Catel (German, 1778–1856), 1824. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1994.198
+- Views:  A Pilgrim at Prayer, Antonio Canaletto (Italian, 1697–1768), 1735–1746. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1925.1239.24
+- A Woman's Work, John Sloan (American, 1871–1951), 1912. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1964.160
+- Self-Portrait, Walter Shirlaw, 1878. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/11
+- Waterloo Bridge, Gray Weather, Claude Monet, 1900. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/103139
+- Maine Coast, Rockwell Kent (American, 1882–1971), 1907. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1922.1132
+- Listening Angel, Unknown, 16th century. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1916.965
 - Sunrise in the Clearing, George Percival Gaskell (British, 1868–1934), 1883–1934. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1951.471
+- Waiting, Mary Cassatt, 1879–80. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/27404
+- Winding Yarn (Interior of a Nantucket Kitchen), Eastman Johnson (American, 1824–1906), 1872. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1915.682
+- Jurors Listening to Counsel, Supreme Court, New City Hall, New York, Winslow Homer (American, 1836–1910), 1869. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/1942.1292
+- Fairy of the Alps, Henri Fantin-Latour (French, 1836–1904), c. 1885. Public domain (CC0, Cleveland Museum of Art). https://clevelandart.org/art/2019.225
+- The Dawn, plate fourteen from Le Long de la Seine et des Boulevards, Louis Auguste Lepère, 1890, published 1910. Public domain (CC0, Art Institute of Chicago). https://www.artic.edu/artworks/79207
