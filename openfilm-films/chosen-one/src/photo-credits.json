@@ -238,5 +238,117 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/20",
   "kind": "etching"
+ },
+ "ordinary-c1": {
+  "title": "Arcadian Shepherd Boy and His Flock of Sheep",
+  "artist": "Heinrich Reinhold",
+  "date": "1810",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/141437",
+  "kind": "etching"
+ },
+ "ordinary-c2": {
+  "title": "Shepherd Boy with Flock, Watched by Warrior, Women and Children",
+  "artist": "Unknown artist",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/83412",
+  "kind": "pen and ink drawings"
+ },
+ "ordinary-c3": {
+  "title": "The Nativity and the Adoration of the Shepherds",
+  "artist": "Nicoletto da Modena",
+  "date": "c. 1512",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/4376",
+  "kind": "engraving"
+ },
+ "ordinary-c4": {
+  "title": "Eight Boys",
+  "artist": "Hans Sebald Beham",
+  "date": "1520/50",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79008",
+  "kind": "engraving"
+ },
+ "ordinary-c5": {
+  "title": "Annunciation to the Shepherds",
+  "artist": "After Jacopo Bassano",
+  "date": "c. 1710",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/109220",
+  "kind": "painting"
+ },
+ "ordinary-c6": {
+  "title": "Shepherd Resting in a Clearing",
+  "artist": "Henri Joseph Harpignies",
+  "date": "1849",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/6587",
+  "kind": "etching"
+ },
+ "ordinary-c7": {
+  "title": "Boy on a Ram",
+  "artist": "Francisco Jos\u00e9 de Goya y Lucientes",
+  "date": "1786\u201387",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/111559",
+  "kind": "oil on canvas"
+ },
+ "ordinary-c8": {
+  "title": "Hotel Cluny, Paris",
+  "artist": "Thomas Shotter Boys",
+  "date": "1839",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/111841",
+  "kind": "lithograph"
+ },
+ "ordinary-c9": {
+  "title": "St. Etienne du Mont and the Pantheon, Paris",
+  "artist": "Thomas Shotter Boys",
+  "date": "1839",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/131185",
+  "kind": "lithograph"
+ },
+ "ordinary-c10": {
+  "title": "The Annunciation to the Shepherds",
+  "artist": "Jan Saenredam",
+  "date": "1599",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/149975",
+  "kind": "engraving"
+ },
+ "ordinary-c11": {
+  "title": "Hotel de Sens, Paris",
+  "artist": "Thomas Shotter Boys",
+  "date": "1839",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/131204",
+  "kind": "lithograph"
+ },
+ "ordinary-c12": {
+  "title": "The Road to Market",
+  "artist": "Constant Troyon",
+  "date": "1858\u201359",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/896",
+  "kind": "painting"
+ },
+ "ordinary-c13": {
+  "title": "Byloke, Ghent",
+  "artist": "Thomas Shotter Boys",
+  "date": "1839",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/131188",
+  "kind": "lithograph"
+ },
+ "ordinary-c14": {
+  "title": "Notre Dame, Paris",
+  "artist": "Thomas Shotter Boys",
+  "date": "1839",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/131194",
+  "kind": "lithograph"
  }
 }
