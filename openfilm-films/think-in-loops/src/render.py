@@ -133,8 +133,8 @@ def ass():
     L = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
          "[V4+ Styles]",
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-         "Style: Cap,Oswald Caption,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.5,0,3,9,0,2,40,40,46,1",
-         "Style: Num,Oswald Caption,46,&H00D8E4F2,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,14,0,1,0,0,5,40,40,0,1",
+         "Style: Cap,Oswald Caption,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.5,0,3,12,0,2,40,40,64,1",
+         "Style: Num,Oswald Caption,84,&H00D8E4F2,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,14,0,1,0,0,5,40,40,0,1",
          "Style: Title,Oswald Caption,96,&H00F2EDE4,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,0,0,5,40,40,0,1", "",
          "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for c in P["caps"]:
@@ -147,14 +147,14 @@ def ass():
 
 LOOK = ("scale=1920:1080:flags=bicubic,gblur=sigma=1.0,eq=contrast=1.10:saturation=1.22,"
         "colorbalance=rs=0.06:bs=-0.08:rm=0.05:gm=0.01:bm=-0.06:rh=0.04:bh=-0.06,"
-        "curves=all='0/0 0.1/0.045 0.5/0.5 1/0.95',vignette=angle=PI/4.6,noise=alls=9:allf=t+u")
+        "curves=all='0/0 0.1/0.045 0.5/0.5 1/0.95',vignette=angle=PI/4.6,noise=alls=6:allf=t+u")
 
 def video(out):
     ass(); fonts = os.path.abspath("fonts")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-f", "concat", "-safe", "0", "-i", f"{R}/shots.txt", "-i", f"{R}/sound.wav",
         "-filter_complex", f"[0:v]{LOOK},subtitles={R}/captions.ass:fontsdir={fonts}[v]",
-        "-map", "[v]", "-map", "1:a", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "6000k", "-bufsize", "12000k",
-        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
+        "-map", "[v]", "-map", "1:a", "-r", str(FPS), "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "1450k", "-bufsize", "2900k",
+        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
     if r.returncode: raise SystemExit("video failed")
 
 if __name__ == "__main__":
