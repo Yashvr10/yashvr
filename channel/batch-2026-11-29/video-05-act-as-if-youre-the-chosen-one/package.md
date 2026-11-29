@@ -18,15 +18,18 @@ In this video:
 4:24 What the chosen one really is
 7:00 The philosophy of "as if"
 9:14 You become what you do
-11:26 The voice of the inner man
+11:26 The voice of the inner man (Carl Jung)
 13:23 How a chosen one acts
 15:44 The counterfeit chosen one
 17:58 When the doubt comes
 20:01 Living it, starting tomorrow
 21:54 How long will you wait
-(Timestamps from OpenFilm's render plan, 23:49 total. Check them against the final file.)
+(Final render: 23:49.)
 
 Referenced: Joseph Campbell, The Hero with a Thousand Faces (1949); C. G. Jung, "The Development of Personality" (1934); Hans Vaihinger, The Philosophy of "As If" (1911); William James, "The Gospel of Relaxation" (1899); Aristotle, Nicomachean Ethics II.1; Daryl Bem, self-perception theory (1972); Epictetus, Discourses 3.23 and Enchiridion 51; Ranehill et al. (2015), power-pose replication.
+
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0. 8 tracks, full credits in openfilm-films/chosen-one/description.md.
+Art: 173 public-domain (CC0) works, credited in the same file.
 
 If you knew you were chosen, what would you do differently tomorrow? Write it in the comments.
 
@@ -34,3 +37,7 @@ If you knew you were chosen, what would you do differently tomorrow? Write it in
 
 ## Tags
 act as if you're the chosen one, the chosen one, chosen one, act as if, fake it till you make it, identity shift, become the person, carl jung, carl jung vocation, hero's journey, joseph campbell, philosophy of as if, self perception theory, self belief, reinvent yourself, identity larping, main character energy, self improvement, motivation, the man you are becoming
+
+## Upload notes
+- Paste the full music and art credits from openfilm-films/chosen-one/description.md (branch claude/openfilm-skills-package-sqanbv). The CC BY licence requires the music credit.
+- Tick YouTube's "altered or synthetic content" box (the narration is a generated voice).
