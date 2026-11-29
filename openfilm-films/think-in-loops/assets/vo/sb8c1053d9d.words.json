@@ -1,0 +1,42 @@
+[
+{
+"word": "Send",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "it",
+"start": 0.5,
+"end": 0.64
+},
+{
+"word": "to",
+"start": 0.64,
+"end": 0.78
+},
+{
+"word": "a",
+"start": 0.78,
+"end": 0.88
+},
+{
+"word": "small",
+"start": 0.88,
+"end": 1.12
+},
+{
+"word": "group",
+"start": 1.12,
+"end": 1.34
+},
+{
+"word": "of",
+"start": 1.34,
+"end": 1.54
+},
+{
+"word": "people.",
+"start": 1.54,
+"end": 1.82
+}
+]

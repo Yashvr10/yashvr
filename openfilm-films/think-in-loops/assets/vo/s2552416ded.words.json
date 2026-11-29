@@ -1,0 +1,62 @@
+[
+{
+"word": "If",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "you",
+"start": 0.18,
+"end": 0.32
+},
+{
+"word": "sell",
+"start": 0.32,
+"end": 0.54
+},
+{
+"word": "anything",
+"start": 0.54,
+"end": 0.86
+},
+{
+"word": "at",
+"start": 0.86,
+"end": 1.04
+},
+{
+"word": "all,",
+"start": 1.04,
+"end": 1.32
+},
+{
+"word": "you",
+"start": 1.5,
+"end": 1.54
+},
+{
+"word": "can",
+"start": 1.54,
+"end": 1.68
+},
+{
+"word": "run",
+"start": 1.68,
+"end": 1.86
+},
+{
+"word": "a",
+"start": 1.86,
+"end": 2.02
+},
+{
+"word": "sales",
+"start": 2.02,
+"end": 2.34
+},
+{
+"word": "loop.",
+"start": 2.34,
+"end": 2.68
+}
+]

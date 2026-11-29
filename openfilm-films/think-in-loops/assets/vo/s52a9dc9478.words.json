@@ -1,0 +1,47 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "loop",
+"start": 0.18,
+"end": 0.36
+},
+{
+"word": "always",
+"start": 0.36,
+"end": 0.84
+},
+{
+"word": "tells",
+"start": 0.84,
+"end": 1.14
+},
+{
+"word": "you",
+"start": 1.14,
+"end": 1.38
+},
+{
+"word": "what",
+"start": 1.38,
+"end": 1.54
+},
+{
+"word": "to",
+"start": 1.54,
+"end": 1.7
+},
+{
+"word": "do",
+"start": 1.7,
+"end": 1.86
+},
+{
+"word": "next.",
+"start": 1.86,
+"end": 2.22
+}
+]

@@ -1,0 +1,82 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "cartoonist",
+"start": 0.16,
+"end": 0.7
+},
+{
+"word": "Scott",
+"start": 0.7,
+"end": 0.94
+},
+{
+"word": "Adams",
+"start": 0.94,
+"end": 1.36
+},
+{
+"word": "once",
+"start": 1.36,
+"end": 1.76
+},
+{
+"word": "argued",
+"start": 1.76,
+"end": 2.12
+},
+{
+"word": "that",
+"start": 2.12,
+"end": 2.38
+},
+{
+"word": "goals",
+"start": 2.38,
+"end": 2.74
+},
+{
+"word": "are",
+"start": 2.74,
+"end": 3.04
+},
+{
+"word": "for",
+"start": 3.04,
+"end": 3.2
+},
+{
+"word": "losers,",
+"start": 3.2,
+"end": 3.5
+},
+{
+"word": "and",
+"start": 3.5,
+"end": 4.16
+},
+{
+"word": "systems",
+"start": 4.16,
+"end": 4.58
+},
+{
+"word": "are",
+"start": 4.58,
+"end": 4.82
+},
+{
+"word": "for",
+"start": 4.82,
+"end": 4.98
+},
+{
+"word": "winners.",
+"start": 4.98,
+"end": 5.24
+}
+]

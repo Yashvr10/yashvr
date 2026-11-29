@@ -1,0 +1,77 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "end",
+"start": 0.16,
+"end": 0.3
+},
+{
+"word": "up",
+"start": 0.3,
+"end": 0.48
+},
+{
+"word": "playing",
+"start": 0.48,
+"end": 0.76
+},
+{
+"word": "another",
+"start": 0.76,
+"end": 1.1
+},
+{
+"word": "person's",
+"start": 1.1,
+"end": 1.72
+},
+{
+"word": "game,",
+"start": 1.72,
+"end": 2.04
+},
+{
+"word": "by",
+"start": 2.44,
+"end": 2.66
+},
+{
+"word": "their",
+"start": 2.66,
+"end": 2.9
+},
+{
+"word": "rules,",
+"start": 2.9,
+"end": 3.34
+},
+{
+"word": "hoping",
+"start": 3.82,
+"end": 4.02
+},
+{
+"word": "to",
+"start": 4.02,
+"end": 4.26
+},
+{
+"word": "win",
+"start": 4.26,
+"end": 4.42
+},
+{
+"word": "their",
+"start": 4.42,
+"end": 4.62
+},
+{
+"word": "prize.",
+"start": 4.62,
+"end": 4.98
+}
+]

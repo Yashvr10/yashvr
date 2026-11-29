@@ -1,0 +1,62 @@
+[
+{
+"word": "Once",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "a",
+"start": 0.2,
+"end": 0.4
+},
+{
+"word": "week,",
+"start": 0.4,
+"end": 0.68
+},
+{
+"word": "read",
+"start": 0.98,
+"end": 1.2
+},
+{
+"word": "back",
+"start": 1.2,
+"end": 1.5
+},
+{
+"word": "over",
+"start": 1.5,
+"end": 1.76
+},
+{
+"word": "your",
+"start": 1.76,
+"end": 1.94
+},
+{
+"word": "notes",
+"start": 1.94,
+"end": 2.24
+},
+{
+"word": "and",
+"start": 2.24,
+"end": 2.52
+},
+{
+"word": "change",
+"start": 2.52,
+"end": 2.86
+},
+{
+"word": "one",
+"start": 2.86,
+"end": 3.22
+},
+{
+"word": "thing.",
+"start": 3.22,
+"end": 3.58
+}
+]
