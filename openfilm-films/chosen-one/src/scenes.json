@@ -1,0 +1,3987 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "None of them felt chosen",
+   "len": 4.6
+  },
+  {
+   "id": "cd7b0ee99f6",
+   "text": "Every chosen one in every story you have ever loved had one thing in common.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c80b6177ddd",
+   "text": "None of them felt chosen.",
+   "th": [
+    "road"
+   ],
+   "big": "chosen",
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c1dc9bd2579",
+   "text": "Think about it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c13aa1e88de",
+   "text": "The farm boy staring at two suns on a desert planet.",
+   "th": [
+    "ordinary",
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "ccbbe559cfc",
+   "text": "The orphan sleeping in a cupboard under the stairs.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cc3c2c5b40f",
+   "text": "The hobbit who just wanted to stay home with his garden and his pipe.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c630c879ad2",
+   "text": "The fisherman.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c5baeb56389",
+   "text": "The shepherd boy.",
+   "th": [
+    "ordinary",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cf18b873cbf",
+   "text": "The girl from the poor district who volunteers in her sister's place.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cc8a25f8e15",
+   "text": "In story after story, the hero is the least likely person in the room.",
+   "th": [
+    "ordinary",
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c36f472e6c9",
+   "text": "Ordinary.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cb969097b06",
+   "text": "Overlooked.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c8c24c35358",
+   "text": "Unsure.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c43042b7d60",
+   "text": "And there is a reason the stories are told that way.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c1ca8292c56",
+   "text": "If the hero felt chosen from the start, if they were born certain, strong and ready, the story would mean nothing to us.",
+   "th": [
+    "hero",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "ca6bd12fbf2",
+   "text": "We would watch it the way we watch someone else win the lottery.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cca9055948a",
+   "text": "What makes these stories grip us is that the hero begins exactly where we are.",
+   "th": [
+    "hero",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c2cb7a15e68",
+   "text": "Doubting.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c72adae0f4f",
+   "text": "Afraid.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c6d879b1105",
+   "text": "Wondering why anyone would pick them.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c6e71547621",
+   "text": "So here is a question worth sitting with.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c150fca3269",
+   "text": "If the chosen ones never felt chosen, then what actually made them chosen?",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c5e3778d04e",
+   "text": "It wasn't a feeling.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c5ad41645cf",
+   "text": "It wasn't certainty.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c14d74fa263",
+   "text": "In almost every story, it was something much simpler, and much harder.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c0a42514b57",
+   "text": "At a certain moment, they began to act as if it were true.",
+   "th": [
+    "road"
+   ],
+   "big": "as if",
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c0e9fab8e8d",
+   "text": "Before they were ready.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c0f6d14ddcc",
+   "text": "Before they believed it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c53654511b9",
+   "text": "Before anyone else did.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "cb75898d481",
+   "text": "That is the one idea of this video.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c690f4346bb",
+   "text": "Nobody is chosen before they act.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c38c3c7b13a",
+   "text": "Acting as if you are chosen, and carrying the responsibility that comes with it, is how you become someone worth choosing.",
+   "th": [
+    "burden"
+   ],
+   "big": "as if",
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c967998fe09",
+   "text": "We will look at what philosophers, psychologists and Carl Jung have said about this.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c6c09554b79",
+   "text": "We will look at why \"acting as if\" works, and where it goes badly wrong.",
+   "th": [
+    "work"
+   ],
+   "big": "as if",
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c5799ae6ef9",
+   "text": "And by the end, you will know exactly what it means to live like the chosen one, starting tomorrow morning.",
+   "th": [
+    "work",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "The waiting room",
+   "len": 4.6
+  },
+  {
+   "id": "c961be7db97",
+   "text": "Most people spend their lives in a waiting room.",
+   "th": [
+    "waiting",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c00208e05f5",
+   "text": "They are waiting to be picked.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cb842bb8573",
+   "text": "Waiting for the right boss to notice them.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cd29d089dd9",
+   "text": "Waiting for the perfect opportunity.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c1617d6a01f",
+   "text": "Waiting to feel confident.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ca8dece06ba",
+   "text": "Waiting for a sign that they are meant for something more.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c23fbce34e1",
+   "text": "Waiting for someone, anyone, to tap them on the shoulder and say, \"It's you.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c0e4d9de826",
+   "text": "You're the one.\"",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c23ceaf643b",
+   "text": "And while they wait, they behave like someone who hasn't been chosen.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c434072a39c",
+   "text": "They do the minimum.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c8034aeafd7",
+   "text": "They keep their dreams small and private.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c5d8fd28ee1",
+   "text": "They tell themselves they'll take it seriously once things change.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ccd4efc0771",
+   "text": "Once they have more time, more money, more certainty.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cd65127353a",
+   "text": "Once someone gives them permission.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "ca8d1f367e5",
+   "text": "The waiting room feels safe.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c553e28fbf2",
+   "text": "Nobody can fail in a waiting room.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c22d1a87c4c",
+   "text": "Nobody can be rejected for something they never tried.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c9afd070a2e",
+   "text": "But it has a cost, and the cost is time.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cdae7fb6a0e",
+   "text": "The years pass quietly while you sit there, flipping through old magazines, listening for your name.",
+   "th": [
+    "waiting",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c8ccf5c1880",
+   "text": "Here is the uncomfortable truth.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c8ec8d3600c",
+   "text": "In real life, the call rarely comes the way it does in films.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ceab3d6a0ac",
+   "text": "There is no wise old wizard at the door.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ca6ed3185ba",
+   "text": "No letter carried by an owl.",
+   "th": [
+    "myth",
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c35a7a5a346",
+   "text": "No prophecy with your name on it.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c93af3158af",
+   "text": "In real life, the people who end up looking chosen are almost always the ones who stood up and walked out of the waiting room without being called.",
+   "th": [
+    "waiting",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c376a426b22",
+   "text": "From the outside, years later, it looks like destiny.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c36c87af2ec",
+   "text": "People say, \"Of course it was them.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cf9aa08795b",
+   "text": "They were always meant for this.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c7e8dad7c02",
+   "text": "But if you could go back and watch the beginning, you would see someone who wasn't sure at all.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cd30ae99f71",
+   "text": "Someone who just decided to act as if.",
+   "th": [
+    "road"
+   ],
+   "big": "as if",
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "What the chosen one really is",
+   "len": 4.6
+  },
+  {
+   "id": "cd2b2e96452",
+   "text": "To understand this properly, we need to look at what the chosen one actually is in the stories, because most people have it backwards.",
+   "th": [
+    "hero",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "cacba81e996",
+   "text": "In nineteen forty nine, the American scholar Joseph Campbell published a book called The Hero with a Thousand Faces.",
+   "th": [
+    "hero",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c3a24cdde2c",
+   "text": "He had studied myths from all over the world.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cf4a8fb15a9",
+   "text": "Greek, Norse, Hindu, Buddhist, Native American, African.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cd24ee41c8a",
+   "text": "And he found that, again and again, the same story was being told.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "ceb61aa858f",
+   "text": "He called it the hero's journey.",
+   "th": [
+    "road",
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "cdb4385b646",
+   "text": "It begins with what Campbell called the call to adventure.",
+   "th": [
+    "road",
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cbb643065b8",
+   "text": "Something disturbs the hero's ordinary life.",
+   "th": [
+    "ordinary",
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c2278dfd5b4",
+   "text": "A message.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c8d4b778a8d",
+   "text": "A loss.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c13f389efa5",
+   "text": "A strange meeting.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c23c8dc49c7",
+   "text": "A sense that there is more.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c6c124173c1",
+   "text": "And then, almost always, comes the next stage.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c6d6251c78a",
+   "text": "The refusal of the call.",
+   "th": [
+    "voice"
+   ],
+   "big": "refusal",
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c931fa4c236",
+   "text": "The hero says no.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cce247d685d",
+   "text": "I'm not the right person.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c9cc381a8fe",
+   "text": "I'm not ready.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cbd47aff254",
+   "text": "Someone else should do it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c88fe22be4b",
+   "text": "I have a life here.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "c7b304a41d8",
+   "text": "That refusal matters.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c28e73fa41c",
+   "text": "It means that being called is not the same as being chosen.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c63c8cbbc0f",
+   "text": "The call comes to many people.",
+   "th": [
+    "voice",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c04c788d0e3",
+   "text": "The chosen one is simply the one who, after the fear and the doubt and the refusal, finally answers.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "c78a40b165e",
+   "text": "Carl Jung, who knew Campbell's work and influenced it deeply, saw the hero as one of the great patterns of the human mind.",
+   "th": [
+    "hero",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c9a39083123",
+   "text": "An archetype.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c8606c92bf3",
+   "text": "A shape that lives in all of us, waiting to be lived.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c8cff393982",
+   "text": "For Jung, the hero's journey wasn't just a story about dragons and swords.",
+   "th": [
+    "myth",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c0c4aee2e4b",
+   "text": "It was a picture of something every person is asked to do.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cb23b20d300",
+   "text": "To leave the safety of who they were, face what frightens them, and return as someone more whole.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "cf3d09ac85f",
+   "text": "And notice what the chosen one is given in these stories.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c9305333079",
+   "text": "Not comfort.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c9ee820dcb8",
+   "text": "Not privilege.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c63dd86126e",
+   "text": "A burden.",
+   "th": [
+    "burden"
+   ],
+   "big": "burden",
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c0e910108e3",
+   "text": "A task almost too heavy to carry.",
+   "th": [
+    "burden",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "cc1f21b62d9",
+   "text": "The ring has to be carried into the fire.",
+   "th": [
+    "myth",
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c16b35f22f8",
+   "text": "The war has to be fought.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c902ed522b2",
+   "text": "The people have to be led.",
+   "th": [
+    "hero",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "ce4a67bf565",
+   "text": "Being chosen in the old stories never meant being special.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c78be3f7093",
+   "text": "It meant being responsible.",
+   "th": [
+    "burden"
+   ],
+   "big": "responsible",
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "c945681fe93",
+   "text": "Hold on to that.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.44
+  },
+  {
+   "id": "c8f53b9a557",
+   "text": "It's the difference between the real chosen one and the counterfeit we'll meet later.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.95
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "The philosophy of as if",
+   "len": 4.6
+  },
+  {
+   "id": "cece0ef6ae1",
+   "text": "In nineteen eleven, a German philosopher named Hans Vaihinger published a book with an unusual title.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cbd9485c250",
+   "text": "The Philosophy of As If.",
+   "th": [
+    "sage"
+   ],
+   "big": "as if",
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "c6af2ed001e",
+   "text": "Vaihinger's idea was this.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cd43d4a3b10",
+   "text": "Human beings constantly live by useful fictions.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cd4d1ce4017",
+   "text": "Ideas we can't prove, but act on anyway, because acting on them makes life work.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c671389932c",
+   "text": "We treat other people as if they have free will.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cd922a90e50",
+   "text": "We draw maps as if the world had lines of latitude on it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c479b4ee7a8",
+   "text": "Scientists use models as if atoms were tiny solar systems.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c99b900ad90",
+   "text": "None of these are perfectly true.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cc090f136c0",
+   "text": "But living as if they were true lets us build, explore and understand.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "c2d19d1e766",
+   "text": "Vaihinger's book influenced the psychologist Alfred Adler, who saw that every person lives by a kind of guiding fiction about who they are and where they are going.",
+   "th": [
+    "sage",
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "ce71debc9b6",
+   "text": "And that this fiction, whether we notice it or not, shapes the life we end up living.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "c872f6da441",
+   "text": "So the question is never whether you are living by a story about yourself.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cd6263b8810",
+   "text": "You are.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c092fdddb1c",
+   "text": "Everyone is.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c32a5ca1643",
+   "text": "The question is which story.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c73c3c389e3",
+   "text": "Are you living as if you are ordinary, overlooked, someone things just happen to?",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c670147b49c",
+   "text": "Or are you living as if you have something to do here, something only you can do?",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "ce6db81d309",
+   "text": "Long before Vaihinger, the American psychologist William James had noticed something similar.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c2b4e5dd429",
+   "text": "In an essay written in eighteen ninety nine, he argued that action and feeling are more connected than we think.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c9ff203f28f",
+   "text": "We assume we have to feel cheerful before we can act cheerful.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c3d82b4a66d",
+   "text": "But James suggested it often works the other way.",
+   "th": [
+    "sage",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cbd67acb096",
+   "text": "If you want to feel cheerful, he said, sit up cheerfully, and act and speak as if cheerfulness were already there.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "cd4ec38e8a7",
+   "text": "The same is true for courage.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c05bf97ca17",
+   "text": "For discipline.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "cbb2d8244c5",
+   "text": "For the sense of purpose you're waiting for.",
+   "th": [
+    "waiting",
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c6e777df02b",
+   "text": "You don't wait for the feeling and then act.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.44
+  },
+  {
+   "id": "c3c13674f18",
+   "text": "You act, and the feeling slowly arrives to meet you.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.95
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "You become what you do",
+   "len": 4.6
+  },
+  {
+   "id": "cb3edc2596b",
+   "text": "This isn't just a modern idea.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c6ffd0c5023",
+   "text": "More than two thousand years ago, Aristotle said almost exactly the same thing.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "cfc281ed087",
+   "text": "In his Nicomachean Ethics, he wrote that we don't become good first and then do good things.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c067c47f142",
+   "text": "It's the other way round.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c3e743e1a2d",
+   "text": "We become just by doing just acts.",
+   "th": [
+    "road"
+   ],
+   "big": "become",
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c97f2327408",
+   "text": "Brave by doing brave acts.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c48cce9486f",
+   "text": "Self controlled by doing self controlled acts.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "cc13cd99522",
+   "text": "Character, for Aristotle, isn't something you discover.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c6fed908da8",
+   "text": "It's something you build, one action at a time, until it becomes who you are.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "c925dfebc64",
+   "text": "Modern psychology found a version of this too.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "cdbd01d0860",
+   "text": "In the nineteen sixties and seventies, the psychologist Daryl Bem developed what he called self perception theory.",
+   "th": [
+    "hero",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "ce76fcfc385",
+   "text": "His idea was surprising.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c7998a7389d",
+   "text": "We often learn who we are the same way we learn who other people are.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "ce93d0e857f",
+   "text": "By watching what we do.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "c40b2443683",
+   "text": "If you see yourself getting up early every day to work on something, part of your mind concludes, \"I must be the kind of person who takes this seriously.",
+   "th": [
+    "work",
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c2c89299ab9",
+   "text": "If you see yourself backing away every time something gets hard, you conclude, \"I must be the kind of person who gives up.",
+   "th": [
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c6e48c45e18",
+   "text": "Your actions become evidence.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c4ecf94bcfc",
+   "text": "And your identity forms around the evidence.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "c6b582a8756",
+   "text": "That's why waiting to feel chosen doesn't work.",
+   "th": [
+    "waiting",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c42b1e2ba43",
+   "text": "You can't think your way into a new identity while your actions keep voting for the old one.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c27d23e7dc7",
+   "text": "Every day you behave like someone in the waiting room, you are building a case, in your own mind, that you belong there.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "c7a6afd8458",
+   "text": "But it also means the opposite is true.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "ca03fc48640",
+   "text": "Every time you act as if you are the chosen one, every time you take your work seriously, keep a promise to yourself, show up when no one is watching, you add a piece of evidence to a new case.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c0d51718526",
+   "text": "And one day, the evidence becomes overwhelming.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "cdf50520199",
+   "text": "You don't have to convince yourself anymore.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.44
+  },
+  {
+   "id": "c68476a8c25",
+   "text": "You simply know.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.95
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "The voice of the inner man",
+   "len": 4.6
+  },
+  {
+   "id": "cf985a4556d",
+   "text": "Carl Jung had his own way of talking about being chosen.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c93aef8a136",
+   "text": "He called it vocation.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": "vocation",
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "c86a1cbed06",
+   "text": "In a lecture from nineteen thirty four, The Development of Personality, Jung asked why some people seem to rise above the crowd.",
+   "th": [
+    "sage",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c0be0a28886",
+   "text": "Why they follow a path when everyone around them is telling them to stay safe.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c56021e2d77",
+   "text": "And his answer was that they have a vocation.",
+   "th": [
+    "voice"
+   ],
+   "big": "vocation",
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c6d005c2e43",
+   "text": "Not a job.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c4d4d1e3528",
+   "text": "A calling.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cd3acac4a8b",
+   "text": "From the Latin word for voice.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "c1d8fcdbf0e",
+   "text": "Jung wrote that true personality is always a vocation.",
+   "th": [
+    "sage",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cf37d5c4ac3",
+   "text": "The person who has it hears what he called the voice of the inner man.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cfff5a130e6",
+   "text": "They are called.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cc210bccc1e",
+   "text": "And because they are called, they cannot simply follow the crowd, even when it would be easier.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "cd85480b22e",
+   "text": "But here is the part that matters most.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c2d557b2ece",
+   "text": "Jung didn't think this voice was reserved for a few great people.",
+   "th": [
+    "sage",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c4c9da044f6",
+   "text": "He thought it was in everyone.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c7833ce29e2",
+   "text": "Most people simply don't listen.",
+   "th": [
+    "voice",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c1ffc6645a2",
+   "text": "They let the voices of convention, of family, of fear, drown it out.",
+   "th": [
+    "voice",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c84517b0efc",
+   "text": "And so they never become fully themselves.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "c35469a200d",
+   "text": "To act as if you are the chosen one, in Jung's terms, is to start listening to that voice and treating it as real.",
+   "th": [
+    "sage",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cc490dd0a70",
+   "text": "To say, I don't know exactly where this leads.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c3da44ccd34",
+   "text": "But something in me is asking for more than the life I'm living.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "ca97f9f8d55",
+   "text": "And I am going to answer it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "c8bb35f0ba8",
+   "text": "Jung also warned that this path is lonely.",
+   "th": [
+    "road",
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cd9672778bb",
+   "text": "When you follow your own calling, you step away from the herd, and the herd doesn't always forgive that.",
+   "th": [
+    "road",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c3052f45243",
+   "text": "You may lose people.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "c3fe67a6c33",
+   "text": "You may be misunderstood.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "cc834299d4c",
+   "text": "That is part of the price.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.44
+  },
+  {
+   "id": "ce13cf898c2",
+   "text": "The chosen ones in the stories almost always walk part of the road alone.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.95
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "How a chosen one acts",
+   "len": 4.6
+  },
+  {
+   "id": "c1eea436f38",
+   "text": "So what does it actually look like to act as if you are the chosen one?",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cbf8113ba39",
+   "text": "Not in a film, but on an ordinary Tuesday.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "c971bd50d6f",
+   "text": "First, the chosen one acts before they are ready.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cef39f2d5c5",
+   "text": "They don't wait for certainty, because certainty never comes.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c48ea7790f8",
+   "text": "In the stories, the hero is never fully trained when the moment arrives.",
+   "th": [
+    "hero",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cc2579b8deb",
+   "text": "They step forward anyway.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c164a56c3a7",
+   "text": "In your life, that means starting the thing before you feel qualified.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cb3ad86964d",
+   "text": "Sending the message.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c3b96197584",
+   "text": "Making the first version, the bad version, the one that teaches you how to make the good one.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "c9c42a9d448",
+   "text": "Second, the chosen one treats small tasks as training.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c3dd23be553",
+   "text": "The hero sweeps the floor, chops the wood, runs the hill, long before the great battle.",
+   "th": [
+    "hero",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c295c41d1d6",
+   "text": "Not because sweeping matters, but because the way you do small things is the way you do everything.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c403f5cb697",
+   "text": "If you believed you had something important to do with your life, how would you treat your morning?",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c2dbc24313c",
+   "text": "Your body?",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c9923a7eaf9",
+   "text": "Your hour of work?",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c9197488ab5",
+   "text": "Act like that.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "c091ffb0b44",
+   "text": "Third, the chosen one carries the weight without making a show of it.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c67f8ec29d6",
+   "text": "Remember, in the old stories being chosen is a burden.",
+   "th": [
+    "burden"
+   ],
+   "big": "burden",
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c4d65953753",
+   "text": "Real chosen ones don't complain about how hard the road is, and they don't boast about how special they are.",
+   "th": [
+    "road",
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c6bdb327412",
+   "text": "They just carry it.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cbf7988a4f4",
+   "text": "Quietly.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cb356089917",
+   "text": "Day after day.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "c95788201c3",
+   "text": "Fourth, the chosen one is generous.",
+   "th": [
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cc4b590012f",
+   "text": "This surprises people.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cd7deabbdb3",
+   "text": "You might expect someone who believes they have a great purpose to become arrogant.",
+   "th": [
+    "vanity",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c8b375f4588",
+   "text": "But in the best stories, the hero is kind.",
+   "th": [
+    "hero",
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "cb43d7f654c",
+   "text": "To the stranger on the road.",
+   "th": [
+    "road",
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c7b4c2e0c6a",
+   "text": "To the weak.",
+   "th": [
+    "kind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c2fe7530359",
+   "text": "To the people who doubted them.",
+   "th": [
+    "dark",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c45fffa4000",
+   "text": "Because when you know what you're here to do, you don't need to make anyone else smaller.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "c73d1c93f41",
+   "text": "Fifth, the chosen one keeps going after the refusal.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c8c2f09ee78",
+   "text": "You will refuse the call more than once.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c1d2db67bb9",
+   "text": "You'll have days when you slip back into the waiting room.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c03b0544068",
+   "text": "That doesn't mean you weren't chosen.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c98da002095",
+   "text": "Every hero refuses.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.44
+  },
+  {
+   "id": "c2d2c3e53a9",
+   "text": "What makes them the hero is that they come back.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.95
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "The counterfeit chosen one",
+   "len": 4.6
+  },
+  {
+   "id": "c0e8c32d665",
+   "text": "Now we have to be honest about the dark side of this idea.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cb26196b789",
+   "text": "Because there is a counterfeit version of the chosen one, and it is everywhere.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "c560a7d3121",
+   "text": "The counterfeit believes they are special, and stops there.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c3dcd2a5979",
+   "text": "They expect the world to recognise them.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "ce0e7a305b2",
+   "text": "They feel entitled to success, to attention, to respect, without doing the work.",
+   "th": [
+    "hero",
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cd902ca4b37",
+   "text": "When things don't go their way, they blame everyone else.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c2f8975f2b2",
+   "text": "The world is unfair.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c18e6029c44",
+   "text": "People are jealous.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c5d558e5879",
+   "text": "Nobody understands them.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "cdd44fedee0",
+   "text": "That is not the chosen one.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c1cb70deee9",
+   "text": "That is the person in the waiting room, wearing a costume.",
+   "th": [
+    "waiting",
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "c83472d614c",
+   "text": "The difference is responsibility.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c1cde107d53",
+   "text": "The real chosen one says, I have something to do, so I had better get to work.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c2f78e2ccf2",
+   "text": "The counterfeit says, I am someone special, so the world owes me.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c769957073d",
+   "text": "One builds.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c3ecb07d78d",
+   "text": "The other waits, and calls it destiny.",
+   "th": [
+    "waiting",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "c8f1036f362",
+   "text": "It's also worth being careful about the popular science of acting as if.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cc0d0af3d42",
+   "text": "You may have heard that standing in a powerful pose for two minutes can change your hormones and make you more confident.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cd334370a1f",
+   "text": "That idea went viral years ago.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "ceeb2e675e6",
+   "text": "But when other scientists tried to repeat the experiment with larger groups, the hormone effect didn't show up.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cf406b0f2c0",
+   "text": "Some researchers still find people feel a little more confident, but there's no magic switch.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "cf36b816087",
+   "text": "That's an important lesson.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "ca73cf06cb8",
+   "text": "Acting as if is not a trick you do for two minutes in front of a mirror.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "ce2ef068912",
+   "text": "It's not pretending.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c4f7f692bd7",
+   "text": "It's a way of living, built from real actions, repeated for a long time.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c058ecfc145",
+   "text": "The pose doesn't change you.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c8366007861",
+   "text": "The life does.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "c9aabffd0ef",
+   "text": "Epictetus, the Stoic teacher, said it in one line.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c0a07d40d08",
+   "text": "First say to yourself what you would be.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "cfda636c3ff",
+   "text": "Then do what you have to do.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c08bbe56362",
+   "text": "Both halves matter.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c09aa7479da",
+   "text": "Decide who you are going to be.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.44
+  },
+  {
+   "id": "c6e85c61de4",
+   "text": "And then do the work that person would do.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.95
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "When the doubt comes",
+   "len": 4.6
+  },
+  {
+   "id": "c329271da96",
+   "text": "And the doubt will come.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cc479ae4a03",
+   "text": "So let's talk about it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "c3dc64b17c8",
+   "text": "There will be mornings when acting as if feels ridiculous.",
+   "th": [
+    "work",
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c7b26b59019",
+   "text": "When a voice inside you says, who do you think you are?",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c4beca0ff57",
+   "text": "You're not special.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cdae71c6e55",
+   "text": "You're not chosen.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "ca23eba7e2a",
+   "text": "You're just pretending, and everyone can see it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "c9380a3dcd4",
+   "text": "Here's what to remember in those moments.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c2cd5370089",
+   "text": "Every hero hears that voice.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cdefe8b6d7d",
+   "text": "In the stories, it often comes right before the turning point.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c352412b0c5",
+   "text": "The night before the battle.",
+   "th": [
+    "hero",
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c4bf5eecf38",
+   "text": "The moment in the cave.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c36dbfa0823",
+   "text": "Campbell called one of the deepest stages of the journey the belly of the whale.",
+   "th": [
+    "road",
+    "hero"
+   ],
+   "big": "whale",
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cafb3d7523b",
+   "text": "The point where the hero seems swallowed up, lost, finished.",
+   "th": [
+    "hero",
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c3f29ea9d09",
+   "text": "And it is exactly there, in the darkness, that the transformation happens.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "c24b3dd0a70",
+   "text": "Jung would say that the voice of doubt is not your enemy.",
+   "th": [
+    "sage",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "ce7daa0777e",
+   "text": "It's part of the psyche testing whether you mean it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cc12ddfc5df",
+   "text": "Every time you hear it and keep going anyway, you prove to yourself that this is real.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c1751b9f1d0",
+   "text": "Not a mood.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "ceade5f2872",
+   "text": "Not a fantasy.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "ce8b42d536d",
+   "text": "A commitment.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "cf85e13d18b",
+   "text": "And here is something else worth knowing.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c0ab3ad6561",
+   "text": "The feeling of being an impostor is extraordinarily common, even among people at the very top of their fields.",
+   "th": [
+    "dark",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c46bf84a1f3",
+   "text": "Many people who are celebrated as brilliant say that, privately, they feel like frauds waiting to be found out.",
+   "th": [
+    "waiting",
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "cb8959432e3",
+   "text": "The feeling doesn't mean you don't belong.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c472ed0d6f2",
+   "text": "Very often, it means you are standing somewhere new, somewhere you have not yet grown used to.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "c0c6534b54c",
+   "text": "So when the doubt comes, don't argue with it.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c45bfeae6bd",
+   "text": "You don't have to prove that you're chosen.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c071a3536a4",
+   "text": "Just answer it the way the hero does.",
+   "th": [
+    "hero"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c5275b0fa12",
+   "text": "Maybe I'm not.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.5
+  },
+  {
+   "id": "c4510835b82",
+   "text": "But I'm going to act as if I am, and we'll see.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 1.08
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "Living it, starting tomorrow",
+   "len": 4.6
+  },
+  {
+   "id": "cbdd0e1e731",
+   "text": "So let's make this real.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c3f0af234b2",
+   "text": "Here are four ways to begin.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "c1e212f3034",
+   "text": "The first is the morning question.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cfa19b1bbc7",
+   "text": "Before you pick up your phone, before the day starts pulling at you, ask yourself one thing.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c2c4a9ddcf4",
+   "text": "If I truly believed I was here for something important, what would I do today?",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c6ab8e9bde1",
+   "text": "Not in ten years.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c9e1a07e7a3",
+   "text": "Today.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c403b05a7a0",
+   "text": "Then do at least one of those things before the day is over.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "c64d0f5d67b",
+   "text": "The second is to keep an evidence journal.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "ca399bd2f0e",
+   "text": "Each night, write down one thing you did that the chosen version of you would have done.",
+   "th": [
+    "dark"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c802e363354",
+   "text": "One promise kept.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c32026c496a",
+   "text": "One fear faced.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cd2258e85a1",
+   "text": "One hour of real work.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c4ae72bf63c",
+   "text": "It sounds small.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c2b087b2c55",
+   "text": "But remember Daryl Bem.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cd83748662b",
+   "text": "You learn who you are by watching what you do.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c1a2db1435d",
+   "text": "This journal is you making sure you see the evidence.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "cef64cb952b",
+   "text": "The third is to carry something.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cdebe9f0cdd",
+   "text": "Take on a responsibility that's slightly too big for you.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c2970689e9e",
+   "text": "A project.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c3056a86b24",
+   "text": "A discipline.",
+   "th": [
+    "work"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c02900c2b1f",
+   "text": "A person who depends on you.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cd2f440df2e",
+   "text": "The chosen one is defined by what they carry.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "ca4d530409a",
+   "text": "Give yourself something worth carrying, and you will grow into the shape of it.",
+   "th": [
+    "burden"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "c3236537d12",
+   "text": "And the fourth is to listen.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c68b533b013",
+   "text": "Jung's voice of the inner man.",
+   "th": [
+    "sage",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cbd7070d4d3",
+   "text": "Spend some time each week in silence, without input, without noise, and ask what that voice wants from you.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "cc331081a51",
+   "text": "You may not get a clear answer.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c794c96b72e",
+   "text": "But the more you listen, the more you will notice when it speaks.",
+   "th": [
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "c6f90a7c623",
+   "text": "None of this requires anyone's permission.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c9deb16b843",
+   "text": "That's the point.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c378dac2ba5",
+   "text": "You don't have to wait to be picked.",
+   "th": [
+    "waiting"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.44
+  },
+  {
+   "id": "c272e39bc08",
+   "text": "You can walk out of the waiting room today.",
+   "th": [
+    "waiting",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.95
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "How long will you wait",
+   "len": 4.6
+  },
+  {
+   "id": "ca01e72d0ff",
+   "text": "Let's come back to where we began.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "c16d54a6f74",
+   "text": "The farm boy.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "cf383409a81",
+   "text": "The orphan.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c5acb77017d",
+   "text": "The hobbit.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "cd3d0934ee0",
+   "text": "The shepherd.",
+   "th": [
+    "ordinary",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c80b6177ddd",
+   "text": "None of them felt chosen.",
+   "th": [
+    "road"
+   ],
+   "big": "chosen",
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "ce52238eaef",
+   "text": "They were ordinary, uncertain, afraid.",
+   "th": [
+    "ordinary"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "ce937bed03e",
+   "text": "And yet, at a certain moment, each of them stood up and acted as if.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "c197389f7c8",
+   "text": "That is the secret the stories have been telling us all along.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "cc70ca9ae3a",
+   "text": "The chosen one isn't the one who was born special.",
+   "th": [
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c5d48295332",
+   "text": "It's the one who answered.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c0034ec25d5",
+   "text": "The one who stopped waiting for a sign, picked up the burden, and walked.",
+   "th": [
+    "waiting",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "c690f4346bb",
+   "text": "Nobody is chosen before they act.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "ccdc6c5d79e",
+   "text": "Not in myths.",
+   "th": [
+    "myth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c74c1db2480",
+   "text": "Not in history.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "cd78656d332",
+   "text": "Not in your life.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "ca42941a2d6",
+   "text": "The people who look chosen, the ones we later call destined, gifted, meant to be, were simply the ones who decided to live as if their life had a purpose, long before anyone else could see it.",
+   "th": [
+    "voice",
+    "vanity"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "cd7ec7db15a",
+   "text": "Epictetus asked his students a question nearly two thousand years ago, and it is still the right question today.",
+   "th": [
+    "sage",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "ce222accc44",
+   "text": "How long will you wait before you demand the best of yourself?",
+   "th": [
+    "waiting"
+   ],
+   "big": "wait",
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "c44fdd835d4",
+   "text": "You can keep sitting in the waiting room, listening for your name.",
+   "th": [
+    "waiting",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c909e792a5b",
+   "text": "Or you can stand up, right now, and act as if it has already been called.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "cd48e3a0e8f",
+   "text": "Because it has.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.44
+  },
+  {
+   "id": "c7dce97d89a",
+   "text": "And it was always going to be your voice that called it.",
+   "th": [
+    "hero",
+    "voice"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.95
+  },
+  {
+   "id": "c9149d06a08",
+   "text": "So tell me.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.44
+  },
+  {
+   "id": "ca453a71126",
+   "text": "If you knew for certain that you were chosen for something, what is one thing you would do differently tomorrow?",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.44
+  },
+  {
+   "id": "c64946ecfb8",
+   "text": "Write it in the comments.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.44
+  },
+  {
+   "id": "cb79b83098f",
+   "text": "Say it out loud, in public, where you can't pretend you didn't.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.44
+  },
+  {
+   "id": "c70150e6a8c",
+   "text": "And then go do it.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.95
+  }
+ ]
+}
