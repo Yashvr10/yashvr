@@ -12,9 +12,18 @@ Open points to settle when they ask:
   MacLeod music). Groundhog Day is mentioned only in words: no film clips or stills.
 
 ## Visual reference (29 Nov)
-The user wants visuals like the Instagram reel https://www.instagram.com/reel/DbLEz7-IpKJ/ (Jack Gordon,
-truejackofalltrades, a book-recommendation reel with old footage and music). The video itself couldn't be viewed from here
-(Instagram needs a login), so the plan, pending the user's confirmation or screenshots, is old archival film footage instead
-of paintings: public-domain films from the Prelinger Archives and Library of Congress on the Internet Archive, and the
-Wright brothers' own 1908–09 flight films, graded with grain and the old-TV frame and cut to the narration. Don't reuse the
-reel's own clips.
+The user wants visuals like the Instagram reel https://www.instagram.com/reel/DbLEz7-IpKJ/ (Jack Gordon, 41 s, on
+Spengler). I downloaded and watched it frame by frame (a local copy is in the scratchpad, not committed):
+- Footage: 1970s colour documentary film (Kodachrome-like). Warm and faded, with deep crushed blacks, rich reds and ambers,
+  soft focus, a slight vignette, 4:3. The subjects are Greek ruins and temples, marble statues and reliefs, vase
+  paintings, and nature (poppies, olives, grapes, trees, sea, storm clouds), with slow pans and push-ins.
+- Pace: fast. A new shot every 1 to 1.5 s, hard cuts, about 30 shots in 41 s.
+- Captions: one short phrase at a time, in small white bold condensed sans-serif lowercase, on a black strip at the bottom
+  centre.
+- It ends on the creator talking to camera.
+- Its footage carries a "GW" watermark from a copyrighted documentary, so none of it can be reused.
+
+Plan, once the user says go: public-domain archival footage with the same look. That means Prelinger Archives and Library
+of Congress films (1940s–70s Kodachrome industrial and educational films: workshops, craftsmen, bicycles, kitchens,
+offices, athletes, nature, seasons, clocks), the Wright brothers' 1908–09 flight films, and NASA. Grade it warm and faded
+with crushed blacks, grain and a vignette, and cut every 1 to 2 s. Ask whether the captions should follow the reel's style.
