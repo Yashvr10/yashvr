@@ -2,26 +2,26 @@
 {
 "word": "The",
 "start": 0.0,
-"end": 0.18
+"end": 0.52
 },
 {
 "word": "Philosophy",
-"start": 0.18,
-"end": 0.64
+"start": 0.52,
+"end": 0.94
 },
 {
 "word": "of",
-"start": 0.64,
-"end": 0.96
+"start": 0.94,
+"end": 1.34
 },
 {
 "word": "As",
-"start": 0.96,
-"end": 1.18
+"start": 1.34,
+"end": 1.6
 },
 {
 "word": "If.",
-"start": 1.18,
-"end": 1.44
+"start": 1.6,
+"end": 1.86
 }
 ]
