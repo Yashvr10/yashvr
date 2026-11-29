@@ -73,5 +73,100 @@
   "calendar-c8",
   "calendar-c9",
   "calendar-c10"
+ ],
+ "writing": [
+  "writing-c1",
+  "writing-c2",
+  "writing-c3",
+  "writing-c4",
+  "writing-c5",
+  "writing-c6",
+  "writing-c7",
+  "writing-c8",
+  "writing-c9",
+  "writing-c10",
+  "writing-c11",
+  "writing-c12"
+ ],
+ "money": [
+  "money-c1",
+  "money-c2",
+  "money-c3",
+  "money-c4",
+  "money-c5",
+  "money-c6",
+  "money-c7",
+  "money-c8",
+  "money-c9",
+  "money-c10"
+ ],
+ "workshop": [
+  "workshop-c1",
+  "workshop-c2",
+  "workshop-c3",
+  "workshop-c4",
+  "workshop-c5",
+  "workshop-c6",
+  "workshop-c7",
+  "workshop-c8",
+  "workshop-c9",
+  "workshop-c10",
+  "workshop-c11",
+  "workshop-c12"
+ ],
+ "learning": [
+  "learning-c1",
+  "learning-c2",
+  "learning-c3",
+  "learning-c4",
+  "learning-c5",
+  "learning-c6",
+  "learning-c7",
+  "learning-c8",
+  "learning-c9",
+  "learning-c10"
+ ],
+ "people": [
+  "people-c1",
+  "people-c2",
+  "people-c3",
+  "people-c4",
+  "people-c5",
+  "people-c6",
+  "people-c7",
+  "people-c8",
+  "people-c9",
+  "people-c10"
+ ],
+ "flight": [
+  "flight-c1",
+  "flight-c2",
+  "flight-c3",
+  "flight-c4",
+  "flight-c5",
+  "flight-c6",
+  "flight-c7",
+  "flight-c8",
+  "flight-c9",
+  "flight-c10",
+  "flight-c11",
+  "flight-c12"
+ ],
+ "sport": [
+  "sport-c1",
+  "sport-c2",
+  "sport-c3",
+  "sport-c4",
+  "sport-c5",
+  "sport-c6",
+  "sport-c7",
+  "sport-c8"
+ ],
+ "phone": [
+  "phone-c1",
+  "phone-c2",
+  "phone-c3",
+  "phone-c4",
+  "phone-c5"
  ]
 }

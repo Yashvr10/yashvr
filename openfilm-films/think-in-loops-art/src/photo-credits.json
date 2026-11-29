@@ -534,5 +534,637 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/14624",
   "kind": "oil on canvas"
+ },
+ "writing-c1": {
+  "title": "Portrait of a Young Man",
+  "artist": "Dosso Dossi (Italian, c. 1490\u2013after 1541)",
+  "date": "c. 1530",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1916.803",
+  "kind": "Painting"
+ },
+ "writing-c2": {
+  "title": "Hampstead Heath, Looking Toward Harrow",
+  "artist": "John Constable (British, 1776\u20131837)",
+  "date": "c. 1821",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1916.1027",
+  "kind": "Painting"
+ },
+ "writing-c3": {
+  "title": "Wineglass and a Bowl of Fruit",
+  "artist": "Willem Kalf (Dutch, 1619\u20131693)",
+  "date": "1663",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1962.292",
+  "kind": "Painting"
+ },
+ "writing-c4": {
+  "title": "Diptych with Twelve Apostles & St. Paul",
+  "artist": "Workshop or Circle of W\u00e4ld\u00e4 Maryam (Ethiopia, active mid- to late 1600s-early 17",
+  "date": "c. 1700",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2023.4",
+  "kind": "Painting"
+ },
+ "writing-c5": {
+  "title": "Phryne before Her Judges",
+  "artist": "Jacques-Louis David (French, 1748\u20131825)",
+  "date": "c. 1816\u201320",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2013.249",
+  "kind": "Drawing"
+ },
+ "writing-c6": {
+  "title": "An Old Man Had Come out of One of the Houses, from \"Not Honorably Discharged\"",
+  "artist": "William Leroy Jacobs (American, 1869\u20131917)",
+  "date": "1904",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1917.277",
+  "kind": "Drawing"
+ },
+ "writing-c7": {
+  "title": "Caricature of Man Writing",
+  "artist": "Carlo Marchionni",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/86097",
+  "kind": "pen and ink drawings"
+ },
+ "writing-c8": {
+  "title": "The Oude Kerk, Delft",
+  "artist": "Cornelis de Man",
+  "date": "c. 1665",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/24674",
+  "kind": "oil on canvas"
+ },
+ "writing-c9": {
+  "title": "The Portal of Saint Ursinus at Bourges, rue du Vieux Poirier",
+  "artist": "Bisson Fr\u00e8res",
+  "date": "1854",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/60079",
+  "kind": "albumen silver print"
+ },
+ "writing-c10": {
+  "title": "Ostracon with a Drawing of a King",
+  "artist": "Ancient Egyptian",
+  "date": "New Kingdom, mid-Dynasty 19\u2013Dynasty 20, about 1213\u20131069 BCE",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/121738",
+  "kind": "drawings (visual works)"
+ },
+ "writing-c11": {
+  "title": "Madame Case",
+  "artist": "Eug\u00e8ne Carri\u00e8re (French, 1849\u20131906)",
+  "date": "after September 1900, probably summer 1901",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1967.126",
+  "kind": "Painting"
+ },
+ "writing-c12": {
+  "title": "Egypt and Nubia, Volume III: The Letter-Writer, Cairo",
+  "artist": "Louis Haghe (British, 1806\u20131885)",
+  "date": "1849",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2012.248",
+  "kind": "Print"
+ },
+ "money-c1": {
+  "title": "Christ Driving the Money Changers from the Temple",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "1635",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1941.655",
+  "kind": "Print"
+ },
+ "money-c2": {
+  "title": "Christ Driving the Money Changers from the Temple",
+  "artist": "Rembrandt van Rijn",
+  "date": "1635",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/48992",
+  "kind": "etching"
+ },
+ "money-c3": {
+  "title": "The Tribute Money",
+  "artist": "Rembrandt van Rijn",
+  "date": "c. 1634",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/29277",
+  "kind": "etching"
+ },
+ "money-c4": {
+  "title": "The Tribute Money",
+  "artist": "Rembrandt van Rijn",
+  "date": "c. 1634",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/200626",
+  "kind": "etching"
+ },
+ "money-c5": {
+  "title": "M\u00e8re Gr\u00e9goire",
+  "artist": "Gustave Courbet",
+  "date": "1855, reworked 1857\u201359",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/4428",
+  "kind": "painting"
+ },
+ "money-c6": {
+  "title": "Bank-Notes, Paper-Money",
+  "artist": "James Gillray",
+  "date": "published March 1, 1797",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/61456",
+  "kind": "etching"
+ },
+ "money-c7": {
+  "title": "Study for Jacob Blessing the Sons of Joseph (recto); Sketches: Saint Christopher; Two Figures in Conversation over Money (verso)",
+  "artist": "Guercino",
+  "date": "c. 1620",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/112725",
+  "kind": "pen and ink drawings"
+ },
+ "money-c8": {
+  "title": "\u201c- Yep... this is what I call a shplendid job.... and for just five sous per pound.. you reaaalllly get your money's worth!,\u201d plate 7 from Croquis Pris Au Salon",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1865",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/6182",
+  "kind": "lithograph"
+ },
+ "money-c9": {
+  "title": "The Money Devil",
+  "artist": "Workshop of Germain Hoyau and Olivier Truschet",
+  "date": "second half of the 16th century",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/259721",
+  "kind": "prints and drawing"
+ },
+ "money-c10": {
+  "title": "\u201c- Finally we obtained the division of property between husband and wife... - about time, there was no more money left to divide,\u201d plate 3 from Les Avocats Et L",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1851",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28735",
+  "kind": "lithograph"
+ },
+ "workshop-c1": {
+  "title": "The Blacksmith",
+  "artist": "Richard Earlom (British, 1743\u20131822)",
+  "date": "1771",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1995.69",
+  "kind": "Print"
+ },
+ "workshop-c2": {
+  "title": "The Blacksmith",
+  "artist": "Eug\u00e8ne Delacroix (French, 1798\u20131863)",
+  "date": "1833",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1929.1",
+  "kind": "Print"
+ },
+ "workshop-c3": {
+  "title": "The Blacksmith",
+  "artist": "James McNeill Whistler (American, 1834\u20131903)",
+  "date": "1895",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.2",
+  "kind": "Print"
+ },
+ "workshop-c4": {
+  "title": "The Flemish Blacksmith",
+  "artist": "Th\u00e9odore G\u00e9ricault (French, 1791\u20131824)",
+  "date": "1822",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1961.150",
+  "kind": "Print"
+ },
+ "workshop-c5": {
+  "title": "The Blacksmith",
+  "artist": "Eug\u00e8ne Delacroix (French, 1798\u20131863)",
+  "date": "1833",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1965.260",
+  "kind": "Print"
+ },
+ "workshop-c6": {
+  "title": "The French Blacksmith",
+  "artist": "Th\u00e9odore G\u00e9ricault (French, 1791\u20131824)",
+  "date": "1822",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1961.149",
+  "kind": "Print"
+ },
+ "workshop-c7": {
+  "title": "The Blacksmith Shop",
+  "artist": "Charles-\u00c9mile Jacque (French, 1813\u20131894)",
+  "date": "1865",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1921.1444",
+  "kind": "Print"
+ },
+ "workshop-c8": {
+  "title": "Saint John the Baptist in a Landscape",
+  "artist": "Petrus Christus (Netherlandish, c. 1410\u20131475/76)",
+  "date": "c. 1445",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1979.80",
+  "kind": "Painting"
+ },
+ "workshop-c9": {
+  "title": "Blacksmiths",
+  "artist": "\u00c9mile Jacque (French, 1848\u20131912)",
+  "date": "after 1887",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1973.184",
+  "kind": "Painting"
+ },
+ "workshop-c10": {
+  "title": "Smithy, study for \"Das Gericht\"",
+  "artist": "Samuel H. Crone (American, 1858\u20131913)",
+  "date": "c.1883",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1999.38",
+  "kind": "Drawing"
+ },
+ "workshop-c11": {
+  "title": "The Blacksmith",
+  "artist": "Eug\u00e8ne Delacroix",
+  "date": "1833",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/228044",
+  "kind": "etching"
+ },
+ "workshop-c12": {
+  "title": "The Blacksmith",
+  "artist": "James McNeill Whistler",
+  "date": "1895/96",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/73855",
+  "kind": "transfer lithograph"
+ },
+ "learning-c1": {
+  "title": "Self-Portrait",
+  "artist": "Fran\u00e7ois LePage (French, 1796\u20131871)",
+  "date": "1824",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2004.17",
+  "kind": "Painting"
+ },
+ "learning-c2": {
+  "title": "The Umbrian Valley, Italy",
+  "artist": "Frederick Gottwald (American, born Austria, 1860\u20131941)",
+  "date": "1914",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1915.88",
+  "kind": "Painting"
+ },
+ "learning-c3": {
+  "title": "The Arms of the Family Kress von Kressenstein",
+  "artist": "Nuremberg School",
+  "date": "after 1530",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/2292",
+  "kind": "woodcut"
+ },
+ "learning-c4": {
+  "title": "Architectural Landscape with Belisarius Receiving Alms",
+  "artist": "French School",
+  "date": "Probably after 1760",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28143",
+  "kind": "oil on canvas"
+ },
+ "learning-c5": {
+  "title": "Portrait of an Artist",
+  "artist": "French School",
+  "date": "c. 1735",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/61741",
+  "kind": "oil on canvas"
+ },
+ "learning-c6": {
+  "title": "Still Life with Eggs and a Leg of Mutton",
+  "artist": "French School",
+  "date": "1780\u201390",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/111041",
+  "kind": "oil on canvas"
+ },
+ "learning-c7": {
+  "title": "Family in a Room",
+  "artist": "British School",
+  "date": "c. 1765",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/75392",
+  "kind": "oil on canvas"
+ },
+ "learning-c8": {
+  "title": "Portrait of a Lady, Possibly of the Stanley Family",
+  "artist": "British School",
+  "date": "c. 1780",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20526",
+  "kind": "oil on canvas"
+ },
+ "learning-c9": {
+  "title": "Box with Painted Lid",
+  "artist": "Hudson River School",
+  "date": "19th century",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/23529",
+  "kind": "miniature painting"
+ },
+ "learning-c10": {
+  "title": "The Writing-Master of the Old Schoolmaster",
+  "artist": "Franz Seraph Hanfstaengl (German, 1804\u20131877)",
+  "date": "1836",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1940.1123",
+  "kind": "Print"
+ },
+ "people-c1": {
+  "title": "Conversation: Ludovic Hal\u00e9vy and Madame Cardinal (The Conversation) for \"La Famille Cardinal\" by Ludovic Hal\u00e9vy",
+  "artist": "Edgar Degas (French, 1834\u20131917)",
+  "date": "c. 1880\u201383",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1967.167",
+  "kind": "Print"
+ },
+ "people-c2": {
+  "title": "Lingerie Boutique and Conversation (verso)",
+  "artist": "Gabriel de Saint-Aubin (French, 1724\u20131780)",
+  "date": "c. 1765\u201375",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2019.256.b",
+  "kind": "Drawing"
+ },
+ "people-c3": {
+  "title": "Theatre Scene (recto); Lingerie Boutique and Conversation (verso)",
+  "artist": "Gabriel de Saint-Aubin (French, 1724\u20131780)",
+  "date": "c. 1765\u201375",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2019.256",
+  "kind": "Drawing"
+ },
+ "people-c4": {
+  "title": "Sacred Conversation",
+  "artist": "L\u00e9on Davent (French)",
+  "date": "1540s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2001.48",
+  "kind": "Print"
+ },
+ "people-c5": {
+  "title": "The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire",
+  "artist": "Johann Zoffany (German, 1733\u20131810)",
+  "date": "c. 1772",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2023.122",
+  "kind": "Painting"
+ },
+ "people-c6": {
+  "title": "The Two Sisters-in-Law",
+  "artist": "\u00c9douard Vuillard (French, 1868\u20131940)",
+  "date": "1899",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1951.65.13",
+  "kind": "Print"
+ },
+ "people-c7": {
+  "title": "Declaration of Love",
+  "artist": "Nicolas Lancret (French, 1690\u20131743)",
+  "date": "c. 1720",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1944.86",
+  "kind": "Painting"
+ },
+ "people-c8": {
+  "title": "Study of a Man with Hands in His Pockets",
+  "artist": "Gustave Caillebotte (French, 1848\u20131894)",
+  "date": "1893",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2020.260",
+  "kind": "Drawing"
+ },
+ "people-c9": {
+  "title": "Dancers in a Pavilion",
+  "artist": "Jean-Baptiste Pater (French, 1695\u20131736)",
+  "date": "1720s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1938.392",
+  "kind": "Painting"
+ },
+ "people-c10": {
+  "title": "A Portrait of Welby Sherman Asleep in a Chair",
+  "artist": "George Richmond (British, 1809\u20131896)",
+  "date": "1828",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1981.29",
+  "kind": "Drawing"
+ },
+ "flight-c1": {
+  "title": "The Three Graces",
+  "artist": "Jean Fran\u00e7ois Janinet (French, 1752\u20131814)",
+  "date": "1786",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1977.94",
+  "kind": "Print"
+ },
+ "flight-c2": {
+  "title": "Night Caf\u00e9",
+  "artist": "Louis Marcoussis (French, born Poland, 1883\u20131941)",
+  "date": "c. 1923",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2006.139",
+  "kind": "Painting"
+ },
+ "flight-c3": {
+  "title": "View of Venice",
+  "artist": "Jacopo de' Barbari (Italian, c. 1460/70\u2013c. 1516)",
+  "date": "1500",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1949.565",
+  "kind": "Print"
+ },
+ "flight-c4": {
+  "title": "English War Work:  The Balloon-Shed",
+  "artist": "Joseph Pennell (American, 1857\u20131926)",
+  "date": "1916",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1921.503",
+  "kind": "Print"
+ },
+ "flight-c5": {
+  "title": "Seated Man and Woman",
+  "artist": "C\u00e9lestin Fran\u00e7ois Nanteuil (French, 1813\u20131873)",
+  "date": "c. 1830\u201360",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2018.1064",
+  "kind": "Drawing"
+ },
+ "flight-c6": {
+  "title": "The Eye, Like a Strange Balloon Moves Towards Infinity, plate one from To Edgar Poe",
+  "artist": "Odilon Redon",
+  "date": "1882",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79332",
+  "kind": "lithograph"
+ },
+ "flight-c7": {
+  "title": "\u201c- So we have stolen the balloon of Mr. Green?,\u201d plate 31 from Tout Ce Qu'on Voudra",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1848",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/76416",
+  "kind": "lithograph"
+ },
+ "flight-c8": {
+  "title": "Modern Ballooning, or the Newest Phase of Folly from George Cruikshank's Steel Etchings to The Comic Almanacks: 1835-1853 (top)",
+  "artist": "George Cruikshank",
+  "date": "1851, printed c. 1880",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/222560",
+  "kind": "print"
+ },
+ "flight-c9": {
+  "title": "Portrait of Edouard Mol\u00e9",
+  "artist": "Robert Nanteuil",
+  "date": "1653",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/24",
+  "kind": "engraving"
+ },
+ "flight-c10": {
+  "title": "View of Ponte Lugano on the Anio, from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1763, published 1800\u201307",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/19",
+  "kind": "etching"
+ },
+ "flight-c11": {
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "date": "1877",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20684",
+  "kind": "oil on canvas"
+ },
+ "flight-c12": {
+  "title": "Simon Vouet",
+  "artist": "Robert van Voerst",
+  "date": "1630/36",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/100",
+  "kind": "engraving"
+ },
+ "sport-c1": {
+  "title": "Indoor Athlete",
+  "artist": "George Bellows (American, 1882\u20131925)",
+  "date": "1921",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1936.581",
+  "kind": "Print"
+ },
+ "sport-c2": {
+  "title": "Indoor Athlete, Second Stone",
+  "artist": "George Bellows (American, 1882\u20131925)",
+  "date": "1921",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1936.592",
+  "kind": "Print"
+ },
+ "sport-c3": {
+  "title": "Ruins of the Xystus [a long open portico used for athletic exercises], the central hall of the Antonine Baths [The Baths of Caracalla], from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1765",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/59980",
+  "kind": "etching"
+ },
+ "sport-c4": {
+  "title": "Ruins of the Xystus [a long open portico used for athletic exercises], the central hall of the Antonine Baths [The Baths of Caracalla], from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1765, published 1800\u201307",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/64522",
+  "kind": "etching"
+ },
+ "sport-c5": {
+  "title": "Lame Beggar Asking for Alms, from T is al verwart-gaern (It's already confusing)",
+  "artist": "Pieter Jansz. Quast",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/81",
+  "kind": "engraving"
+ },
+ "sport-c6": {
+  "title": "The Bedroom",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28560",
+  "kind": "oil on canvas"
+ },
+ "sport-c7": {
+  "title": "Wrestlers in a Circus",
+  "artist": "Ernst Ludwig Kirchner (German, 1880\u20131938)",
+  "date": "1909",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1966.49",
+  "kind": "Painting"
+ },
+ "sport-c8": {
+  "title": "The Wrestler's Challenge",
+  "artist": "Mih\u00e1ly Munk\u00e1csy",
+  "date": "1875",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/39493",
+  "kind": "painting"
+ },
+ "phone-c1": {
+  "title": "St. Jerome Reading in an Italian Landscape",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "c. 1653",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1926.470",
+  "kind": "Print"
+ },
+ "phone-c2": {
+  "title": "St. Jerome Reading in an Italian Landscape",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "c. 1653",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1989.233",
+  "kind": "Print"
+ },
+ "phone-c3": {
+  "title": "Portrait of William Michael Rossetti",
+  "artist": "Christina Georgina Rossetti (British, 1830\u20131894)",
+  "date": "c. 1853",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2010.462",
+  "kind": "Drawing"
+ },
+ "phone-c4": {
+  "title": "The Lover Surprised (L'Amant Surpris)",
+  "artist": "Charles-Melchior Descourtis (French, 1753\u20131820)",
+  "date": "c. 1798",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2015.151",
+  "kind": "Print"
+ },
+ "phone-c5": {
+  "title": "The Merchant (from the Tarocchi, series E: Conditions of Man, #4)",
+  "artist": "Master of the E-Series Tarocchi (Italian, active 1460s)",
+  "date": "before 1467",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.432.4",
+  "kind": "Print"
  }
 }
