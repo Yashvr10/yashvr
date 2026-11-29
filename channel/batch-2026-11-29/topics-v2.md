@@ -19,3 +19,6 @@ self-belief, truly living, delusional belief, Jung's life story, the battle in y
 
 Reserves: "Your Mind Is Lying to You About Who You Are" (Stoic impressions + Jung);
 "Every Habit Is a Vote for the Man You'll Become" (Epictetus Discourses 2.18).
+
+## Standing format (owner, 29 Nov 2026)
+Every video is 16:9, 1920x1080.
