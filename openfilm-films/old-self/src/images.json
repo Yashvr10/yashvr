@@ -13,7 +13,15 @@
   "fog-c11",
   "fog-c12",
   "fog-c13",
-  "fog-c14"
+  "fog-c14",
+  "fog-c15",
+  "fog-c16",
+  "fog-c17",
+  "fog-c18",
+  "fog-c19",
+  "fog-c20",
+  "fog-c21",
+  "fog-c22"
  ],
  "ruin": [
   "ruin-c1",
@@ -61,7 +69,15 @@
   "metamorph-c13",
   "metamorph-c14",
   "metamorph-c15",
-  "metamorph-c16"
+  "metamorph-c16",
+  "metamorph-c17",
+  "metamorph-c18",
+  "metamorph-c19",
+  "metamorph-c20",
+  "metamorph-c21",
+  "metamorph-c22",
+  "metamorph-c23",
+  "metamorph-c24"
  ],
  "alchemy": [
   "alchemy-c1",
@@ -81,7 +97,15 @@
   "alchemy-c15",
   "alchemy-c16",
   "alchemy-c17",
-  "alchemy-c18"
+  "alchemy-c18",
+  "alchemy-c19",
+  "alchemy-c20",
+  "alchemy-c21",
+  "alchemy-c22",
+  "alchemy-c23",
+  "alchemy-c24",
+  "alchemy-c25",
+  "alchemy-c26"
  ],
  "sage": [
   "sage-c1",
@@ -93,7 +117,13 @@
   "sage-c7",
   "sage-c8",
   "sage-c9",
-  "sage-c10"
+  "sage-c10",
+  "sage-c11",
+  "sage-c12",
+  "sage-c13",
+  "sage-c14",
+  "sage-c15",
+  "sage-c16"
  ],
  "mountain": [
   "mountain-c1",
@@ -161,7 +191,15 @@
   "moon-c11",
   "moon-c12",
   "moon-c13",
-  "moon-c14"
+  "moon-c14",
+  "moon-c15",
+  "moon-c16",
+  "moon-c17",
+  "moon-c18",
+  "moon-c19",
+  "moon-c20",
+  "moon-c21",
+  "moon-c22"
  ],
  "grief": [
   "grief-c1",
@@ -177,7 +215,15 @@
   "grief-c11",
   "grief-c12",
   "grief-c13",
-  "grief-c14"
+  "grief-c14",
+  "grief-c15",
+  "grief-c16",
+  "grief-c17",
+  "grief-c18",
+  "grief-c19",
+  "grief-c20",
+  "grief-c21",
+  "grief-c22"
  ],
  "letter": [
   "letter-c1",
@@ -223,7 +269,11 @@
   "snake-c3",
   "snake-c4",
   "snake-c5",
-  "snake-c6"
+  "snake-c6",
+  "snake-c7",
+  "snake-c8",
+  "snake-c9",
+  "snake-c10"
  ],
  "sunrise": [
   "sunrise-c1",

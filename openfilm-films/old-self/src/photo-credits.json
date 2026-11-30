@@ -1838,5 +1838,405 @@
   "license": "Public domain (CC0, Cleveland Museum of Art)",
   "source": "https://clevelandart.org/art/1920.139",
   "kind": "Print"
+ },
+ "alchemy-c19": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/7733",
+  "kind": "etching"
+ },
+ "alchemy-c20": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49903",
+  "kind": "etching"
+ },
+ "alchemy-c21": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49906",
+  "kind": "etching"
+ },
+ "alchemy-c22": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49910",
+  "kind": "etching"
+ },
+ "alchemy-c23": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49979",
+  "kind": "etching"
+ },
+ "alchemy-c24": {
+  "title": "Landscape painters at work, plate 309 from Souvenirs d\u2019artistes",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1862",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27721",
+  "kind": "lithograph"
+ },
+ "alchemy-c25": {
+  "title": "Adam and Eve at Work, from The Story of Adam and Eve",
+  "artist": "Heinrich Aldegrever",
+  "date": "1540",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/95600",
+  "kind": "engraving"
+ },
+ "alchemy-c26": {
+  "title": "Peasants Going to Work",
+  "artist": "Jean Fran\u00e7ois Millet",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49992",
+  "kind": "etching"
+ },
+ "metamorph-c17": {
+  "title": "Saint John the Baptist in the Wilderness",
+  "artist": "Adam Elsheimer",
+  "date": "c. 1605",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/213758",
+  "kind": "painting"
+ },
+ "metamorph-c18": {
+  "title": "Convolvulus and Metamorphosis of the Convolvulus Hawk Moth",
+  "artist": "Maria Sibylla Merian (German, active Netherlands, 1647\u20131717)",
+  "date": "c. 1670\u201390",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2019.9",
+  "kind": "Drawing"
+ },
+ "metamorph-c19": {
+  "title": "Muscarum Scarabeorum, vermiumque Variae Figure & Formae: A Moth, Three Butterflies and Two Beetles",
+  "artist": "Wenceslaus Hollar (Bohemian, 1607\u20131677)",
+  "date": "1646",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2006.120",
+  "kind": "Print"
+ },
+ "metamorph-c20": {
+  "title": "Fran\u00e7ois de la Mothe le Vayer",
+  "artist": "Robert Nanteuil",
+  "date": "1661",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/109047",
+  "kind": "engraving"
+ },
+ "metamorph-c21": {
+  "title": "Five Butterflies and a Moth, from Diversae Insectorum...Figurae",
+  "artist": "Wenceslaus Hollar",
+  "date": "after 1644",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/160091",
+  "kind": "etching"
+ },
+ "metamorph-c22": {
+  "title": "Fran\u00e7ois de la Mothe",
+  "artist": "Robert Nanteuil",
+  "date": "1661",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/71856",
+  "kind": "engraving"
+ },
+ "metamorph-c23": {
+  "title": "Three Caterpillars, a Moth, and Four Butterflies, from Diversae Insectorum...Figurae",
+  "artist": "Wenceslaus Hollar",
+  "date": "after 1644",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/18637",
+  "kind": "etching"
+ },
+ "metamorph-c24": {
+  "title": "Dinner Service (Rousseau service): Flowers and Insects (no. 15)",
+  "artist": "F\u00e9lix Bracquemond (French, 1833\u20131914)",
+  "date": "1866",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1922.404",
+  "kind": "Print"
+ },
+ "moon-c15": {
+  "title": "The Bellman",
+  "artist": "Samuel Palmer (British, 1805\u20131881)",
+  "date": "1879",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1966.198",
+  "kind": "Print"
+ },
+ "moon-c16": {
+  "title": "Figures by a Dilapidated Tower: Moonlit Nocturne, from Six Landscapes",
+  "artist": "Gillis van Scheyndel",
+  "date": "c. 1630-1650",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/268026",
+  "kind": "etching"
+ },
+ "moon-c17": {
+  "title": "Village Among the Trees",
+  "artist": "Master of the Small Landscapes",
+  "date": "c. 1560",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/23119",
+  "kind": "pen and ink drawings"
+ },
+ "moon-c18": {
+  "title": "Landscape",
+  "artist": "Jean Charles Cazin",
+  "date": "c. 1895",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/874",
+  "kind": "painting"
+ },
+ "moon-c19": {
+  "title": "Distant View of Niagara Falls",
+  "artist": "Thomas Cole",
+  "date": "1830",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/90048",
+  "kind": "painting"
+ },
+ "moon-c20": {
+  "title": "A Marine",
+  "artist": "George Inness",
+  "date": "c. 1874\u201375",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/68792",
+  "kind": "painting"
+ },
+ "moon-c21": {
+  "title": "Flower Girl in Holland",
+  "artist": "George Hitchcock",
+  "date": "1887",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/138",
+  "kind": "painting"
+ },
+ "moon-c22": {
+  "title": "Capture of the Tripoli by the Enterprise",
+  "artist": "Thomas Birch",
+  "date": "1806\u201312",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/120163",
+  "kind": "painting"
+ },
+ "grief-c15": {
+  "title": "Head of a Young Man",
+  "artist": "Antoine Coypel (French, 1661\u20131722)",
+  "date": "1715\u20131717",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2008.342",
+  "kind": "Drawing"
+ },
+ "grief-c16": {
+  "title": "Mourners Over the Dead Christ",
+  "artist": "Giovanni Benedetto Castiglione",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/4076",
+  "kind": "pen and ink drawings"
+ },
+ "grief-c17": {
+  "title": "The Shepherd's Chief Mourner, from Old English Masters",
+  "artist": "Timothy Cole",
+  "date": "1901, printed 1902",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/77363",
+  "kind": "wood engraving"
+ },
+ "grief-c18": {
+  "title": "The Tomb of Nero",
+  "artist": "Giovanni Battista Piranesi (Italian, 1720\u20131778)",
+  "date": "1747\u201348",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1974.255",
+  "kind": "Print"
+ },
+ "grief-c19": {
+  "title": "Christ Carried to the Tomb",
+  "artist": "Claude Mellan (French, 1598\u20131688)",
+  "date": "1678",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2023.160",
+  "kind": "Print"
+ },
+ "grief-c20": {
+  "title": "Tomb with Sphinxes and an Owl",
+  "artist": "Louis Jean Desprez (French, 1743\u20131804)",
+  "date": "c. 1779\u201384",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2018.207",
+  "kind": "Print"
+ },
+ "grief-c21": {
+  "title": "The Apostles Gathered Around the Tomb of the Virgin",
+  "artist": "Camillo Procaccini (Italian, 1546\u20131629)",
+  "date": "c. 1594",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2024.65",
+  "kind": "Drawing"
+ },
+ "grief-c22": {
+  "title": "Tombeau de la chr\u00e9tienne. Vue du c\u00f4t\u00e9 nord. (Tomb of the Christian Woman. View of the North Side.)",
+  "artist": "John Beasley Greene",
+  "date": "1855",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/97328",
+  "kind": "albumen silver print"
+ },
+ "snake-c7": {
+  "title": "St. John with Serpent in Chalice",
+  "artist": "Israhel van Meckenem (German, c. 1440\u20131503)",
+  "date": "c. 1480\u20131500",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1925.991",
+  "kind": "Print"
+ },
+ "snake-c8": {
+  "title": "Alarums and Excursions",
+  "artist": "Maxfield Parrish (American, 1870\u20131966)",
+  "date": "1899",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1940.723",
+  "kind": "Drawing"
+ },
+ "snake-c9": {
+  "title": "Serpent-Halo",
+  "artist": "Odilon Redon",
+  "date": "1890",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79515",
+  "kind": "lithograph"
+ },
+ "snake-c10": {
+  "title": "The Serpent is Killed",
+  "artist": "Edvard Munch",
+  "date": "1908/09",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/93411",
+  "kind": "lithograph"
+ },
+ "fog-c15": {
+  "title": "Tight-Rope Walker",
+  "artist": "Jean Louis Forain",
+  "date": "c. 1885",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/110867",
+  "kind": "oil on canvas"
+ },
+ "fog-c16": {
+  "title": "\"La Revue Blanche\" Transformed and Solitary Souls",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1893",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/35556",
+  "kind": "lithograph"
+ },
+ "fog-c17": {
+  "title": "Thomas Walker and Peter Monamy",
+  "artist": "Gawen Hamilton",
+  "date": "c. 1735",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28102",
+  "kind": "oil on canvas"
+ },
+ "fog-c18": {
+  "title": "Mrs. George Swinton (Elizabeth Ebsworth)",
+  "artist": "John Singer Sargent",
+  "date": "1897",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/4749",
+  "kind": "painting"
+ },
+ "fog-c19": {
+  "title": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
+  "artist": "Adriaen van der Spelt",
+  "date": "1658",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/66042",
+  "kind": "oil on panel"
+ },
+ "fog-c20": {
+  "title": "Judith",
+  "artist": "Jan Sanders van Hemessen",
+  "date": "c. 1540",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/4575",
+  "kind": "oil on panel"
+ },
+ "fog-c21": {
+  "title": "The Wedding at Cana",
+  "artist": "Giuseppe Maria Crespi",
+  "date": "c. 1686",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/2166",
+  "kind": "oil on canvas"
+ },
+ "fog-c22": {
+  "title": "Poor Street-Walker!",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1893",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/63576",
+  "kind": "lithograph"
+ },
+ "sage-c11": {
+  "title": "A Young Man with a Chain",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "c. 1629 or 1632",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1942.644",
+  "kind": "Painting"
+ },
+ "sage-c12": {
+  "title": "The Meeting of Christ with Martha and Mary after the Death of Lazarus",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "c. 1662\u201365",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1962.116",
+  "kind": "Drawing"
+ },
+ "sage-c13": {
+  "title": "An Old Man Seated at a Table, His Head Resting on His Right Hand (recto)",
+  "artist": "Ferdinand Bol (Dutch, 1616\u20131680)",
+  "date": "c. 1630s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2025.142.a",
+  "kind": "Drawing"
+ },
+ "sage-c14": {
+  "title": "The Healing of Tobit (verso)",
+  "artist": "Ferdinand Bol (Dutch, 1616\u20131680)",
+  "date": "c. 1630s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2025.142.b",
+  "kind": "Drawing"
+ },
+ "sage-c15": {
+  "title": "An Old Man Seated at a Table, His Head Resting on His Right Hand (recto); The Healing of Tobit (verso)",
+  "artist": "Ferdinand Bol (Dutch, 1616\u20131680)",
+  "date": "c. 1640s\u201350s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2025.142",
+  "kind": "Drawing"
+ },
+ "sage-c16": {
+  "title": "Portrait of a Woman",
+  "artist": "Govaert Flinck (Dutch, 1615\u20131660)",
+  "date": "1646",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1977.117",
+  "kind": "Painting"
  }
 }

@@ -28,7 +28,7 @@ ALIAS = {"fog": ["fog", "f:alone", "d:alone", "d:shadow"], "ruin": ["ruin", "d:s
          "ritual": ["ritual"], "moon": ["moon", "f:river"], "grief": ["grief"],
          "letter": ["letter", "l:writing"], "vanitas": ["vanitas"], "fire": ["fire", "d:fire"], "snake": ["snake"],
          "sunrise": ["sunrise", "f:dawn", "c:dawn"], "people": ["people", "f:people", "d:crowd"],
-         "habit": ["habit", "f:room", "f:phone"]}
+         "habit": ["habit", "f:room"]}
 LIB = {"f": "../feel-nothing", "d": "../delusional", "l": "../think-in-loops-art", "c": "../chosen-one"}   # pictures framed for earlier films
 def grade(ch):
     if ch <= 4:   # nigredo: black and deep umber, ember light

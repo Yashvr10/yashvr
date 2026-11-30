@@ -39,9 +39,41 @@
   "how": "crop top/bottom (faces kept)",
   "faces": 1
  },
+ "alchemy-c19": {
+  "how": "whole",
+  "faces": 2
+ },
  "alchemy-c2": {
   "how": "whole",
   "faces": 2
+ },
+ "alchemy-c20": {
+  "how": "whole",
+  "faces": 0
+ },
+ "alchemy-c21": {
+  "how": "whole",
+  "faces": 0
+ },
+ "alchemy-c22": {
+  "how": "whole",
+  "faces": 0
+ },
+ "alchemy-c23": {
+  "how": "whole",
+  "faces": 1
+ },
+ "alchemy-c24": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "alchemy-c25": {
+  "how": "whole",
+  "faces": 0
+ },
+ "alchemy-c26": {
+  "how": "whole",
+  "faces": 1
  },
  "alchemy-c3": {
   "how": "whole",
@@ -183,7 +215,39 @@
   "how": "crop top/bottom",
   "faces": 0
  },
+ "fog-c15": {
+  "how": "whole",
+  "faces": 4
+ },
+ "fog-c16": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "fog-c17": {
+  "how": "whole",
+  "faces": 5
+ },
+ "fog-c18": {
+  "how": "whole",
+  "faces": 3
+ },
+ "fog-c19": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
  "fog-c2": {
+  "how": "whole",
+  "faces": 0
+ },
+ "fog-c20": {
+  "how": "whole",
+  "faces": 1
+ },
+ "fog-c21": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 25
+ },
+ "fog-c22": {
   "how": "whole",
   "faces": 0
  },
@@ -239,9 +303,41 @@
   "how": "whole",
   "faces": 1
  },
+ "grief-c15": {
+  "how": "whole",
+  "faces": 4
+ },
+ "grief-c16": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "grief-c17": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "grief-c18": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "grief-c19": {
+  "how": "whole",
+  "faces": 1
+ },
  "grief-c2": {
   "how": "whole",
   "faces": 0
+ },
+ "grief-c20": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "grief-c21": {
+  "how": "crop sides",
+  "faces": 1
+ },
+ "grief-c22": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
  },
  "grief-c3": {
   "how": "whole",
@@ -367,9 +463,41 @@
   "how": "crop sides",
   "faces": 0
  },
+ "metamorph-c17": {
+  "how": "whole",
+  "faces": 2
+ },
+ "metamorph-c18": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "metamorph-c19": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
  "metamorph-c2": {
   "how": "whole",
   "faces": 1
+ },
+ "metamorph-c20": {
+  "how": "whole",
+  "faces": 2
+ },
+ "metamorph-c21": {
+  "how": "crop sides",
+  "faces": 1
+ },
+ "metamorph-c22": {
+  "how": "whole",
+  "faces": 3
+ },
+ "metamorph-c23": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "metamorph-c24": {
+  "how": "crop top/bottom",
+  "faces": 0
  },
  "metamorph-c3": {
   "how": "crop top/bottom (faces kept)",
@@ -423,8 +551,40 @@
   "how": "crop top/bottom",
   "faces": 0
  },
+ "moon-c15": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "moon-c16": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "moon-c17": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "moon-c18": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "moon-c19": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
  "moon-c2": {
   "how": "crop sides",
+  "faces": 0
+ },
+ "moon-c20": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "moon-c21": {
+  "how": "crop sides",
+  "faces": 0
+ },
+ "moon-c22": {
+  "how": "crop top/bottom",
   "faces": 0
  },
  "moon-c3": {
@@ -703,6 +863,30 @@
   "how": "whole",
   "faces": 0
  },
+ "sage-c11": {
+  "how": "whole",
+  "faces": 2
+ },
+ "sage-c12": {
+  "how": "whole",
+  "faces": 2
+ },
+ "sage-c13": {
+  "how": "whole",
+  "faces": 0
+ },
+ "sage-c14": {
+  "how": "whole",
+  "faces": 0
+ },
+ "sage-c15": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sage-c16": {
+  "how": "whole",
+  "faces": 2
+ },
  "sage-c2": {
   "how": "whole",
   "faces": 3
@@ -739,6 +923,10 @@
   "how": "crop top/bottom (faces kept)",
   "faces": 5
  },
+ "snake-c10": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
  "snake-c2": {
   "how": "whole",
   "faces": 1
@@ -758,6 +946,18 @@
  "snake-c6": {
   "how": "whole",
   "faces": 2
+ },
+ "snake-c7": {
+  "how": "whole",
+  "faces": 1
+ },
+ "snake-c8": {
+  "how": "whole",
+  "faces": 0
+ },
+ "snake-c9": {
+  "how": "whole",
+  "faces": 0
  },
  "sunrise-c1": {
   "how": "crop top/bottom",
