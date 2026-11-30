@@ -36,3 +36,4 @@ never explain your plans, move in silence, keep your goals to yourself, stop tel
 
 ## Upload
 - Scheduled via Metricool on 1 Dec 2026 for 05:06 IST at the owner's instruction: public, 720p, Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 448606491. Contains about 11.6 min of the owner's film/TV clips, so Content ID claims are likely.
+- PUBLISHED 1 Dec 2026 (05:07 IST): https://www.youtube.com/watch?v=J-F5MkWv7s0
