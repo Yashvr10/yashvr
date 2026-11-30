@@ -37,3 +37,4 @@ your old self has to die, let your old self die, carl jung, carl jung transforma
 
 ## Upload
 - Scheduled via Metricool on 30 Nov 2026 for 21:21 IST under the owner's standing auto-upload order: public, 720p (OpenFilm's 1080p was too large to host), Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 447964419.
+- PUBLISHED 30 Nov 2026 (21:22 IST): https://www.youtube.com/watch?v=G5IJSTF7Kss
