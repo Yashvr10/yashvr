@@ -1,0 +1,62 @@
+[
+{
+"word": "They",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "look",
+"start": 0.16,
+"end": 0.46
+},
+{
+"word": "back",
+"start": 0.46,
+"end": 0.82
+},
+{
+"word": "at",
+"start": 0.82,
+"end": 1.0
+},
+{
+"word": "who",
+"start": 1.0,
+"end": 1.12
+},
+{
+"word": "they",
+"start": 1.12,
+"end": 1.26
+},
+{
+"word": "used",
+"start": 1.26,
+"end": 1.44
+},
+{
+"word": "to",
+"start": 1.44,
+"end": 1.58
+},
+{
+"word": "be",
+"start": 1.58,
+"end": 1.74
+},
+{
+"word": "and",
+"start": 1.74,
+"end": 1.88
+},
+{
+"word": "feel",
+"start": 1.88,
+"end": 2.1
+},
+{
+"word": "disgust.",
+"start": 2.1,
+"end": 2.6
+}
+]

@@ -1,0 +1,67 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "caterpillar",
+"start": 0.16,
+"end": 0.66
+},
+{
+"word": "spins",
+"start": 0.66,
+"end": 1.1
+},
+{
+"word": "a",
+"start": 1.1,
+"end": 1.3
+},
+{
+"word": "cocoon,",
+"start": 1.3,
+"end": 1.76
+},
+{
+"word": "and",
+"start": 1.76,
+"end": 2.1
+},
+{
+"word": "some",
+"start": 2.1,
+"end": 2.27
+},
+{
+"word": "time",
+"start": 2.27,
+"end": 2.44
+},
+{
+"word": "later,",
+"start": 2.44,
+"end": 3.04
+},
+{
+"word": "a",
+"start": 3.04,
+"end": 3.32
+},
+{
+"word": "butterfly",
+"start": 3.32,
+"end": 3.78
+},
+{
+"word": "comes",
+"start": 3.78,
+"end": 4.18
+},
+{
+"word": "out.",
+"start": 4.18,
+"end": 4.56
+}
+]

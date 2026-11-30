@@ -1,0 +1,52 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "caterpillar",
+"start": 0.16,
+"end": 0.66
+},
+{
+"word": "does",
+"start": 0.66,
+"end": 0.92
+},
+{
+"word": "not",
+"start": 0.92,
+"end": 1.18
+},
+{
+"word": "become",
+"start": 1.18,
+"end": 1.48
+},
+{
+"word": "a",
+"start": 1.48,
+"end": 1.66
+},
+{
+"word": "butterfly",
+"start": 1.66,
+"end": 2.18
+},
+{
+"word": "by",
+"start": 2.18,
+"end": 2.58
+},
+{
+"word": "improving",
+"start": 2.58,
+"end": 3.02
+},
+{
+"word": "itself.",
+"start": 3.02,
+"end": 3.56
+}
+]

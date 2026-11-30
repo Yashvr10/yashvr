@@ -1,0 +1,57 @@
+[
+{
+"word": "Carl",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "Jung",
+"start": 0.34,
+"end": 0.78
+},
+{
+"word": "understood",
+"start": 0.78,
+"end": 1.38
+},
+{
+"word": "something",
+"start": 1.38,
+"end": 1.72
+},
+{
+"word": "about",
+"start": 1.72,
+"end": 2.12
+},
+{
+"word": "change",
+"start": 2.12,
+"end": 2.58
+},
+{
+"word": "that",
+"start": 2.58,
+"end": 2.9
+},
+{
+"word": "most",
+"start": 2.9,
+"end": 3.16
+},
+{
+"word": "self",
+"start": 3.16,
+"end": 3.48
+},
+{
+"word": "help",
+"start": 3.48,
+"end": 3.9
+},
+{
+"word": "ignores.",
+"start": 3.9,
+"end": 4.38
+}
+]

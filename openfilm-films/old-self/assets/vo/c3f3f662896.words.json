@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "sentence",
+"start": 0.18,
+"end": 0.68
+},
+{
+"word": "you've",
+"start": 0.68,
+"end": 1.16
+},
+{
+"word": "been",
+"start": 1.16,
+"end": 1.3
+},
+{
+"word": "telling",
+"start": 1.3,
+"end": 1.62
+},
+{
+"word": "yourself",
+"start": 1.62,
+"end": 2.02
+},
+{
+"word": "for",
+"start": 2.02,
+"end": 2.28
+},
+{
+"word": "years",
+"start": 2.28,
+"end": 2.7
+},
+{
+"word": "about",
+"start": 2.7,
+"end": 3.26
+},
+{
+"word": "who",
+"start": 3.26,
+"end": 3.52
+},
+{
+"word": "you",
+"start": 3.52,
+"end": 3.68
+},
+{
+"word": "are.",
+"start": 3.68,
+"end": 4.04
+}
+]
