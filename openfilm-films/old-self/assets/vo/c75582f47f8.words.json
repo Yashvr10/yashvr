@@ -1,0 +1,42 @@
+[
+{
+"word": "This",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "part",
+"start": 0.22,
+"end": 0.5
+},
+{
+"word": "is",
+"start": 0.5,
+"end": 0.72
+},
+{
+"word": "supposed",
+"start": 0.72,
+"end": 0.98
+},
+{
+"word": "to",
+"start": 0.98,
+"end": 1.24
+},
+{
+"word": "feel",
+"start": 1.24,
+"end": 1.42
+},
+{
+"word": "like",
+"start": 1.42,
+"end": 1.66
+},
+{
+"word": "this.",
+"start": 1.66,
+"end": 1.94
+}
+]
