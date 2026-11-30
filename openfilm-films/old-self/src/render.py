@@ -1,45 +1,46 @@
-# Renders "Act As If You're the Chosen One" with ffmpeg, 1920x1080, in the owner's painting look: public-domain hero and
-# myth art, pilgrims, wanderers and Romantic landscapes, one at a time with gentle moves and dips through dark, film grain
-# and the rounded old-TV frame; EB Garamond captions with a soft dark edge, a few Pinyon Script accent words on the key
-# lines, Bodoni Moda chapter cards. The grade follows the script's arc: muted cool "waiting room" (I-II), warm candlelight
-# and old-master tones (III-VI), plain warm work light with a gilded, hollow cast for the counterfeit (VII-VIII), the dark
-# of the belly of the whale (IX), gold dawn light (X-XI and the ending). Pace: slower in I-II and IX, more drive in VII
-# and X-XI. Music: Kevin MacLeod (CC BY 4.0), one group of tracks per part of the arc, starting on its chapter card.
-# No images, logos or music from the films and books the script alludes to; only public-domain art.
+# Renders "Your Old Self Has to Die" with ffmpeg, 1920x1080: public-domain paintings, engravings and natural-history plates
+# only (no film footage), one at a time with gentle moves and dips through
+# dark, film grain and the rounded old-TV frame; EB Garamond captions with a soft dark edge, a few Pinyon Script accent
+# words on the key lines, Bodoni Moda chapter cards. The grade follows the alchemical stages the script names: nigredo
+# (I-IV) black and umber with ember light, ash grey and moonlight (V-VII), the whitening at dawn (VIII-IX), the reddening
+# in red-gold fire and sunrise (X-XI and the ending). Pace: slow and weighty I-VII, gentler VIII-IX, rising X-XI.
+# Music: Kevin MacLeod (CC BY 4.0), one group of tracks per stage, starting on its chapter card.
 #   python3 src/render.py plan | audio | shots | video OUT
 import json, os, re, sys, random, subprocess
 FPS = 30; R = ".render"; os.makedirs(R, exist_ok=True)
 sh = lambda *a: subprocess.run(a, capture_output=True, text=True)
 q = lambda t: round(t * FPS) / FPS
 def dur(f): return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f).stdout)
-TITLE = "Act As If"
+TITLE = "Your Old Self Has to Die"
 CARD = 4.6
-SHOTS = {1: 7.0, 2: 7.0, 7: 4.8, 9: 7.0, 10: 5.0, 11: 5.0}   # seconds per picture by chapter (default 5.8)
-SHOT = 5.8
+SHOTS = {8: 6.4, 9: 6.4, 10: 5.4, 11: 5.6, 12: 5.6}   # seconds per picture by chapter (default 7.0: slow and weighty)
+SHOT = 7.0
 FADE = 0.6
-MUSIC = [(1, ["long-note-two.mp3"]), (3, ["ascending-the-vale.mp3", "dreamer.mp3"]), (7, ["lord-of-the-land.mp3", "healing.mp3"]),
-         (9, ["ossuary-air.mp3"]), (10, ["heroic-age.mp3", "bittersweet.mp3", "heroic-age.mp3"])]
+MUSIC = [(1, ["long-note-three.mp3", "echoes-of-time-v2.mp3"]), (3, ["dark-times.mp3", "ossuary-1-a-beginning.mp3"]),
+         (5, ["dark-walk.mp3", "ossuary-5-rest.mp3", "ossuary-air.mp3"]), (8, ["heartbreaking.mp3", "healing.mp3"]),
+         (10, ["eternal-hope.mp3", "lasting-hope.mp3"])]
 MV = 0.40
 LUFS = -15
-ALIAS = {"ordinary": ["ordinary", "work", "f:alone", "waiting"], "waiting": ["waiting", "f:room", "f:window", "f:alone"],
-         "myth": ["myth", "hero", "d:war", "d:empire"], "road": ["road", "f:road", "d:road", "d:alone", "myth"], "hero": ["hero", "myth", "d:war"],
-         "burden": ["burden", "work", "hero"], "sage": ["sage", "l:science", "l:writing", "d:sage"], "voice": ["voice", "f:window", "d:faith", "sage"],
-         "work": ["work", "l:workshop", "l:loop", "l:calendar"], "kind": ["kind", "f:people", "crowd"], "vanity": ["vanity", "d:empire", "d:mask"],
-         "dark": ["dark", "f:night", "f:rain", "d:storm"], "crowd": ["crowd", "d:crowd", "l:people"], "dawn": ["dawn", "f:dawn", "road", "f:road"]}
-LIB = {"f": "../feel-nothing", "d": "../delusional", "l": "../think-in-loops-art"}      # pictures already framed for earlier films
+ALIAS = {"fog": ["fog", "f:alone", "d:alone", "d:shadow"], "ruin": ["ruin", "d:storm"],
+         "night": ["night", "f:night", "c:dark"], "metamorph": ["metamorph"],
+         "alchemy": ["alchemy", "l:science"], "sage": ["sage", "c:sage", "d:sage", "l:writing"],
+         "fall": ["fall", "mountain"], "mountain": ["mountain"], "threshold": ["threshold", "f:door", "d:door"],
+         "ritual": ["ritual"], "moon": ["moon", "f:river"], "grief": ["grief"],
+         "letter": ["letter", "l:writing"], "vanitas": ["vanitas"], "fire": ["fire", "d:fire"], "snake": ["snake"],
+         "sunrise": ["sunrise", "f:dawn", "c:dawn"], "people": ["people", "f:people", "d:crowd"],
+         "habit": ["habit", "f:room", "f:phone"]}
+LIB = {"f": "../feel-nothing", "d": "../delusional", "l": "../think-in-loops-art", "c": "../chosen-one"}   # pictures framed for earlier films
 def grade(ch):
-    if ch <= 2:   # the waiting room: muted, cool
-        return "eq=brightness=-0.03:contrast=1.02:saturation=0.45:gamma=0.97,colorbalance=rs=-0.05:bs=0.07:rm=-0.03:bm=0.04:rh=-0.02:bh=0.03"
-    if ch <= 6:   # the call: candlelight, old-master warmth
-        return "eq=brightness=-0.02:contrast=1.07:saturation=0.85,colorbalance=rs=0.07:gs=0.02:bs=-0.07:rm=0.06:bm=-0.05:rh=0.05:bh=-0.05"
-    if ch <= 8:   # the work, and the gilded counterfeit
-        return "eq=contrast=1.05:saturation=0.80,colorbalance=rs=0.04:gs=0.03:bs=-0.06:rm=0.05:gm=0.02:bm=-0.06:rh=0.07:gh=0.04:bh=-0.08"
-    if ch == 9:   # the belly of the whale
-        return "eq=brightness=-0.08:contrast=1.10:saturation=0.50:gamma=0.85,colorbalance=rs=-0.06:bs=0.08:rm=-0.04:bm=0.05"
-    return "eq=brightness=0.02:contrast=1.04:saturation=0.90,colorbalance=rs=0.07:gs=0.03:bs=-0.08:rm=0.08:gm=0.03:bm=-0.07:rh=0.08:gh=0.05:bh=-0.08"   # dawn gold
-NAMES = {"I", "I'm", "I've", "I'd", "I'll", "Jung", "Carl", "Joseph", "Campbell", "Hero", "Thousand", "Faces", "Hans", "Vaihinger", "Alfred", "Adler",
-         "William", "James", "Aristotle", "Nicomachean", "Ethics", "Daryl", "Bem", "Epictetus", "Stoic", "Greek", "Norse", "Hindu", "Buddhist",
-         "Native", "American", "African", "German", "Latin", "Tuesday", "Philosophy", "As", "If", "Development", "Personality"}
+    if ch <= 4:   # nigredo: black and deep umber, ember light
+        return "eq=brightness=-0.06:contrast=1.10:saturation=0.55:gamma=0.88,colorbalance=rs=0.05:gs=0.01:bs=-0.06:rm=0.06:gm=0.01:bm=-0.06:rh=0.04:bh=-0.05"
+    if ch <= 7:   # ash grey and pale moonlight
+        return "eq=brightness=-0.05:contrast=1.06:saturation=0.32:gamma=0.92,colorbalance=rs=-0.04:gs=0.00:bs=0.06:rm=-0.03:bm=0.04:rh=-0.01:bh=0.03"
+    if ch <= 9:   # the whitening: pale dawn
+        return "eq=brightness=0.03:contrast=0.98:saturation=0.35:gamma=1.06,colorbalance=rs=0.01:gs=0.01:bs=0.02:rh=0.03:gh=0.03:bh=0.03"
+    return "eq=brightness=0.01:contrast=1.06:saturation=0.95,colorbalance=rs=0.10:gs=0.01:bs=-0.09:rm=0.10:gm=0.02:bm=-0.08:rh=0.08:gh=0.04:bh=-0.08"   # the reddening
+NAMES = {"I", "I'm", "I've", "I'd", "I'll", "Jung", "Carl", "Freud", "Sigmund", "Zurich", "Siegfried", "German", "December", "Arnold", "Gennep",
+         "Rites", "Passage", "French", "Victor", "Turner", "Betwixt", "Between", "Bollingen", "Friedrich", "Nietzsche", "Monday", "Stages", "Life",
+         "Medieval"}
 
 def pools():
     bad = set(json.load(open("src/rejected-art.json"))) if os.path.exists("src/rejected-art.json") else set()
@@ -62,8 +63,10 @@ def plan():
     cfg = json.load(open("src/scenes.json"))["scenes"]; PO = pools()
     uses = {k: 0 for v in PO.values() for k in v}; recent = []; rnd = random.Random(9)
     def pick(themes, ch):
-        arc = ["waiting", "ordinary"] if ch <= 2 else (["dark"] if ch == 9 else (["dawn", "road"] if ch >= 10 else ["road", "myth", "hero"]))
-        for tier in ((["dark"] if ch == 9 else themes), themes + arc, list(PO)):
+        if themes == ["fog"]: themes = []        # no theme of its own: follow the stage of the arc
+        arc = (["night", "ruin", "fog"] if ch <= 4 else ["moon", "fog", "threshold"] if ch <= 7 else ["grief", "sunrise"] if ch <= 9
+               else ["fire", "sunrise"])
+        for tier in (themes or arc, themes + arc, list(PO)):
             pool = [k for th in tier for a in ALIAS.get(th, [th]) for k in PO.get(a, []) if k not in recent]
             if pool: break
         best = min(pool, key=lambda k: (uses[k], rnd.random())); uses[best] += 1; recent.append(best); del recent[:-45]
@@ -187,9 +190,10 @@ def ass():
     big = {v["id"]: v.get("big") for v in P["vo"]}; done = set()
     for c in P["caps"]:
         b = big.get(c["line"]); low = " " + c["text"].lower() + " "
-        if b and c["line"] not in done and f" {b.lower()} " in low:
+        if b and c["line"] not in done and f" {max(re.findall(r'[a-z]+', b.lower()), key=len)} " in low:
             done.add(c["line"])
-            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'] + 0.4)},Acc,,0,0,0,,{{\\pos(960,450)\\fad(300,400)}}{b.lower()}")
+            fs = min(190, int(1500 / (0.40 * len(b))))     # long phrases get smaller so they fit the frame
+            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'] + 0.4)},Acc,,0,0,0,,{{\\pos(960,450)\\fs{fs}\\fad(300,400)}}{b.lower()}")
             out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\pos(960,640)\\fs50\\fad(150,150)}}{c['text']}")
         else:
             out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\fad(150,150)}}{c['text']}")
