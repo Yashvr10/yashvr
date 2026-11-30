@@ -1,4 +1,4 @@
-# Package: video 05 (thumbnail: owner supplies)
+# Package: video 05 (thumbnail: thumbnail.jpg, the three-panel samurai / standing figure / cloak, 1280x720)
 
 ## Title (pick one; A is recommended)
 A. Act As If You're the Chosen One
@@ -41,3 +41,4 @@ act as if you're the chosen one, the chosen one, chosen one, act as if, fake it 
 ## Upload notes
 - Paste the full music and art credits from openfilm-films/chosen-one/description.md (branch claude/openfilm-skills-package-sqanbv). The CC BY licence requires the music credit.
 - Tick YouTube's "altered or synthetic content" box (the narration is a generated voice).
+- Thumbnail: thumbnail.jpg (owner's three images). The earlier red-halo version is kept as thumbnail-earlier-red-halo.jpg.
