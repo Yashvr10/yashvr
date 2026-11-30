@@ -2,31 +2,31 @@
 {
 "word": "They",
 "start": 0.0,
-"end": 0.16
-},
-{
-"word": "called",
-"start": 0.16,
-"end": 0.32
-},
-{
-"word": "it",
-"start": 0.32,
 "end": 0.48
 },
 {
-"word": "symbolic",
+"word": "called",
 "start": 0.48,
-"end": 0.86
+"end": 0.72
+},
+{
+"word": "it",
+"start": 0.72,
+"end": 0.88
+},
+{
+"word": "symbolic",
+"start": 0.88,
+"end": 1.36
 },
 {
 "word": "self",
-"start": 0.86,
-"end": 1.28
+"start": 1.36,
+"end": 1.86
 },
 {
 "word": "completion.",
-"start": 1.28,
-"end": 1.84
+"start": 1.86,
+"end": 2.46
 }
 ]

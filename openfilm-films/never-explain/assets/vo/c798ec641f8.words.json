@@ -2,41 +2,41 @@
 {
 "word": "Don't",
 "start": 0.0,
-"end": 0.3
+"end": 0.7
 },
 {
 "word": "tell",
-"start": 0.3,
-"end": 0.44
+"start": 0.7,
+"end": 0.82
 },
 {
 "word": "me",
-"start": 0.44,
-"end": 0.56
+"start": 0.82,
+"end": 0.96
 },
 {
 "word": "your",
-"start": 0.56,
-"end": 0.72
+"start": 0.96,
+"end": 1.12
 },
 {
 "word": "plan",
-"start": 0.72,
-"end": 1.02
+"start": 1.12,
+"end": 1.4
 },
 {
 "word": "in",
-"start": 1.02,
-"end": 1.22
+"start": 1.4,
+"end": 1.6
 },
 {
 "word": "the",
-"start": 1.22,
-"end": 1.34
+"start": 1.6,
+"end": 1.72
 },
 {
 "word": "comments.",
-"start": 1.34,
-"end": 1.7
+"start": 1.72,
+"end": 2.06
 }
 ]
