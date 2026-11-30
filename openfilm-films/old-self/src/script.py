@@ -49,7 +49,7 @@ for para in open("src/narration.txt").read().strip().split("\n"):
         if not t: continue
         last = i == len(sents) - 1
         S.append(dict(id="c" + hashlib.sha1(t.encode()).hexdigest()[:10], text=t, th=theme(t), big=big(t), red=False, chap=ch,
-                      gap=round((0.9 if last else 0.42) * (1.2 if ch <= 7 else (1.1 if ch <= 9 else 1.0)), 2)))
+                      gap=round((0.9 if last else 0.42) * (1.0 if ch <= 7 else (0.95 if ch <= 9 else 0.9)), 2)))
 json.dump(dict(scenes=S), open("src/scenes.json", "w"), indent=1, ensure_ascii=False)
 lines = {x["id"]: x["text"] for x in S if "text" in x}
 json.dump(lines, open("src/lines.json", "w"), indent=1, ensure_ascii=False)
