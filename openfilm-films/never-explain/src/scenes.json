@@ -1,0 +1,3436 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "The reward you didn't earn",
+   "len": 4.2
+  },
+  {
+   "id": "c2dc4301370",
+   "text": "The moment you tell people your plan, your mind gives you a reward you haven't earned yet.",
+   "th": [
+    "crowd"
+   ],
+   "big": "a reward you haven't earned",
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c62bc1b8380",
+   "text": "You know the feeling.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb79f38a05f",
+   "text": "You decide you're going to change something big.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c86bc7bde10",
+   "text": "Start the business.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb5c048105",
+   "text": "Get in the best shape of your life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "caa620bf2ae",
+   "text": "Write the book.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ca92d2ef00e",
+   "text": "Learn the language.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cfde14d9880",
+   "text": "And almost immediately, you want to tell someone.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c390df6f40e",
+   "text": "A friend.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c89eaccc139",
+   "text": "Your family.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c426b95433d",
+   "text": "Your followers.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd3c9dd5a73",
+   "text": "And when you do, they react.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c078d92e71e",
+   "text": "They're impressed.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c743cab389f",
+   "text": "They say, \"That's amazing.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf7579e97a1",
+   "text": "You'd be great at that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c11bdcd0f7e",
+   "text": "And for a moment, you feel it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cbe43339b97",
+   "text": "You feel like that person already.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c3ef5a82215",
+   "text": "The entrepreneur.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c96014748f0",
+   "text": "The athlete.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c1d030ea22d",
+   "text": "The writer.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "cf938167e52",
+   "text": "And then something strange happens.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ce20ab7af50",
+   "text": "A few days later, the fire is a little lower.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cc7347c889e",
+   "text": "A few weeks later, the plan is quietly sitting in the corner.",
+   "th": [
+    "quiet",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb8c0db41a2",
+   "text": "And when someone asks how it's going, you feel a small sting of embarrassment, and change the subject.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c8ded250649",
+   "text": "Most people think that happened because they lacked discipline.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd184b85b34",
+   "text": "But there's another explanation, and it's backed by research.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c46a9629b40",
+   "text": "The very act of announcing the plan may have taken some of the energy you needed to carry it out.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce255112b66",
+   "text": "This video is about one idea.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c9f68e2b8a4",
+   "text": "When you explain your plans, you are handed the identity before you have earned it.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c14c00bb2f5",
+   "text": "The reward of being seen quietly replaces the drive to do the work.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c2d9ca02183",
+   "text": "Which is why so many of the people who change their lives the most do it in silence, and only speak when the result can speak for them.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c6ab28e9a61",
+   "text": "We'll look at the psychology of why this happens.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cba4c3a43ba",
+   "text": "At what a Stoic philosopher said about sheep.",
+   "th": [
+    "sheep",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c743913d6ff",
+   "text": "At a secret Carl Jung kept as a boy that he said shaped his whole character.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ce5cc207449",
+   "text": "At how some of history's greatest minds did their most important work almost alone.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c757f521e74",
+   "text": "And, to be fair, at when sharing a goal actually helps, because there is a right way to do it.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Why we can't help telling",
+   "len": 4.2
+  },
+  {
+   "id": "c85abd6561f",
+   "text": "First, let's understand why the urge to announce is so strong.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "cbd1e316bb0",
+   "text": "Humans are social animals.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cc344bdb54e",
+   "text": "For most of our history, our survival depended on our place in the group.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cb03487a9ea",
+   "text": "Being seen as capable, useful, promising, raised our status, and status meant protection, food and allies.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c7f63f414e8",
+   "text": "So when we picture ourselves becoming more, our instinct is to let the group know.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd589062ee",
+   "text": "To claim the new position.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c54c3a8919f",
+   "text": "There is also excitement.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c41c2773d6f",
+   "text": "A new plan is full of energy.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c2ebb1cce21",
+   "text": "It feels good to think about, and even better to talk about.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cf8069e0aaa",
+   "text": "Telling someone lets you live inside the dream for a little longer.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c2211ed3873",
+   "text": "You get to describe the future version of yourself out loud, and watch someone else's face believe it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ce6264e3420",
+   "text": "And there is fear.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd9b97eadd4",
+   "text": "Sometimes we announce our plans because we're unsure.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cb498a6332f",
+   "text": "We want reassurance.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c6e417cac8d",
+   "text": "We want someone to tell us it's a good idea, that we can do it, that we're not crazy for trying.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ce607be795f",
+   "text": "We use other people's approval as a substitute for our own certainty.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c6a35e7ed3e",
+   "text": "All of these are understandable.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c4c751cfcd0",
+   "text": "None of them are evil.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c4bdf40647c",
+   "text": "But each of them has the same hidden cost.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c85f3fa028c",
+   "text": "Every one of them gives you a feeling of progress, without any actual progress happening.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cb633049502",
+   "text": "And your mind, it turns out, is not very good at telling the difference.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "When intentions go public",
+   "len": 4.2
+  },
+  {
+   "id": "cc8010fc3b4",
+   "text": "In two thousand and nine, the psychologist Peter Gollwitzer and his colleagues published a study with a striking title.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cf77f44b2aa",
+   "text": "When Intentions Go Public.",
+   "th": [
+    "quiet"
+   ],
+   "big": "when intentions go public",
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c2f619a54bb",
+   "text": "Gollwitzer had spent years studying how people pursue goals that are tied to their identity.",
+   "th": [
+    "study",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c6bbd3b2c48",
+   "text": "Not small tasks, but goals that say something about who we are.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0f63237b1c",
+   "text": "Becoming a good lawyer.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cce3d331d9b",
+   "text": "Becoming a good psychologist.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c27c7e2b111",
+   "text": "Being a certain kind of person.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c4af3e3daba",
+   "text": "In one of the experiments, students who wanted to become lawyers wrote down what they planned to do to reach that goal.",
+   "th": [
+    "notebook",
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cd9d1454811",
+   "text": "For some of them, the experimenter read what they had written and acknowledged it.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c195329e084",
+   "text": "Their intention was noticed by another person.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c04e99bed84",
+   "text": "For others, it stayed private.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cc846aa7208",
+   "text": "Then the students were given a chance to work on legal case problems, and told they could stop whenever they liked.",
+   "th": [
+    "workshop",
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c6fc18269cc",
+   "text": "The students whose intentions had been noticed by someone else worked for a shorter time on average than the ones who kept them private.",
+   "th": [
+    "study",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cf9d48995a6",
+   "text": "And when asked, they felt closer to their goal.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c8d77893cac",
+   "text": "As if part of it had already been accomplished.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c58cfc520e2",
+   "text": "Think about that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c541b59dd6a",
+   "text": "Having their plan seen by another person made them feel more like a lawyer, and act less like one.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c219efa81ab",
+   "text": "Gollwitzer had an explanation for this, from a theory he had developed decades earlier with Robert Wicklund.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c8a12aeb8e9",
+   "text": "They called it symbolic self completion.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c30066c6c0d",
+   "text": "The idea is that when we want to become a certain kind of person, we look for symbols that show we are on the way.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c02a19c0746",
+   "text": "Titles, equipment, clothing, and yes, telling people.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cd901d4e385",
+   "text": "Each symbol makes us feel a little more complete.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ce8aa90f416",
+   "text": "And the more complete we feel, the less we are driven to do the hard, unseen work that would actually make us that person.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cea487ca688",
+   "text": "In other words, the announcement can act like a snack before a meal.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1f0c05cc62",
+   "text": "It takes the edge off the hunger.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "Spending the identity before you earn it",
+   "len": 4.2
+  },
+  {
+   "id": "c4c5053593c",
+   "text": "This matters especially for anyone trying to reinvent themselves.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3c4b85a684",
+   "text": "Because the whole process of becoming someone new depends on a kind of hunger.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4917130277",
+   "text": "A gap between who you are and who you want to be.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca3d7d51f35",
+   "text": "That gap is uncomfortable, and the discomfort is fuel.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c6caf38b825",
+   "text": "When you close that gap with words, the fuel leaks out.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cf81b4204c9",
+   "text": "There's an idea some people call identity larping.",
+   "th": [
+    "crowd",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ceadf0a9047",
+   "text": "Acting as the person you want to become before you fully are.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca54d0a71e2",
+   "text": "Walking like them, working like them, making their choices.",
+   "th": [
+    "workshop",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c9ed5b5d39d",
+   "text": "It can be powerful.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c37d0480eea",
+   "text": "But notice where the power comes from.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4a417c331d",
+   "text": "It comes from action.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c10137d7600",
+   "text": "You behave like the athlete, so you train like one, so your body changes, so you become one.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cdc950f0831",
+   "text": "Announcing is a counterfeit version of that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c1acdab5147",
+   "text": "It's larping with your mouth instead of your life.",
+   "th": [
+    "quiet"
+   ],
+   "big": "larping with your mouth",
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca7005ab304",
+   "text": "You get to wear the costume in front of an audience, and receive the applause, without ever stepping onto the field.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cb0e10bf5ef",
+   "text": "And because the applause feels so good, the field starts to look less necessary.",
+   "th": [
+    "crowd",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ca50d6d82bc",
+   "text": "There's another trap here.",
+   "th": [
+    "cage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc27f8c5659",
+   "text": "Once you've told people who you are becoming, you now have a public image to protect.",
+   "th": [
+    "crowd",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c2125467d35",
+   "text": "And protecting an image is very different from doing the work.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c5ff2a53eb0",
+   "text": "You start to care about how the progress looks, not whether it's real.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cb5c824e250",
+   "text": "You post the gym photo, but skip the boring sessions nobody sees.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc04657ff0d",
+   "text": "You talk about the business, but avoid the risky phone calls that might fail.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c2271d20034",
+   "text": "You become a performer of your own transformation, rather than someone actually going through it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cdd3cc8a5b3",
+   "text": "Real change is mostly invisible.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c9f9b1b6098",
+   "text": "It happens at six in the morning, in empty rooms, on days when nothing seems to be working.",
+   "th": [
+    "workshop",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cb8bfd810ea",
+   "text": "It doesn't make for a good announcement.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c9d39e65f20",
+   "text": "And that is exactly why it works.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Other people's doubt",
+   "len": 4.2
+  },
+  {
+   "id": "cd2aa194345",
+   "text": "There's a second cost to explaining your plans, and it has nothing to do with your own psychology.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c096d849a6c",
+   "text": "It has to do with everyone else's.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cf8730617fe",
+   "text": "When you tell people about a new direction, not all of them will be glad.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c0386bebf59",
+   "text": "Some will doubt you.",
+   "th": [
+    "doubt"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c74d7cf8ca5",
+   "text": "Some will worry about you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cd0cf348fab",
+   "text": "Some will feel, without saying it, that your change says something about them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c481547bfa4",
+   "text": "If you leave the life they're still living, what does that mean for their choices?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c2ed6a4dfcd",
+   "text": "So the responses come.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c235d42902f",
+   "text": "\"Are you sure that's realistic?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c57522cf562",
+   "text": "\"Isn't that a bit risky?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c97f097b19e",
+   "text": "\"You've tried this before.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c1d97d15bd9",
+   "text": "\"Most people who do that fail.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c21ce9a2fb6",
+   "text": "Some of it is said with love.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c7884c88281",
+   "text": "Some of it is said with envy.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c7596702ce5",
+   "text": "All of it lands in the same fragile place.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cf6f7bb0bd2",
+   "text": "Your plan, which was still a seedling, now has to survive a storm before it has roots.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cac1567a028",
+   "text": "A new direction is weakest at the beginning.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c9ec67bdfe9",
+   "text": "It's an idea, a feeling, a few small actions.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c10540a4f2f",
+   "text": "It hasn't produced any results yet that you can point to.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c79059995e9",
+   "text": "So when someone challenges it, you have nothing to defend it with except hope.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ce709d55da4",
+   "text": "And hope, against a confident \"that won't work\", often loses.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c3a7e4490ac",
+   "text": "Wait until the seedling is a tree, and the same doubts barely touch it.",
+   "th": [
+    "seed",
+    "doubt"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cdc211fc101",
+   "text": "When you can say, \"I've been doing this for a year, and here's what happened,\" the conversation is completely different.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c24b098ba1a",
+   "text": "Results don't need defending.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2975969ee",
+   "text": "They just sit there, being true.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "The cage of expectation",
+   "len": 4.2
+  },
+  {
+   "id": "c47611961e0",
+   "text": "There's a third cost, and it's the one people notice last.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf3f1935e95",
+   "text": "When you announce a plan, you lose the freedom to change it quietly.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c177ab32877",
+   "text": "Real growth almost never follows the first plan.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c060b5148bf",
+   "text": "You start out wanting to open a restaurant and discover you love the cooking but hate the business.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c154214f57e",
+   "text": "You start training for a marathon and find out you're really built for lifting.",
+   "th": [
+    "workshop",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c1807118edf",
+   "text": "You start writing a novel and realise the story you actually want to tell is a different one.",
+   "th": [
+    "notebook",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c1cb6fb0514",
+   "text": "This isn't failure.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cecece7bfdf",
+   "text": "It's learning.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c9922fcaefd",
+   "text": "Every serious path bends many times before it finds its shape.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cc3a6697a98",
+   "text": "But once you've told everyone, every bend feels like a public defeat.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca281c5834b",
+   "text": "People remember what you said.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8abd65f727",
+   "text": "They ask about the restaurant, the marathon, the novel.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c6c98319c3a",
+   "text": "And you find yourself either explaining, again and again, why you changed direction, or worse, staying on the wrong path just so you don't look like you gave up.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cdc9485c694",
+   "text": "The announcement becomes a cage.",
+   "th": [
+    "cage",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c108188f0e3",
+   "text": "Not one built by anyone else, but one you built with your own words.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3f93150ad7",
+   "text": "You've promised the world a particular version of yourself, and now you feel you owe it to them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c7f8a564bf1",
+   "text": "The person who moves in silence has no such cage.",
+   "th": [
+    "cage",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb03fde0305",
+   "text": "They can try, fail, adjust and try again, without an audience keeping score.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cced66c914e",
+   "text": "They can follow what they discover, not just what they promised.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3667c1baac",
+   "text": "And very often, it's that freedom to bend that lets them go much further than they first imagined.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "The sheep and the wool",
+   "len": 4.2
+  },
+  {
+   "id": "c72600e3750",
+   "text": "Nearly two thousand years ago, the Stoic teacher Epictetus gave his students a piece of advice that fits this perfectly.",
+   "th": [
+    "sage",
+    "mentor"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c758be23816",
+   "text": "He told them never to call themselves philosophers.",
+   "th": [
+    "sage",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "ca6cff2a236",
+   "text": "Not to go around explaining their principles to everyone they met.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c0c0e9000f5",
+   "text": "Instead, he said, act according to the principles.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "ce5df266ff3",
+   "text": "Let your behaviour show what you believe, not your speeches.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c416d90d91c",
+   "text": "And then he gave an image that's hard to forget.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cff29a010d7",
+   "text": "Sheep, he said, don't bring their grass to the shepherd to show how much they have eaten.",
+   "th": [
+    "sheep"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cf9cf7af981",
+   "text": "Instead, they digest it inside, and outwardly they produce wool and milk.",
+   "th": [
+    "sheep"
+   ],
+   "big": "they make wool",
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c0c6c8cd084",
+   "text": "That's the whole idea in one picture.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cceee24f9de",
+   "text": "Don't bring out the grass.",
+   "th": [
+    "sheep"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cf0880c25fa",
+   "text": "Don't show people how much you're planning, reading, studying, preparing.",
+   "th": [
+    "study",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cc552cbdbcd",
+   "text": "Digest it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c00debf5783",
+   "text": "Let it become part of you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c37aa19809c",
+   "text": "And let what comes out, the wool and the milk, the results, the changed person, be the only thing anyone sees.",
+   "th": [
+    "sheep",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "caa6795973a",
+   "text": "Epictetus also warned that if you talk too much about what you've learned, you're likely to vomit up what you haven't yet digested.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "ce57fba443c",
+   "text": "Harsh words.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c977b1f7c74",
+   "text": "But true.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c5a55f4ddcc",
+   "text": "Ideas you explain too early are often ideas you haven't fully absorbed.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cbecdd5421b",
+   "text": "Speaking them can give you the feeling of understanding, without the substance.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c0216d061c1",
+   "text": "There's a strength in the person who says little and does much.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c033989cf47",
+   "text": "People notice it, even if they can't name it.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cdab4ffce41",
+   "text": "They sense someone who doesn't need their approval to keep going.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cca85e77df8",
+   "text": "And that quiet independence is often more impressive than any announcement could be.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "Jung's secret",
+   "len": 4.2
+  },
+  {
+   "id": "ce27d86fb94",
+   "text": "Carl Jung had his own experience with the power of silence, and it began when he was a child.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c548433f482",
+   "text": "In his memoir, Memories, Dreams, Reflections, Jung describes something he did at around the age of ten.",
+   "th": [
+    "attic"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cd9213b6f71",
+   "text": "He carved a small figure, a little manikin, about two inches long, from the end of a wooden ruler.",
+   "th": [
+    "attic"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ca0675eb4ae",
+   "text": "He coloured it, gave it a coat and a top hat, and made it a tiny bed inside a wooden pencil case.",
+   "th": [
+    "attic"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c4a8b16f04a",
+   "text": "With it, he placed a smooth, oblong stone from the Rhine.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb891df036",
+   "text": "Then he hid the pencil case on a beam in the attic of his family's house, where no one was allowed to go.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c44425ad395",
+   "text": "He told no one.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c72d2158ad7",
+   "text": "Whenever things were hard, when he felt hurt or misunderstood, he would think of his hidden manikin and feel comforted.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c9fe6ed25d0",
+   "text": "Sometimes he would secretly climb up to the attic and leave it little scrolls of paper written in a secret language of his own.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "cdb6e49c338",
+   "text": "Many years later, Jung wrote that this secret had a powerful formative influence on his character.",
+   "th": [
+    "attic",
+    "notebook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c9a85460f9f",
+   "text": "He called it the essential factor of his boyhood.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cb4f5c66ce4",
+   "text": "The possession of a secret, something that was entirely his, that no one else could touch or judge, gave him a sense of inner security and strength.",
+   "th": [
+    "doubt",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c09d6ae3c5e",
+   "text": "That's an extraordinary thing for one of the great psychologists of the twentieth century to say.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c58175375f0",
+   "text": "That something he kept to himself, at ten years old, helped build who he became.",
+   "th": [
+    "workshop",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c259cb63344",
+   "text": "Now, Jung was also careful to say that not all secrets are good.",
+   "th": [
+    "attic",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c439b8e04bf",
+   "text": "In his work on psychotherapy, he wrote about how secrets that isolate us, that are full of shame, can act like poison, cutting a person off from others.",
+   "th": [
+    "notebook",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c6e4fb0578b",
+   "text": "Those are secrets that need to be spoken, often to someone we trust.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c75beac782e",
+   "text": "But there is another kind of secret.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c02bfcd9421",
+   "text": "Not a hidden shame, but a protected seed.",
+   "th": [
+    "seed",
+    "quiet"
+   ],
+   "big": "a protected seed",
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cd7b7622598",
+   "text": "Something precious and still forming, that needs a sheltered place to grow.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c6ada9641ca",
+   "text": "Your plans, your private ambitions, your new self in the making, belong to this second kind.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cd6de9c799c",
+   "text": "They are your manikin in the attic.",
+   "th": [
+    "attic"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cb13ec2949c",
+   "text": "Keep them safe until they are strong.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "Great minds in the dark",
+   "len": 4.2
+  },
+  {
+   "id": "cb40ca9d066",
+   "text": "History is full of people who did their greatest work almost alone, long before anyone was watching.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "ced3816f5a4",
+   "text": "In sixteen sixty five, plague closed the University of Cambridge.",
+   "th": [
+    "farm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cde359fe1d8",
+   "text": "A young student named Isaac Newton went home to his family's farm at Woolsthorpe, in the English countryside.",
+   "th": [
+    "sheep",
+    "farm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c715313d260",
+   "text": "Over roughly the next two years, working mostly on his own, he laid the foundations of calculus, made major discoveries about light and colour, and developed early ideas about gravitation.",
+   "th": [
+    "workshop",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c94cba3bdd0",
+   "text": "He told almost no one.",
+   "th": [
+    "crowd",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cf1edeb3f1d",
+   "text": "Much of this work wasn't published for years, in some cases decades.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cccea8b9aea",
+   "text": "In nineteen oh five, a twenty six year old clerk at the patent office in Bern, Switzerland, published four papers that would transform physics.",
+   "th": [
+    "clerk"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c11f47e3f91",
+   "text": "Albert Einstein was not a professor.",
+   "th": [
+    "clerk"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cd2d1eaf28f",
+   "text": "He had no laboratory.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "ce0b0b44090",
+   "text": "He discussed ideas with a small circle of friends, but to the world of academic physics he was almost unknown.",
+   "th": [
+    "clerk",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cdf06047f45",
+   "text": "Then the papers appeared, and the world caught up with what he had been building quietly.",
+   "th": [
+    "clerk",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cf687bd8ac6",
+   "text": "And Charles Darwin first sketched his idea of natural selection in private notebooks in the late eighteen thirties.",
+   "th": [
+    "notebook",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c246fb4d7b3",
+   "text": "He then spent roughly twenty years gathering evidence, writing, and testing it, sharing it only with a few trusted colleagues.",
+   "th": [
+    "notebook",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cc7bbdd4571",
+   "text": "Darwin's long silence wasn't only strategy.",
+   "th": [
+    "notebook",
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c5fbdfbef61",
+   "text": "He also feared how the idea would be received.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c9d6bc3e1c8",
+   "text": "But it meant that when he finally did publish, in eighteen fifty nine, the argument was overwhelming.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cbe15a9999a",
+   "text": "None of these people built their life's work by announcing it.",
+   "th": [
+    "workshop",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c831c848802",
+   "text": "They built it in the dark, through long stretches of quiet effort, and the announcement, when it came, was the result itself.",
+   "th": [
+    "workshop",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "c0dd66e3768",
+   "text": "That's the pattern.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cc541a2754b",
+   "text": "Great minds move in silence, not because silence is mysterious or cool, but because silence is where the real work has room to happen.",
+   "th": [
+    "quiet"
+   ],
+   "big": "move in silence",
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "When sharing actually helps",
+   "len": 4.2
+  },
+  {
+   "id": "c72517f0155",
+   "text": "Now, to be fair, the research doesn't say you should never tell anyone anything.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c2bb5019dcd",
+   "text": "It's more interesting than that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ce5b6b61ad6",
+   "text": "In twenty twenty, a team of researchers led by Howard Klein at Ohio State University published a study called When Goal Sharing Works.",
+   "th": [
+    "study",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c0eef033f1a",
+   "text": "They found that sharing your goal can actually increase your commitment and performance, but only under a certain condition.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "ceaf3c155df",
+   "text": "When you share it with someone whose opinion you value, and who you see as having higher status than you.",
+   "th": [
+    "crowd",
+    "doubt"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c042d7f21d9",
+   "text": "A mentor.",
+   "th": [
+    "mentor"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c5b2ac96033",
+   "text": "A coach.",
+   "th": [
+    "mentor"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c9c7096c047",
+   "text": "Someone further along the road.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ca32cd921c8",
+   "text": "Why the difference?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "ce855c55db0",
+   "text": "Because telling a respected person creates a healthy kind of pressure.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c46cd2cbbfd",
+   "text": "You don't want to let them down.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cb5700fd8f0",
+   "text": "You want their respect, and you know you'll only get it through results.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c20fe4f95fa",
+   "text": "Telling an admiring audience gives you applause now.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cd502058a1d",
+   "text": "Telling a respected mentor gives you a reason to earn their approval later.",
+   "th": [
+    "mentor",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c553c2e8a20",
+   "text": "So the lesson isn't secrecy for its own sake.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c546b5b0922",
+   "text": "It's being careful about who you tell, and why.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c52333f22e5",
+   "text": "If you're telling someone to feel good about yourself, to get the praise, the reassurance, the identity, before the work, that's the kind of sharing that drains you.",
+   "th": [
+    "crowd",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c2cd7faf6c5",
+   "text": "If you're telling one person, carefully chosen, because you want them to hold you to a high standard and you'll have to look them in the eye when they ask how it's going, that can be fuel.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ccd1df8fd6e",
+   "text": "And there's a simple shift that changes almost everything.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c0143d5e393",
+   "text": "Talk about what you've done, not what you're going to do.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cf05c0e4b41",
+   "text": "\"I trained five days this week\" is very different from \"I'm going to get in the best shape of my life.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c4a4e1335dc",
+   "text": "The first is a report.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c06f10a8a9f",
+   "text": "The second is a promise that rewards you before you keep it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "How to move in silence",
+   "len": 4.2
+  },
+  {
+   "id": "c83ca3cc8b8",
+   "text": "So how do you actually live this?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "ceb4c077350",
+   "text": "Here are five practices.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "ca2f766f011",
+   "text": "The first is the forty eight hour rule.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c28b267dd7d",
+   "text": "When you feel the urge to announce a new plan, wait at least two days.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c8ef54eb44b",
+   "text": "Use that energy to take the first real step instead.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "cc347a7f9a6",
+   "text": "Often, once you've started, the urge to announce fades.",
+   "th": [
+    "crowd",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c0f271748da",
+   "text": "You don't need the applause, because you have the momentum.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "c0e4609e2f1",
+   "text": "The second is a simple answer for curious people.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "ccf23dbc957",
+   "text": "When someone asks what you're up to, you don't have to lie, and you don't have to explain.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "cbd41b691e9",
+   "text": "A light answer works.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c81ef381fa3",
+   "text": "\"Just working on a few things.",
+   "th": [
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c46dc7c23e7",
+   "text": "\"I'll tell you when there's something to show.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c1bfbf28e71",
+   "text": "Said with a smile, it closes the door without slamming it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "c10a014e873",
+   "text": "The third is a private record.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c7ae2ed4bba",
+   "text": "Keep a notebook, or a file, where you write down your plans in full, and log every step you take.",
+   "th": [
+    "notebook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "ce9b5347dba",
+   "text": "This gives your mind the satisfaction of seeing progress, but it's based on real actions, not on other people's reactions.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "cbc9a8d8a92",
+   "text": "It's your pencil case in the attic.",
+   "th": [
+    "attic"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "c10378d1a2b",
+   "text": "The fourth is one witness.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c4b07ac79d7",
+   "text": "If you want accountability, choose one person you respect, ideally someone further along than you, and tell only them.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c8e138fd204",
+   "text": "Not to impress them, but to give yourself someone you'll have to report to honestly.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "c7fcef6dc07",
+   "text": "And the fifth is to let the result speak.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c11691a0830",
+   "text": "When the time comes, and the work is done, don't explain how hard it was or how long you planned it.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "ce30b3e9b9b",
+   "text": "Just show it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c7a65874f05",
+   "text": "The finished business.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c13e0f010bb",
+   "text": "The changed body.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c0237a23252",
+   "text": "The book.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c0676bae8fa",
+   "text": "The skill.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "cb3cc4c418e",
+   "text": "People don't believe plans.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.36
+  },
+  {
+   "id": "c941f676796",
+   "text": "They believe results.",
+   "th": [
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.77
+  },
+  {
+   "id": "ch12",
+   "card": "chapter",
+   "num": "XII",
+   "title": "Let the work speak",
+   "len": 4.2
+  },
+  {
+   "id": "cb5f347a701",
+   "text": "Let's come back to that feeling.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c3acf6fd5ec",
+   "text": "The moment you tell someone your plan, and for a second, you feel like you're already there.",
+   "th": [
+    "crowd",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cdc278057d8",
+   "text": "Now you know what that feeling is.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cf27f5d4114",
+   "text": "It's the reward of an identity you haven't earned yet.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cf81f8b463b",
+   "text": "It's real, and it's pleasant, and it's dangerous, because it can quietly replace the hunger that would have carried you all the way.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c6f51f22ea6",
+   "text": "Gollwitzer's students felt closer to being lawyers, and worked less.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c450545b948",
+   "text": "Epictetus's sheep didn't show their grass, they made wool.",
+   "th": [
+    "sheep",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e1a166a09",
+   "text": "Jung, at ten years old, kept a manikin in the attic and drew strength from it his whole life.",
+   "th": [
+    "attic",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cc6340c1e24",
+   "text": "Newton, Einstein and Darwin built their life's work in near silence, and spoke when the work could speak for itself.",
+   "th": [
+    "farm",
+    "clerk"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cb65ee8149d",
+   "text": "You don't have to become secretive or cold.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c628467376d",
+   "text": "You can still be warm and open with the people you love.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c4b36b124af",
+   "text": "You can still share your victories.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cb5651f4a65",
+   "text": "And you can still have one trusted person who knows your plans and holds you to them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c63857be015",
+   "text": "But the plan itself, the seed of the person you're becoming, keep it close.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c4b076eb670",
+   "text": "Feed it with action, not attention.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c7462ab85c1",
+   "text": "Let it grow roots in the dark.",
+   "th": [
+    "seed",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cab6b7af72d",
+   "text": "And one day, without any announcement, people will look at you and ask, \"When did this happen?\"",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c57eb57b782",
+   "text": "And you can just smile.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c7cee6c1a65",
+   "text": "Because you know.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ce5d38407e6",
+   "text": "It happened every day, while no one was watching.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c3bbb974c13",
+   "text": "So here's my challenge for you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c798ec641f8",
+   "text": "Don't tell me your plan in the comments.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c91f2f97bda",
+   "text": "Seriously, don't.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "ce9f5abac47",
+   "text": "Just write one word: started.",
+   "th": [
+    "morning"
+   ],
+   "big": "started",
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c24962f7844",
+   "text": "That's it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "cfc036775fb",
+   "text": "Then go and do the first step today, in silence.",
+   "th": [
+    "quiet",
+    "morning"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c94c34e9283",
+   "text": "And come back in ninety days, and tell us what you built.",
+   "th": [
+    "workshop",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  }
+ ]
+}
