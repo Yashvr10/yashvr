@@ -17,8 +17,23 @@ C = {
  "10": (0, None, "960:540:0:90"),
  "11": (0, None, "720:405:0:40"),          # letterbox and the small bottom watermark cropped away
  "12": (0, None, "1018:573:0:0"),
+ # batch 2
+ "13": (0, None, "714:402:6:453"),        # vertical; picture band at y 270-1038
+ "14": (0, None, "1440:810:0:60"),        # bottom subtitles cropped away
+ "15": (0, None, "1080:608:0:236"),       # small bottom watermark cropped away
+ "17": (0, None, "1080:608:0:236"),
+ "18": (0, None, "720:405:0:158"),
+ "19": (0, None, "1440:810:0:135"),
+ "22": (0, None, "1916:1078:0:0"),
+ "23": (0, None, "1440:810:0:135"),
+ "24": (0, None, "1440:810:0:0"),         # bottom subtitles cropped away
+ "26": (0, None, "960:540:0:90"),
+ "27": (0, None, "1076:605:0:238"),
+ "28": (0, None, "1080:608:0:236"),
 }
+ONLY = sys.argv[2:]
 for k, (a, b, crop) in C.items():
+    if ONLY and k not in ONLY: continue
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(a)] + (["-to", str(b)] if b else []) + ["-i", f"{RAW}/{k}.mp4",
            "-vf", f"crop={crop},scale=1920:1080:flags=lanczos,setsar=1,fps=30,format=yuv420p", "-an",
            "-c:v", "libx264", "-crf", "20", "-preset", "medium", f"{OUT}/clip{k}.mp4"]

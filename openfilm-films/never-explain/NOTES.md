@@ -13,4 +13,8 @@
   autograph at the end of 01). Kept out of git (assets/clips/ is ignored): they are film/TV scenes, not ours.
 - Clip 09 has "FOX SPORTS" signage in the scene around 11 s; avoid that moment.
 - Frame: the whole film sits inset 1824x1026 on black with 40 px rounded corners, as in Y.
-- Running total of owner's clips: 4:10.
+- Batch 2: 17 links; 12 downloaded and cleaned (3:43). Subtitles cropped from 14 and 24, a watermark from 15.
+  4 hit Instagram's anonymous rate limit (DeVI1YSSKhu, DfiozHOopeO, DcbXeOiNvmF, DehNqwnKdwj): retrying.
+  DfCp2yaoMMn is restricted to logged-in viewers: can't be downloaded.
+- Batch 3: 6 links, downloading slowly because of the rate limit.
+- Running total of owner's clips (cleaned): 7:53 (24 clips).
