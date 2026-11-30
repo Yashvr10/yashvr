@@ -1054,5 +1054,213 @@
   "license": "Public domain (CC0, Art Institute of Chicago)",
   "source": "https://www.artic.edu/artworks/9",
   "kind": "painting"
+ },
+ "morning-c1": {
+  "title": "Morning Glory with Black",
+  "artist": "Georgia O'Keeffe (American, 1887\u20131986)",
+  "date": "1926",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1958.42",
+  "kind": "Painting"
+ },
+ "morning-c2": {
+  "title": "Scenes of Witchcraft: Morning",
+  "artist": "Salvator Rosa (Italian, 1615\u20131673)",
+  "date": "c. 1645\u201349",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1977.37.1",
+  "kind": "Painting"
+ },
+ "morning-c3": {
+  "title": "Early Morning After a Storm at Sea",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1900\u20131903",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.195",
+  "kind": "Painting"
+ },
+ "morning-c4": {
+  "title": "Morning in New England",
+  "artist": "James M. Hart (American, born Scotland, 1828\u20131901)",
+  "date": "1873",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1915.694",
+  "kind": "Painting"
+ },
+ "morning-c5": {
+  "title": "Morning",
+  "artist": "Philipp Otto Runge (German, 1777\u20131810)",
+  "date": "1803\u20135",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2024.2.1",
+  "kind": "Print"
+ },
+ "morning-c6": {
+  "title": "Morning Bouquet, Tears",
+  "artist": "Maurice Denis (French, 1870\u20131943)",
+  "date": "1899",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2021.170.4",
+  "kind": "Print"
+ },
+ "morning-c7": {
+  "title": "Winter Morning on the Quays",
+  "artist": "F\u00e9lix Hilaire Buhot (French, 1847\u20131898)",
+  "date": "c. 1880",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2025.182",
+  "kind": "Print"
+ },
+ "morning-c8": {
+  "title": "Morning Haze in Chichester Harbor",
+  "artist": "Frank Short (British, 1857\u20131945)",
+  "date": "1922",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2010.581",
+  "kind": "Print"
+ },
+ "morning-c9": {
+  "title": "Morning",
+  "artist": "Claude Joseph Vernet",
+  "date": "1760",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/16439",
+  "kind": "oil on canvas"
+ },
+ "morning-c10": {
+  "title": "Early Morning, Tarpon Springs",
+  "artist": "George Inness",
+  "date": "1892",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/64729",
+  "kind": "painting"
+ },
+ "mirror-c1": {
+  "title": "Woman at Her Toilette",
+  "artist": "Berthe Morisot",
+  "date": "1875\u201380",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/11723",
+  "kind": "painting"
+ },
+ "mirror-c2": {
+  "title": "The Bedroom",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28560",
+  "kind": "oil on canvas"
+ },
+ "mirror-c3": {
+  "title": "The Reflection",
+  "artist": "Hand B",
+  "date": "c. 1900\u201310",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.128",
+  "kind": "Drawing"
+ },
+ "mirror-c4": {
+  "title": "Banks of the Oise at Dawn",
+  "artist": "Louis Hayet (French, 1864\u20131940)",
+  "date": "1888",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2019.18",
+  "kind": "Painting"
+ },
+ "mirror-c5": {
+  "title": "Fl\u00fcelen, from the Lake of Lucerne",
+  "artist": "Joseph Mallord William Turner (British, 1775\u20131851)",
+  "date": "1845",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1954.129",
+  "kind": "Drawing"
+ },
+ "mirror-c6": {
+  "title": "Lighthouse Village (also known as Cape Elizabeth)",
+  "artist": "Edward Hopper (American, 1882\u20131967)",
+  "date": "1929",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1930.851",
+  "kind": "Drawing"
+ },
+ "road-c1": {
+  "title": "Landscape with a Moated Village",
+  "artist": "Master of the Small Landscapes (Flemish)",
+  "date": "1559\u201361",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1929.552",
+  "kind": "Drawing"
+ },
+ "road-c2": {
+  "title": "Horses and Carts on a Country Road",
+  "artist": "Thomas Rowlandson (British, 1756\u20131827)",
+  "date": "1771\u20131827",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1964.20",
+  "kind": "Print"
+ },
+ "road-c3": {
+  "title": "Country Road Along a Village with a Bastion, from Landscapes (Playsante Lantschappen)",
+  "artist": "Claes Jansz. Visscher, II",
+  "date": "c. 1641",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/268675",
+  "kind": "etching"
+ },
+ "road-c4": {
+  "title": "On the Road",
+  "artist": "Jules Dupr\u00e9",
+  "date": "1856",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/890",
+  "kind": "painting"
+ },
+ "road-c5": {
+  "title": "A Roadside Tavern",
+  "artist": "Johan Barthold Jongkind",
+  "date": "1863",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/18743",
+  "kind": "oil on canvas"
+ },
+ "road-c6": {
+  "title": "Landscape",
+  "artist": "Jean Charles Cazin",
+  "date": "c. 1895",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/874",
+  "kind": "painting"
+ },
+ "portrait-c1": {
+  "title": "Abraham's Sacrifice of Isaac",
+  "artist": "David Teniers the Younger",
+  "date": "1654\u201356",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/111649",
+  "kind": "oil on panel"
+ },
+ "portrait-c2": {
+  "title": "The Happy Effects of that Grand System of Shutting Ports Against the English!!",
+  "artist": "Isaac Cruikshank",
+  "date": "published October 1, 1808",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/89882",
+  "kind": "etching"
+ },
+ "portrait-c3": {
+  "title": "John Newton",
+  "artist": "Thomas Hudson",
+  "date": "c. 1757\u201360",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/104107",
+  "kind": "oil on canvas"
+ },
+ "portrait-c4": {
+  "title": "Inconvenient Partners in Waltzing",
+  "artist": "Isaac Robert Cruikshank",
+  "date": "1817/19",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/3102",
+  "kind": "etching"
  }
 }

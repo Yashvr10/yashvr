@@ -160,5 +160,39 @@
   "night-c6",
   "night-c7",
   "night-c8"
+ ],
+ "morning": [
+  "morning-c1",
+  "morning-c2",
+  "morning-c3",
+  "morning-c4",
+  "morning-c5",
+  "morning-c6",
+  "morning-c7",
+  "morning-c8",
+  "morning-c9",
+  "morning-c10"
+ ],
+ "mirror": [
+  "mirror-c1",
+  "mirror-c2",
+  "mirror-c3",
+  "mirror-c4",
+  "mirror-c5",
+  "mirror-c6"
+ ],
+ "road": [
+  "road-c1",
+  "road-c2",
+  "road-c3",
+  "road-c4",
+  "road-c5",
+  "road-c6"
+ ],
+ "portrait": [
+  "portrait-c1",
+  "portrait-c2",
+  "portrait-c3",
+  "portrait-c4"
  ]
 }

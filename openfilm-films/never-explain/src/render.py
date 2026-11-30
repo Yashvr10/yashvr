@@ -76,7 +76,7 @@ def clip_pool():
 def plan():
     cfg = json.load(open("src/scenes.json"))["scenes"]; PO = pools(); CL = clip_pool()
     uses = {k: 0 for v in PO.values() for k in v}; recent = []; rnd = random.Random(7)
-    tot = {"clip": 0.0, "all": 0.0}
+    tot = {"clip": 0.0, "all": 0.0}; cuses = {k: 0 for k in CL}; last = [None]
     def pick(themes, ch, n=1, own=False):
         arc = ["crowd", "doubt"] if ch <= 6 else ["study", "night", "quiet"] if ch <= 9 else ["workshop", "mentor"] if ch <= 11 else ["morning"]
         got = []
@@ -91,14 +91,14 @@ def plan():
         if PAINT_ONLY & set(themes) or tot["clip"] > CLIP_SHARE * max(tot["all"], 60): return None
         best = None
         for k, c in CL.items():
-            if not set(c["th"]) & set(themes): continue
+            if not set(c["th"]) & set(themes) or k == last[0]: continue
             for i, (a, b) in enumerate(c["free"]):
                 if b - a >= need:
-                    score = (-len(set(c["th"]) & set(themes)), -sum(e - s for s, e in c["free"]), rnd.random())
+                    score = (cuses[k], -len(set(c["th"]) & set(themes)), rnd.random())   # spread use over all the clips
                     if best is None or score < best[0]: best = (score, k, i)
                     break
         if not best: return None
-        _, k, i = best; a, b = CL[k]["free"][i]; CL[k]["free"][i] = (a + need + 0.2, b)
+        _, k, i = best; a, b = CL[k]["free"][i]; CL[k]["free"][i] = (a + need + 0.2, b); cuses[k] += 1; last[0] = k
         return (k, round(a, 2))
     t = 0.6; shots, vo, caps, chaps = [dict(at=0.0, len=0.6, kind="black", ch=1)], [], [], []
     burn_next = False
@@ -169,8 +169,8 @@ def audio():
     music = np.zeros(N, np.float32); X = 5.0
     cstart = {i + 1: c["at"] for i, c in enumerate(P["chaps"])}
     for gi, (c0, files) in enumerate(MUSIC):
-        g0 = 0.0 if gi == 0 else cstart[c0] - 1.5
-        g1 = P["film"] if gi + 1 == len(MUSIC) else cstart[MUSIC[gi + 1][0]] + 1.5
+        g0 = 0.0 if gi == 0 else cstart.get(c0, P["film"]) - 1.5
+        g1 = P["film"] if gi + 1 == len(MUSIC) else min(P["film"], cstart.get(MUSIC[gi + 1][0], P["film"]) + 1.5)
         t = g0
         while t < g1 - 8:                                       # loop the group's tracks until the next group
             for f in files:

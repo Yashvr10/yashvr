@@ -1,0 +1,634 @@
+{
+ "attic-c1": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "attic-c2": {
+  "how": "whole",
+  "faces": 4
+ },
+ "attic-c3": {
+  "how": "whole",
+  "faces": 5
+ },
+ "attic-c4": {
+  "how": "whole",
+  "faces": 0
+ },
+ "attic-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 4
+ },
+ "attic-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "cage-c1": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "cage-c2": {
+  "how": "whole",
+  "faces": 7
+ },
+ "cage-c3": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "cage-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "cage-c5": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "cage-c6": {
+  "how": "whole",
+  "faces": 0
+ },
+ "cage-c7": {
+  "how": "whole",
+  "faces": 0
+ },
+ "cage-c8": {
+  "how": "whole",
+  "faces": 0
+ },
+ "clerk-c1": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "clerk-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 5
+ },
+ "clerk-c3": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "clerk-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "clerk-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
+ "clerk-c6": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "crowd-c1": {
+  "how": "whole",
+  "faces": 1
+ },
+ "crowd-c10": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 5
+ },
+ "crowd-c11": {
+  "how": "whole",
+  "faces": 4
+ },
+ "crowd-c12": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 7
+ },
+ "crowd-c13": {
+  "how": "whole",
+  "faces": 1
+ },
+ "crowd-c14": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "crowd-c2": {
+  "how": "whole",
+  "faces": 5
+ },
+ "crowd-c3": {
+  "how": "whole",
+  "faces": 2
+ },
+ "crowd-c4": {
+  "how": "whole",
+  "faces": 0
+ },
+ "crowd-c5": {
+  "how": "whole",
+  "faces": 5
+ },
+ "crowd-c6": {
+  "how": "whole",
+  "faces": 2
+ },
+ "crowd-c7": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "crowd-c8": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
+ "crowd-c9": {
+  "how": "whole (faces spread wide)",
+  "faces": 11
+ },
+ "doubt-c1": {
+  "how": "whole",
+  "faces": 0
+ },
+ "doubt-c2": {
+  "how": "whole",
+  "faces": 3
+ },
+ "doubt-c3": {
+  "how": "whole",
+  "faces": 0
+ },
+ "doubt-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 4
+ },
+ "doubt-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "doubt-c6": {
+  "how": "whole",
+  "faces": 2
+ },
+ "doubt-c7": {
+  "how": "whole",
+  "faces": 5
+ },
+ "doubt-c8": {
+  "how": "whole",
+  "faces": 2
+ },
+ "farm-c1": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "farm-c2": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "farm-c3": {
+  "how": "crop sides",
+  "faces": 0
+ },
+ "farm-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "farm-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "farm-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "farm-c7": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "farm-c8": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "mentor-c1": {
+  "how": "whole",
+  "faces": 0
+ },
+ "mentor-c2": {
+  "how": "whole",
+  "faces": 0
+ },
+ "mentor-c3": {
+  "how": "whole",
+  "faces": 3
+ },
+ "mentor-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "mentor-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "mentor-c6": {
+  "how": "whole",
+  "faces": 0
+ },
+ "mentor-c7": {
+  "how": "whole",
+  "faces": 3
+ },
+ "mentor-c8": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 9
+ },
+ "mirror-c1": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "mirror-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "mirror-c3": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "mirror-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "mirror-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "mirror-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "morning-c1": {
+  "how": "whole",
+  "faces": 0
+ },
+ "morning-c10": {
+  "how": "whole",
+  "faces": 0
+ },
+ "morning-c2": {
+  "how": "whole",
+  "faces": 0
+ },
+ "morning-c3": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "morning-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "morning-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "morning-c6": {
+  "how": "whole",
+  "faces": 0
+ },
+ "morning-c7": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "morning-c8": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "morning-c9": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "night-c1": {
+  "how": "whole",
+  "faces": 1
+ },
+ "night-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 12
+ },
+ "night-c3": {
+  "how": "whole",
+  "faces": 5
+ },
+ "night-c4": {
+  "how": "whole",
+  "faces": 3
+ },
+ "night-c5": {
+  "how": "whole",
+  "faces": 1
+ },
+ "night-c6": {
+  "how": "whole",
+  "faces": 1
+ },
+ "night-c7": {
+  "how": "whole",
+  "faces": 1
+ },
+ "night-c8": {
+  "how": "whole",
+  "faces": 0
+ },
+ "notebook-c1": {
+  "how": "whole",
+  "faces": 2
+ },
+ "notebook-c2": {
+  "how": "whole",
+  "faces": 2
+ },
+ "notebook-c3": {
+  "how": "whole",
+  "faces": 0
+ },
+ "notebook-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "notebook-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "notebook-c6": {
+  "how": "whole",
+  "faces": 2
+ },
+ "notebook-c7": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "notebook-c8": {
+  "how": "whole",
+  "faces": 1
+ },
+ "portrait-c1": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
+ "portrait-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 12
+ },
+ "portrait-c3": {
+  "how": "whole",
+  "faces": 4
+ },
+ "portrait-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 4
+ },
+ "quiet-c1": {
+  "how": "whole",
+  "faces": 0
+ },
+ "quiet-c10": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c2": {
+  "how": "whole",
+  "faces": 0
+ },
+ "quiet-c3": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "quiet-c4": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c5": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c7": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c8": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "quiet-c9": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "road-c1": {
+  "how": "crop sides",
+  "faces": 0
+ },
+ "road-c2": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "road-c3": {
+  "how": "crop sides",
+  "faces": 0
+ },
+ "road-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "road-c5": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "road-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sage-c1": {
+  "how": "whole",
+  "faces": 1
+ },
+ "sage-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "sage-c3": {
+  "how": "whole",
+  "faces": 2
+ },
+ "sage-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "sage-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "sage-c6": {
+  "how": "whole",
+  "faces": 2
+ },
+ "seed-c1": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "seed-c2": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "seed-c3": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "seed-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
+ "seed-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "seed-c6": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "seed-c7": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "seed-c8": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 2
+ },
+ "sheep-c1": {
+  "how": "crop sides",
+  "faces": 0
+ },
+ "sheep-c10": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "sheep-c2": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sheep-c3": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sheep-c4": {
+  "how": "whole",
+  "faces": 2
+ },
+ "sheep-c5": {
+  "how": "whole",
+  "faces": 0
+ },
+ "sheep-c6": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sheep-c7": {
+  "how": "whole",
+  "faces": 1
+ },
+ "sheep-c8": {
+  "how": "crop top/bottom",
+  "faces": 0
+ },
+ "sheep-c9": {
+  "how": "whole",
+  "faces": 2
+ },
+ "study-c1": {
+  "how": "whole",
+  "faces": 1
+ },
+ "study-c10": {
+  "how": "whole",
+  "faces": 2
+ },
+ "study-c11": {
+  "how": "whole",
+  "faces": 3
+ },
+ "study-c12": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 4
+ },
+ "study-c2": {
+  "how": "whole",
+  "faces": 0
+ },
+ "study-c3": {
+  "how": "whole",
+  "faces": 5
+ },
+ "study-c4": {
+  "how": "whole",
+  "faces": 4
+ },
+ "study-c5": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 9
+ },
+ "study-c6": {
+  "how": "whole",
+  "faces": 1
+ },
+ "study-c7": {
+  "how": "whole",
+  "faces": 4
+ },
+ "study-c8": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 1
+ },
+ "study-c9": {
+  "how": "whole",
+  "faces": 1
+ },
+ "workshop-c1": {
+  "how": "whole",
+  "faces": 9
+ },
+ "workshop-c10": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 12
+ },
+ "workshop-c11": {
+  "how": "whole",
+  "faces": 6
+ },
+ "workshop-c12": {
+  "how": "whole",
+  "faces": 4
+ },
+ "workshop-c2": {
+  "how": "whole",
+  "faces": 4
+ },
+ "workshop-c3": {
+  "how": "whole",
+  "faces": 5
+ },
+ "workshop-c4": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 4
+ },
+ "workshop-c5": {
+  "how": "whole",
+  "faces": 2
+ },
+ "workshop-c6": {
+  "how": "whole",
+  "faces": 3
+ },
+ "workshop-c7": {
+  "how": "whole",
+  "faces": 2
+ },
+ "workshop-c8": {
+  "how": "crop top/bottom (faces kept)",
+  "faces": 3
+ },
+ "workshop-c9": {
+  "how": "whole",
+  "faces": 15
+ }
+}
