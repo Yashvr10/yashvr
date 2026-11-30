@@ -1,0 +1,82 @@
+[
+{
+"word": "Your",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "plans,",
+"start": 0.22,
+"end": 0.7
+},
+{
+"word": "your",
+"start": 1.04,
+"end": 1.14
+},
+{
+"word": "private",
+"start": 1.14,
+"end": 1.5
+},
+{
+"word": "ambitions,",
+"start": 1.5,
+"end": 2.02
+},
+{
+"word": "your",
+"start": 2.52,
+"end": 2.64
+},
+{
+"word": "new",
+"start": 2.64,
+"end": 2.86
+},
+{
+"word": "self",
+"start": 2.86,
+"end": 3.18
+},
+{
+"word": "in",
+"start": 3.18,
+"end": 3.38
+},
+{
+"word": "the",
+"start": 3.38,
+"end": 3.5
+},
+{
+"word": "making,",
+"start": 3.5,
+"end": 3.88
+},
+{
+"word": "belong",
+"start": 4.24,
+"end": 4.62
+},
+{
+"word": "to",
+"start": 4.62,
+"end": 4.92
+},
+{
+"word": "this",
+"start": 4.92,
+"end": 5.1
+},
+{
+"word": "second",
+"start": 5.1,
+"end": 5.42
+},
+{
+"word": "kind.",
+"start": 5.42,
+"end": 5.84
+}
+]

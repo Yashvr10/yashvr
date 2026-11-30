@@ -1,0 +1,62 @@
+[
+{
+"word": "Ideas",
+"start": 0.0,
+"end": 0.4
+},
+{
+"word": "you",
+"start": 0.4,
+"end": 0.66
+},
+{
+"word": "explain",
+"start": 0.66,
+"end": 1.1
+},
+{
+"word": "too",
+"start": 1.1,
+"end": 1.42
+},
+{
+"word": "early",
+"start": 1.42,
+"end": 1.74
+},
+{
+"word": "are",
+"start": 1.74,
+"end": 1.96
+},
+{
+"word": "often",
+"start": 1.96,
+"end": 2.24
+},
+{
+"word": "ideas",
+"start": 2.24,
+"end": 2.64
+},
+{
+"word": "you",
+"start": 2.64,
+"end": 2.86
+},
+{
+"word": "haven't",
+"start": 2.86,
+"end": 3.2
+},
+{
+"word": "fully",
+"start": 3.2,
+"end": 3.42
+},
+{
+"word": "absorbed.",
+"start": 3.42,
+"end": 3.82
+}
+]

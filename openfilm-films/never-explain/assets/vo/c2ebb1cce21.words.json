@@ -1,0 +1,62 @@
+[
+{
+"word": "It",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "feels",
+"start": 0.16,
+"end": 0.44
+},
+{
+"word": "good",
+"start": 0.44,
+"end": 0.7
+},
+{
+"word": "to",
+"start": 0.7,
+"end": 0.84
+},
+{
+"word": "think",
+"start": 0.84,
+"end": 1.06
+},
+{
+"word": "about,",
+"start": 1.06,
+"end": 1.36
+},
+{
+"word": "and",
+"start": 1.36,
+"end": 1.8
+},
+{
+"word": "even",
+"start": 1.8,
+"end": 2.0
+},
+{
+"word": "better",
+"start": 2.0,
+"end": 2.26
+},
+{
+"word": "to",
+"start": 2.26,
+"end": 2.5
+},
+{
+"word": "talk",
+"start": 2.5,
+"end": 2.7
+},
+{
+"word": "about.",
+"start": 2.7,
+"end": 3.04
+}
+]

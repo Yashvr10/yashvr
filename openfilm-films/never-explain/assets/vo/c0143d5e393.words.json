@@ -1,0 +1,57 @@
+[
+{
+"word": "Talk",
+"start": 0.0,
+"end": 0.24
+},
+{
+"word": "about",
+"start": 0.24,
+"end": 0.48
+},
+{
+"word": "what",
+"start": 0.48,
+"end": 0.72
+},
+{
+"word": "you've",
+"start": 0.72,
+"end": 1.04
+},
+{
+"word": "done,",
+"start": 1.04,
+"end": 1.32
+},
+{
+"word": "not",
+"start": 1.62,
+"end": 1.74
+},
+{
+"word": "what",
+"start": 1.74,
+"end": 1.94
+},
+{
+"word": "you're",
+"start": 1.94,
+"end": 2.14
+},
+{
+"word": "going",
+"start": 2.14,
+"end": 2.26
+},
+{
+"word": "to",
+"start": 2.26,
+"end": 2.44
+},
+{
+"word": "do.",
+"start": 2.44,
+"end": 2.68
+}
+]

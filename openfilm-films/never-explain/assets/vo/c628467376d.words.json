@@ -1,0 +1,62 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.36
+},
+{
+"word": "can",
+"start": 0.36,
+"end": 0.52
+},
+{
+"word": "still",
+"start": 0.52,
+"end": 0.88
+},
+{
+"word": "be",
+"start": 0.88,
+"end": 1.12
+},
+{
+"word": "warm",
+"start": 1.12,
+"end": 1.48
+},
+{
+"word": "and",
+"start": 1.48,
+"end": 1.72
+},
+{
+"word": "open",
+"start": 1.72,
+"end": 2.04
+},
+{
+"word": "with",
+"start": 2.04,
+"end": 2.28
+},
+{
+"word": "the",
+"start": 2.28,
+"end": 2.44
+},
+{
+"word": "people",
+"start": 2.44,
+"end": 2.7
+},
+{
+"word": "you",
+"start": 2.7,
+"end": 2.94
+},
+{
+"word": "love.",
+"start": 2.94,
+"end": 3.3
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"word": "Not",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "small",
+"start": 0.22,
+"end": 0.62
+},
+{
+"word": "tasks,",
+"start": 0.62,
+"end": 1.16
+},
+{
+"word": "but",
+"start": 1.52,
+"end": 1.66
+},
+{
+"word": "goals",
+"start": 1.66,
+"end": 1.9
+},
+{
+"word": "that",
+"start": 1.9,
+"end": 2.06
+},
+{
+"word": "say",
+"start": 2.06,
+"end": 2.3
+},
+{
+"word": "something",
+"start": 2.3,
+"end": 2.66
+},
+{
+"word": "about",
+"start": 2.66,
+"end": 3.08
+},
+{
+"word": "who",
+"start": 3.08,
+"end": 3.34
+},
+{
+"word": "we",
+"start": 3.34,
+"end": 3.52
+},
+{
+"word": "are.",
+"start": 3.52,
+"end": 3.8
+}
+]

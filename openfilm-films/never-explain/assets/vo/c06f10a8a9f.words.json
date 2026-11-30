@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "second",
+"start": 0.16,
+"end": 0.4
+},
+{
+"word": "is",
+"start": 0.4,
+"end": 0.62
+},
+{
+"word": "a",
+"start": 0.62,
+"end": 0.78
+},
+{
+"word": "promise",
+"start": 0.78,
+"end": 1.12
+},
+{
+"word": "that",
+"start": 1.12,
+"end": 1.4
+},
+{
+"word": "rewards",
+"start": 1.4,
+"end": 1.8
+},
+{
+"word": "you",
+"start": 1.8,
+"end": 2.14
+},
+{
+"word": "before",
+"start": 2.14,
+"end": 2.5
+},
+{
+"word": "you",
+"start": 2.5,
+"end": 2.68
+},
+{
+"word": "keep",
+"start": 2.68,
+"end": 2.9
+},
+{
+"word": "it.",
+"start": 2.9,
+"end": 3.16
+}
+]

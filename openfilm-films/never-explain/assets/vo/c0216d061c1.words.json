@@ -1,0 +1,62 @@
+[
+{
+"word": "There's",
+"start": 0.0,
+"end": 0.24
+},
+{
+"word": "a",
+"start": 0.24,
+"end": 0.36
+},
+{
+"word": "strength",
+"start": 0.36,
+"end": 0.66
+},
+{
+"word": "in",
+"start": 0.66,
+"end": 0.98
+},
+{
+"word": "the",
+"start": 0.98,
+"end": 1.1
+},
+{
+"word": "person",
+"start": 1.1,
+"end": 1.4
+},
+{
+"word": "who",
+"start": 1.4,
+"end": 1.68
+},
+{
+"word": "says",
+"start": 1.68,
+"end": 1.94
+},
+{
+"word": "little",
+"start": 1.94,
+"end": 2.3
+},
+{
+"word": "and",
+"start": 2.3,
+"end": 2.78
+},
+{
+"word": "does",
+"start": 2.78,
+"end": 2.98
+},
+{
+"word": "much.",
+"start": 2.98,
+"end": 3.28
+}
+]

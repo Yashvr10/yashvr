@@ -1,0 +1,67 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.0
+},
+{
+"word": "start",
+"start": 0.0,
+"end": 0.26
+},
+{
+"word": "to",
+"start": 0.26,
+"end": 0.44
+},
+{
+"word": "care",
+"start": 0.44,
+"end": 0.62
+},
+{
+"word": "about",
+"start": 0.62,
+"end": 0.88
+},
+{
+"word": "how",
+"start": 0.88,
+"end": 1.06
+},
+{
+"word": "the",
+"start": 1.06,
+"end": 1.24
+},
+{
+"word": "progress",
+"start": 1.24,
+"end": 1.66
+},
+{
+"word": "looks,",
+"start": 1.66,
+"end": 2.24
+},
+{
+"word": "not",
+"start": 2.82,
+"end": 3.12
+},
+{
+"word": "whether",
+"start": 3.12,
+"end": 3.38
+},
+{
+"word": "it's",
+"start": 3.38,
+"end": 3.7
+},
+{
+"word": "real.",
+"start": 3.7,
+"end": 3.98
+}
+]

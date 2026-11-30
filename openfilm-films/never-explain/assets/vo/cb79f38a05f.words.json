@@ -1,0 +1,42 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "decide",
+"start": 0.16,
+"end": 0.5
+},
+{
+"word": "you're",
+"start": 0.5,
+"end": 0.78
+},
+{
+"word": "going",
+"start": 0.78,
+"end": 0.98
+},
+{
+"word": "to",
+"start": 0.98,
+"end": 1.18
+},
+{
+"word": "change",
+"start": 1.18,
+"end": 1.54
+},
+{
+"word": "something",
+"start": 1.54,
+"end": 1.98
+},
+{
+"word": "big.",
+"start": 1.98,
+"end": 2.36
+}
+]

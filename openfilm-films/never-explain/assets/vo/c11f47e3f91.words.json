@@ -1,0 +1,32 @@
+[
+{
+"word": "Albert",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "Einstein",
+"start": 0.34,
+"end": 0.82
+},
+{
+"word": "was",
+"start": 0.82,
+"end": 1.14
+},
+{
+"word": "not",
+"start": 1.14,
+"end": 1.44
+},
+{
+"word": "a",
+"start": 1.44,
+"end": 1.62
+},
+{
+"word": "professor.",
+"start": 1.62,
+"end": 1.98
+}
+]
