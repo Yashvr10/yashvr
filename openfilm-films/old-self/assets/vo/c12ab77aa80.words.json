@@ -2,66 +2,66 @@
 {
 "word": "Late",
 "start": 0.0,
-"end": 0.2
+"end": 0.22
 },
 {
 "word": "in",
-"start": 0.2,
+"start": 0.22,
 "end": 0.4
 },
 {
 "word": "his",
 "start": 0.4,
-"end": 0.52
+"end": 0.54
 },
 {
 "word": "life,",
-"start": 0.52,
-"end": 0.98
+"start": 0.54,
+"end": 0.9
 },
 {
 "word": "Jung",
-"start": 0.98,
-"end": 1.44
+"start": 0.9,
+"end": 1.28
 },
 {
 "word": "wrote",
-"start": 1.44,
-"end": 1.78
+"start": 1.28,
+"end": 1.62
 },
 {
 "word": "an",
-"start": 1.78,
-"end": 1.94
+"start": 1.62,
+"end": 1.8
 },
 {
 "word": "essay",
-"start": 1.94,
-"end": 2.26
+"start": 1.8,
+"end": 2.1
 },
 {
 "word": "called",
-"start": 2.26,
-"end": 2.54
+"start": 2.1,
+"end": 2.48
 },
 {
 "word": "The",
-"start": 2.54,
-"end": 2.74
+"start": 2.48,
+"end": 2.68
 },
 {
 "word": "Stages",
-"start": 2.74,
-"end": 3.04
+"start": 2.68,
+"end": 3.1
 },
 {
 "word": "of",
-"start": 3.04,
-"end": 3.24
+"start": 3.1,
+"end": 3.34
 },
 {
 "word": "Life.",
-"start": 3.24,
-"end": 3.48
+"start": 3.34,
+"end": 3.6
 }
 ]

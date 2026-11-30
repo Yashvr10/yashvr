@@ -2,31 +2,31 @@
 {
 "word": "He",
 "start": 0.0,
-"end": 0.24
+"end": 0.28
 },
 {
 "word": "called",
-"start": 0.24,
-"end": 0.5
+"start": 0.28,
+"end": 0.54
 },
 {
 "word": "it",
-"start": 0.5,
-"end": 0.66
+"start": 0.54,
+"end": 0.7
 },
 {
 "word": "Betwixt",
-"start": 0.66,
-"end": 1.28
+"start": 0.7,
+"end": 1.26
 },
 {
 "word": "and",
-"start": 1.28,
-"end": 1.58
+"start": 1.26,
+"end": 1.6
 },
 {
 "word": "Between.",
-"start": 1.58,
-"end": 2.04
+"start": 1.6,
+"end": 1.98
 }
 ]

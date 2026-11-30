@@ -2,26 +2,26 @@
 {
 "word": "That",
 "start": 0.0,
-"end": 0.2
+"end": 0.24
 },
 {
 "word": "emptiness",
-"start": 0.2,
-"end": 0.54
+"start": 0.24,
+"end": 0.66
 },
 {
 "word": "is",
-"start": 0.54,
-"end": 0.98
+"start": 0.66,
+"end": 1.02
 },
 {
 "word": "the",
-"start": 0.98,
+"start": 1.02,
 "end": 1.16
 },
 {
 "word": "chrysalis.",
 "start": 1.16,
-"end": 1.64
+"end": 1.6
 }
 ]

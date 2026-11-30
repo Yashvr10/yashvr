@@ -2,41 +2,41 @@
 {
 "word": "Siegfried,",
 "start": 0.0,
-"end": 0.74
+"end": 0.72
 },
 {
 "word": "he",
-"start": 0.8,
-"end": 0.96
+"start": 0.78,
+"end": 0.9
 },
 {
 "word": "realised,",
-"start": 0.96,
-"end": 1.76
+"start": 0.9,
+"end": 1.92
 },
 {
 "word": "stood",
-"start": 1.76,
-"end": 1.86
+"start": 1.92,
+"end": 1.98
 },
 {
 "word": "for",
-"start": 1.86,
-"end": 2.1
+"start": 1.98,
+"end": 2.26
 },
 {
 "word": "something",
-"start": 2.1,
-"end": 2.42
-},
-{
-"word": "in",
-"start": 2.42,
+"start": 2.26,
 "end": 2.62
 },
 {
-"word": "himself.",
+"word": "in",
 "start": 2.62,
-"end": 3.04
+"end": 2.88
+},
+{
+"word": "himself.",
+"start": 2.88,
+"end": 3.3
 }
 ]

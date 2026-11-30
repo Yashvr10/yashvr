@@ -2,26 +2,26 @@
 {
 "word": "We",
 "start": 0.0,
-"end": 0.18
+"end": 0.16
 },
 {
 "word": "visit",
-"start": 0.18,
-"end": 0.35
-},
-{
-"word": "it",
-"start": 0.35,
+"start": 0.16,
 "end": 0.52
 },
 {
-"word": "every",
+"word": "it",
 "start": 0.52,
-"end": 0.92
+"end": 0.78
+},
+{
+"word": "every",
+"start": 0.78,
+"end": 1.1
 },
 {
 "word": "evening.",
-"start": 0.92,
-"end": 1.3
+"start": 1.1,
+"end": 1.48
 }
 ]

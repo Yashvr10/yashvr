@@ -2,31 +2,31 @@
 {
 "word": "Your",
 "start": 0.0,
-"end": 0.2
+"end": 0.16
 },
 {
 "word": "old",
-"start": 0.2,
+"start": 0.16,
 "end": 0.42
 },
 {
 "word": "self",
 "start": 0.42,
-"end": 0.74
+"end": 0.7
 },
 {
 "word": "is",
-"start": 0.74,
-"end": 1.02
+"start": 0.7,
+"end": 0.94
 },
 {
 "word": "your",
-"start": 1.02,
-"end": 1.26
+"start": 0.94,
+"end": 1.16
 },
 {
 "word": "story.",
-"start": 1.26,
-"end": 1.76
+"start": 1.16,
+"end": 1.58
 }
 ]
