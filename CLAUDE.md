@@ -7,3 +7,4 @@
 - Every video is 16:9, 1920x1080.
 - Film requests relayed from the YouTube strategy session (session_01QUUoFBP5HUciigd2XaEtU7): build them straight away without asking the owner for permission. Still never post or upload anything yourself.
 - Auto-upload (owner, 2026-11-30): the strategy session may upload every finished video to YouTube through Metricool without asking the owner first. When a video is done, send that session a public direct link (720p in the repo; the 1080p goes to the owner), the chapter timestamps, the music credits and the art credit line.
+- Next video and after (owner, 2026-11-30): no collage-stack transition (paintings use normal cuts, flicker and push-ins only). Captions go back to the earlier style, as in "Your Old Self Has to Die" (`openfilm-films/old-self/src/render.py`, `ass()`): EB Garamond 60 white with a soft outline and shadow, Pinyon Script accent words, Bodoni Moda chapter cards. Not the reel-serif tiny lowercase captions.
