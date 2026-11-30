@@ -1,0 +1,4 @@
+assets/clips/
+.render/
+*.mp4
+!video/*.mp4
