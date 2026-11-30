@@ -1,4 +1,4 @@
-# Package: video 06 (thumbnail: owner supplies)
+# Package: video 06 (thumbnail: thumbnail.jpg, the owner's image with only the black top and bottom bands trimmed to 16:9; the untouched original is thumbnail-original.jpg)
 
 ## Title (pick one; A is recommended)
 A. Your Old Self Has to Die | Carl Jung
