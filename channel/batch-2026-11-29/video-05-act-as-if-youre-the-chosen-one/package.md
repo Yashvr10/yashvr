@@ -42,3 +42,4 @@ act as if you're the chosen one, the chosen one, chosen one, act as if, fake it 
 - Paste the full music and art credits from openfilm-films/chosen-one/description.md (branch claude/openfilm-skills-package-sqanbv). The CC BY licence requires the music credit.
 - Tick YouTube's "altered or synthetic content" box (the narration is a generated voice).
 - Thumbnail: thumbnail.jpg (owner's three images). The earlier red-halo version is kept as thumbnail-earlier-red-halo.jpg.
+- Scheduled via Metricool on 30 Nov 2026 for 15:51 IST: public, 720p file from OpenFilm's branch, category Education, not made for kids, synthetic-content box ticked. Metricool post id 447459041.
