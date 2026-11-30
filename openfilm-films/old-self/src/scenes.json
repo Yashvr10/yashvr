@@ -1,0 +1,3981 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "Two people cannot live in one body",
+   "len": 4.6
+  },
+  {
+   "id": "c355a36381d",
+   "text": "The person you are trying to become cannot be born while the old you is still being kept alive.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c842f2073e9",
+   "text": "Most of us don't want to hear that.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c8f41633ecd",
+   "text": "We want to become someone new by adding things.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cecfe762548",
+   "text": "A new habit.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c6427934b62",
+   "text": "A new routine.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c483e646b8b",
+   "text": "A new goal written on a sticky note.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c7482038255",
+   "text": "We want to stay exactly who we are, and simply bolt a better version on top.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cdf1c0fcd7a",
+   "text": "Same friends, same comforts, same excuses, same story about ourselves, just with a gym membership and a few more books.",
+   "th": [
+    "sage",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "cba576db698",
+   "text": "And so we try.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cc7260a9cc3",
+   "text": "We start again every Monday.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c886c5ece85",
+   "text": "We feel the spark of change for a few days, maybe a few weeks.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c9d4eb01abd",
+   "text": "And then, slowly, without quite noticing, we slide back.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c4d28259bd4",
+   "text": "The old self takes the wheel again.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c70c909d7e3",
+   "text": "Not because we are weak, but because we never really let it go.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c8fa99cba44",
+   "text": "We just asked it to move over a little.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cd6c6648676",
+   "text": "And it never did.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "cc9ca0714f5",
+   "text": "Carl Jung understood something about change that most self help ignores.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c0a18ac16c9",
+   "text": "Real transformation is not an addition.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cf7d0255a70",
+   "text": "It is a death and a rebirth.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c2aa73324ba",
+   "text": "Something has to end before something else can begin.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c5104108d96",
+   "text": "And the ending is not pleasant.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c2f0217f13c",
+   "text": "It is often lonely, confusing, and full of grief.",
+   "th": [
+    "grief",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "c88a31feaea",
+   "text": "This video is about that ending.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c27503b9004",
+   "text": "One idea.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cc4189b2a94",
+   "text": "Your old self has to die.",
+   "th": [
+    "grief",
+    "ruin"
+   ],
+   "big": "has to die",
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c82c0fd3a09",
+   "text": "And the emptiness you feel while it dies is not a sign that you are failing.",
+   "th": [
+    "grief",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c8c1c77b882",
+   "text": "It is the transformation itself, happening exactly as it should.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "ca7f0e49463",
+   "text": "We'll look at what happens inside a caterpillar.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "cb0b6d7a954",
+   "text": "At what happened to Jung himself when his old life collapsed.",
+   "th": [
+    "sage",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c72225a5358",
+   "text": "At the ancient rituals that understood all of this long before psychology did.",
+   "th": [
+    "sage",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.5
+  },
+  {
+   "id": "c518550a418",
+   "text": "And at how you can let the old you go, without being destroyed in the process.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.08
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Why we keep the old self alive",
+   "len": 4.6
+  },
+  {
+   "id": "cd5993f3d9c",
+   "text": "First, let's be honest about why this is so hard.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c722e0cf130",
+   "text": "Your old self is not your enemy.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c379e2e9449",
+   "text": "It is the person who got you here.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c73ccbc4fac",
+   "text": "It is the collection of habits, beliefs, relationships and defences that helped you survive every year of your life so far.",
+   "th": [
+    "people",
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c291a0b6516",
+   "text": "It knows how to get through a hard day.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c6c09abd02c",
+   "text": "It knows what to say at family dinners.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ca1dd490fbf",
+   "text": "It knows which feelings to avoid and which thoughts to keep busy with.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cf3ac81ae1c",
+   "text": "It is familiar.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c70a4b4b774",
+   "text": "And familiar feels safe.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "cee22387c94",
+   "text": "There is also a second reason.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c787625abb4",
+   "text": "Your old self is held in place by other people.",
+   "th": [
+    "people",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ce51f11c5c0",
+   "text": "Your friends know who you are.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "ccaf0467452",
+   "text": "Your family has a picture of you.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c2970da6a95",
+   "text": "Your colleagues expect a certain kind of behaviour.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cbd47bf145f",
+   "text": "Every time you walk into a room, the people in it quietly remind you of who you have always been.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c623521e472",
+   "text": "Change threatens that picture, and people often resist, even the ones who love you.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c4149d4010e",
+   "text": "And there is a third reason, the deepest one.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c6c76cbd0fa",
+   "text": "Your old self is your story.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cc7e235eef2",
+   "text": "The story of who you are, what you're good at, what you can't do, what kind of life is possible for someone like you.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c8d2dfcafbb",
+   "text": "Letting it die means facing a blank page.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c1e4d9f49f3",
+   "text": "Not knowing who you will be.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c64101d1f77",
+   "text": "And for most of us, a familiar unhappiness feels less frightening than an unknown future.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "c28ed325fa9",
+   "text": "So we keep the old self on life support.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "cc524d7ea45",
+   "text": "We visit it every evening.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c4966f6a376",
+   "text": "We feed it with the same distractions, the same conversations, the same patterns.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c8db1bb5a2f",
+   "text": "And then we wonder why the new self never quite arrives.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "ccd567d5102",
+   "text": "Jung would say this is natural.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c9e342a85ca",
+   "text": "But he would also say it can't last forever.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c97eeef314a",
+   "text": "Because at a certain point, the psyche itself starts pushing.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.5
+  },
+  {
+   "id": "c1c118afed6",
+   "text": "Something in you begins to refuse the old life, whether you agree to it or not.",
+   "th": [
+    "sunrise",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.08
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "What happens inside the chrysalis",
+   "len": 4.6
+  },
+  {
+   "id": "cfe9d4bad2d",
+   "text": "Let's start with something from nature, because it says this better than any philosopher.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "c5af904c31f",
+   "text": "We all know the story of the caterpillar and the butterfly.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "ca4dd7ab8b8",
+   "text": "It's on posters, in children's books, in every motivational speech.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c6c467cb43a",
+   "text": "The caterpillar spins a cocoon, and some time later, a butterfly comes out.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c591ee7af5b",
+   "text": "It sounds gentle.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "cd062205133",
+   "text": "Peaceful.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c0c89cd5f7d",
+   "text": "Almost like a long nap.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "cb05098fdd0",
+   "text": "But that is not what happens.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "cffd51a76b8",
+   "text": "Inside the chrysalis, the caterpillar does something extraordinary.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "ccce75c061e",
+   "text": "It digests itself.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c8f93daa04e",
+   "text": "Enzymes break down much of its body, its muscles, its old organs, into something close to a soup.",
+   "th": [
+    "metamorph",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c6937f7c019",
+   "text": "If you opened a chrysalis at the wrong moment, you would not find a half caterpillar, half butterfly.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c77923d31eb",
+   "text": "You would find something that looks like nothing at all.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "c123ef33c24",
+   "text": "And yet, inside that soup, there are small groups of cells that survived.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "cb69a67c5e3",
+   "text": "Biologists call them imaginal discs.",
+   "th": [
+    "metamorph"
+   ],
+   "big": "imaginal",
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c9025876c85",
+   "text": "They were there all along, even inside the caterpillar, quietly holding the blueprint for wings, legs and eyes.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "ca33f8c29f4",
+   "text": "When the old body dissolves, these cells take the released material and begin to build something completely new.",
+   "th": [
+    "metamorph",
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "cfe43bf460b",
+   "text": "Think about what that means.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c758f441441",
+   "text": "The caterpillar does not become a butterfly by improving itself.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "ceaea5c4d43",
+   "text": "It does not grow wings on top of its old body.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c6119af006a",
+   "text": "It has to come apart first.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c7ab5792633",
+   "text": "The old form has to dissolve, so that what was waiting inside it can finally take shape.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "c116ad77dd6",
+   "text": "And there is a stage in between where it is neither.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "cc4297bff53",
+   "text": "Not a caterpillar anymore.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c2f3c593b64",
+   "text": "Not a butterfly yet.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "c9dcef1b170",
+   "text": "Just a dark, closed space where everything seems to have stopped.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "c6b4b63df3a",
+   "text": "That stage is where most people give up.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.5
+  },
+  {
+   "id": "cd6acdc4d23",
+   "text": "Because from the inside, dissolving feels exactly like failing.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 1.08
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "The year Jung's life fell apart",
+   "len": 4.6
+  },
+  {
+   "id": "c9680ff1256",
+   "text": "Carl Jung knew this from his own life.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "c6c6866def6",
+   "text": "By the age of thirty seven, Jung had everything.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c2c3f5e3e52",
+   "text": "He was a respected psychiatrist in Zurich.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c74dd64eb73",
+   "text": "He had a family, a beautiful house by the lake, and a growing international reputation.",
+   "th": [
+    "moon",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "cb821365d58",
+   "text": "And he was seen by many as the chosen successor of Sigmund Freud, the most famous psychologist in the world.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "cd8a45ab0ac",
+   "text": "Freud himself called him his crown prince.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "c8743d3b29e",
+   "text": "And then it all broke.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c02b61f43db",
+   "text": "Jung's ideas had been moving away from Freud's for some time, and in nineteen twelve and nineteen thirteen the friendship collapsed.",
+   "th": [
+    "sage",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "ca5e6c8859c",
+   "text": "Jung lost his mentor, many of his colleagues, and much of his standing in the psychoanalytic world.",
+   "th": [
+    "sage",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c4c0fc4c372",
+   "text": "He resigned from his university post.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c9338775b78",
+   "text": "He later wrote that he felt totally suspended in mid air, because he had not yet found his own footing.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "ca1c5c00c1e",
+   "text": "What followed was one of the strangest periods of his life.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "cfceeb06ce2",
+   "text": "Jung called it his confrontation with the unconscious.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c4abfe08ba1",
+   "text": "For several years he was flooded with dreams, visions and fantasies so intense that he sometimes feared he was losing his mind.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c3763dce776",
+   "text": "He kept working, kept seeing patients, kept looking after his family.",
+   "th": [
+    "sage",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c47839bb50a",
+   "text": "But inside, the old Jung was coming apart.",
+   "th": [
+    "sage",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "c824a8483b1",
+   "text": "In December of nineteen thirteen, he had a dream that he never forgot.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "cf5ce813a8e",
+   "text": "In it, he and a stranger lay in wait in the mountains and shot and killed Siegfried, the great hero of German legend.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c4324941024",
+   "text": "Jung woke up horrified.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c880bc07a3d",
+   "text": "He felt an overwhelming guilt, as if he had committed a real murder.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "cda454cb0a1",
+   "text": "When he finally understood the dream, it shook him.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c0ec2c28d2c",
+   "text": "Siegfried, he realised, stood for something in himself.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "ca47f797888",
+   "text": "His heroic idea of who he should be.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c316afb5667",
+   "text": "The ambitious young man who wanted to impose his will on the world.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c3f6fcd3223",
+   "text": "That self had to die.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "ceb1a2697dd",
+   "text": "Jung later wrote that there are higher things than the will of the ego, and to these one must bow.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "c616a2b0101",
+   "text": "Out of that collapse, over the following years, came almost everything Jung is known for today.",
+   "th": [
+    "sage",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "cfc6751f836",
+   "text": "The ideas of the collective unconscious, the archetypes, individuation.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "c6787641f13",
+   "text": "He said later that all his work grew out of those years.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "ca4d3d8e821",
+   "text": "The old Jung had to die so that the real Jung could be born.",
+   "th": [
+    "sage",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.08
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "The blackening",
+   "len": 4.6
+  },
+  {
+   "id": "c117d599991",
+   "text": "Jung spent much of his later life studying something most people would find bizarre for a psychologist.",
+   "th": [
+    "sage",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c2e06e1bae1",
+   "text": "Medieval alchemy.",
+   "th": [
+    "alchemy",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "cb00624989f",
+   "text": "The alchemists claimed they were trying to turn lead into gold.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "ce81c6f3467",
+   "text": "But Jung became convinced that, without fully knowing it, they were also describing a psychological process.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cd2a0033582",
+   "text": "The transformation of a human being.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "ccb95cbb086",
+   "text": "And their descriptions of how it worked are remarkably close to what we've been talking about.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "c3056292ebc",
+   "text": "The alchemists described the work in stages.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c142efa4cdc",
+   "text": "The first was called the nigredo.",
+   "th": [
+    "alchemy"
+   ],
+   "big": "nigredo",
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cc563ad2b00",
+   "text": "The blackening.",
+   "th": [
+    "alchemy",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "ce960d0564d",
+   "text": "The original material had to be broken down, burned, dissolved, until it became a dark, formless mass.",
+   "th": [
+    "alchemy",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c86b92317d7",
+   "text": "Only after this blackening could the later stages begin.",
+   "th": [
+    "alchemy",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "ca01eb190d6",
+   "text": "The whitening.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c2d1d400c0d",
+   "text": "And finally, the reddening, when something precious emerged.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "ce54cab1d6f",
+   "text": "They had a motto for this.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c923c874b1a",
+   "text": "Solve et coagula.",
+   "th": [
+    "alchemy"
+   ],
+   "big": "solve et coagula",
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cb85de1f34e",
+   "text": "Dissolve, and bring together.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c27756178af",
+   "text": "First you take things apart.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "ce0066c1f47",
+   "text": "Then you build them into something new.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c094cbc0ca4",
+   "text": "Never the other way round.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "c9e5380588b",
+   "text": "Jung saw the nigredo again and again in his patients.",
+   "th": [
+    "alchemy",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c39da84cee9",
+   "text": "A period of darkness, depression, confusion, when everything that used to give life meaning stopped working.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cd677e367db",
+   "text": "When old goals felt empty.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c8822ebe6e7",
+   "text": "When people felt lost, as if they'd fallen into a black hole.",
+   "th": [
+    "people",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c2ab2b7d8fc",
+   "text": "And he came to see this not as a breakdown in the ordinary sense, but very often as the necessary first stage of a transformation.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "c850b21b95d",
+   "text": "He wrote that there is no coming to consciousness without pain.",
+   "th": [
+    "sage",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cc50244639a",
+   "text": "That's a hard sentence to accept.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c962d3b8a2a",
+   "text": "We would all prefer a version of growth that doesn't hurt.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "cec8bde7ee8",
+   "text": "But Jung's point was that the pain isn't a side effect.",
+   "th": [
+    "sage",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c71debec259",
+   "text": "It's part of the mechanism.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c2416c81015",
+   "text": "The old form has to dissolve, and dissolving feels like loss, because it is loss.",
+   "th": [
+    "alchemy",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "c3b313a814d",
+   "text": "If you are in a blackening right now, if things feel dark and nothing seems to work the way it used to, it may help to know that the alchemists considered this the most important stage of all.",
+   "th": [
+    "alchemy",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.5
+  },
+  {
+   "id": "c412be0a0ce",
+   "text": "Without the nigredo, there is no gold.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.08
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Betwixt and between",
+   "len": 4.6
+  },
+  {
+   "id": "cbb81114ac6",
+   "text": "Long before Jung, human cultures had built entire rituals around this kind of death and rebirth.",
+   "th": [
+    "sage",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "cb6fe8a08c2",
+   "text": "In nineteen hundred and nine, the French anthropologist Arnold van Gennep published a book called The Rites of Passage.",
+   "th": [
+    "sage",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c36c629e00a",
+   "text": "He had studied ceremonies from all over the world.",
+   "th": [
+    "ritual",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c6d9381d563",
+   "text": "Coming of age rituals.",
+   "th": [
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c7a1a61aed2",
+   "text": "Weddings.",
+   "th": [
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c9cf5f20b7e",
+   "text": "Initiations.",
+   "th": [
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "ce5ca340e1e",
+   "text": "Funerals.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c0e569f39dd",
+   "text": "And he found that almost all of them followed the same three part pattern.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "c5e0f0dd38c",
+   "text": "First, separation.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c7ad6a839d1",
+   "text": "The person is taken away from their old life.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c5bb87d1c64",
+   "text": "Their old clothes, old name, old role.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c4c73a02700",
+   "text": "Sometimes they are physically removed, taken into the forest, the desert, a special hut away from the village.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "cde9fbb182c",
+   "text": "Second, a stage van Gennep called the threshold.",
+   "th": [
+    "sage",
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "cd3956234fa",
+   "text": "The person is no longer who they were, but not yet who they will become.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "ca64e38179c",
+   "text": "They are in between.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "cca9044268a",
+   "text": "Third, incorporation.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c8ed049f7e0",
+   "text": "The person returns, with a new identity, a new role, and is welcomed back by the community as someone new.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "c173b2e6e7e",
+   "text": "Decades later, the anthropologist Victor Turner wrote a famous essay about that middle stage.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "ce04bf63dd4",
+   "text": "He called it Betwixt and Between.",
+   "th": [
+    "threshold"
+   ],
+   "big": "betwixt and between",
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "ceb3fb5c911",
+   "text": "In many cultures, he noticed, people in the threshold were treated as if they were invisible, or even dead.",
+   "th": [
+    "threshold",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c14f5433d16",
+   "text": "They had no status, no name, no place.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "cb700259f54",
+   "text": "They were stripped of everything that used to define them.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "c6d73659266",
+   "text": "Our modern world has mostly lost these rituals.",
+   "th": [
+    "ritual",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "cbf62fc20f2",
+   "text": "Nobody takes us into the forest and tells us that we are now in the in between, and that this is normal, and that it will end.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c7b3027edc1",
+   "text": "So when we find ourselves there, after a breakup, a loss, a move, a quiet decision to become someone different, we don't recognise it.",
+   "th": [
+    "ruin",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "cd3732a1f98",
+   "text": "We just feel lost.",
+   "th": [
+    "night",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c214a245cd7",
+   "text": "We think something is wrong with us.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "cdc5704a624",
+   "text": "But you are not lost.",
+   "th": [
+    "night",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c000781c651",
+   "text": "You are on the threshold.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.5
+  },
+  {
+   "id": "c6584d8b77e",
+   "text": "And the threshold is supposed to feel like this.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 1.08
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "What dying feels like",
+   "len": 4.6
+  },
+  {
+   "id": "c0be96b0e2d",
+   "text": "So how do you know the old self is dying, and not just that you are having a hard time?",
+   "th": [
+    "grief",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "c84fbadb603",
+   "text": "It often begins with a strange loss of taste.",
+   "th": [
+    "sunrise",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c3b8f3318bc",
+   "text": "Things you used to love stop doing anything for you.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c05ba6a1bff",
+   "text": "The old jokes aren't funny.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ca0da19c3c2",
+   "text": "The old places feel small.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c0a0c4c1708",
+   "text": "The old ways of spending an evening feel like wasted hours.",
+   "th": [
+    "grief",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c901a620a65",
+   "text": "Nothing is wrong exactly.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ceb3b5f9ac9",
+   "text": "It just doesn't fit anymore, like clothes you have outgrown.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "cd340bd0f15",
+   "text": "Then comes the grief.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "cfa1f9e2596",
+   "text": "And this surprises people.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c92ce1ecb70",
+   "text": "You might expect to feel excited about becoming someone new.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ca9ee09c782",
+   "text": "But often, what you feel first is sadness.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c8e46e1e8fd",
+   "text": "For the person you were.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c9986ce79e2",
+   "text": "For the simpler times.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c3f852743d4",
+   "text": "For the relationships that worked when you were that person and don't work now.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c6abf0a6b45",
+   "text": "It's real grief, and it deserves to be treated like grief.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "c14f8ed6f6a",
+   "text": "There is often a feeling of emptiness.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "cd418943912",
+   "text": "A sense of not knowing who you are.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c0baf257a63",
+   "text": "You can't go back to the old self, but the new one hasn't arrived yet.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c61ca6dc92a",
+   "text": "When people ask what you want, you genuinely don't know.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "cf991eb036c",
+   "text": "That emptiness is the chrysalis.",
+   "th": [
+    "metamorph",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c467a62ce79",
+   "text": "It's the soup.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ce845295883",
+   "text": "It's not a sign that nothing is happening.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ccfee324134",
+   "text": "It's a sign that everything is.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "c9ca4645706",
+   "text": "And there is often a pull toward solitude.",
+   "th": [
+    "moon"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c2b01be2d32",
+   "text": "Jung himself spent a great deal of time alone during his confrontation with the unconscious.",
+   "th": [
+    "sage",
+    "moon"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c6ed4f7be4a",
+   "text": "He built a stone tower by a lake at Bollingen and retreated there for years afterwards.",
+   "th": [
+    "moon"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c1728b409a6",
+   "text": "The psyche seems to know that this kind of work can't be done in a crowd.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "c5768f9240b",
+   "text": "If you recognise some of this, take it seriously.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c7a9c0439e2",
+   "text": "And be gentle with yourself.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "cb3f71363a2",
+   "text": "And if the darkness becomes heavy, if it stops feeling like a passage and starts feeling like a place you can't get out of, please reach out to someone.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "c647e3e2131",
+   "text": "A friend, a family member, a professional.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.5
+  },
+  {
+   "id": "ca1015b5082",
+   "text": "Even in the old rituals, nobody crossed the threshold completely alone.",
+   "th": [
+    "threshold",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.08
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "Grieve it, then thank it",
+   "len": 4.6
+  },
+  {
+   "id": "cc5861fb8a7",
+   "text": "Here is something most people get wrong about letting the old self go.",
+   "th": [
+    "people",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c7be5faa7b3",
+   "text": "They try to do it with contempt.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "c69af4f8e3b",
+   "text": "They look back at who they used to be and feel disgust.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c4a3ab94917",
+   "text": "That weak person.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c7a82bc6961",
+   "text": "That lazy person.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "cdd9caaf371",
+   "text": "That naive, foolish, embarrassing person.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c0396a110ca",
+   "text": "And they try to kill the old self through hatred, as if it were an enemy to be defeated.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "c20c35ca34b",
+   "text": "But Jung would say that what you treat with contempt doesn't die.",
+   "th": [
+    "sage",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c6d368692d5",
+   "text": "It goes into the shadow.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c33527b38df",
+   "text": "And from there, it keeps returning.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c5b96b56a9f",
+   "text": "The more you hate who you were, the more power that old self keeps over you.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "cdef8906dbe",
+   "text": "A better way is to grieve it, and then to thank it.",
+   "th": [
+    "grief"
+   ],
+   "big": "grieve it, then thank it",
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "cacbe83881b",
+   "text": "Your old self was doing its best.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "ca9ade2c7b4",
+   "text": "Every habit you're trying to leave behind once had a reason.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c5d2a497309",
+   "text": "The distraction protected you from pain you weren't ready to feel.",
+   "th": [
+    "habit",
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "cca0b1a454d",
+   "text": "The people pleasing kept you safe in a family where conflict was dangerous.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "cf035efddd8",
+   "text": "The fear kept you from risks you couldn't yet handle.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c944967a91e",
+   "text": "The old self wasn't stupid.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c4803fb4356",
+   "text": "It was surviving.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c5b1f80ab15",
+   "text": "And it got you here, to the point where you're strong enough to want something more.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "c4b010a4ae9",
+   "text": "So before you let it go, honour it.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c1759e8e892",
+   "text": "Some people find it helps to actually write a letter to their old self.",
+   "th": [
+    "letter",
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c11b45031aa",
+   "text": "To say what it did for them.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "ca5260c634c",
+   "text": "What it protected them from.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c12daae4ee2",
+   "text": "And then to say, clearly and kindly, that it's time.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "cb2c5cf3e19",
+   "text": "That you don't need it to do that job anymore.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c84d4232ed0",
+   "text": "That you're going to take it from here.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "c952a339ce3",
+   "text": "That isn't sentimentality.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c7b0b0eef54",
+   "text": "It's how endings work in every healthy culture.",
+   "th": [
+    "ritual",
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c0b3de858cb",
+   "text": "We don't throw the dead away.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "cbad4c2ad23",
+   "text": "We bury them with respect.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.46
+  },
+  {
+   "id": "c4d831c1e2a",
+   "text": "And then we walk on.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.99
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "Four things that have to die",
+   "len": 4.6
+  },
+  {
+   "id": "c5326f14201",
+   "text": "So what exactly has to die?",
+   "th": [
+    "grief"
+   ],
+   "big": "has to die",
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "ccd1db249b8",
+   "text": "It's different for everyone.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c2cf1ffb0d7",
+   "text": "But there are four things that come up again and again.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.99
+  },
+  {
+   "id": "c85e86e6445",
+   "text": "The first is the old story.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c3f3f662896",
+   "text": "The sentence you've been telling yourself for years about who you are.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "cdbc46229b4",
+   "text": "I'm not the kind of person who.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c9a160b4e34",
+   "text": "I've always been bad at.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c4474be609d",
+   "text": "People like me don't.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c659a597361",
+   "text": "That story was useful once.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c2cfd9ce77b",
+   "text": "It made the world predictable.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "cdab8bfa459",
+   "text": "But you can't build a new life on an old sentence.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c6370a02079",
+   "text": "It has to go.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.99
+  },
+  {
+   "id": "c18a78b4b90",
+   "text": "The second is the old identity in other people's eyes.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c88ca96a5fd",
+   "text": "Some people will only ever see the version of you they first met.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c55fc3b0f0d",
+   "text": "You can't control that.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c235626cb1f",
+   "text": "What you can do is stop performing that version for them.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "cbc3ee792be",
+   "text": "Stop shrinking to fit their memory of you.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c781ba7cfd6",
+   "text": "You may lose some relationships this way.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "ca99e791fc6",
+   "text": "Others will grow and surprise you.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c17b6c78944",
+   "text": "But you cannot keep playing an old role and expect to become someone new.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.99
+  },
+  {
+   "id": "c586b38dd03",
+   "text": "The third is the old comforts.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c359691e1c0",
+   "text": "The rituals that numb you.",
+   "th": [
+    "ritual",
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c0d29d15f7c",
+   "text": "The evening scroll.",
+   "th": [
+    "sunrise",
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "cd466cc6495",
+   "text": "The same shows.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c6d5be1a251",
+   "text": "The same drinks.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c95b9c1b1d8",
+   "text": "The same conversations that go nowhere.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c5408ae14e8",
+   "text": "These are the things that keep the old self fed.",
+   "th": [
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c62bbc06919",
+   "text": "You don't have to give them all up at once, but you will have to stop feeding them every day.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.99
+  },
+  {
+   "id": "cda33c883a9",
+   "text": "And the fourth is the hardest.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "ccbebb16e04",
+   "text": "The old dream.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c81d3f6dcd5",
+   "text": "Sometimes the self that has to die is the one that wanted something you no longer truly want.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c8872c35fd3",
+   "text": "The career you chose to impress someone.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c9b0198e6ed",
+   "text": "The life you thought you were supposed to have.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c8dd964f509",
+   "text": "Jung's Siegfried.",
+   "th": [
+    "fall",
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "ce1caf366ea",
+   "text": "The heroic picture that was never really you.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c029ed3ba84",
+   "text": "Letting that die can feel like failure.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.46
+  },
+  {
+   "id": "c069ae7eded",
+   "text": "But often, it's the moment the real path finally opens.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.99
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "Becoming ashes",
+   "len": 4.6
+  },
+  {
+   "id": "c5badb22733",
+   "text": "So how do you actually let it happen?",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c0e21ffe670",
+   "text": "Here are four practices.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "cb7b688ea8b",
+   "text": "The first is to name the death.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c314a1d1c5a",
+   "text": "Say it plainly to yourself.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c6850f3cf84",
+   "text": "I am leaving the old version of me behind.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c0401b66180",
+   "text": "Write it down if it helps.",
+   "th": [
+    "letter"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "ce4f96ba36e",
+   "text": "Our minds take endings more seriously when they are named.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cabc40a98f3",
+   "text": "The old rituals always marked the moment of separation.",
+   "th": [
+    "threshold",
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c0059224541",
+   "text": "You can mark yours.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "c8d9564a3bf",
+   "text": "The second is to remove one thing.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cdd9182dea0",
+   "text": "Choose one ritual that feeds the old self, the habit, the place, the evening routine, and stop it.",
+   "th": [
+    "ritual",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c93e923ca50",
+   "text": "Just one.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c70d0a8016b",
+   "text": "Don't replace it straight away.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c875719e139",
+   "text": "Let there be an empty space.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cccfddddd06",
+   "text": "The emptiness is uncomfortable, and that's the point.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c55b47b5241",
+   "text": "It's room for something new.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "c80ee4d26d2",
+   "text": "The third is to endure the blackening.",
+   "th": [
+    "alchemy",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c1961152f9d",
+   "text": "When the in between gets hard, and it will, don't rush back to the old life just to stop the discomfort.",
+   "th": [
+    "threshold",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cdf9c22ca9c",
+   "text": "Remind yourself where you are.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cea81273838",
+   "text": "On the threshold.",
+   "th": [
+    "threshold"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c1731d8215e",
+   "text": "In the chrysalis.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "ca47d309dc5",
+   "text": "In the nigredo.",
+   "th": [
+    "alchemy"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c75582f47f8",
+   "text": "This part is supposed to feel like this.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cc7416d7e10",
+   "text": "Keep showing up for the small things, sleep, food, movement, work, while the big things reorganise in the dark.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "ca82e477ec6",
+   "text": "And the fourth is to build the new rituals slowly.",
+   "th": [
+    "ritual"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cc37fea52d7",
+   "text": "The imaginal cells don't build the whole butterfly at once.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "ca93b32fa64",
+   "text": "They start with small pieces.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cb5afcf5bd1",
+   "text": "You can do the same.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "ce830f92b7e",
+   "text": "One new habit that belongs to the person you're becoming.",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c5ca7880bb6",
+   "text": "One new friendship.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c407b47ad0b",
+   "text": "One new way of speaking about yourself.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cece8eb5df2",
+   "text": "Small, repeated, patient.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "cd84195616c",
+   "text": "Friedrich Nietzsche put it in one of the most famous lines he ever wrote.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "cc44c9387c6",
+   "text": "You must be ready to burn yourself in your own flame.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c505b9681d9",
+   "text": "How could you rise anew if you have not first become ashes?",
+   "th": [
+    "fire"
+   ],
+   "big": "become ashes",
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "c2849f7f9c1",
+   "text": "And elsewhere he wrote something simpler, and just as true.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.42
+  },
+  {
+   "id": "c82059200c9",
+   "text": "The snake that cannot shed its skin perishes.",
+   "th": [
+    "snake"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.9
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "The afternoon of life",
+   "len": 4.6
+  },
+  {
+   "id": "c0c82d712eb",
+   "text": "Let's end where Jung ended.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "c12ab77aa80",
+   "text": "Late in his life, Jung wrote an essay called The Stages of Life.",
+   "th": [
+    "sage",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c78c3f8e479",
+   "text": "In it, he said something that has stayed with people for almost a hundred years.",
+   "th": [
+    "people"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "cc7159843ee",
+   "text": "We cannot live the afternoon of life according to the programme of life's morning.",
+   "th": [
+    "sunrise"
+   ],
+   "big": "the afternoon of life",
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c397a5386ca",
+   "text": "For what was great in the morning will be little at evening.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c490d8ed2e2",
+   "text": "And what in the morning was true will at evening have become a lie.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "ce7913fd78b",
+   "text": "You don't have to be old for this to apply.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c7ebd5d4189",
+   "text": "Every time you outgrow a version of yourself, you move from one morning into another afternoon.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "cb5423f86f1",
+   "text": "And the programme that worked before, the old story, the old comforts, the old dream, simply stops being true.",
+   "th": [
+    "sunrise",
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "cfa72aa9016",
+   "text": "You can fight that.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c6325982adb",
+   "text": "You can keep the old self on life support for years, visiting it every evening, wondering why nothing changes.",
+   "th": [
+    "sunrise",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c10bd1f775c",
+   "text": "Or you can let it die.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c42c33585f7",
+   "text": "Grieve it.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c438078600c",
+   "text": "Thank it.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "cda8143499e",
+   "text": "Walk through the dark stage with patience.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c004d8b46fe",
+   "text": "And let what has been waiting inside you all along finally take shape.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "c19b5ca8d7d",
+   "text": "The caterpillar doesn't know it's becoming a butterfly.",
+   "th": [
+    "metamorph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c223b1f9ac7",
+   "text": "From the inside, it only knows that it's dissolving.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "c83b723cf21",
+   "text": "You may not be able to see what you're becoming yet either.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "cc209bc71e9",
+   "text": "But if your old life is coming apart, if nothing tastes the way it used to, if you feel lost on a threshold you don't recognise, take heart.",
+   "th": [
+    "threshold",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "c0a46c1190c",
+   "text": "That isn't the end of you.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.42
+  },
+  {
+   "id": "cc91fe95d1b",
+   "text": "It's the end of who you used to be.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "cf27f5d5db1",
+   "text": "And that is exactly where every new life begins.",
+   "th": [
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.9
+  },
+  {
+   "id": "c9149d06a08",
+   "text": "So tell me.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.42
+  },
+  {
+   "id": "c40673f1d8c",
+   "text": "What is one part of your old self that you're letting die right now?",
+   "th": [
+    "grief",
+    "ruin"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.42
+  },
+  {
+   "id": "c42670a8d41",
+   "text": "An old story, an old habit, an old dream?",
+   "th": [
+    "habit"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.42
+  },
+  {
+   "id": "ccb4d61f924",
+   "text": "Write it in the comments, in one or two words.",
+   "th": [
+    "letter"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.42
+  },
+  {
+   "id": "c4760609448",
+   "text": "Sometimes saying it out loud is the first part of the burial.",
+   "th": [
+    "grief"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.42
+  },
+  {
+   "id": "c362b4f97d6",
+   "text": "And the first step of the walk away.",
+   "th": [
+    "fog"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.9
+  }
+ ]
+}
