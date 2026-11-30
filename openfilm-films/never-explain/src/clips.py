@@ -51,6 +51,8 @@ C = {
  "44": (0, None, "1080:608:0:236"),
  "46": (0, None, "1916:1078:0:0"),
  "47": (0, None, "1440:810:0:135"),
+ "39": (0, None, "1724:970:0:54"),        # game footage, night forest walk
+ "45": (0, None, "1440:810:0:135"),
 }
 ONLY = sys.argv[2:]
 for k, (a, b, crop) in C.items():

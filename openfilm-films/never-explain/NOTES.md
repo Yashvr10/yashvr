@@ -21,4 +21,6 @@
 - Batch 3: 6 links, downloading slowly because of the rate limit.
 - Batch 2 retries: 3 of 4 got through (16, 20, 25); 29 (DehNqwnKdwj) still queued.
 - Batch 4: 12 links, queued in the same slow worker.
-- Running total of owner's clips (cleaned): 9:30 (27 clips).
+- Batches 3 and 4: all 18 downloaded (plus batch 2's DehNqwnKdwj). Trims: 36 ends on a drawing promo (cut at 45 s),
+  43 has an Arabic text overlay from 18 s (cut). Crops: 42's "xraze7.ae" watermark. 39 is video-game footage.
+- Running total of owner's clips (cleaned): 18:18 (46 clips).
