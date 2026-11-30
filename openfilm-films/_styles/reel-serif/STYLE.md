@@ -24,3 +24,13 @@ Our videos stay 16:9, 1920x1080.
 - A 2-3 frame exposure dip/flash on some cuts (frame darkens ~15 %, then cut).
 - Occasional red/amber film-burn light leak sweeping across a cut (for big moments only).
 - Slow push-in on each still; occasional quick punch-in (scale jump) on an emphasised word.
+
+## Collage-stack transition (second reference reel, owner 2026-11-30)
+Owner: use it for about 40 % of the painting transitions in "Never Explain Your Plans"; the rest normal cuts.
+- Black background. Paintings shown as small framed cards (~35-45 % of frame height), each with a thin warm-brown
+  1-2 px border and a soft drop shadow; never full-bleed during the stack.
+- Cards POP on with a hard cut (no fade, slide or scale), every ~0.3-1 s, on the beat of the words.
+- Each new card overlaps the previous one, offset diagonally by ~25-40 % of a card; sometimes in front, sometimes tucked
+  behind. A cluster builds to 2-4 cards (occasionally a small round coin-like detail crop or a dark text card).
+- Then a hard cut to a fresh single card, centred, and a new cluster builds.
+- Slight slow drift of the whole cluster is fine; the cards themselves stay still.

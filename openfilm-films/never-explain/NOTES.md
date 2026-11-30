@@ -3,7 +3,9 @@
 - Request: relayed from the strategy session (script on claude/bold-knuth-7cvj9w,
   channel/batch-2026-11-29/video-07-never-explain-your-plans/).
 - Captions, typography and transitions: follow ../_styles/reel-serif/STYLE.md (the owner's reference reel).
-- Pictures: a MIX of the clips the owner will send and public-domain paintings (owner, 2026-11-30).
+- Pictures: a MIX of the clips the owner sends and public-domain paintings (owner, 2026-11-30). Owner's clips for
+  the scenes they fit; paintings for all the rest. Painting transitions: the collage-stack transition (see the
+  style note) about 40 % of the time, normal cuts/flicker the rest.
   Do not source film clips anywhere else; use only the owner's clips.
 - 16:9, 1920x1080. Never post or upload.
 
@@ -17,4 +19,6 @@
   4 hit Instagram's anonymous rate limit (DeVI1YSSKhu, DfiozHOopeO, DcbXeOiNvmF, DehNqwnKdwj): retrying.
   DfCp2yaoMMn is restricted to logged-in viewers: can't be downloaded.
 - Batch 3: 6 links, downloading slowly because of the rate limit.
-- Running total of owner's clips (cleaned): 7:53 (24 clips).
+- Batch 2 retries: 3 of 4 got through (16, 20, 25); 29 (DehNqwnKdwj) still queued.
+- Batch 4: 12 links, queued in the same slow worker.
+- Running total of owner's clips (cleaned): 9:30 (27 clips).
