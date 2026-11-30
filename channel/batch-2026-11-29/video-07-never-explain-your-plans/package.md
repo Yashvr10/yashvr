@@ -1,4 +1,4 @@
-# Package: video 07 (thumbnail: owner supplies)
+# Package: video 07 (thumbnail: thumbnail.jpg, the owner's image trimmed 32 px each side to 16:9; the untouched original is thumbnail-original.jpg)
 
 ## Title (pick one; A is recommended)
 A. Never Explain Your Plans
