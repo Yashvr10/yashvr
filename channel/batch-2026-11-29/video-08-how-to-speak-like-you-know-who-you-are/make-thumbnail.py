@@ -1,3 +1,4 @@
+# run: python3 make-thumbnail.py thumbnail.jpg 145 192 2.0  (size, centre y, hair feather)
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 W,H=1280,720
