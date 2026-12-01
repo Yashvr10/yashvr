@@ -3,8 +3,8 @@
 #     ceiling, illuminated manuscripts for Jung's years in the depths, lamps burning late), plus the owner's own clips only
 #     if they send clips for this video (src/clip-tags.json; none from an earlier video);
 #   - normal cuts, push-ins and slow pans, some cuts a 3-frame exposure flicker; no collage stack;
-#   - captions as in "Your Old Self Has to Die": EB Garamond 60 white with a soft outline and shadow, a few Pinyon
-#     Script accent phrases, Bodoni Moda chapter cards;
+#   - captions in the owner's reference reel style (2026-12-01): small plain white sans, lower case, low in the picture,
+#     accent phrases as a whole caption in yellow; Bodoni Moda chapter cards;
 #   - look: warm, muted, dark ("quiet fire"); any owner's clips keep their colour, muted, with film grain; the whole
 #     film inset on black with 40 px rounded corners.
 # Music: Kevin MacLeod (CC BY 4.0).
@@ -216,27 +216,28 @@ def shots():
     print(len(lst), "shots")
 
 def ass():
+    """Captions in the owner's reference reel style (2026-12-01, reel DfxF1TVzOW2): plain white sans (Inter, like Helvetica),
+    lower case, small, centred low in the picture, short phrases that wrap onto a second line, a soft fade in; the
+    accent phrase is a whole caption in yellow, sentence case. Chapter cards stay Bodoni Moda."""
     P = json.load(open("src/plan.json"))
     ts = lambda t: f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
-    out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
+    out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           "Style: Cap,EB Garamond,60,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H50000000,0,0,0,0,100,100,0.3,0,1,1.4,2.5,5,200,200,0,1",
-           "Style: Acc,Pinyon Script,190,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H64000000,0,0,0,0,100,100,0,0,1,1,3,5,100,100,0,1",
+           "Style: Cap,Inter,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,1.2,2,560,560,110,1",
+           "Style: Acc,Inter,50,&H003CD2E6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,1.2,2,560,560,110,1",
            "Style: Num,Bodoni Moda,120,&H00C0DCE9,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
            "Style: Title,Bodoni Moda,32,&H00C0DCE9,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,13,0,1,0,0,5,300,300,0,1",
            "Style: End,Bodoni Moda,46,&H00C0DCE9,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,5,40,40,0,1", "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     big = {v["id"]: v.get("big") for v in P["vo"]}; done = set()
     for c in P["caps"]:
-        b = big.get(c["line"]); low = " " + c["text"].lower() + " "
+        b = big.get(c["line"]); low = " " + c["text"].lower() + " "; txt = c["text"]
         if b and c["line"] not in done and f" {max(re.findall(r'[a-z]+', b.lower()), key=len)} " in low:
             done.add(c["line"])
-            fs = min(190, int(1500 / (0.40 * len(b))))     # long phrases get smaller so they fit the frame
-            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'] + 0.4)},Acc,,0,0,0,,{{\\pos(960,450)\\fs{fs}\\fad(300,400)}}{b.lower()}")
-            out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\pos(960,640)\\fs50\\fad(150,150)}}{c['text']}")
+            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'])},Acc,,0,0,0,,{{\\fad(200,120)}}{txt[:1].upper() + txt[1:]}")
         else:
-            out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\fad(150,150)}}{c['text']}")
+            out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\fad(200,120)}}{txt}")
     for c in P["chaps"]:
         out.append(f"Dialogue: 1,{ts(c['at'] + 0.3)},{ts(c['end'] - 0.2)},Num,,0,0,0,,{{\\pos(960,470)\\fad(500,400)}}{c['num']}")
         out.append(f"Dialogue: 1,{ts(c['at'] + 0.3)},{ts(c['end'] - 0.2)},Title,,0,0,0,,{{\\pos(960,620)\\fad(500,400)}}{c['title'].upper()}")
