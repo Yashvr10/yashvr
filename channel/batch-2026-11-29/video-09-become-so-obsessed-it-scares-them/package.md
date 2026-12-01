@@ -1,4 +1,4 @@
-# Package: video 09 (thumbnail: thumbnail.jpg, fire swordsman | raised centre portrait card | straw-hat samurai, 1280x720)
+# Package: video 09 (thumbnail: thumbnail.jpg = eyes-stack 01, three stacked eye strips; earlier raised-portrait version kept as thumbnail-earlier-raised-portrait.jpg)
 
 ## Title (pick one; A is recommended)
 A. Become So Obsessed It Scares Them
