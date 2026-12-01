@@ -10,6 +10,7 @@
   - Settings: public, category EDUCATION, madeForKids false, isAiGeneratedContent true (generated voice).
   - Title / description / tags: from the video's package.md. Paste OpenFilm's music (CC BY) and
     art credits into the description; final chapter timestamps from OpenFilm.
-  - Thumbnail: the owner's, if one has been supplied for that video; otherwise upload without one and
-    tell the owner to add it in YouTube Studio.
+  - Thumbnail: WAIT for the owner's thumbnail before uploading (owner, 1 Dec 2026: "just wait for
+    thumbnail"). When the video is done but no thumbnail has arrived, tell the owner it's ready and
+    upload as soon as the thumbnail comes.
   - After posting: confirm it published, record the link in package.md, tell the owner.
