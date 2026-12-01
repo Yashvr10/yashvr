@@ -45,7 +45,7 @@ C = {
  "36": (0, None, "1440:810:0:135"),
  "37": (0, None, "640:360:0:60"),
  "38": (0, None, "1620:911:0:85"),
- "39": (0, None, "1760:990:40:45"),       # black bar on the right cropped away
+ "39": (0, None, "1400:788:250:146"),      # 4:3 picture inside black side bars
  "40": (0, None, "714:402:3:0"),          # black and white in the source
  "41": (0, None, "720:405:0:120"),        # square; "THESCENESOFCINEMA" watermark at the bottom cropped away
  "42": (0, None, "1080:608:0:657"),       # vertical; band y 574-1390
