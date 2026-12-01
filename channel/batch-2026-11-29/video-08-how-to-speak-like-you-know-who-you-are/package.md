@@ -12,18 +12,18 @@ In a 1978 courtroom experiment, the same testimony was judged more credible when
 
 In this video:
 0:00 They hear who you are
-— Powerful and powerless speech
-— The myth of seven percent
-— Demosthenes and the pebbles
-— The voice of the person you're becoming
-— Say less
-— The habits that give you away
-— The power of the pause
-— Your voice itself
-— The counterfeit voice
-— Five changes, starting today
-— Speak as the person you're becoming
-(Chapter timestamps get filled in from the final render.)
+2:17 Powerful and powerless speech
+4:20 The myth of seven percent
+6:02 Demosthenes and the pebbles
+8:01 The voice of the person you're becoming
+9:47 Say less
+11:54 The habits that give you away
+14:06 The power of the pause
+16:04 Your voice itself
+17:51 The counterfeit voice
+19:32 Five changes, starting today
+21:21 Speak as the person you're becoming
+(Final render: 23:13.)
 
 Referenced: Erickson, Lind, Johnson & O'Barr, Journal of Experimental Social Psychology (1978); Klofstad, Anderson & Peters, "Sounds like a winner", Proceedings of the Royal Society B (2012); Clark & Fox Tree, "Using uh and um in spontaneous speaking", Cognition (2002); Albert Mehrabian (1967); Plutarch, Life of Demosthenes; Quintilian, Institutio Oratoria XII; Diogenes Laertius 7.23; Epictetus, Enchiridion 33; Marcus Aurelius, Meditations 1.7; Daryl Bem (1972).
 
@@ -33,3 +33,6 @@ Write one sentence you believe in, in the comments. No "I think", no "maybe", no
 
 ## Tags
 how to speak like you know who you are, how to speak with confidence, how to speak articulately, how to sound confident, stop sounding unsure, powerful speech, powerless speech, confident voice, the power of the pause, filler words, how to stop saying um, demosthenes, stoicism, epictetus, identity shift, reinvent yourself, self improvement, communication skills, quiet confidence, the man you are becoming
+
+## Upload
+- Scheduled via Metricool on 1 Dec 2026 for 22:35 IST under the standing order: public, 720p, thumbnail.jpg, Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 449745527. Contains about 11.2 min of the owner's film/TV clips, so Content ID claims are likely.
