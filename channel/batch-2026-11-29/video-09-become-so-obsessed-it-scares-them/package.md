@@ -12,18 +12,18 @@ Newton said he made his discoveries "by thinking on it continually". Marie Curie
 
 In this video:
 0:00 Motivation is not enough
-— Why motivation fails
-— By thinking on it continually
-— The bus ticket theory
-— Two kinds of passion
-— What obsession actually builds
-— Jung's years in the depths
-— The price
-— Finding your obsession
-— Aiming it well
-— Why it scares them
-— The thing you can't put down
-(Chapter timestamps get filled in from the final render.)
+1:58 Why motivation fails
+3:50 By thinking on it continually
+5:54 The bus ticket theory
+7:52 Two kinds of passion
+10:01 What obsession actually builds
+12:11 Jung's years in the depths
+14:10 The price
+16:06 Finding your obsession
+18:04 Aiming it well
+19:58 Why it scares them
+21:38 The thing you can't put down
+(Final render: 23:27.)
 
 Referenced: Vallerand et al., Journal of Personality and Social Psychology (2003); Ericsson, Krampe & Tesch-Römer, Psychological Review (1993); Mihaly Csikszentmihalyi, Flow (1990); Paul Graham, "The Bus Ticket Theory of Genius" (2019) and "The Top Idea in Your Mind" (2010); C. G. Jung, Memories, Dreams, Reflections; Seneca, Letters 1.
 
@@ -33,3 +33,6 @@ What does your mind keep drifting back to? Write it in the comments.
 
 ## Tags
 become so obsessed it scares them, obsession, how to become obsessed, motivation vs obsession, harmonious passion, obsessive passion, deliberate practice, flow state, bus ticket theory, isaac newton, marie curie, carl jung red book, discipline, self improvement, identity shift, impossible to possible, become limitless, motivation, the man you are becoming, how to stay consistent
+
+## Upload
+- Scheduled via Metricool on 2 Dec 2026 for 05:08 IST at the owner's instruction: public, 720p, thumbnail.jpg (eyes stack 01), Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 450242186. Contains about 11 min of the owner's film/TV/anime clips, so Content ID claims are likely.
