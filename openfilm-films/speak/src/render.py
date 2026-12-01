@@ -39,7 +39,7 @@ POS = [(960, 560), (1150, 560), (770, 560), (960, 690), (1180, 640), (740, 640)]
 
 def grade(kind, ch):
     if kind == "clip":   # the owner's clips: their own colour, gently muted and filmic, with grain (added per shot)
-        return "eq=contrast=1.05:saturation=0.72:gamma=0.97,colorbalance=rs=0.02:bs=-0.02:rm=0.02:bm=-0.02,noise=alls=12:allf=t"
+        return "eq=contrast=1.05:saturation=0.72:gamma=0.97,colorbalance=rs=0.02:bs=-0.02:rm=0.02:bm=-0.02"   # grain added in the final pass
     lift = 0.03 if ch >= 10 else 0.0   # a little warmer and lighter toward the end
     return (f"eq=contrast=1.07:saturation={0.62 + lift:.2f}:gamma={0.95 + lift:.2f},"
             "colorbalance=rs=0.05:gs=0.01:bs=-0.05:rm=0.05:gm=0.01:bm=-0.05:rh=0.03:bh=-0.03")
@@ -250,11 +250,21 @@ def frame_png():
     hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rounded_rectangle([X, Y, W - X - 1, H - Y - 1], RAD, fill=0)
     m.putalpha(hole); m.save(f"{R}/frame.png")
 
+def clip_spans():
+    """The owner's clips get heavier grain: an enable expression covering every clip shot (adjacent shots merged)."""
+    sp = []
+    for s in json.load(open("src/plan.json"))["shots"]:
+        if s["kind"] != "clip": continue
+        a, b = s["at"], s["at"] + s["len"]
+        if sp and a - sp[-1][1] < 0.05: sp[-1][1] = b
+        else: sp.append([a, b])
+    return "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in sp)
+
 def video(out):
     ass(); frame_png(); fonts = os.path.abspath("fonts")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-f", "concat", "-safe", "0", "-i", f"{R}/shots.txt", "-i", f"{R}/sound.wav",
         "-loop", "1", "-i", f"{R}/frame.png",
-        "-filter_complex", f"[0:v]noise=alls=6:allf=t+u,vignette=PI/5,subtitles={R}/captions.ass:fontsdir={fonts},"
+        "-filter_complex", f"[0:v]noise=alls=6:allf=t+u,noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,subtitles={R}/captions.ass:fontsdir={fonts},"
                            f"scale=1824:1026,pad=1920:1080:48:27:black[p];[p][2:v]overlay=shortest=1[v]",
         "-map", "[v]", "-map", "1:a", "-r", str(FPS), "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "2200k", "-bufsize", "4400k",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
