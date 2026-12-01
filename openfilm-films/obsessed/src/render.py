@@ -132,6 +132,8 @@ def plan():
             cur.append(i)
             if len(cur) >= 7 or len(" ".join(words[j] for j in cur)) > 40 or re.search(r"[.?!:;,]$", w): groups.append(cur); cur = []
         if cur: groups.append(cur)
+        if len(groups) > 1 and len(groups[-1]) == 1 and len(groups[-2]) < 9:   # no one-word tail on its own
+            tail = groups.pop(); groups[-1] += tail
         for gi, g in enumerate(groups):
             a = start + ws[g[0]]["start"]; b = start + ws[groups[gi + 1][0]]["start"] if gi + 1 < len(groups) else start + ws[g[-1]]["end"] + 0.25
             txt = []
@@ -185,11 +187,12 @@ def audio():
     sh("ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", f"{R}/sound.raw", "-af", ln, "-ar", str(SR), f"{R}/sound.wav"); os.remove(f"{R}/sound.raw")
     print("sound.wav", round(N / SR, 1), "s, measured", j["input_i"], "LUFS before")
 
-def shots():
+def shots(i0=0, i1=None):
     P = json.load(open("src/plan.json")); os.makedirs(f"{R}/shots", exist_ok=True); lst = []
+    i1 = len(P["shots"]) if i1 is None else i1
     for i, s in enumerate(P["shots"]):
         f = f"{R}/shots/{i:05d}.mp4"; lst.append(f"file '{os.path.abspath(f)}'")
-        if os.path.exists(f): continue
+        if os.path.exists(f) or not i0 <= i < i1: continue
         n = round(s["len"] * FPS); L = n / FPS
         post = []
         if s.get("flick"): post.append("fade=in:st=0:d=0.1")              # 3-frame exposure dip on the cut
@@ -271,5 +274,29 @@ def video(out):
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
     if r.returncode: raise SystemExit("video failed")
 
+def part(n, i0, i1):
+    """Low-disk render: shots i0..i1-1 finished (grain, captions, frame) as .render/part{n}.mp4, video only; the
+    timestamps are shifted to the film's clock so the captions and the clip grain land where they belong."""
+    P = json.load(open("src/plan.json")); ass(); frame_png(); fonts = os.path.abspath("fonts"); t0 = P["shots"][i0]["at"]
+    lst = [f"file '{os.path.abspath(f'{R}/shots/{i:05d}.mp4')}'" for i in range(i0, i1)]
+    open(f"{R}/part{n}.txt", "w").write("\n".join(lst) + "\n")
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-f", "concat", "-safe", "0", "-i", f"{R}/part{n}.txt",
+        "-loop", "1", "-i", f"{R}/frame.png",
+        "-filter_complex", f"[0:v]setpts=PTS+{t0}/TB,noise=alls=6:allf=t+u,noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,"
+                           f"subtitles={R}/captions.ass:fontsdir={fonts},setpts=PTS-STARTPTS,"
+                           f"scale=1824:1026,pad=1920:1080:48:27:black[p];[p][1:v]overlay=shortest=1[v]",
+        "-map", "[v]", "-r", str(FPS), "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "2000k", "-bufsize", "4000k",
+        "-pix_fmt", "yuv420p", "-an", f"{R}/part{n}.mp4"])
+    if r.returncode: raise SystemExit("part failed")
+
+def mux(out, n):
+    open(f"{R}/parts.txt", "w").write("".join(f"file '{os.path.abspath(f'{R}/part{i}.mp4')}'\n" for i in range(1, n + 1)))
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{R}/parts.txt", "-i", f"{R}/sound.wav",
+        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
+    if r.returncode: raise SystemExit("mux failed")
+
 if __name__ == "__main__":
+    if sys.argv[1] == "shots" and len(sys.argv) > 2: shots(int(sys.argv[2]), int(sys.argv[3])); raise SystemExit
+    if sys.argv[1] == "part": part(int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])); raise SystemExit
+    if sys.argv[1] == "mux": mux(sys.argv[2], int(sys.argv[3])); raise SystemExit
     {"plan": plan, "audio": audio, "shots": shots, "ass": ass, "frame": frame_png}.get(sys.argv[1], lambda: video(sys.argv[2]))()
