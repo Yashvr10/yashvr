@@ -1,0 +1,17 @@
+{
+ "quiet":   [12, ["interior with a lamp", "candlelight", "night interior", "empty room", "still life with candle"]],
+ "fire":    [10, ["fire", "flames", "forge fire", "furnace", "torch", "burning"]],
+ "forge":   [12, ["blacksmith", "forge", "workshop", "anvil", "carpenter", "craftsman at work", "foundry"]],
+ "crowd":   [8,  ["crowd", "mocking", "the critics", "gossip", "laughing men", "spectators"]],
+ "night":   [10, ["man reading by candlelight", "night", "moonlight", "lamp", "nocturne", "scholar by candlelight"]],
+ "price":   [8,  ["exhaustion", "melancholy", "the sick man", "despair", "fatigue", "sleeping man"]],
+ "road":    [6,  ["road", "path", "sunrise", "mountain path", "traveller"]],
+ "flow":    [8,  ["artist at work", "musician", "violinist", "the sculptor", "painter in his studio", "absorbed"]],
+ "newton":  [6,  ["Isaac Newton", "Newton", "prism", "telescope", "astronomer", "scientist"]],
+ "lab":     [6,  ["chemist", "laboratory", "alchemist", "Curie", "chemical laboratory", "physicist"]],
+ "artist":  [8,  ["Michelangelo", "Sistine", "fresco", "sculptor carving marble", "painter on scaffold", "artist studio"]],
+ "depths":  [8,  ["illuminated manuscript", "mandala", "vision", "dream", "astrological diagram", "cosmos"]],
+ "curious": [6,  ["boy reading", "child with book", "collector", "curiosity cabinet", "the scholar", "naturalist"]],
+ "study":   [6,  ["scholar in his study", "man writing", "mathematician", "philosopher", "the reader"]],
+ "sage":    [3,  ["Seneca", "philosopher writing", "Stoic"]]
+}
