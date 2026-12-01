@@ -1,0 +1,99 @@
+{
+ "lab": [
+  8,
+  [
+   "alchemist",
+   "the alchemist",
+   "air pump",
+   "experiment with a bird",
+   "astronomer",
+   "geographer",
+   "the anatomist",
+   "orrery"
+  ]
+ ],
+ "newton": [
+  4,
+  [
+   "philosopher lecturing on the orrery",
+   "mathematician",
+   "scientist at work",
+   "Newton"
+  ]
+ ],
+ "price": [
+  6,
+  [
+   "sleeping man",
+   "old man asleep",
+   "the sick",
+   "exhausted",
+   "weary",
+   "solitude"
+  ]
+ ],
+ "quiet": [
+  6,
+  [
+   "lamp",
+   "reading by lamplight",
+   "night study",
+   "candle",
+   "interior at night"
+  ]
+ ],
+ "curious": [
+  4,
+  [
+   "child reading",
+   "boy with a book",
+   "young scholar",
+   "boy drawing"
+  ]
+ ],
+ "crowd": [
+  4,
+  [
+   "spectators",
+   "the mockers",
+   "laughter",
+   "onlookers"
+  ]
+ ],
+ "fire": [
+  4,
+  [
+   "blaze",
+   "conflagration",
+   "bonfire",
+   "volcano"
+  ]
+ ],
+ "road": [
+  4,
+  [
+   "mountain",
+   "climber",
+   "dawn",
+   "path through the woods"
+  ]
+ ],
+ "flow": [
+  4,
+  [
+   "violinist",
+   "the violin player",
+   "the sculptor",
+   "the engraver"
+  ]
+ ],
+ "study": [
+  4,
+  [
+   "scholar",
+   "man writing at a desk",
+   "the writer",
+   "Saint Jerome"
+  ]
+ ]
+}
