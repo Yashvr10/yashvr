@@ -1,0 +1,3529 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "Motivation is not enough",
+   "len": 4.2
+  },
+  {
+   "id": "c2648d9c7ca",
+   "text": "Motivation gets you started.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb03da2edae",
+   "text": "Obsession is what finishes.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c267ef49c75",
+   "text": "Everyone has felt motivation.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c2581245a34",
+   "text": "You watch a video, read a story, see someone who has built the life you want, and something lights up inside you.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd7f2528e45",
+   "text": "For a day, maybe a week, you're on fire.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cdf85a3e1ec",
+   "text": "You wake up early.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c6eaa003a51",
+   "text": "You make plans.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c3fa8f33876",
+   "text": "You tell yourself this time is different.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c08e22f40e6",
+   "text": "And then it fades.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c479c2b3218",
+   "text": "Not because you're weak, but because motivation is a feeling, and feelings change.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb5f382e4d2",
+   "text": "They rise and fall with your sleep, your mood, the weather, the last thing someone said to you.",
+   "th": [
+    "night",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c03b3ca6a4a",
+   "text": "Building anything difficult on a feeling is like building a house on a tide.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce85c1971ae",
+   "text": "The people who do things that look impossible from the outside, who build what nobody thought could be built, who become what nobody thought they could become, are rarely running on motivation.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c4a04847ab1",
+   "text": "They're running on something stranger and more powerful.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf05df51bf5",
+   "text": "Something that keeps going on the days the feeling doesn't come.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cc044b9d6f8",
+   "text": "Something that makes the people around them a little uneasy.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c0093179ed1",
+   "text": "Obsession.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce255112b66",
+   "text": "This video is about one idea.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cadd16b541d",
+   "text": "Motivation gets you started, but obsession is what turns the impossible into the possible.",
+   "th": [
+    "fire",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd67719a3b2",
+   "text": "And the right kind of obsession, aimed well, doesn't burn you out.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c057ae82abf",
+   "text": "It builds you.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ca8c1828b34",
+   "text": "We'll look at how some of history's greatest minds described their own obsessions.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c94321090c6",
+   "text": "At a research finding that splits passion into two kinds, one that lifts you and one that eats you.",
+   "th": [
+    "study",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c847051e6dc",
+   "text": "At what Carl Jung did during the most obsessive years of his life.",
+   "th": [
+    "depths",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf97ed4d837",
+   "text": "And at how to find, and aim, an obsession of your own.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Why motivation fails",
+   "len": 4.2
+  },
+  {
+   "id": "c2e677c491e",
+   "text": "Let's start by being honest about why motivation keeps failing us.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "cf37dd7fd6c",
+   "text": "Motivation is mostly about the reward.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cc3068ca1ce",
+   "text": "You imagine the finished result, the body, the business, the respect, and that image pulls you forward.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c3d0806d7c7",
+   "text": "The problem is that the reward is far away, and the work is right here.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c29f1f3b634",
+   "text": "On a cold morning, the image of a future you is weak, and the warm bed is strong.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c0559b485f3",
+   "text": "Most of the time, the bed wins.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c7ddcd328a8",
+   "text": "There's a second problem.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ca498265932",
+   "text": "Motivation needs to be refreshed.",
+   "th": [
+    "lab",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c371522bc74",
+   "text": "You need another video, another quote, another burst of inspiration to get going again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ceaa9b30c06",
+   "text": "You become dependent on the input, and the moment it stops, so do you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ca944739d81",
+   "text": "Obsession works differently.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c554cc1428b",
+   "text": "An obsessed person isn't mainly pulled by the reward.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c6ede4d1977",
+   "text": "They're pulled by the thing itself.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cefbcc915b7",
+   "text": "The problem.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cbe77f6da93",
+   "text": "The craft.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c6688f7220a",
+   "text": "The question they can't stop asking.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cda0078d626",
+   "text": "They don't need to be inspired to work on it, because not working on it feels worse.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c228869d009",
+   "text": "It's on their mind in the shower, on the walk, in the moment before sleep.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c278f22775c",
+   "text": "That's the difference.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccf708af86a",
+   "text": "Motivation is something you have to keep finding.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c779d257a42",
+   "text": "Obsession is something you have to try to put down, and can't.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ce1aba2a50b",
+   "text": "Seneca, the Roman philosopher, wrote in his very first letter to his friend Lucilius that nothing is truly ours except time.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ca7c02bb0f9",
+   "text": "Most people let it slip away in small pieces, a little here, a little there, without noticing.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cafdb386cdf",
+   "text": "The obsessed person is different.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c0db8b51d41",
+   "text": "Their time keeps flowing back to one place, again and again, without being forced.",
+   "th": [
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "By thinking on it continually",
+   "len": 4.2
+  },
+  {
+   "id": "c81efecd165",
+   "text": "There's a story told about Isaac Newton.",
+   "th": [
+    "newton"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cae64727eaf",
+   "text": "Someone once asked him how he had made his great discoveries about gravity and motion.",
+   "th": [
+    "newton",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c4b6b47fd20",
+   "text": "His answer, as it was reported by people who knew him, was simple.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1c6ac59968",
+   "text": "By thinking on it continually.",
+   "th": [
+    "quiet"
+   ],
+   "big": "thinking on it continually",
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c64a834ebe8",
+   "text": "Not by genius alone.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1a607512a3",
+   "text": "Not by a single flash of insight under an apple tree.",
+   "th": [
+    "newton"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c6221e059c9",
+   "text": "By returning to the same problem, over and over, for years, until it gave way.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c89a5cdf99f",
+   "text": "Newton was famously consumed by his work.",
+   "th": [
+    "newton"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c666158b681",
+   "text": "People who lived with him described how he would forget to eat, leaving meals untouched.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0d2d38e98e",
+   "text": "How he would sit on the edge of his bed half dressed, lost in thought.",
+   "th": [
+    "flow",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c4d05bbc5cb",
+   "text": "How his mind seemed always to be somewhere else, working on something no one around him could see.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c9b49b7b96a",
+   "text": "Marie Curie had a different kind of obsession, but just as fierce.",
+   "th": [
+    "lab",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c281549013e",
+   "text": "From eighteen ninety eight, she and her husband Pierre set out to isolate a new radioactive element they believed existed in a mineral called pitchblende.",
+   "th": [
+    "lab",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c390535f9cf",
+   "text": "They worked in a leaking, poorly heated shed.",
+   "th": [
+    "lab",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cc6ebf50730",
+   "text": "Marie spent years processing tonnes of the material, stirring huge vats with an iron rod nearly as big as herself, refining it again and again.",
+   "th": [
+    "lab",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1b9c581656",
+   "text": "In nineteen oh two, she finally isolated a tiny amount of radium chloride.",
+   "th": [
+    "lab",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cb1fe00a684",
+   "text": "A fraction of a gram, from tonnes of ore.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c9b9dbe2c7c",
+   "text": "Nobody needed to motivate her.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c904a1a33c2",
+   "text": "There was no audience.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c8d5dbfa9e7",
+   "text": "No one cheering.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c84375c6c7b",
+   "text": "Just a question she couldn't let go of, and the stubborn, almost unreasonable willingness to keep going until it was answered.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c7b98e3c362",
+   "text": "That's what obsession looks like from the inside.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1b831b22d2",
+   "text": "Not drama.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0d1ff6fa28",
+   "text": "Not intensity for its own sake.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cc6d77466b5",
+   "text": "A mind that keeps coming back to the same thing, long after everyone else has moved on.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "The bus ticket theory",
+   "len": 4.2
+  },
+  {
+   "id": "ced6d6baf2a",
+   "text": "The essayist Paul Graham once wrote something he called the bus ticket theory of genius.",
+   "th": [
+    "curious"
+   ],
+   "big": "bus ticket",
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c2bec3f8710",
+   "text": "He noticed that many great discoveries and achievements seem to come from people who were obsessively interested in something that other people found boring, or pointless, or strange.",
+   "th": [
+    "price",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cda8bfa20ff",
+   "text": "The way some people, as children, collect old bus tickets, sorting them, studying them, caring about them far more than makes any sense.",
+   "th": [
+    "study",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c30986d66b9",
+   "text": "Most obsessions like that lead nowhere.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c2594ea443b",
+   "text": "But some of them, he argued, turn out to be about something important that nobody else was paying attention to.",
+   "th": [
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c7937ce3a7b",
+   "text": "And because the obsessed person cared so much, for so long, about something no one else noticed, they ended up knowing more about it than anyone in the world.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c1f154291c7",
+   "text": "This changes how you should think about your own strange interests.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc4863fd3ad",
+   "text": "The thing you can't stop thinking about, the subject you read about late at night, the skill you practise when no one is asking you to, might look useless to the people around you.",
+   "th": [
+    "forge",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cf421e6243d",
+   "text": "They might even make fun of it.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c66f49b1ac4",
+   "text": "But the bus ticket theory says that's often exactly where something great begins.",
+   "th": [
+    "curious",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca697f2911b",
+   "text": "Obsession isn't about choosing the most impressive goal.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c0ecb60e8d0",
+   "text": "It's about noticing what already has a grip on you, and taking it seriously.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c3e65528c3a",
+   "text": "Graham also wrote about what he called the top idea in your mind.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cb049562eb0",
+   "text": "The thing your thoughts drift back to when they're free.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c2d64c1a646",
+   "text": "In the shower.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c22f9c758e2",
+   "text": "On a walk.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c80d9659826",
+   "text": "When you're falling asleep.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cd163bd048a",
+   "text": "He argued that you can't fully control what that idea is, but you can protect it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c10a7a43b9e",
+   "text": "You can stop filling every quiet moment with noise, so that your mind has room to keep working on the thing that matters.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Two kinds of passion",
+   "len": 4.2
+  },
+  {
+   "id": "c475ff5575f",
+   "text": "But obsession has a dark side.",
+   "th": [
+    "night",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c62afa7083d",
+   "text": "And this is where the research gets really interesting.",
+   "th": [
+    "study",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cb33dc0c5b0",
+   "text": "In two thousand and three, the Canadian psychologist Robert Vallerand and his colleagues published a study that has shaped decades of research on passion.",
+   "th": [
+    "lab",
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c999d9379ea",
+   "text": "They proposed that passion comes in two very different forms.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c68b6b7d1d6",
+   "text": "The first they called harmonious passion.",
+   "th": [
+    "price",
+    "crowd"
+   ],
+   "big": "harmonious",
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c1dc85cf418",
+   "text": "This is when you love an activity deeply, spend a great deal of time on it, and it becomes part of who you are, but you chose it freely, and it lives in balance with the rest of your life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cad41645035",
+   "text": "You can put it down when you need to.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cb779f17419",
+   "text": "You can rest.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cc2ab454ed7",
+   "text": "You can be with people you love without your mind being torn away.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c222a74b3e7",
+   "text": "The second they called obsessive passion.",
+   "th": [
+    "price",
+    "crowd"
+   ],
+   "big": "obsessive",
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c5ac798f5ad",
+   "text": "Here, the activity has taken control.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c4286cac1cc",
+   "text": "You feel you have to do it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c0e0709a03b",
+   "text": "Your self-worth depends on it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c1aac8ee67e",
+   "text": "When you can't do it, you feel anxious or guilty.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cf4fb7d25f4",
+   "text": "When you do it, it often comes at the expense of sleep, relationships, health.",
+   "th": [
+    "night",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c416d68792d",
+   "text": "The passion owns you, rather than you owning it.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c7168b1ce9c",
+   "text": "Over many studies, Vallerand and his colleagues found a striking pattern.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c6aa95c776c",
+   "text": "Both kinds of passion can lead to a lot of effort and practice.",
+   "th": [
+    "forge",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ca52883bf4f",
+   "text": "But harmonious passion tends to go with more positive emotions, more flow, better wellbeing, and long-term performance.",
+   "th": [
+    "flow",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd21a721e2",
+   "text": "Obsessive passion is more often linked with burnout, conflict, rigid persistence even when something isn't working, and emotional exhaustion.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cd2b46773f5",
+   "text": "So when we say become obsessed, we have to be careful.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c1db9e8949a",
+   "text": "The goal isn't to let something consume you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ca34bbe8d1d",
+   "text": "It's to find something you love so deeply that it pulls your time and attention naturally, while you remain the one holding the reins.",
+   "th": [
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cf1b36a6151",
+   "text": "The kind of obsession that scares other people should be the kind that makes you more alive, not less.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "What obsession actually builds",
+   "len": 4.2
+  },
+  {
+   "id": "cf3a2388603",
+   "text": "So what does all that time and attention actually do?",
+   "th": [
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cdda5abedc1",
+   "text": "In nineteen ninety three, the psychologist Anders Ericsson and his colleagues published a famous study of violinists at a music academy in Berlin.",
+   "th": [
+    "lab",
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cd15a9db5d8",
+   "text": "They found that the best performers had, on average, spent far more hours in what they called deliberate practice.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": "deliberate practice",
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c328154c424",
+   "text": "Not just playing.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca08be86805",
+   "text": "Practising with full attention, on the specific things they couldn't yet do, with feedback, again and again.",
+   "th": [
+    "flow",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c3c83103b35",
+   "text": "This research was later popularised as the ten thousand hour rule.",
+   "th": [
+    "study",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c201ea331ae",
+   "text": "Ericsson himself thought that was an oversimplification.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cffc8481de4",
+   "text": "There's nothing magic about ten thousand hours, and the number varies hugely between fields and people.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5c6184daab",
+   "text": "But the core finding has held up well.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cdfb49a8cc2",
+   "text": "Expertise is built through enormous amounts of focused, effortful practice at the edge of your ability.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c500d55983f",
+   "text": "And here's the connection.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf858fedeb9",
+   "text": "Almost nobody does that kind of practice on motivation alone.",
+   "th": [
+    "forge",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cef161d4bd2",
+   "text": "It's too long, too hard, too boring from the outside.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb9161df55d",
+   "text": "The people who put in those hours are almost always the people who are a little obsessed.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf238066da2",
+   "text": "Who find the practice itself absorbing.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c44991651be",
+   "text": "Who keep going because they can't imagine not doing it.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ccd8ad83acd",
+   "text": "The psychologist Mihaly Csikszentmihalyi studied what he called flow.",
+   "th": [
+    "study",
+    "flow"
+   ],
+   "big": "flow",
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce6778fb5ac",
+   "text": "The state where you're so absorbed in a challenging task that time seems to disappear.",
+   "th": [
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c610d22bc49",
+   "text": "He found that flow tends to happen when the challenge is high and your skill is high enough to meet it.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5e74baae93",
+   "text": "Obsession and flow feed each other.",
+   "th": [
+    "flow",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c250d71862e",
+   "text": "The more you practise, the more often you can reach flow.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c2b44ffb885",
+   "text": "The more you reach flow, the more you want to practise.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c2e2a744f9a",
+   "text": "This is how the impossible becomes possible.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb7a5a2fb5e",
+   "text": "Not in one heroic leap.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c222dfea3bf",
+   "text": "In thousands of hours that the obsessed person barely notices passing.",
+   "th": [
+    "forge",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "Jung's years in the depths",
+   "len": 4.2
+  },
+  {
+   "id": "c267ee6a0cf",
+   "text": "Carl Jung had his own obsession.",
+   "th": [
+    "depths",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cdc4f001cf7",
+   "text": "And it was an inward one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "cdfdf784137",
+   "text": "Starting in nineteen thirteen, after his break with Freud, Jung began a long, deliberate confrontation with his own unconscious.",
+   "th": [
+    "depths",
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cf099d5bfc4",
+   "text": "He wrote down his dreams and fantasies, painted strange and beautiful images, and copied them, in careful calligraphy, into a large red leather-bound book.",
+   "th": [
+    "artist",
+    "depths"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cebdbf8d719",
+   "text": "It came to be called the Red Book.",
+   "th": [
+    "depths"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c8101ab49f1",
+   "text": "He kept working on it, on and off, for around sixteen years.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c0377b77dcc",
+   "text": "He did this while running a busy practice, raising a family, and building his theories.",
+   "th": [
+    "forge",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cd6f5fab05f",
+   "text": "But the inner work came first.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cbdd2504237",
+   "text": "He returned to it night after night, image after image, the way Newton returned to his problems.",
+   "th": [
+    "newton",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c559b3e9e40",
+   "text": "Many years later, in his memoir, Jung looked back on those years.",
+   "th": [
+    "depths",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cdf931463e3",
+   "text": "He wrote that the years when he was pursuing the inner images were the most important time of his life, and that everything else came out of them.",
+   "th": [
+    "depths",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c4f54d3000b",
+   "text": "His later work, he said, was essentially the effort to put into ordinary language what had broken through then.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c6d8cc93633",
+   "text": "Jung's obsession teaches something important.",
+   "th": [
+    "depths",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c3ebd86a6eb",
+   "text": "Not every obsession is about building a business or winning a competition.",
+   "th": [
+    "forge",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c6df7662148",
+   "text": "Some of the most powerful obsessions are about understanding yourself.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c6ecbbbc8b6",
+   "text": "About following a question about who you are, what you're for, what's happening beneath the surface of your life, with the same intensity others bring to a sport or a career.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c3eaaa32229",
+   "text": "And notice that Jung's obsession, intense as it was, sat inside a life.",
+   "th": [
+    "depths",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c56b028acfa",
+   "text": "He kept working, kept caring for his family, kept his feet on the ground.",
+   "th": [
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c5c554e84e9",
+   "text": "That's the harmonious kind.",
+   "th": [
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c20d0a447fa",
+   "text": "Deep, consuming, transformative, and still held.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "The price",
+   "len": 4.2
+  },
+  {
+   "id": "cb0de3ddb82",
+   "text": "Let's be honest about the cost.",
+   "th": [
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf9bd502108",
+   "text": "Because obsession always costs something.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c9ce3da101a",
+   "text": "It costs you time you could have spent on other things.",
+   "th": [
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c06b412cd5a",
+   "text": "Evenings out.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cad80fde6b7",
+   "text": "Easy hobbies.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ca74702fe82",
+   "text": "Some of the comfortable rhythm of an ordinary life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cffa0f9fabf",
+   "text": "When you're obsessed with building something, you will say no to a lot of things other people say yes to.",
+   "th": [
+    "forge",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "ca73e62e7c8",
+   "text": "It can cost you some understanding from others.",
+   "th": [
+    "price",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cef210c39ab",
+   "text": "People who aren't obsessed with anything often find obsession strange.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cfda0f96b8a",
+   "text": "They may think you're too intense, too serious, missing out on life.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c21afc4f47b",
+   "text": "Some of them will be right about some things, and it's worth listening.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c4b7ebe4e7c",
+   "text": "Others will simply be uncomfortable that you care so much.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "cf3ea093732",
+   "text": "And it can cost you your body and your peace, if you let the obsessive kind take over.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c8ad2c1542a",
+   "text": "Michelangelo, while painting the ceiling of the Sistine Chapel, wrote a bitter, funny poem to a friend complaining about the work.",
+   "th": [
+    "artist"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ce063024f54",
+   "text": "He described his beard pointing up at the sky, his neck bent back, paint dripping onto his face, his body twisted like a bow.",
+   "th": [
+    "artist"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cb25b41cca6",
+   "text": "He wrote that he was in the wrong place, and he was no painter.",
+   "th": [
+    "artist"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c099d199c6b",
+   "text": "And yet he finished it.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ce8434526c1",
+   "text": "Over about four years, he painted one of the greatest works in human history, while complaining the whole time.",
+   "th": [
+    "artist",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c87aea1f8c4",
+   "text": "That's an honest picture of obsession.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c6665b19ba7",
+   "text": "It isn't always joyful.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cda8a3f2af2",
+   "text": "It isn't always noble.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c4bcbb9545b",
+   "text": "It's often uncomfortable, frustrating and lonely.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c6673c50f24",
+   "text": "The point isn't to enjoy every moment.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cacd01f42b5",
+   "text": "The point is that something in you won't let you stop, and that the thing you're building is worth what it costs.",
+   "th": [
+    "forge",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "Finding your obsession",
+   "len": 4.2
+  },
+  {
+   "id": "c0b3783c599",
+   "text": "So how do you find an obsession worth having?",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cd415df1a68",
+   "text": "Most people don't have one ready-made.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cd6e395aedb",
+   "text": "And trying to force an obsession rarely works.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "c9a29d80cc9",
+   "text": "Start by watching where your mind goes when it's free.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cecf10355e9",
+   "text": "Paul Graham's test.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cfef25f877b",
+   "text": "What do you think about in the shower?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cf421e8dc63",
+   "text": "On a long walk?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c0e74a15fc7",
+   "text": "When you can't sleep?",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c9eb08878d0",
+   "text": "Not what you think you should care about.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c013a4157bc",
+   "text": "What you actually find yourself returning to.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "c0bb170236c",
+   "text": "Look at what you do when nobody is asking.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c9982abbdb1",
+   "text": "The thing you read about for hours.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c524fd425a1",
+   "text": "The skill you practise for fun.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c448ce2703e",
+   "text": "The question you keep bringing up in conversations, long after everyone else has lost interest.",
+   "th": [
+    "flow",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c0b470b658e",
+   "text": "That's often a clue.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cacbf4ff91c",
+   "text": "Notice what other people find boring that you find fascinating.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c57494f1de6",
+   "text": "That's the bus ticket.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c3c9c28c1ef",
+   "text": "It might be a small corner of a large subject.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cb94100bbba",
+   "text": "A particular craft.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cb212a2e512",
+   "text": "A strange historical question.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cef94ec4164",
+   "text": "A specific kind of problem.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c45b7d15166",
+   "text": "It doesn't have to sound impressive.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c2061e48f6d",
+   "text": "It has to have a grip on you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cda70f82ff8",
+   "text": "And be patient.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c5134813047",
+   "text": "Obsessions often start small.",
+   "th": [
+    "fire",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cb074d05066",
+   "text": "A curiosity.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "ce753320974",
+   "text": "A little more time spent than you planned.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c6a137927d1",
+   "text": "A slight disappointment when you have to stop.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c6bd02d8791",
+   "text": "You don't need to be consumed on day one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c2a1ef31fa9",
+   "text": "You need to notice the pull, and follow it a little further each time.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "c9e7ae9c793",
+   "text": "There's one more test.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cc7fe215433",
+   "text": "A real obsession survives boredom.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cff66910911",
+   "text": "Motivation disappears when the work gets repetitive.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c326b427b1a",
+   "text": "An obsession is still there on the dull days, when the excitement has faded and only the practice is left.",
+   "th": [
+    "forge",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cf7aea69656",
+   "text": "If something keeps pulling you even through the boring parts, take it seriously.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "Aiming it well",
+   "len": 4.2
+  },
+  {
+   "id": "c68bb1229e1",
+   "text": "Once you've found it, how do you make sure your obsession builds you, instead of burning you out?",
+   "th": [
+    "forge",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ca678fb8992",
+   "text": "The first thing is to choose it, again and again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cfa1667942b",
+   "text": "Harmonious passion, Vallerand found, comes from freely choosing an activity as part of who you are.",
+   "th": [
+    "study",
+    "price"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c2367fdd2f6",
+   "text": "So make it a choice.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "ca401c27e84",
+   "text": "Remind yourself why you do it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c8cf138a63a",
+   "text": "Not because you have to prove something, but because you want to.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c1a936aaf4b",
+   "text": "The second is to protect the deep work, not just the hours.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cb9bb07bbd9",
+   "text": "Deliberate practice is about focus, not time spent.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd65881283",
+   "text": "A few hours of full attention on the hardest part of your craft beats a whole day of half-attention.",
+   "th": [
+    "forge",
+    "flow"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c7291272e17",
+   "text": "Guard those hours.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c9374b2ab99",
+   "text": "No phone.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cfbd6a8ab31",
+   "text": "No noise.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c821cd1675a",
+   "text": "Just you and the problem.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c73c9b3aec8",
+   "text": "The third is to keep one foot in ordinary life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cdc5b4864a9",
+   "text": "Sleep.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cc03bec5cee",
+   "text": "Food.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cfdec9c4661",
+   "text": "Movement.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c49adfc74c0",
+   "text": "The people you love.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c28d8c793fd",
+   "text": "These aren't distractions from your obsession.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c6c6a021973",
+   "text": "They're what keeps it harmonious instead of destructive.",
+   "th": [
+    "price",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c5fcc2f659c",
+   "text": "Jung painted his inner world at night, and still saw patients in the morning.",
+   "th": [
+    "artist",
+    "depths"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c4f82eaede4",
+   "text": "The fourth is to measure progress, not just effort.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c73ca937989",
+   "text": "Obsessive passion often shows up as stubbornly repeating something that isn't working.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c346d14e81e",
+   "text": "Every so often, step back and ask whether you're actually getting better.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c47470b19a8",
+   "text": "If not, change the method, not the goal.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ca52455da68",
+   "text": "And the fifth is to let it be quiet.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c392ef86f78",
+   "text": "You don't need to announce your obsession to the world.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c9e07ac36d3",
+   "text": "Earlier on this channel, we talked about building in silence.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c19e9235468",
+   "text": "The obsessed person doesn't need to explain themselves.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c3f083c2575",
+   "text": "They just keep returning to the work, day after day, and let the results speak.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "Why it scares them",
+   "len": 4.2
+  },
+  {
+   "id": "c3f574021f9",
+   "text": "Let's talk about the title of this video.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "ce882a4830b",
+   "text": "Become so obsessed it scares them.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c55ea4d3a51",
+   "text": "Why would obsession scare anyone?",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c64964ae089",
+   "text": "Because it shows them something about themselves.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cc383cf78cb",
+   "text": "When someone around them cares that much, works that hard, keeps going long after the motivation has faded, it raises an uncomfortable question.",
+   "th": [
+    "crowd",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c272aa4d83d",
+   "text": "What am I doing with my time?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c2acd66c684",
+   "text": "What am I avoiding?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c4345029bc6",
+   "text": "What could I have built?",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "ccb23bb9e26",
+   "text": "So people react.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cacf4cf61d1",
+   "text": "Some will tease you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c701148d4ae",
+   "text": "Some will tell you to relax, to have more fun, that you're taking it too seriously.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c41d4abe85a",
+   "text": "Some will be genuinely worried, and it's worth hearing them out.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c1c83f384d4",
+   "text": "Others will simply be unsettled by watching someone refuse to settle.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c7e3b3f5cd5",
+   "text": "You don't need to argue with any of them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cc45066caf5",
+   "text": "You don't need to prove anything.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cd46ea67f50",
+   "text": "The obsessed person's answer is never a speech.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2cb7d23cd",
+   "text": "It's the work itself, done again tomorrow, and the day after that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "cf087d600ed",
+   "text": "And something interesting happens over time.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c92421155a6",
+   "text": "The same people who once said you were too intense start asking you how you did it.",
+   "th": [
+    "crowd",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c40d49ffd9b",
+   "text": "The fear turns into respect, and sometimes into inspiration.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cc4ea98409c",
+   "text": "Your obsession gives them permission to take something seriously in their own lives.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c7db48d72ad",
+   "text": "That's the real goal.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c0bcd287ced",
+   "text": "Not to scare people for its own sake.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cd858424881",
+   "text": "To become so committed to something real that your life itself becomes the proof that the impossible is possible.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "ch12",
+   "card": "chapter",
+   "num": "XII",
+   "title": "The thing you can't put down",
+   "len": 4.2
+  },
+  {
+   "id": "c1decf58114",
+   "text": "Let's come back to where we started.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c2648d9c7ca",
+   "text": "Motivation gets you started.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cdbec4bcc2b",
+   "text": "It's a spark.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb787ae7c5",
+   "text": "It's useful.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cfbc9e7b1f8",
+   "text": "But it fades, and you can't build a life on something that fades.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c15ce8daaef",
+   "text": "Obsession is different.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c6333937670",
+   "text": "It's Newton thinking on a problem continually.",
+   "th": [
+    "newton"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c5dabd8253e",
+   "text": "Curie stirring vats in a freezing shed for years.",
+   "th": [
+    "lab",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cf540810669",
+   "text": "Michelangelo complaining about his aching neck, and finishing the ceiling anyway.",
+   "th": [
+    "artist"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ccb94ae0fe3",
+   "text": "Jung painting the images of his inner world, night after night, for sixteen years.",
+   "th": [
+    "artist",
+    "depths"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cfd6d79ea48",
+   "text": "But remember the warning, too.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c79772c8465",
+   "text": "The kind of obsession worth having is the harmonious kind.",
+   "th": [
+    "price",
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ce88a722cf7",
+   "text": "The kind you choose.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c8198cc95b6",
+   "text": "The kind that makes you more alive, not less.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c49dae1905d",
+   "text": "The kind that sits inside a life, instead of eating it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c6f75d2dec2",
+   "text": "So find the thing that already has a grip on you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c9cbd1920f4",
+   "text": "The thing your mind drifts back to when it's free.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c2e64e539a1",
+   "text": "Protect it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ce4aa83e208",
+   "text": "Practise it, deeply, at the edge of what you can do.",
+   "th": [
+    "forge"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cbec83e86e9",
+   "text": "Keep one foot in ordinary life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ccf6da19a45",
+   "text": "And let the results speak for themselves.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c39c52844c1",
+   "text": "You don't need more motivation.",
+   "th": [
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cd90664e709",
+   "text": "You need something you can't put down.",
+   "th": [
+    "quiet"
+   ],
+   "big": "you can't put down",
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "ccf8bc142de",
+   "text": "And when you find it, hold on.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c9149d06a08",
+   "text": "So tell me.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c1b86aa0ff1",
+   "text": "What's the one thing your mind keeps drifting back to, when it's free?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "caae08821f8",
+   "text": "The thing you could get obsessed with, if you let yourself?",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c6492434f39",
+   "text": "Write it in the comments, in a few words.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c2f5e93894b",
+   "text": "You might find someone else out there who's obsessed with exactly the same thing.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  }
+ ]
+}
