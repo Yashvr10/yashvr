@@ -1,10 +1,10 @@
-# Writes description.md for "How to Speak Like You Know Who You Are" from package.md, plan.json (chapter times, pictures and clips used)
+# Writes description.md for "Become So Obsessed It Scares Them" from package.md, plan.json (chapter times, pictures and clips used)
 # and the credit lists. src/clip-sources.json names the film/TV/game each of the owner's clips appears to come from
 # (identified by eye from the clips; the owner sent them as Instagram reels without sources), for Content ID planning.
 import json, re, collections
 P = json.load(open("src/plan.json"))
 pk = open("src/package.md").read()
-LIB = {"o": "../old-self", "c": "../chosen-one", "f": "../feel-nothing", "d": "../delusional", "l": "../think-in-loops-art", "n": "../never-explain"}
+LIB = {"o": "../old-self", "c": "../chosen-one", "d": "../delusional", "l": "../think-in-loops-art", "n": "../never-explain"}
 cred = {None: json.load(open("src/photo-credits.json"))}
 for p, d in LIB.items(): cred[p] = json.load(open(d + "/src/photo-credits.json"))
 def ts(t): t = int(t); return f"{t//60}:{t%60:02d}"
@@ -33,7 +33,7 @@ for c, sec in on.items():
     name = SRC.get(c, "unidentified"); by[name][0] += sec; by[name][1].append(c)
 clips = "\n".join(f"- {n}: {round(v[0])} s on screen (clips {', '.join(sorted(v[1]))})" for n, v in sorted(by.items(), key=lambda z: -z[1][0]))
 T = [l[3:].strip() for l in pk.split("## Title")[1].split("## Description")[0].strip().split("\n")[1:] if l[:2] in ("A.", "B.", "C.")]
-out = f"""# How to Speak Like You Know Who You Are
+out = f"""# Become So Obsessed It Scares Them
 
 **Title:** {T[0]}
 (Alternatives: {" / ".join(chr(34) + t + chr(34) for t in T[1:])})
@@ -47,7 +47,7 @@ Thumbnail: supplied by the owner (thumbnail.jpg on the strategy branch).
 Music:
 {music}
 
-Art: public-domain (CC0) paintings, prints and drawings from the Cleveland Museum of Art and the Art Institute of Chicago. Full list: https://github.com/yashvr10/yashvr/blob/claude/openfilm-skills-package-sqanbv/openfilm-films/speak/description.md
+Art: public-domain (CC0) paintings, prints and drawings from the Cleveland Museum of Art and the Art Institute of Chicago. No images from Jung's Red Book are reproduced. Full list: https://github.com/yashvr10/yashvr/blob/claude/openfilm-skills-package-sqanbv/openfilm-films/obsessed/description.md
 
 Narration: the creator's own voice, generated with a voice model (tick YouTube's "altered or synthetic content" box).
 
