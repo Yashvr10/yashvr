@@ -1,0 +1,15 @@
+{
+ "quiet":  [16, ["interior with a lamp", "empty room", "candlelight", "interior with an open door", "church interior", "quiet interior", "night interior", "still life with candle"]],
+ "room":   [12, ["conversation", "the conversation", "council", "meeting", "family gathering", "the interview", "dinner party", "tavern scene"]],
+ "orator": [12, ["orator", "Cicero", "Roman forum", "Athens", "senate", "speech", "assembly", "Pericles", "preaching"]],
+ "sea":    [10, ["Demosthenes", "seashore", "waves", "stormy sea", "rocky coast", "breaking waves", "coast"]],
+ "court":  [8,  ["court of justice", "trial", "the witness", "lawyer", "tribunal", "judge"]],
+ "sage":   [8,  ["philosopher", "Socrates", "Diogenes", "Marcus Aurelius", "philosopher teaching", "school of Athens"]],
+ "study":  [8,  ["scholar in his study", "man writing", "the reader", "scientist", "scholar at his desk"]],
+ "voice":  [8,  ["singer", "trumpeter", "flute player", "man singing", "musician", "choir"]],
+ "doubt":  [8,  ["melancholy", "despair", "timid", "the reproach", "mocking", "grief"]],
+ "lincoln":[6,  ["Abraham Lincoln", "Lincoln", "Gettysburg", "Edward Everett"]],
+ "mirror": [6,  ["mirror", "self-portrait", "reflection", "at the mirror"]],
+ "mask":   [6,  ["mask", "actor", "theatre", "the charlatan", "quack", "the cheat"]],
+ "road":   [6,  ["road", "path", "sunrise", "traveller", "morning landscape"]]
+}

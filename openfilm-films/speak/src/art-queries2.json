@@ -1,0 +1,72 @@
+{
+ "sea": [
+  7,
+  [
+   "seascape",
+   "rough sea",
+   "storm at sea",
+   "the wave",
+   "shore with breaking waves",
+   "cliffs by the sea",
+   "coast at sunset"
+  ]
+ ],
+ "orator": [
+  7,
+  [
+   "Cicero denouncing Catiline",
+   "Roman senate",
+   "Demosthenes",
+   "speaker addressing crowd",
+   "lecture",
+   "the sermon",
+   "public speech",
+   "Socrates"
+  ]
+ ],
+ "court": [
+  5,
+  [
+   "courtroom",
+   "the trial",
+   "court scene",
+   "the lawyer",
+   "witness"
+  ]
+ ],
+ "quiet": [
+  5,
+  [
+   "empty interior",
+   "interior with window",
+   "lamp light",
+   "reading by lamplight",
+   "silent room"
+  ]
+ ],
+ "room": [
+  4,
+  [
+   "conversation piece",
+   "men talking",
+   "the argument",
+   "group portrait"
+  ]
+ ],
+ "voice": [
+  4,
+  [
+   "the reader aloud",
+   "reading aloud",
+   "the singer",
+   "recitation"
+  ]
+ ],
+ "sage": [
+  2,
+  [
+   "Stoic philosopher",
+   "Epictetus"
+  ]
+ ]
+}

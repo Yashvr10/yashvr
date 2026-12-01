@@ -1,0 +1,293 @@
+{
+ "_note": "Themes for the owner's 2026-12-01 clips (../_clips08), matched to the script's themes; skip = black stretches found by blackdetect.",
+ "01": {
+  "th": [
+   "road",
+   "quiet"
+  ]
+ },
+ "02": {
+  "th": [
+   "quiet",
+   "doubt"
+  ]
+ },
+ "03": {
+  "th": [
+   "quiet",
+   "road"
+  ],
+  "skip": [
+   [
+    14.0,
+    14.67
+   ]
+  ]
+ },
+ "04": {
+  "th": [
+   "doubt",
+   "quiet"
+  ]
+ },
+ "05": {
+  "th": [
+   "road"
+  ]
+ },
+ "06": {
+  "th": [
+   "sea",
+   "quiet"
+  ]
+ },
+ "07": {
+  "th": [
+   "room",
+   "road"
+  ]
+ },
+ "08": {
+  "th": [
+   "mirror",
+   "study",
+   "sea"
+  ]
+ },
+ "09": {
+  "th": [
+   "study",
+   "room",
+   "voice"
+  ]
+ },
+ "10": {
+  "th": [
+   "doubt"
+  ]
+ },
+ "11": {
+  "th": [
+   "voice",
+   "room"
+  ],
+  "skip": [
+   [
+    14.3,
+    15.6
+   ],
+   [
+    29.7,
+    31.0
+   ],
+   [
+    45.1,
+    46.4
+   ]
+  ]
+ },
+ "12": {
+  "th": [
+   "voice",
+   "room",
+   "court"
+  ]
+ },
+ "13": {
+  "th": [
+   "mirror",
+   "quiet"
+  ]
+ },
+ "14": {
+  "th": [
+   "doubt",
+   "mask",
+   "court"
+  ]
+ },
+ "15": {
+  "th": [
+   "room",
+   "voice",
+   "court"
+  ]
+ },
+ "16": {
+  "th": [
+   "quiet",
+   "road"
+  ]
+ },
+ "17": {
+  "th": [
+   "voice",
+   "room"
+  ],
+  "skip": [
+   [
+    -0.1,
+    1.53
+   ],
+   [
+    18.07,
+    19.47
+   ]
+  ]
+ },
+ "18": {
+  "th": [
+   "doubt",
+   "mask"
+  ]
+ },
+ "19": {
+  "th": [
+   "quiet"
+  ]
+ },
+ "20": {
+  "th": [
+   "road"
+  ]
+ },
+ "21": {
+  "th": [
+   "road",
+   "quiet"
+  ]
+ },
+ "22": {
+  "th": [
+   "room",
+   "mask",
+   "voice"
+  ]
+ },
+ "23": {
+  "th": [
+   "mask",
+   "quiet"
+  ]
+ },
+ "24": {
+  "th": [
+   "quiet",
+   "road"
+  ]
+ },
+ "25": {
+  "th": [
+   "room",
+   "voice"
+  ]
+ },
+ "26": {
+  "th": [
+   "room",
+   "road"
+  ]
+ },
+ "27": {
+  "th": [
+   "voice",
+   "doubt"
+  ]
+ },
+ "28": {
+  "th": [
+   "road"
+  ]
+ },
+ "29": {
+  "th": [
+   "road",
+   "quiet"
+  ]
+ },
+ "30": {
+  "th": [
+   "mask"
+  ]
+ },
+ "32": {
+  "th": [
+   "road"
+  ]
+ },
+ "33": {
+  "th": [
+   "quiet",
+   "doubt"
+  ]
+ },
+ "34": {
+  "th": [
+   "sea",
+   "quiet"
+  ]
+ },
+ "35": {
+  "th": [
+   "mask",
+   "doubt"
+  ],
+  "skip": [
+   [
+    5.5,
+    6.83
+   ]
+  ]
+ },
+ "36": {
+  "th": [
+   "road",
+   "sea"
+  ]
+ },
+ "37": {
+  "th": [
+   "quiet"
+  ]
+ },
+ "38": {
+  "th": [
+   "quiet"
+  ]
+ },
+ "39": {
+  "th": [
+   "study",
+   "voice"
+  ]
+ },
+ "40": {
+  "th": [
+   "mask",
+   "doubt"
+  ]
+ },
+ "41": {
+  "th": [
+   "room",
+   "voice"
+  ]
+ },
+ "42": {
+  "th": [
+   "doubt",
+   "road"
+  ]
+ },
+ "43": {
+  "th": [
+   "quiet",
+   "doubt"
+  ]
+ },
+ "44": {
+  "th": [
+   "room"
+  ]
+ }
+}
