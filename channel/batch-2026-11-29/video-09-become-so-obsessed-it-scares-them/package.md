@@ -1,4 +1,4 @@
-# Package: video 09 (thumbnail: owner supplies)
+# Package: video 09 (thumbnail: thumbnail.jpg, the owner's three anime frames side by side, 1280x720)
 
 ## Title (pick one; A is recommended)
 A. Become So Obsessed It Scares Them
