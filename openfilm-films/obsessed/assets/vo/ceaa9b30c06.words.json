@@ -1,0 +1,72 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "become",
+"start": 0.2,
+"end": 0.56
+},
+{
+"word": "dependent",
+"start": 0.56,
+"end": 1.08
+},
+{
+"word": "on",
+"start": 1.08,
+"end": 1.44
+},
+{
+"word": "the",
+"start": 1.44,
+"end": 1.58
+},
+{
+"word": "input,",
+"start": 1.58,
+"end": 1.96
+},
+{
+"word": "and",
+"start": 2.46,
+"end": 2.54
+},
+{
+"word": "the",
+"start": 2.54,
+"end": 2.68
+},
+{
+"word": "moment",
+"start": 2.68,
+"end": 2.9
+},
+{
+"word": "it",
+"start": 2.9,
+"end": 3.12
+},
+{
+"word": "stops,",
+"start": 3.12,
+"end": 3.48
+},
+{
+"word": "so",
+"start": 3.86,
+"end": 3.96
+},
+{
+"word": "do",
+"start": 3.96,
+"end": 4.14
+},
+{
+"word": "you.",
+"start": 4.14,
+"end": 4.42
+}
+]

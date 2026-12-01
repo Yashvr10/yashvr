@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "second",
+"start": 0.18,
+"end": 0.44
+},
+{
+"word": "is",
+"start": 0.44,
+"end": 0.74
+},
+{
+"word": "to",
+"start": 0.74,
+"end": 0.92
+},
+{
+"word": "protect",
+"start": 0.92,
+"end": 1.26
+},
+{
+"word": "the",
+"start": 1.26,
+"end": 1.5
+},
+{
+"word": "deep",
+"start": 1.5,
+"end": 1.68
+},
+{
+"word": "work,",
+"start": 1.68,
+"end": 2.08
+},
+{
+"word": "not",
+"start": 2.38,
+"end": 2.54
+},
+{
+"word": "just",
+"start": 2.54,
+"end": 2.78
+},
+{
+"word": "the",
+"start": 2.78,
+"end": 3.0
+},
+{
+"word": "hours.",
+"start": 3.0,
+"end": 3.36
+}
+]

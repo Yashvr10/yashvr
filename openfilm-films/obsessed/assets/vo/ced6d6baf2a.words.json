@@ -1,0 +1,77 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "essayist",
+"start": 0.18,
+"end": 0.7
+},
+{
+"word": "Paul",
+"start": 0.7,
+"end": 0.98
+},
+{
+"word": "Graham",
+"start": 0.98,
+"end": 1.44
+},
+{
+"word": "once",
+"start": 1.44,
+"end": 1.82
+},
+{
+"word": "wrote",
+"start": 1.82,
+"end": 2.1
+},
+{
+"word": "something",
+"start": 2.1,
+"end": 2.5
+},
+{
+"word": "he",
+"start": 2.5,
+"end": 2.76
+},
+{
+"word": "called",
+"start": 2.76,
+"end": 3.14
+},
+{
+"word": "the",
+"start": 3.14,
+"end": 3.38
+},
+{
+"word": "bus",
+"start": 3.38,
+"end": 3.62
+},
+{
+"word": "ticket",
+"start": 3.62,
+"end": 3.9
+},
+{
+"word": "theory",
+"start": 3.9,
+"end": 4.32
+},
+{
+"word": "of",
+"start": 4.32,
+"end": 4.58
+},
+{
+"word": "genius.",
+"start": 4.58,
+"end": 4.88
+}
+]

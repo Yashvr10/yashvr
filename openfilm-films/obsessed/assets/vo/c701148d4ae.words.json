@@ -1,0 +1,82 @@
+[
+{
+"word": "Some",
+"start": 0.0,
+"end": 0.26
+},
+{
+"word": "will",
+"start": 0.26,
+"end": 0.44
+},
+{
+"word": "tell",
+"start": 0.44,
+"end": 0.62
+},
+{
+"word": "you",
+"start": 0.62,
+"end": 0.8
+},
+{
+"word": "to",
+"start": 0.8,
+"end": 0.94
+},
+{
+"word": "relax,",
+"start": 0.94,
+"end": 1.36
+},
+{
+"word": "to",
+"start": 1.72,
+"end": 1.82
+},
+{
+"word": "have",
+"start": 1.82,
+"end": 2.0
+},
+{
+"word": "more",
+"start": 2.0,
+"end": 2.24
+},
+{
+"word": "fun,",
+"start": 2.24,
+"end": 2.68
+},
+{
+"word": "that",
+"start": 2.94,
+"end": 3.16
+},
+{
+"word": "you're",
+"start": 3.16,
+"end": 3.36
+},
+{
+"word": "taking",
+"start": 3.36,
+"end": 3.6
+},
+{
+"word": "it",
+"start": 3.6,
+"end": 3.84
+},
+{
+"word": "too",
+"start": 3.84,
+"end": 4.02
+},
+{
+"word": "seriously.",
+"start": 4.02,
+"end": 4.58
+}
+]

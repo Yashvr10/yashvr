@@ -1,0 +1,62 @@
+[
+{
+"word": "Not",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "because",
+"start": 0.2,
+"end": 0.52
+},
+{
+"word": "you",
+"start": 0.52,
+"end": 0.76
+},
+{
+"word": "have",
+"start": 0.76,
+"end": 0.92
+},
+{
+"word": "to",
+"start": 0.92,
+"end": 1.12
+},
+{
+"word": "prove",
+"start": 1.12,
+"end": 1.38
+},
+{
+"word": "something,",
+"start": 1.38,
+"end": 1.96
+},
+{
+"word": "but",
+"start": 2.52,
+"end": 2.86
+},
+{
+"word": "because",
+"start": 2.86,
+"end": 3.16
+},
+{
+"word": "you",
+"start": 3.16,
+"end": 3.38
+},
+{
+"word": "want",
+"start": 3.38,
+"end": 3.68
+},
+{
+"word": "to.",
+"start": 3.68,
+"end": 4.0
+}
+]

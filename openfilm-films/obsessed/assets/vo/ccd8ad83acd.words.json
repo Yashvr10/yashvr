@@ -1,0 +1,47 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.4
+},
+{
+"word": "psychologist",
+"start": 0.4,
+"end": 0.98
+},
+{
+"word": "Mihaly",
+"start": 0.98,
+"end": 1.9
+},
+{
+"word": "Csikszentmihalyi",
+"start": 1.9,
+"end": 2.82
+},
+{
+"word": "studied",
+"start": 2.82,
+"end": 3.36
+},
+{
+"word": "what",
+"start": 3.36,
+"end": 3.66
+},
+{
+"word": "he",
+"start": 3.66,
+"end": 3.8
+},
+{
+"word": "called",
+"start": 3.8,
+"end": 4.08
+},
+{
+"word": "flow.",
+"start": 4.08,
+"end": 4.42
+}
+]
