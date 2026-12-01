@@ -1,0 +1,82 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "pause",
+"start": 0.16,
+"end": 0.44
+},
+{
+"word": "before",
+"start": 0.44,
+"end": 0.84
+},
+{
+"word": "answering",
+"start": 0.84,
+"end": 1.26
+},
+{
+"word": "a",
+"start": 1.26,
+"end": 1.48
+},
+{
+"word": "hard",
+"start": 1.48,
+"end": 1.66
+},
+{
+"word": "question",
+"start": 1.66,
+"end": 2.16
+},
+{
+"word": "sounds",
+"start": 2.16,
+"end": 2.9
+},
+{
+"word": "like",
+"start": 2.9,
+"end": 3.22
+},
+{
+"word": "someone",
+"start": 3.22,
+"end": 3.64
+},
+{
+"word": "taking",
+"start": 3.64,
+"end": 3.98
+},
+{
+"word": "it",
+"start": 3.98,
+"end": 4.28
+},
+{
+"word": "seriously,",
+"start": 4.28,
+"end": 4.86
+},
+{
+"word": "not",
+"start": 5.44,
+"end": 5.8
+},
+{
+"word": "someone",
+"start": 5.8,
+"end": 6.24
+},
+{
+"word": "panicking.",
+"start": 6.24,
+"end": 6.72
+}
+]

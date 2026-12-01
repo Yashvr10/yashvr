@@ -1,0 +1,32 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "problem",
+"start": 0.2,
+"end": 0.5
+},
+{
+"word": "isn't",
+"start": 0.5,
+"end": 0.98
+},
+{
+"word": "the",
+"start": 0.98,
+"end": 1.14
+},
+{
+"word": "occasional",
+"start": 1.14,
+"end": 1.66
+},
+{
+"word": "\"um\".",
+"start": 1.66,
+"end": 2.5
+}
+]

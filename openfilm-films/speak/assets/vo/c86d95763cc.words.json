@@ -1,0 +1,82 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "psychologists",
+"start": 0.18,
+"end": 0.66
+},
+{
+"word": "Herbert",
+"start": 0.66,
+"end": 1.08
+},
+{
+"word": "Clark",
+"start": 1.08,
+"end": 1.54
+},
+{
+"word": "and",
+"start": 1.54,
+"end": 1.88
+},
+{
+"word": "Jean",
+"start": 1.88,
+"end": 2.173
+},
+{
+"word": "Fox",
+"start": 2.173,
+"end": 2.467
+},
+{
+"word": "Tree",
+"start": 2.467,
+"end": 2.76
+},
+{
+"word": "found",
+"start": 2.76,
+"end": 3.14
+},
+{
+"word": "that",
+"start": 3.14,
+"end": 3.48
+},
+{
+"word": "\"uh\"",
+"start": 3.48,
+"end": 3.74
+},
+{
+"word": "and",
+"start": 3.74,
+"end": 4.08
+},
+{
+"word": "\"um\"",
+"start": 4.08,
+"end": 4.5
+},
+{
+"word": "aren't",
+"start": 4.5,
+"end": 5.1
+},
+{
+"word": "meaningless",
+"start": 5.1,
+"end": 5.42
+},
+{
+"word": "noise.",
+"start": 5.42,
+"end": 5.98
+}
+]

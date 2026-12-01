@@ -1,0 +1,57 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "pause",
+"start": 0.16,
+"end": 0.46
+},
+{
+"word": "after",
+"start": 0.46,
+"end": 0.86
+},
+{
+"word": "a",
+"start": 0.86,
+"end": 1.02
+},
+{
+"word": "strong",
+"start": 1.02,
+"end": 1.34
+},
+{
+"word": "sentence",
+"start": 1.34,
+"end": 1.8
+},
+{
+"word": "gives",
+"start": 1.8,
+"end": 2.04
+},
+{
+"word": "it",
+"start": 2.04,
+"end": 2.22
+},
+{
+"word": "room",
+"start": 2.22,
+"end": 2.46
+},
+{
+"word": "to",
+"start": 2.46,
+"end": 2.7
+},
+{
+"word": "land.",
+"start": 2.7,
+"end": 3.04
+}
+]

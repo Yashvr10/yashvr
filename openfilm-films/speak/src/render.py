@@ -208,7 +208,7 @@ def shots():
                   f"zoompan=z='{z}':x='{x}':y='(ih-ih/zoom)/2':d={n}:s=1920x1080:fps={FPS}")
         vf = ",".join([vf] + post + ["format=yuv420p"])
         args = [*a, "-vf", vf]
-        r = sh("ffmpeg", "-y", "-v", "error", *args, "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+        r = sh("ffmpeg", "-y", "-v", "error", *args, "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                "-pix_fmt", "yuv420p", "-r", str(FPS), f)
         if r.returncode: raise SystemExit(f"shot {i} ({s['kind']}): {r.stderr[-600:]}")
         if i % 50 == 0: print(i, flush=True)

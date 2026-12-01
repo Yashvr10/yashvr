@@ -1,0 +1,62 @@
+[
+{
+"word": "That's",
+"start": 0.0,
+"end": 0.3
+},
+{
+"word": "what",
+"start": 0.3,
+"end": 0.38
+},
+{
+"word": "it",
+"start": 0.38,
+"end": 0.5
+},
+{
+"word": "means",
+"start": 0.5,
+"end": 0.7
+},
+{
+"word": "to",
+"start": 0.7,
+"end": 0.98
+},
+{
+"word": "speak",
+"start": 0.98,
+"end": 1.28
+},
+{
+"word": "like",
+"start": 1.28,
+"end": 1.64
+},
+{
+"word": "you",
+"start": 1.64,
+"end": 2.0
+},
+{
+"word": "know",
+"start": 2.0,
+"end": 2.28
+},
+{
+"word": "who",
+"start": 2.28,
+"end": 2.46
+},
+{
+"word": "you",
+"start": 2.46,
+"end": 2.64
+},
+{
+"word": "are.",
+"start": 2.64,
+"end": 2.98
+}
+]

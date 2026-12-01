@@ -1,0 +1,57 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "short,",
+"start": 0.22,
+"end": 0.46
+},
+{
+"word": "clear",
+"start": 0.72,
+"end": 0.8
+},
+{
+"word": "answer",
+"start": 0.8,
+"end": 1.28
+},
+{
+"word": "sounds",
+"start": 1.28,
+"end": 1.78
+},
+{
+"word": "like",
+"start": 1.78,
+"end": 2.02
+},
+{
+"word": "someone",
+"start": 2.02,
+"end": 2.32
+},
+{
+"word": "who",
+"start": 2.32,
+"end": 2.54
+},
+{
+"word": "already",
+"start": 2.54,
+"end": 2.84
+},
+{
+"word": "believes",
+"start": 2.84,
+"end": 3.26
+},
+{
+"word": "themselves.",
+"start": 3.26,
+"end": 3.82
+}
+]

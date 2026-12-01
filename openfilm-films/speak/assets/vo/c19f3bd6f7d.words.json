@@ -1,0 +1,52 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "pause",
+"start": 0.14,
+"end": 0.42
+},
+{
+"word": "in",
+"start": 0.42,
+"end": 0.62
+},
+{
+"word": "speech",
+"start": 0.62,
+"end": 0.96
+},
+{
+"word": "is",
+"start": 0.96,
+"end": 1.2
+},
+{
+"word": "the",
+"start": 1.2,
+"end": 1.38
+},
+{
+"word": "same",
+"start": 1.38,
+"end": 1.62
+},
+{
+"word": "discipline,",
+"start": 1.62,
+"end": 2.12
+},
+{
+"word": "made",
+"start": 2.12,
+"end": 2.6
+},
+{
+"word": "audible.",
+"start": 2.6,
+"end": 3.0
+}
+]

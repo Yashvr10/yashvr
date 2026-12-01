@@ -1,0 +1,47 @@
+[
+{
+"word": "To",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "stop",
+"start": 0.16,
+"end": 0.42
+},
+{
+"word": "hiding",
+"start": 0.42,
+"end": 0.76
+},
+{
+"word": "behind",
+"start": 0.76,
+"end": 1.1
+},
+{
+"word": "uncertainty",
+"start": 1.1,
+"end": 1.6
+},
+{
+"word": "you",
+"start": 1.98,
+"end": 2.04
+},
+{
+"word": "don't",
+"start": 2.04,
+"end": 2.42
+},
+{
+"word": "actually",
+"start": 2.42,
+"end": 2.86
+},
+{
+"word": "feel.",
+"start": 2.86,
+"end": 3.24
+}
+]

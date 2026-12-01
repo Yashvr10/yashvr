@@ -1,0 +1,10882 @@
+{
+"film": 1394.6,
+"shots": [
+{
+"at": 0.0,
+"len": 0.6,
+"kind": "black",
+"ch": 1
+},
+{
+"at": 0.6,
+"len": 4.2,
+"kind": "black",
+"ch": 1
+},
+{
+"at": 4.8,
+"len": 6.133333333333334,
+"ch": 1,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "07",
+"ss": 0.3
+},
+{
+"at": 10.933333333333334,
+"len": 5.766666666666667,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 0.3
+},
+{
+"at": 16.7,
+"len": 4.5,
+"ch": 1,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 0.3
+},
+{
+"at": 21.2,
+"len": 3.6666666666666665,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 0.3
+},
+{
+"at": 24.866666666666667,
+"len": 3.6333333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 0.3
+},
+{
+"at": 28.5,
+"len": 5.766666666666667,
+"ch": 1,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 0.3
+},
+{
+"at": 34.266666666666666,
+"len": 4.733333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 0.3
+},
+{
+"at": 39.0,
+"len": 3.6666666666666665,
+"ch": 1,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "14",
+"ss": 0.3
+},
+{
+"at": 42.666666666666664,
+"len": 2.8333333333333335,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c2",
+"move": "out"
+},
+{
+"at": 45.5,
+"len": 4.933333333333334,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c6",
+"move": "in"
+},
+{
+"at": 50.43333333333333,
+"len": 3.3666666666666667,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c9",
+"move": "in"
+},
+{
+"at": 53.8,
+"len": 5.333333333333333,
+"ch": 1,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c1",
+"move": "out"
+},
+{
+"at": 59.13333333333333,
+"len": 4.266666666666667,
+"ch": 1,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:doubt-c8",
+"move": "in"
+},
+{
+"at": 63.4,
+"len": 4.833333333333333,
+"ch": 1,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c21",
+"move": "out"
+},
+{
+"at": 68.23333333333333,
+"len": 3.433333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c8",
+"move": "in"
+},
+{
+"at": 71.66666666666667,
+"len": 2.5,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c9",
+"move": "in"
+},
+{
+"at": 74.16666666666667,
+"len": 4.4,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c3",
+"move": "in"
+},
+{
+"at": 78.56666666666666,
+"len": 2.8333333333333335,
+"ch": 1,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "08",
+"ss": 0.3
+},
+{
+"at": 81.4,
+"len": 3.533333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 0.3
+},
+{
+"at": 84.93333333333334,
+"len": 5.9,
+"ch": 1,
+"th": [
+"room",
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "room-c11",
+"move": "left"
+},
+{
+"at": 90.83333333333333,
+"len": 5.0,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 0.3
+},
+{
+"at": 95.83333333333333,
+"len": 2.8,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c6",
+"move": "left"
+},
+{
+"at": 98.63333333333334,
+"len": 3.533333333333333,
+"ch": 1,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "20",
+"ss": 0.3
+},
+{
+"at": 102.16666666666667,
+"len": 4.6,
+"ch": 1,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:road-c2",
+"move": "in"
+},
+{
+"at": 106.76666666666667,
+"len": 4.866666666666666,
+"ch": 1,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 0.3
+},
+{
+"at": 111.63333333333334,
+"len": 6.433333333333334,
+"ch": 1,
+"th": [
+"court",
+"orator"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c9",
+"move": "left"
+},
+{
+"at": 118.06666666666666,
+"len": 4.3,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 0.3
+},
+{
+"at": 122.36666666666666,
+"len": 5.466666666666667,
+"ch": 1,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "orator-c16",
+"move": "in"
+},
+{
+"at": 127.83333333333333,
+"len": 3.2666666666666666,
+"ch": 1,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:sage-c8",
+"move": "right"
+},
+{
+"at": 131.1,
+"len": 3.3666666666666667,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 0.3
+},
+{
+"at": 134.46666666666667,
+"len": 3.466666666666667,
+"ch": 1,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 0.3
+},
+{
+"at": 137.93333333333334,
+"len": 4.2,
+"kind": "black",
+"ch": 2
+},
+{
+"at": 142.13333333333333,
+"len": 4.833333333333333,
+"ch": 2,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "39",
+"ss": 0.3
+},
+{
+"at": 146.96666666666667,
+"len": 5.366666666666666,
+"ch": 2,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c4",
+"move": "in"
+},
+{
+"at": 152.33333333333334,
+"len": 3.2666666666666666,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 0.3
+},
+{
+"at": 155.6,
+"len": 3.6666666666666665,
+"ch": 2,
+"th": [
+"court",
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c2",
+"move": "in"
+},
+{
+"at": 159.26666666666668,
+"len": 5.6,
+"ch": 2,
+"th": [
+"court"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "15",
+"ss": 5.5
+},
+{
+"at": 164.86666666666667,
+"len": 3.566666666666667,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c1",
+"move": "left"
+},
+{
+"at": 168.43333333333334,
+"len": 3.2666666666666666,
+"ch": 2,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 0.3
+},
+{
+"at": 171.7,
+"len": 4.5,
+"ch": 2,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "orator-c2",
+"move": "right"
+},
+{
+"at": 176.2,
+"len": 4.7,
+"ch": 2,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27",
+"ss": 0.3
+},
+{
+"at": 180.9,
+"len": 2.7666666666666666,
+"ch": 2,
+"th": [
+"court"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "court-c2",
+"move": "in"
+},
+{
+"at": 183.66666666666666,
+"len": 2.433333333333333,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c3",
+"move": "in"
+},
+{
+"at": 186.1,
+"len": 3.466666666666667,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 0.3
+},
+{
+"at": 189.56666666666666,
+"len": 3.566666666666667,
+"ch": 2,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:study-c10",
+"move": "in"
+},
+{
+"at": 193.13333333333333,
+"len": 3.566666666666667,
+"ch": 2,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 0.3
+},
+{
+"at": 196.7,
+"len": 6.166666666666667,
+"ch": 2,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "sage-c2",
+"move": "left"
+},
+{
+"at": 202.86666666666667,
+"len": 2.4,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 0.3
+},
+{
+"at": 205.26666666666668,
+"len": 4.633333333333334,
+"ch": 2,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c7",
+"move": "right"
+},
+{
+"at": 209.9,
+"len": 3.8333333333333335,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "06",
+"ss": 0.3
+},
+{
+"at": 213.73333333333332,
+"len": 3.7333333333333334,
+"ch": 2,
+"th": [
+"court",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "44",
+"ss": 0.3
+},
+{
+"at": 217.46666666666667,
+"len": 5.866666666666666,
+"ch": 2,
+"th": [
+"court",
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c11",
+"move": "right"
+},
+{
+"at": 223.33333333333334,
+"len": 3.5,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 0.3
+},
+{
+"at": 226.83333333333334,
+"len": 2.9,
+"ch": 2,
+"th": [
+"court"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "court-c3",
+"move": "left"
+},
+{
+"at": 229.73333333333332,
+"len": 5.8,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 0.3
+},
+{
+"at": 235.53333333333333,
+"len": 5.833333333333333,
+"ch": 2,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c13",
+"move": "left"
+},
+{
+"at": 241.36666666666667,
+"len": 3.8666666666666667,
+"ch": 2,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 1.53
+},
+{
+"at": 245.23333333333332,
+"len": 5.833333333333333,
+"ch": 2,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c8",
+"move": "right"
+},
+{
+"at": 251.06666666666666,
+"len": 1.8666666666666667,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "29",
+"ss": 0.3
+},
+{
+"at": 252.93333333333334,
+"len": 4.6,
+"ch": 2,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "orator-c1",
+"move": "in"
+},
+{
+"at": 257.53333333333336,
+"len": 3.4,
+"ch": 2,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "orator-c19",
+"move": "right"
+},
+{
+"at": 260.93333333333334,
+"len": 4.2,
+"kind": "black",
+"ch": 3
+},
+{
+"at": 265.1333333333333,
+"len": 5.833333333333333,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "01",
+"ss": 0.3
+},
+{
+"at": 270.96666666666664,
+"len": 3.7,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "08",
+"ss": 3.33
+},
+{
+"at": 274.6666666666667,
+"len": 5.933333333333334,
+"ch": 3,
+"th": [
+"study",
+"voice"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c12",
+"move": "right"
+},
+{
+"at": 280.6,
+"len": 3.6666666666666665,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 4.07
+},
+{
+"at": 284.26666666666665,
+"len": 4.2,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "39",
+"ss": 5.33
+},
+{
+"at": 288.46666666666664,
+"len": 2.933333333333333,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c3",
+"move": "in"
+},
+{
+"at": 291.4,
+"len": 4.966666666666667,
+"ch": 3,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 3.87
+},
+{
+"at": 296.3666666666667,
+"len": 4.3,
+"ch": 3,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "d:b-judge-c2",
+"move": "in"
+},
+{
+"at": 300.6666666666667,
+"len": 4.166666666666667,
+"ch": 3,
+"th": [
+"study",
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "voice-c7",
+"move": "right"
+},
+{
+"at": 304.8333333333333,
+"len": 3.7666666666666666,
+"ch": 3,
+"th": [
+"study",
+"voice"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 3.97
+},
+{
+"at": 308.6,
+"len": 4.033333333333333,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:study-c8",
+"move": "out"
+},
+{
+"at": 312.6333333333333,
+"len": 3.7333333333333334,
+"ch": 3,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 7.93
+},
+{
+"at": 316.3666666666667,
+"len": 3.3666666666666667,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "37",
+"ss": 0.3
+},
+{
+"at": 319.73333333333335,
+"len": 5.266666666666667,
+"ch": 3,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c5",
+"move": "in"
+},
+{
+"at": 325.0,
+"len": 3.533333333333333,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "24",
+"ss": 0.3
+},
+{
+"at": 328.53333333333336,
+"len": 5.666666666666667,
+"ch": 3,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c9",
+"move": "in"
+},
+{
+"at": 334.2,
+"len": 4.166666666666667,
+"ch": 3,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 6.27
+},
+{
+"at": 338.3666666666667,
+"len": 4.0,
+"ch": 3,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c2",
+"move": "in"
+},
+{
+"at": 342.3666666666667,
+"len": 3.6333333333333333,
+"ch": 3,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 0.3
+},
+{
+"at": 346.0,
+"len": 3.5,
+"ch": 3,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 0.3
+},
+{
+"at": 349.5,
+"len": 3.6333333333333333,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c12",
+"move": "in"
+},
+{
+"at": 353.1333333333333,
+"len": 3.8,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "37",
+"ss": 3.87
+},
+{
+"at": 356.93333333333334,
+"len": 5.133333333333334,
+"ch": 3,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c10",
+"move": "out"
+},
+{
+"at": 362.06666666666666,
+"len": 4.2,
+"kind": "black",
+"ch": 4
+},
+{
+"at": 366.26666666666665,
+"len": 3.6333333333333333,
+"ch": 4,
+"th": [
+"orator",
+"road"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "c:road-c9",
+"move": "left"
+},
+{
+"at": 369.9,
+"len": 3.566666666666667,
+"ch": 4,
+"th": [
+"orator",
+"road"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sea-c1",
+"move": "right"
+},
+{
+"at": 373.46666666666664,
+"len": 2.6666666666666665,
+"ch": 4,
+"th": [
+"sea"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "sea-c15",
+"move": "out"
+},
+{
+"at": 376.1333333333333,
+"len": 3.6666666666666665,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 3.77
+},
+{
+"at": 379.8,
+"len": 5.533333333333333,
+"ch": 4,
+"th": [
+"sea",
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "orator-c3",
+"move": "in"
+},
+{
+"at": 385.3333333333333,
+"len": 4.566666666666666,
+"ch": 4,
+"th": [
+"sea",
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "sea-c14",
+"move": "in"
+},
+{
+"at": 389.9,
+"len": 3.8666666666666667,
+"ch": 4,
+"th": [
+"room",
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 0.3
+},
+{
+"at": 393.76666666666665,
+"len": 2.6666666666666665,
+"ch": 4,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 0.3
+},
+{
+"at": 396.43333333333334,
+"len": 2.933333333333333,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 2.9
+},
+{
+"at": 399.3666666666667,
+"len": 3.7666666666666666,
+"ch": 4,
+"th": [
+"sea",
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sea-c16",
+"move": "in"
+},
+{
+"at": 403.1333333333333,
+"len": 3.966666666666667,
+"ch": 4,
+"th": [
+"sea",
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sea-c12",
+"move": "right"
+},
+{
+"at": 407.1,
+"len": 6.4,
+"ch": 4,
+"th": [
+"sea",
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c9",
+"move": "right"
+},
+{
+"at": 413.5,
+"len": 5.9,
+"ch": 4,
+"th": [
+"sea"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "sea-c9",
+"move": "right"
+},
+{
+"at": 419.4,
+"len": 5.233333333333333,
+"ch": 4,
+"th": [
+"sea",
+"orator"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c10",
+"move": "in"
+},
+{
+"at": 424.6333333333333,
+"len": 3.7333333333333334,
+"ch": 4,
+"th": [
+"sea",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c1",
+"move": "out"
+},
+{
+"at": 428.3666666666667,
+"len": 3.6333333333333333,
+"ch": 4,
+"th": [
+"sea",
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c15",
+"move": "right"
+},
+{
+"at": 432.0,
+"len": 5.7,
+"ch": 4,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 4.0
+},
+{
+"at": 437.7,
+"len": 3.2666666666666666,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 2.23
+},
+{
+"at": 440.96666666666664,
+"len": 6.366666666666666,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 5.23
+},
+{
+"at": 447.3333333333333,
+"len": 2.8666666666666667,
+"ch": 4,
+"th": [
+"sea"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sea-c10",
+"move": "right"
+},
+{
+"at": 450.2,
+"len": 3.7,
+"ch": 4,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 4.17
+},
+{
+"at": 453.9,
+"len": 3.8333333333333335,
+"ch": 4,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 0.3
+},
+{
+"at": 457.73333333333335,
+"len": 4.566666666666666,
+"ch": 4,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c3",
+"move": "in"
+},
+{
+"at": 462.3,
+"len": 2.933333333333333,
+"ch": 4,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "orator-c6",
+"move": "in"
+},
+{
+"at": 465.23333333333335,
+"len": 5.1,
+"ch": 4,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c5",
+"move": "in"
+},
+{
+"at": 470.3333333333333,
+"len": 3.6333333333333333,
+"ch": 4,
+"th": [
+"sea",
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c4",
+"move": "right"
+},
+{
+"at": 473.96666666666664,
+"len": 3.9,
+"ch": 4,
+"th": [
+"sea",
+"voice"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c9",
+"move": "in"
+},
+{
+"at": 477.8666666666667,
+"len": 3.533333333333333,
+"ch": 4,
+"th": [
+"sea",
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "orator-c7",
+"move": "in"
+},
+{
+"at": 481.4,
+"len": 4.2,
+"kind": "black",
+"ch": 5
+},
+{
+"at": 485.6,
+"len": 3.533333333333333,
+"ch": 5,
+"th": [
+"orator",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "c:road-c2",
+"move": "left"
+},
+{
+"at": 489.1333333333333,
+"len": 3.933333333333333,
+"ch": 5,
+"th": [
+"mirror",
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "36",
+"ss": 0.3
+},
+{
+"at": 493.06666666666666,
+"len": 3.7333333333333334,
+"ch": 5,
+"th": [
+"mirror",
+"road"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "32",
+"ss": 0.3
+},
+{
+"at": 496.8,
+"len": 4.3,
+"ch": 5,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "39",
+"ss": 9.73
+},
+{
+"at": 501.1,
+"len": 6.033333333333333,
+"ch": 5,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 3.13
+},
+{
+"at": 507.1333333333333,
+"len": 1.9666666666666666,
+"ch": 5,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c6",
+"move": "in"
+},
+{
+"at": 509.1,
+"len": 4.4,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 4.33
+},
+{
+"at": 513.5,
+"len": 4.4,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "24",
+"ss": 4.03
+},
+{
+"at": 517.9,
+"len": 5.733333333333333,
+"ch": 5,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "28",
+"ss": 0.3
+},
+{
+"at": 523.6333333333333,
+"len": 3.6666666666666665,
+"ch": 5,
+"th": [
+"mirror",
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "18",
+"ss": 0.3
+},
+{
+"at": 527.3,
+"len": 3.6666666666666665,
+"ch": 5,
+"th": [
+"mirror",
+"doubt"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "10",
+"ss": 0.3
+},
+{
+"at": 530.9666666666667,
+"len": 4.766666666666667,
+"ch": 5,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "08",
+"ss": 7.23
+},
+{
+"at": 535.7333333333333,
+"len": 4.766666666666667,
+"ch": 5,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:j-portrait-c1",
+"move": "out"
+},
+{
+"at": 540.5,
+"len": 3.933333333333333,
+"ch": 5,
+"th": [
+"mirror",
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 5.6
+},
+{
+"at": 544.4333333333333,
+"len": 6.2,
+"ch": 5,
+"th": [
+"mirror",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "44",
+"ss": 4.23
+},
+{
+"at": 550.6333333333333,
+"len": 4.7,
+"ch": 5,
+"th": [
+"quiet",
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 4.03
+},
+{
+"at": 555.3333333333334,
+"len": 4.466666666666667,
+"ch": 5,
+"th": [
+"quiet",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c14",
+"move": "left"
+},
+{
+"at": 559.8,
+"len": 3.066666666666667,
+"ch": 5,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 9.9
+},
+{
+"at": 562.8666666666667,
+"len": 4.9,
+"ch": 5,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mirror-c2",
+"move": "in"
+},
+{
+"at": 567.7666666666667,
+"len": 5.533333333333333,
+"ch": 5,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "32",
+"ss": 4.23
+},
+{
+"at": 573.3,
+"len": 2.2333333333333334,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 3.77
+},
+{
+"at": 575.5333333333333,
+"len": 5.066666666666666,
+"ch": 5,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "room-c14",
+"move": "in"
+},
+{
+"at": 580.6,
+"len": 4.5,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 3.97
+},
+{
+"at": 585.1,
+"len": 2.4,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 4.13
+},
+{
+"at": 587.5,
+"len": 4.2,
+"kind": "black",
+"ch": 6
+},
+{
+"at": 591.7,
+"len": 6.166666666666667,
+"ch": 6,
+"th": [
+"orator",
+"sage"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "c:sage-c5",
+"move": "right"
+},
+{
+"at": 597.8666666666667,
+"len": 2.1666666666666665,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "01",
+"ss": 4.1
+},
+{
+"at": 600.0333333333333,
+"len": 4.833333333333333,
+"ch": 6,
+"th": [
+"sage",
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c8",
+"move": "right"
+},
+{
+"at": 604.8666666666667,
+"len": 4.966666666666667,
+"ch": 6,
+"th": [
+"sage",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "room-c7",
+"move": "in"
+},
+{
+"at": 609.8333333333334,
+"len": 5.533333333333333,
+"ch": 6,
+"th": [
+"sage",
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c20",
+"move": "in"
+},
+{
+"at": 615.3666666666667,
+"len": 3.5,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 4.3
+},
+{
+"at": 618.8666666666667,
+"len": 3.3333333333333335,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 4.8
+},
+{
+"at": 622.2,
+"len": 3.6,
+"ch": 6,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:j-book-c5",
+"move": "in"
+},
+{
+"at": 625.8,
+"len": 3.066666666666667,
+"ch": 6,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:j-sage-c3",
+"move": "in"
+},
+{
+"at": 628.8666666666667,
+"len": 4.366666666666666,
+"ch": 6,
+"th": [
+"orator",
+"sage"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-sage-c5",
+"move": "in"
+},
+{
+"at": 633.2333333333333,
+"len": 4.766666666666667,
+"ch": 6,
+"th": [
+"orator",
+"sage"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c7",
+"move": "right"
+},
+{
+"at": 638.0,
+"len": 3.966666666666667,
+"ch": 6,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "08",
+"ss": 12.2
+},
+{
+"at": 641.9666666666667,
+"len": 3.7333333333333334,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "29",
+"ss": 2.37
+},
+{
+"at": 645.7,
+"len": 2.6,
+"ch": 6,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 2.63
+},
+{
+"at": 648.3,
+"len": 2.933333333333333,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 4.13
+},
+{
+"at": 651.2333333333333,
+"len": 5.6,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 6.77
+},
+{
+"at": 656.8333333333334,
+"len": 4.7,
+"ch": 6,
+"th": [
+"room",
+"doubt"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "10",
+"ss": 4.17
+},
+{
+"at": 661.5333333333333,
+"len": 5.466666666666667,
+"ch": 6,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 5.37
+},
+{
+"at": 667.0,
+"len": 2.2,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c18",
+"move": "out"
+},
+{
+"at": 669.2,
+"len": 3.466666666666667,
+"ch": 6,
+"th": [
+"orator",
+"lincoln"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c4",
+"move": "out"
+},
+{
+"at": 672.6666666666666,
+"len": 4.233333333333333,
+"ch": 6,
+"th": [
+"orator",
+"lincoln"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lincoln-c5",
+"move": "out"
+},
+{
+"at": 676.9,
+"len": 5.766666666666667,
+"ch": 6,
+"th": [
+"orator",
+"lincoln"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c1",
+"move": "out"
+},
+{
+"at": 682.6666666666666,
+"len": 4.4,
+"ch": 6,
+"th": [
+"lincoln"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lincoln-c1",
+"move": "out"
+},
+{
+"at": 687.0666666666667,
+"len": 3.1666666666666665,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 8.93
+},
+{
+"at": 690.2333333333333,
+"len": 4.866666666666666,
+"ch": 6,
+"th": [
+"lincoln"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lincoln-c4",
+"move": "in"
+},
+{
+"at": 695.1,
+"len": 4.666666666666667,
+"ch": 6,
+"th": [
+"lincoln"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lincoln-c3",
+"move": "out"
+},
+{
+"at": 699.7666666666667,
+"len": 3.6,
+"ch": 6,
+"th": [
+"orator",
+"lincoln"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "orator-c17",
+"move": "left"
+},
+{
+"at": 703.3666666666667,
+"len": 3.2333333333333334,
+"ch": 6,
+"th": [
+"lincoln",
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "orator-c5",
+"move": "left"
+},
+{
+"at": 706.6,
+"len": 3.8333333333333335,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 11.8
+},
+{
+"at": 710.4333333333333,
+"len": 4.366666666666666,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 6.73
+},
+{
+"at": 714.8,
+"len": 4.2,
+"kind": "black",
+"ch": 7
+},
+{
+"at": 719.0,
+"len": 3.466666666666667,
+"ch": 7,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "orator-c16",
+"move": "out"
+},
+{
+"at": 722.4666666666667,
+"len": 3.7666666666666666,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 6.03
+},
+{
+"at": 726.2333333333333,
+"len": 2.7,
+"ch": 7,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 4.37
+},
+{
+"at": 728.9333333333333,
+"len": 3.2,
+"ch": 7,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "14",
+"ss": 4.17
+},
+{
+"at": 732.1333333333333,
+"len": 4.466666666666667,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 8.33
+},
+{
+"at": 736.6,
+"len": 2.8,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 8.93
+},
+{
+"at": 739.4,
+"len": 3.0,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 7.63
+},
+{
+"at": 742.4,
+"len": 3.533333333333333,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "07",
+"ss": 6.63
+},
+{
+"at": 745.9333333333333,
+"len": 3.7666666666666666,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "44",
+"ss": 8.37
+},
+{
+"at": 749.7,
+"len": 5.966666666666667,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "07",
+"ss": 10.37
+},
+{
+"at": 755.6666666666666,
+"len": 3.433333333333333,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c11",
+"move": "in"
+},
+{
+"at": 759.1,
+"len": 2.7,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 5.7
+},
+{
+"at": 761.8,
+"len": 4.933333333333334,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c10",
+"move": "in"
+},
+{
+"at": 766.7333333333333,
+"len": 3.8,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 8.0
+},
+{
+"at": 770.5333333333333,
+"len": 4.0,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c10",
+"move": "left"
+},
+{
+"at": 774.5333333333333,
+"len": 2.433333333333333,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 7.27
+},
+{
+"at": 776.9666666666667,
+"len": 5.033333333333333,
+"ch": 7,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27",
+"ss": 5.2
+},
+{
+"at": 782.0,
+"len": 4.033333333333333,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c6",
+"move": "right"
+},
+{
+"at": 786.0333333333333,
+"len": 2.8,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c7",
+"move": "left"
+},
+{
+"at": 788.8333333333334,
+"len": 3.2333333333333334,
+"ch": 7,
+"th": [
+"mirror",
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 8.07
+},
+{
+"at": 792.0666666666667,
+"len": 5.3,
+"ch": 7,
+"th": [
+"mirror",
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "voice-c11",
+"move": "in"
+},
+{
+"at": 797.3666666666667,
+"len": 5.566666666666666,
+"ch": 7,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "18",
+"ss": 4.17
+},
+{
+"at": 802.9333333333333,
+"len": 4.066666666666666,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c11",
+"move": "out"
+},
+{
+"at": 807.0,
+"len": 4.4,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 6.47
+},
+{
+"at": 811.4,
+"len": 2.2333333333333334,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c13",
+"move": "out"
+},
+{
+"at": 813.6333333333333,
+"len": 2.533333333333333,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c21",
+"move": "left"
+},
+{
+"at": 816.1666666666666,
+"len": 4.133333333333334,
+"ch": 7,
+"th": [
+"sea",
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c13",
+"move": "in"
+},
+{
+"at": 820.3,
+"len": 3.466666666666667,
+"ch": 7,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 11.87
+},
+{
+"at": 823.7666666666667,
+"len": 3.6666666666666665,
+"ch": 7,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c2",
+"move": "in"
+},
+{
+"at": 827.4333333333333,
+"len": 6.266666666666667,
+"ch": 7,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 6.2
+},
+{
+"at": 833.7,
+"len": 2.6333333333333333,
+"ch": 7,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "room-c15",
+"move": "in"
+},
+{
+"at": 836.3333333333334,
+"len": 2.966666666666667,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "29",
+"ss": 6.3
+},
+{
+"at": 839.3,
+"len": 3.7333333333333334,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c8",
+"move": "right"
+},
+{
+"at": 843.0333333333333,
+"len": 3.3,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 10.0
+},
+{
+"at": 846.3333333333334,
+"len": 4.2,
+"kind": "black",
+"ch": 8
+},
+{
+"at": 850.5333333333333,
+"len": 4.4,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "f:window-c7",
+"move": "out"
+},
+{
+"at": 854.9333333333333,
+"len": 2.2666666666666666,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "02",
+"ss": 12.0
+},
+{
+"at": 857.2,
+"len": 3.466666666666667,
+"ch": 8,
+"th": [
+"quiet",
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 3.17
+},
+{
+"at": 860.6666666666666,
+"len": 4.933333333333334,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c5",
+"move": "left"
+},
+{
+"at": 865.6,
+"len": 1.6666666666666667,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 12.67
+},
+{
+"at": 867.2666666666667,
+"len": 4.8,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c12",
+"move": "in"
+},
+{
+"at": 872.0666666666667,
+"len": 2.2666666666666666,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 10.83
+},
+{
+"at": 874.3333333333334,
+"len": 4.433333333333334,
+"ch": 8,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c1",
+"move": "left"
+},
+{
+"at": 878.7666666666667,
+"len": 3.7,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 10.83
+},
+{
+"at": 882.4666666666667,
+"len": 4.166666666666667,
+"ch": 8,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 10.63
+},
+{
+"at": 886.6333333333333,
+"len": 4.266666666666667,
+"ch": 8,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c10",
+"move": "in"
+},
+{
+"at": 890.9,
+"len": 4.1,
+"ch": 8,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 11.3
+},
+{
+"at": 895.0,
+"len": 4.7,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c5",
+"move": "out"
+},
+{
+"at": 899.7,
+"len": 2.7666666666666666,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "29",
+"ss": 9.47
+},
+{
+"at": 902.4666666666667,
+"len": 3.6333333333333333,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c8",
+"move": "in"
+},
+{
+"at": 906.1,
+"len": 3.0,
+"ch": 8,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 15.53
+},
+{
+"at": 909.1,
+"len": 5.733333333333333,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c3",
+"move": "out"
+},
+{
+"at": 914.8333333333334,
+"len": 4.966666666666667,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 11.3
+},
+{
+"at": 919.8,
+"len": 4.9,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c7",
+"move": "out"
+},
+{
+"at": 924.7,
+"len": 5.5,
+"ch": 8,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 9.03
+},
+{
+"at": 930.2,
+"len": 3.9,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c3",
+"move": "in"
+},
+{
+"at": 934.1,
+"len": 4.266666666666667,
+"ch": 8,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 9.37
+},
+{
+"at": 938.3666666666667,
+"len": 6.466666666666667,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c2",
+"move": "in"
+},
+{
+"at": 944.8333333333334,
+"len": 5.266666666666667,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 11.93
+},
+{
+"at": 950.1,
+"len": 2.6333333333333333,
+"ch": 8,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:sage-c4",
+"move": "left"
+},
+{
+"at": 952.7333333333333,
+"len": 7.3,
+"ch": 8,
+"th": [
+"sage",
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c4",
+"move": "in"
+},
+{
+"at": 960.0333333333333,
+"len": 4.533333333333333,
+"ch": 8,
+"th": [
+"orator",
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c9",
+"move": "in"
+},
+{
+"at": 964.5666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 9
+},
+{
+"at": 968.7666666666667,
+"len": 2.3333333333333335,
+"ch": 9,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "25",
+"ss": 7.93
+},
+{
+"at": 971.1,
+"len": 5.733333333333333,
+"ch": 9,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27",
+"ss": 10.43
+},
+{
+"at": 976.8333333333334,
+"len": 4.1,
+"ch": 9,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c7",
+"move": "out"
+},
+{
+"at": 980.9333333333333,
+"len": 4.233333333333333,
+"ch": 9,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:study-c3",
+"move": "left"
+},
+{
+"at": 985.1666666666666,
+"len": 4.666666666666667,
+"ch": 9,
+"th": [
+"study",
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 9.73
+},
+{
+"at": 989.8333333333334,
+"len": 5.7,
+"ch": 9,
+"th": [
+"study",
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 11.5
+},
+{
+"at": 995.5333333333333,
+"len": 4.166666666666667,
+"ch": 9,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "14",
+"ss": 7.57
+},
+{
+"at": 999.7,
+"len": 3.966666666666667,
+"ch": 9,
+"th": [
+"court",
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 14.73
+},
+{
+"at": 1003.6666666666666,
+"len": 3.533333333333333,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c9",
+"move": "right"
+},
+{
+"at": 1007.2,
+"len": 4.8,
+"ch": 9,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 15.6
+},
+{
+"at": 1012.0,
+"len": 4.633333333333334,
+"ch": 9,
+"th": [
+"mask"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mask-c7",
+"move": "out"
+},
+{
+"at": 1016.6333333333333,
+"len": 5.833333333333333,
+"ch": 9,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c7",
+"move": "in"
+},
+{
+"at": 1022.4666666666667,
+"len": 3.7666666666666666,
+"ch": 9,
+"th": [
+"voice",
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 6.83
+},
+{
+"at": 1026.2333333333333,
+"len": 3.3333333333333335,
+"ch": 9,
+"th": [
+"voice",
+"doubt"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 6.83
+},
+{
+"at": 1029.5666666666666,
+"len": 3.1,
+"ch": 9,
+"th": [
+"voice",
+"mask"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mask-c10",
+"move": "right"
+},
+{
+"at": 1032.6666666666667,
+"len": 5.1,
+"ch": 9,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 15.0
+},
+{
+"at": 1037.7666666666667,
+"len": 4.133333333333334,
+"ch": 9,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:voice-c6",
+"move": "in"
+},
+{
+"at": 1041.9,
+"len": 6.266666666666667,
+"ch": 9,
+"th": [
+"quiet",
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 10.47
+},
+{
+"at": 1048.1666666666667,
+"len": 3.8666666666666667,
+"ch": 9,
+"th": [
+"voice",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c10",
+"move": "out"
+},
+{
+"at": 1052.0333333333333,
+"len": 5.4,
+"ch": 9,
+"th": [
+"sea"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sea-c17",
+"move": "left"
+},
+{
+"at": 1057.4333333333334,
+"len": 2.7666666666666666,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 15.83
+},
+{
+"at": 1060.2,
+"len": 3.7,
+"ch": 9,
+"th": [
+"sea",
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c8",
+"move": "in"
+},
+{
+"at": 1063.9,
+"len": 3.7666666666666666,
+"ch": 9,
+"th": [
+"sea",
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c4",
+"move": "out"
+},
+{
+"at": 1067.6666666666667,
+"len": 3.8,
+"ch": 9,
+"th": [
+"sea",
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c1",
+"move": "in"
+},
+{
+"at": 1071.4666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 10
+},
+{
+"at": 1075.6666666666667,
+"len": 4.766666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "04",
+"ss": 11.13
+},
+{
+"at": 1080.4333333333334,
+"len": 3.566666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 8.6
+},
+{
+"at": 1084.0,
+"len": 3.5,
+"ch": 10,
+"th": [
+"mask",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "30",
+"ss": 0.3
+},
+{
+"at": 1087.5,
+"len": 4.466666666666667,
+"ch": 10,
+"th": [
+"quiet",
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27",
+"ss": 14.13
+},
+{
+"at": 1091.9666666666667,
+"len": 5.166666666666667,
+"ch": 10,
+"th": [
+"orator",
+"mask"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mask-c5",
+"move": "in"
+},
+{
+"at": 1097.1333333333334,
+"len": 3.3666666666666667,
+"ch": 10,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "sage-c6",
+"move": "right"
+},
+{
+"at": 1100.5,
+"len": 3.7333333333333334,
+"ch": 10,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "orator-c19",
+"move": "right"
+},
+{
+"at": 1104.2333333333333,
+"len": 6.033333333333333,
+"ch": 10,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c10",
+"move": "left"
+},
+{
+"at": 1110.2666666666667,
+"len": 1.9,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 14.67
+},
+{
+"at": 1112.1666666666667,
+"len": 4.066666666666666,
+"ch": 10,
+"th": [
+"orator",
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c7",
+"move": "right"
+},
+{
+"at": 1116.2333333333333,
+"len": 4.166666666666667,
+"ch": 10,
+"th": [
+"orator",
+"room"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "room-c5",
+"move": "in"
+},
+{
+"at": 1120.4,
+"len": 5.166666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 9.9
+},
+{
+"at": 1125.5666666666666,
+"len": 4.2,
+"ch": 10,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 15.6
+},
+{
+"at": 1129.7666666666667,
+"len": 4.633333333333334,
+"ch": 10,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 20.6
+},
+{
+"at": 1134.4,
+"len": 3.8333333333333335,
+"ch": 10,
+"th": [
+"mask"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "30",
+"ss": 4.0
+},
+{
+"at": 1138.2333333333333,
+"len": 3.566666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 16.1
+},
+{
+"at": 1141.8,
+"len": 4.4,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c1",
+"move": "left"
+},
+{
+"at": 1146.2,
+"len": 4.033333333333333,
+"ch": 10,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "18",
+"ss": 9.93
+},
+{
+"at": 1150.2333333333333,
+"len": 3.2666666666666666,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c10",
+"move": "right"
+},
+{
+"at": 1153.5,
+"len": 3.8666666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 14.6
+},
+{
+"at": 1157.3666666666666,
+"len": 3.7666666666666666,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c3",
+"move": "out"
+},
+{
+"at": 1161.1333333333334,
+"len": 3.8666666666666667,
+"ch": 10,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "05",
+"ss": 4.33
+},
+{
+"at": 1165.0,
+"len": 2.4,
+"ch": 10,
+"th": [
+"mask"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mask-c11",
+"move": "left"
+},
+{
+"at": 1167.4,
+"len": 4.666666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c11",
+"move": "left"
+},
+{
+"at": 1172.0666666666666,
+"len": 4.2,
+"kind": "black",
+"ch": 11
+},
+{
+"at": 1176.2666666666667,
+"len": 2.2,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "43",
+"ss": 14.73
+},
+{
+"at": 1178.4666666666667,
+"len": 4.6,
+"ch": 11,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "28",
+"ss": 6.23
+},
+{
+"at": 1183.0666666666666,
+"len": 2.566666666666667,
+"ch": 11,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c19",
+"move": "right"
+},
+{
+"at": 1185.6333333333334,
+"len": 6.2,
+"ch": 11,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 7.27
+},
+{
+"at": 1191.8333333333333,
+"len": 2.8666666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c4",
+"move": "out"
+},
+{
+"at": 1194.7,
+"len": 2.533333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c9",
+"move": "out"
+},
+{
+"at": 1197.2333333333333,
+"len": 3.066666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 14.53
+},
+{
+"at": 1200.3,
+"len": 4.666666666666667,
+"ch": 11,
+"th": [
+"voice"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "voice-c5",
+"move": "in"
+},
+{
+"at": 1204.9666666666667,
+"len": 2.533333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "29",
+"ss": 12.43
+},
+{
+"at": 1207.5,
+"len": 3.3,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:alone-c14",
+"move": "left"
+},
+{
+"at": 1210.8,
+"len": 3.3333333333333335,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 17.4
+},
+{
+"at": 1214.1333333333334,
+"len": 2.6333333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c4",
+"move": "in"
+},
+{
+"at": 1216.7666666666667,
+"len": 5.166666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 17.8
+},
+{
+"at": 1221.9333333333334,
+"len": 4.066666666666666,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c6",
+"move": "out"
+},
+{
+"at": 1226.0,
+"len": 2.8666666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 18.67
+},
+{
+"at": 1228.8666666666666,
+"len": 2.6666666666666665,
+"ch": 11,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c5",
+"move": "out"
+},
+{
+"at": 1231.5333333333333,
+"len": 4.933333333333334,
+"ch": 11,
+"th": [
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 11.03
+},
+{
+"at": 1236.4666666666667,
+"len": 4.933333333333334,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c14",
+"move": "left"
+},
+{
+"at": 1241.4,
+"len": 3.4,
+"ch": 11,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 10.8
+},
+{
+"at": 1244.8,
+"len": 3.3333333333333335,
+"ch": 11,
+"th": [
+"doubt"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c2",
+"move": "out"
+},
+{
+"at": 1248.1333333333334,
+"len": 3.7333333333333334,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 20.93
+},
+{
+"at": 1251.8666666666666,
+"len": 2.533333333333333,
+"ch": 11,
+"th": [
+"mirror"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mirror-c5",
+"move": "in"
+},
+{
+"at": 1254.4,
+"len": 3.433333333333333,
+"ch": 11,
+"th": [
+"lincoln",
+"mirror"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:mirror-c4",
+"move": "out"
+},
+{
+"at": 1257.8333333333333,
+"len": 3.2,
+"ch": 11,
+"th": [
+"lincoln",
+"mirror"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:mirror-c3",
+"move": "out"
+},
+{
+"at": 1261.0333333333333,
+"len": 2.533333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 15.27
+},
+{
+"at": 1263.5666666666666,
+"len": 2.933333333333333,
+"ch": 11,
+"th": [
+"sea",
+"mirror"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "f:mirror-c5",
+"move": "in"
+},
+{
+"at": 1266.5,
+"len": 2.8666666666666667,
+"ch": 11,
+"th": [
+"mirror",
+"room"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 14.6
+},
+{
+"at": 1269.3666666666666,
+"len": 3.533333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 19.87
+},
+{
+"at": 1272.9,
+"len": 2.7,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 14.47
+},
+{
+"at": 1275.6,
+"len": 3.066666666666667,
+"ch": 11,
+"th": [
+"mirror",
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-mirror-c8",
+"move": "in"
+},
+{
+"at": 1278.6666666666667,
+"len": 3.3,
+"ch": 11,
+"th": [
+"mirror",
+"voice"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 18.9
+},
+{
+"at": 1281.9666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 12
+},
+{
+"at": 1286.1666666666667,
+"len": 3.066666666666667,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "quiet-c12",
+"move": "in"
+},
+{
+"at": 1289.2333333333333,
+"len": 5.666666666666667,
+"ch": 12,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "36",
+"ss": 4.43
+},
+{
+"at": 1294.9,
+"len": 3.6666666666666665,
+"ch": 12,
+"th": [
+"court",
+"room"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:room-c4",
+"move": "left"
+},
+{
+"at": 1298.5666666666666,
+"len": 3.933333333333333,
+"ch": 12,
+"th": [
+"court",
+"room"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "d:b-crowd-c16",
+"move": "right"
+},
+{
+"at": 1302.5,
+"len": 3.5,
+"ch": 12,
+"th": [
+"sea",
+"orator"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "sea-c11",
+"move": "in"
+},
+{
+"at": 1306.0,
+"len": 3.3,
+"ch": 12,
+"th": [
+"sea",
+"orator"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c9",
+"move": "out"
+},
+{
+"at": 1309.3,
+"len": 5.3,
+"ch": 12,
+"th": [
+"lincoln"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "lincoln-c2",
+"move": "in"
+},
+{
+"at": 1314.6,
+"len": 4.966666666666667,
+"ch": 12,
+"th": [
+"orator"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "sage-c7",
+"move": "out"
+},
+{
+"at": 1319.5666666666666,
+"len": 3.933333333333333,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 17.13
+},
+{
+"at": 1323.5,
+"len": 3.8333333333333335,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 21.57
+},
+{
+"at": 1327.3333333333333,
+"len": 2.8333333333333335,
+"ch": 12,
+"th": [
+"quiet",
+"room"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "07",
+"ss": 14.27
+},
+{
+"at": 1330.1666666666667,
+"len": 3.6,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 24.87
+},
+{
+"at": 1333.7666666666667,
+"len": 2.8,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 23.6
+},
+{
+"at": 1336.5666666666666,
+"len": 2.433333333333333,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "06",
+"ss": 28.67
+},
+{
+"at": 1339.0,
+"len": 4.266666666666667,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c1",
+"move": "left"
+},
+{
+"at": 1343.2666666666667,
+"len": 4.866666666666666,
+"ch": 12,
+"th": [
+"room",
+"road"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 8.4
+},
+{
+"at": 1348.1333333333334,
+"len": 5.2,
+"ch": 12,
+"th": [
+"mirror",
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c4",
+"move": "out"
+},
+{
+"at": 1353.3333333333333,
+"len": 3.466666666666667,
+"ch": 12,
+"th": [
+"quiet",
+"voice"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 17.4
+},
+{
+"at": 1356.8,
+"len": 3.8,
+"ch": 12,
+"th": [
+"quiet",
+"voice"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 17.93
+},
+{
+"at": 1360.6,
+"len": 3.433333333333333,
+"ch": 12,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "c:road-c1",
+"move": "right"
+},
+{
+"at": 1364.0333333333333,
+"len": 4.733333333333333,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c7",
+"move": "out"
+},
+{
+"at": 1368.7666666666667,
+"len": 6.3,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 26.6
+},
+{
+"at": 1375.0666666666666,
+"len": 3.4,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c10",
+"move": "out"
+},
+{
+"at": 1378.4666666666667,
+"len": 6.266666666666667,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "f:window-c5",
+"move": "right"
+},
+{
+"at": 1384.7333333333333,
+"len": 4.866666666666666,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 25.6
+},
+{
+"at": 1389.6,
+"len": 5.0,
+"kind": "black",
+"ch": 12
+}
+],
+"vo": [
+{
+"id": "c69bfd7c7ba",
+"at": 4.8,
+"big": null
+},
+{
+"id": "c774eb932bb",
+"at": 10.933333333333334,
+"big": null
+},
+{
+"id": "c2950b9db2e",
+"at": 16.7,
+"big": null
+},
+{
+"id": "c6255392135",
+"at": 18.833333333333332,
+"big": null
+},
+{
+"id": "cba2eae848f",
+"at": 21.2,
+"big": null
+},
+{
+"id": "c5a67778353",
+"at": 24.866666666666667,
+"big": null
+},
+{
+"id": "c2ea2853ac1",
+"at": 28.5,
+"big": null
+},
+{
+"id": "c0eaaebc906",
+"at": 31.133333333333333,
+"big": null
+},
+{
+"id": "cb3a81d7ac8",
+"at": 32.7,
+"big": null
+},
+{
+"id": "ccb91f820bc",
+"at": 34.266666666666666,
+"big": null
+},
+{
+"id": "c99af67b0f8",
+"at": 39.0,
+"big": null
+},
+{
+"id": "c091bd34281",
+"at": 42.666666666666664,
+"big": null
+},
+{
+"id": "c90de37d300",
+"at": 45.5,
+"big": null
+},
+{
+"id": "c3b6ff85988",
+"at": 50.43333333333333,
+"big": null
+},
+{
+"id": "cb0aea2293b",
+"at": 53.8,
+"big": null
+},
+{
+"id": "c12de9cdaac",
+"at": 68.23333333333333,
+"big": null
+},
+{
+"id": "cbd15729f12",
+"at": 71.66666666666667,
+"big": null
+},
+{
+"id": "c1a87846559",
+"at": 74.16666666666667,
+"big": null
+},
+{
+"id": "c139fcce81b",
+"at": 78.56666666666666,
+"big": null
+},
+{
+"id": "c952104f6e5",
+"at": 81.4,
+"big": null
+},
+{
+"id": "cf70cf83f73",
+"at": 84.93333333333334,
+"big": null
+},
+{
+"id": "cf4bbc75a26",
+"at": 90.83333333333333,
+"big": null
+},
+{
+"id": "c08a03b9eb5",
+"at": 95.83333333333333,
+"big": null
+},
+{
+"id": "cf2ec21a930",
+"at": 98.63333333333334,
+"big": null
+},
+{
+"id": "c5425f5066d",
+"at": 102.16666666666667,
+"big": null
+},
+{
+"id": "cf69a56d9a6",
+"at": 111.63333333333334,
+"big": null
+},
+{
+"id": "c3a7ff27029",
+"at": 118.06666666666666,
+"big": null
+},
+{
+"id": "c3ec02f9b40",
+"at": 122.36666666666666,
+"big": null
+},
+{
+"id": "c3d6ab241d7",
+"at": 127.83333333333333,
+"big": null
+},
+{
+"id": "c540779ea80",
+"at": 131.1,
+"big": null
+},
+{
+"id": "c3dfc3f4b4a",
+"at": 142.13333333333333,
+"big": null
+},
+{
+"id": "c6363d13fde",
+"at": 152.33333333333334,
+"big": null
+},
+{
+"id": "caabe6e914a",
+"at": 155.6,
+"big": null
+},
+{
+"id": "ca7144b5a85",
+"at": 159.26666666666668,
+"big": "powerless"
+},
+{
+"id": "c59e3cd4973",
+"at": 164.86666666666667,
+"big": null
+},
+{
+"id": "c93386cbf81",
+"at": 168.43333333333334,
+"big": null
+},
+{
+"id": "c99ae00cdae",
+"at": 171.7,
+"big": null
+},
+{
+"id": "c8b3e1cb634",
+"at": 180.9,
+"big": null
+},
+{
+"id": "cd1ecbe3f47",
+"at": 183.66666666666666,
+"big": null
+},
+{
+"id": "c2e5ae68e6d",
+"at": 186.1,
+"big": null
+},
+{
+"id": "cff614f0c21",
+"at": 189.56666666666666,
+"big": null
+},
+{
+"id": "c99e6692e68",
+"at": 196.7,
+"big": null
+},
+{
+"id": "c82a963e04f",
+"at": 200.73333333333332,
+"big": null
+},
+{
+"id": "c8238de02eb",
+"at": 202.86666666666667,
+"big": null
+},
+{
+"id": "c91bdef9d0d",
+"at": 205.26666666666668,
+"big": null
+},
+{
+"id": "cd2387a7661",
+"at": 209.9,
+"big": "powerful"
+},
+{
+"id": "c5d1b169ded",
+"at": 213.73333333333332,
+"big": null
+},
+{
+"id": "cae2691c218",
+"at": 221.53333333333333,
+"big": null
+},
+{
+"id": "cc7896f7631",
+"at": 223.33333333333334,
+"big": null
+},
+{
+"id": "cd64fe4788b",
+"at": 225.06666666666666,
+"big": null
+},
+{
+"id": "cae45a1c599",
+"at": 226.83333333333334,
+"big": null
+},
+{
+"id": "c09cc92464c",
+"at": 229.73333333333332,
+"big": null
+},
+{
+"id": "cbd2363650d",
+"at": 233.53333333333333,
+"big": null
+},
+{
+"id": "c917ac5efd8",
+"at": 235.53333333333333,
+"big": null
+},
+{
+"id": "c3b1abcc34a",
+"at": 237.16666666666666,
+"big": null
+},
+{
+"id": "cf7ee468619",
+"at": 239.46666666666667,
+"big": null
+},
+{
+"id": "c3e58c7082e",
+"at": 241.36666666666667,
+"big": null
+},
+{
+"id": "c1e8fc2fa97",
+"at": 249.3,
+"big": null
+},
+{
+"id": "c7744a3584b",
+"at": 251.06666666666666,
+"big": null
+},
+{
+"id": "cb48199322a",
+"at": 252.93333333333334,
+"big": null
+},
+{
+"id": "cacfdcb82ce",
+"at": 265.1333333333333,
+"big": null
+},
+{
+"id": "ca559bd7fd2",
+"at": 268.73333333333335,
+"big": null
+},
+{
+"id": "cb06c39aedb",
+"at": 270.96666666666664,
+"big": "seven percent"
+},
+{
+"id": "c48d09f0276",
+"at": 274.6666666666667,
+"big": null
+},
+{
+"id": "c15fa285acd",
+"at": 280.6,
+"big": null
+},
+{
+"id": "c8e1cf40b43",
+"at": 288.46666666666664,
+"big": null
+},
+{
+"id": "cd694a60755",
+"at": 291.4,
+"big": null
+},
+{
+"id": "ca7e118e092",
+"at": 300.6666666666667,
+"big": null
+},
+{
+"id": "c9cbe695bea",
+"at": 308.6,
+"big": null
+},
+{
+"id": "c08a8e32009",
+"at": 316.3666666666667,
+"big": null
+},
+{
+"id": "c96331626c2",
+"at": 319.73333333333335,
+"big": null
+},
+{
+"id": "c77ca898546",
+"at": 325.0,
+"big": null
+},
+{
+"id": "c48e16bd2be",
+"at": 328.53333333333336,
+"big": null
+},
+{
+"id": "ce94b85f9a5",
+"at": 334.2,
+"big": null
+},
+{
+"id": "c21dcae58de",
+"at": 342.3666666666667,
+"big": null
+},
+{
+"id": "c3f651e89ed",
+"at": 349.5,
+"big": null
+},
+{
+"id": "c17cadf236b",
+"at": 353.1333333333333,
+"big": null
+},
+{
+"id": "c30edc024f3",
+"at": 356.93333333333334,
+"big": null
+},
+{
+"id": "ca54a4b70a3",
+"at": 366.26666666666665,
+"big": null
+},
+{
+"id": "c43318aa2fc",
+"at": 373.46666666666664,
+"big": null
+},
+{
+"id": "c03f276a649",
+"at": 376.1333333333333,
+"big": null
+},
+{
+"id": "c5a35d2e692",
+"at": 379.8,
+"big": null
+},
+{
+"id": "c28492ffad1",
+"at": 389.9,
+"big": null
+},
+{
+"id": "cd835b81e08",
+"at": 393.76666666666665,
+"big": null
+},
+{
+"id": "c455275671a",
+"at": 396.43333333333334,
+"big": null
+},
+{
+"id": "ced94cb6bc6",
+"at": 399.3666666666667,
+"big": null
+},
+{
+"id": "c16d2ffb686",
+"at": 407.1,
+"big": null
+},
+{
+"id": "cce3a57303c",
+"at": 413.5,
+"big": "pebbles"
+},
+{
+"id": "c095f31c052",
+"at": 419.4,
+"big": null
+},
+{
+"id": "ca57ad6ee0c",
+"at": 424.6333333333333,
+"big": null
+},
+{
+"id": "c4276d94b21",
+"at": 432.0,
+"big": null
+},
+{
+"id": "c73349c20b3",
+"at": 437.7,
+"big": null
+},
+{
+"id": "ca1edd6fc1e",
+"at": 440.96666666666664,
+"big": null
+},
+{
+"id": "ce36d5d2c31",
+"at": 447.3333333333333,
+"big": null
+},
+{
+"id": "c217c259624",
+"at": 450.2,
+"big": null
+},
+{
+"id": "cdcd56493c6",
+"at": 453.9,
+"big": null
+},
+{
+"id": "c76d7720fe7",
+"at": 457.73333333333335,
+"big": null
+},
+{
+"id": "cb1b5255ec9",
+"at": 462.3,
+"big": null
+},
+{
+"id": "c5f8001e4ed",
+"at": 465.23333333333335,
+"big": null
+},
+{
+"id": "c0d31725f37",
+"at": 470.3333333333333,
+"big": null
+},
+{
+"id": "c2a15932873",
+"at": 485.6,
+"big": null
+},
+{
+"id": "c0f44fec77c",
+"at": 489.1333333333333,
+"big": null
+},
+{
+"id": "c66a85f7af4",
+"at": 496.8,
+"big": null
+},
+{
+"id": "c3f3be0d744",
+"at": 501.1,
+"big": null
+},
+{
+"id": "c04707e8bec",
+"at": 507.1333333333333,
+"big": null
+},
+{
+"id": "cd82ffbb91b",
+"at": 509.1,
+"big": null
+},
+{
+"id": "c022a71785a",
+"at": 513.5,
+"big": null
+},
+{
+"id": "ce38feaea24",
+"at": 517.9,
+"big": null
+},
+{
+"id": "c7820cd6c73",
+"at": 523.6333333333333,
+"big": null
+},
+{
+"id": "ceb78b234f5",
+"at": 530.9666666666667,
+"big": null
+},
+{
+"id": "c3f7eb6fd3c",
+"at": 540.5,
+"big": null
+},
+{
+"id": "c6621c165dc",
+"at": 548.3666666666667,
+"big": null
+},
+{
+"id": "c2465e4aadf",
+"at": 550.6333333333333,
+"big": null
+},
+{
+"id": "c5ea6b67749",
+"at": 559.8,
+"big": null
+},
+{
+"id": "cc1add054a8",
+"at": 562.8666666666667,
+"big": null
+},
+{
+"id": "c6fcd7647b1",
+"at": 567.7666666666667,
+"big": null
+},
+{
+"id": "c78b9739c40",
+"at": 571.0,
+"big": null
+},
+{
+"id": "c2d0f685567",
+"at": 573.3,
+"big": null
+},
+{
+"id": "c5d336fc79b",
+"at": 575.5333333333333,
+"big": null
+},
+{
+"id": "c0a387d587e",
+"at": 580.6,
+"big": null
+},
+{
+"id": "cbb9dc4990c",
+"at": 583.2,
+"big": null
+},
+{
+"id": "c832ed6b221",
+"at": 585.1,
+"big": null
+},
+{
+"id": "c1f8dc8641f",
+"at": 591.7,
+"big": null
+},
+{
+"id": "c3298aa7faf",
+"at": 597.8666666666667,
+"big": "say less"
+},
+{
+"id": "ca9f9c9843a",
+"at": 600.0333333333333,
+"big": null
+},
+{
+"id": "c7cd2e2dc9e",
+"at": 609.8333333333334,
+"big": null
+},
+{
+"id": "cfa580bc4d7",
+"at": 615.3666666666667,
+"big": null
+},
+{
+"id": "c7230ea8419",
+"at": 622.2,
+"big": null
+},
+{
+"id": "c77941b5ac3",
+"at": 628.8666666666667,
+"big": null
+},
+{
+"id": "c1f94992b0f",
+"at": 638.0,
+"big": null
+},
+{
+"id": "ca81f6a90e1",
+"at": 641.9666666666667,
+"big": null
+},
+{
+"id": "cae3b0482cf",
+"at": 645.7,
+"big": null
+},
+{
+"id": "c666fd88385",
+"at": 648.3,
+"big": null
+},
+{
+"id": "cc32e71a9fb",
+"at": 655.1,
+"big": null
+},
+{
+"id": "cc37dafa15a",
+"at": 656.8333333333334,
+"big": null
+},
+{
+"id": "c2c69b94b73",
+"at": 661.5333333333333,
+"big": null
+},
+{
+"id": "c845ed2ffa2",
+"at": 667.0,
+"big": null
+},
+{
+"id": "cfcbae02899",
+"at": 669.2,
+"big": null
+},
+{
+"id": "c0cecd01195",
+"at": 680.2666666666667,
+"big": null
+},
+{
+"id": "c91194ceca9",
+"at": 682.6666666666666,
+"big": null
+},
+{
+"id": "c9653883e64",
+"at": 687.0666666666667,
+"big": null
+},
+{
+"id": "c567a988a6f",
+"at": 690.2333333333333,
+"big": null
+},
+{
+"id": "cf213ddddc7",
+"at": 699.7666666666667,
+"big": null
+},
+{
+"id": "ceb55e900dc",
+"at": 703.3666666666667,
+"big": null
+},
+{
+"id": "cee9b5eabcc",
+"at": 706.6,
+"big": null
+},
+{
+"id": "c70b56371a5",
+"at": 710.4333333333333,
+"big": null
+},
+{
+"id": "c394daa7ca2",
+"at": 719.0,
+"big": null
+},
+{
+"id": "c582aec432d",
+"at": 722.4666666666667,
+"big": null
+},
+{
+"id": "cdc0252870f",
+"at": 726.2333333333333,
+"big": null
+},
+{
+"id": "c813edeedad",
+"at": 728.9333333333333,
+"big": null
+},
+{
+"id": "cfcde984ddc",
+"at": 732.1333333333333,
+"big": null
+},
+{
+"id": "ce8b3f82658",
+"at": 734.7333333333333,
+"big": null
+},
+{
+"id": "cb947571f72",
+"at": 736.6,
+"big": null
+},
+{
+"id": "c0f45dd8ab7",
+"at": 739.4,
+"big": null
+},
+{
+"id": "c11a77478d7",
+"at": 742.4,
+"big": null
+},
+{
+"id": "cf15636dfef",
+"at": 749.7,
+"big": null
+},
+{
+"id": "c43de4a750e",
+"at": 753.4,
+"big": null
+},
+{
+"id": "c58fd7c9c7e",
+"at": 755.6666666666666,
+"big": null
+},
+{
+"id": "cc3b7a21b56",
+"at": 759.1,
+"big": null
+},
+{
+"id": "c2970a8abe0",
+"at": 761.8,
+"big": null
+},
+{
+"id": "c11788634fb",
+"at": 766.7333333333333,
+"big": null
+},
+{
+"id": "c072a021246",
+"at": 774.5333333333333,
+"big": null
+},
+{
+"id": "c037900d229",
+"at": 776.9666666666667,
+"big": null
+},
+{
+"id": "cac41f0bed6",
+"at": 782.0,
+"big": null
+},
+{
+"id": "c1b9071ced9",
+"at": 786.0333333333333,
+"big": null
+},
+{
+"id": "cdd5e11128c",
+"at": 788.8333333333334,
+"big": null
+},
+{
+"id": "cb2cfbd259b",
+"at": 795.5,
+"big": null
+},
+{
+"id": "c601a12fe57",
+"at": 797.3666666666667,
+"big": null
+},
+{
+"id": "c9815bc3782",
+"at": 802.9333333333333,
+"big": null
+},
+{
+"id": "c0522c52fd3",
+"at": 807.0,
+"big": null
+},
+{
+"id": "cc2ec0edcd3",
+"at": 811.4,
+"big": null
+},
+{
+"id": "c4dbda82320",
+"at": 813.6333333333333,
+"big": null
+},
+{
+"id": "c5fc0bd47e6",
+"at": 816.1666666666666,
+"big": null
+},
+{
+"id": "c86d95763cc",
+"at": 820.3,
+"big": null
+},
+{
+"id": "c7560e6f598",
+"at": 827.4333333333333,
+"big": null
+},
+{
+"id": "c2617304b1b",
+"at": 833.7,
+"big": null
+},
+{
+"id": "c96575b557b",
+"at": 836.3333333333334,
+"big": null
+},
+{
+"id": "cee5343993c",
+"at": 839.3,
+"big": null
+},
+{
+"id": "cb266005d9c",
+"at": 850.5333333333333,
+"big": null
+},
+{
+"id": "c75e31324aa",
+"at": 854.9333333333333,
+"big": "the pause"
+},
+{
+"id": "c3a6da49074",
+"at": 857.2,
+"big": null
+},
+{
+"id": "c3fc60162ae",
+"at": 860.6666666666666,
+"big": null
+},
+{
+"id": "cb0a62b910d",
+"at": 863.6,
+"big": null
+},
+{
+"id": "c00e3db27a3",
+"at": 865.6,
+"big": null
+},
+{
+"id": "c334ecbc190",
+"at": 867.2666666666667,
+"big": null
+},
+{
+"id": "cc187a0f8f1",
+"at": 869.8666666666667,
+"big": null
+},
+{
+"id": "cd45d66f5b7",
+"at": 872.0666666666667,
+"big": null
+},
+{
+"id": "cbdf1ad6733",
+"at": 874.3333333333334,
+"big": null
+},
+{
+"id": "caedaa293b9",
+"at": 878.7666666666667,
+"big": null
+},
+{
+"id": "c462464d150",
+"at": 882.4666666666667,
+"big": null
+},
+{
+"id": "c475da7581f",
+"at": 886.6333333333333,
+"big": null
+},
+{
+"id": "c810bc7f999",
+"at": 895.0,
+"big": null
+},
+{
+"id": "c2e96d1f5ea",
+"at": 899.7,
+"big": null
+},
+{
+"id": "c1eac40cd9e",
+"at": 902.4666666666667,
+"big": null
+},
+{
+"id": "c6bd433224d",
+"at": 906.1,
+"big": null
+},
+{
+"id": "cdb57d19368",
+"at": 909.1,
+"big": null
+},
+{
+"id": "c3fd89d2477",
+"at": 912.9333333333333,
+"big": null
+},
+{
+"id": "c1b62693b4c",
+"at": 914.8333333333334,
+"big": null
+},
+{
+"id": "c25e20b8534",
+"at": 917.9333333333333,
+"big": null
+},
+{
+"id": "c56aae3d13a",
+"at": 919.8,
+"big": null
+},
+{
+"id": "c217471dd03",
+"at": 924.7,
+"big": null
+},
+{
+"id": "cf476394574",
+"at": 930.2,
+"big": null
+},
+{
+"id": "ca2f645c6e8",
+"at": 932.1666666666666,
+"big": null
+},
+{
+"id": "c7fc92322fb",
+"at": 934.1,
+"big": null
+},
+{
+"id": "c7a64b5f173",
+"at": 938.3666666666667,
+"big": null
+},
+{
+"id": "ccd3877e462",
+"at": 944.8333333333334,
+"big": null
+},
+{
+"id": "c0cf9f0682e",
+"at": 950.1,
+"big": null
+},
+{
+"id": "c7b9eda37fe",
+"at": 952.7333333333333,
+"big": null
+},
+{
+"id": "c19f3bd6f7d",
+"at": 960.0333333333333,
+"big": null
+},
+{
+"id": "c8d67c52938",
+"at": 968.7666666666667,
+"big": null
+},
+{
+"id": "c5ddd68280f",
+"at": 971.1,
+"big": null
+},
+{
+"id": "c9e963cc8a6",
+"at": 974.6,
+"big": null
+},
+{
+"id": "c6b12dfde90",
+"at": 976.8333333333334,
+"big": null
+},
+{
+"id": "cbd32dc8912",
+"at": 985.1666666666666,
+"big": null
+},
+{
+"id": "ce0b0a76505",
+"at": 995.5333333333333,
+"big": null
+},
+{
+"id": "c98fef64c15",
+"at": 1003.6666666666666,
+"big": null
+},
+{
+"id": "c6eaafdab3c",
+"at": 1007.2,
+"big": null
+},
+{
+"id": "c71ce71d05e",
+"at": 1012.0,
+"big": null
+},
+{
+"id": "c328a2fb05d",
+"at": 1016.6333333333333,
+"big": null
+},
+{
+"id": "cb3c0a3ee19",
+"at": 1022.4666666666667,
+"big": null
+},
+{
+"id": "c0a57e16f37",
+"at": 1029.5666666666666,
+"big": null
+},
+{
+"id": "cd36ecbcc80",
+"at": 1032.6666666666667,
+"big": null
+},
+{
+"id": "c9e585582cf",
+"at": 1035.4,
+"big": null
+},
+{
+"id": "c3e41063df2",
+"at": 1037.7666666666667,
+"big": null
+},
+{
+"id": "cbebe95d05e",
+"at": 1039.9,
+"big": null
+},
+{
+"id": "cb05206ef86",
+"at": 1041.9,
+"big": null
+},
+{
+"id": "c21e90259d5",
+"at": 1048.1666666666667,
+"big": null
+},
+{
+"id": "c239cbe39b5",
+"at": 1052.0333333333333,
+"big": null
+},
+{
+"id": "caef23f5056",
+"at": 1057.4333333333334,
+"big": null
+},
+{
+"id": "c7afa37b809",
+"at": 1060.2,
+"big": null
+},
+{
+"id": "cdd7cd25752",
+"at": 1075.6666666666667,
+"big": null
+},
+{
+"id": "cd93ee7a9ea",
+"at": 1080.4333333333334,
+"big": null
+},
+{
+"id": "cd4f8079ce4",
+"at": 1084.0,
+"big": null
+},
+{
+"id": "c8882ea648f",
+"at": 1087.5,
+"big": null
+},
+{
+"id": "c5c4f7d87a5",
+"at": 1091.9666666666667,
+"big": null
+},
+{
+"id": "cf185d4e056",
+"at": 1097.1333333333334,
+"big": null
+},
+{
+"id": "cac2c42dceb",
+"at": 1100.5,
+"big": "a good man skilled in speaking"
+},
+{
+"id": "ce7c906cf05",
+"at": 1108.2666666666667,
+"big": null
+},
+{
+"id": "c776a56a563",
+"at": 1110.2666666666667,
+"big": null
+},
+{
+"id": "c1d95ff4636",
+"at": 1112.1666666666667,
+"big": null
+},
+{
+"id": "cde3443a169",
+"at": 1120.4,
+"big": null
+},
+{
+"id": "c7d9ab915dd",
+"at": 1125.5666666666666,
+"big": null
+},
+{
+"id": "c07d9661fb7",
+"at": 1134.4,
+"big": null
+},
+{
+"id": "c4ff3315fb5",
+"at": 1138.2333333333333,
+"big": null
+},
+{
+"id": "c1ff6ed7519",
+"at": 1141.8,
+"big": null
+},
+{
+"id": "c874777c17b",
+"at": 1146.2,
+"big": null
+},
+{
+"id": "c65a0d65f3a",
+"at": 1150.2333333333333,
+"big": null
+},
+{
+"id": "cf46c1c0d8c",
+"at": 1153.5,
+"big": null
+},
+{
+"id": "cbc76d93b1b",
+"at": 1161.1333333333334,
+"big": "who you are"
+},
+{
+"id": "c2984110437",
+"at": 1165.0,
+"big": null
+},
+{
+"id": "c798c2f6c8f",
+"at": 1167.4,
+"big": null
+},
+{
+"id": "c68ae9f41e6",
+"at": 1176.2666666666667,
+"big": null
+},
+{
+"id": "c6ed7ecda57",
+"at": 1178.4666666666667,
+"big": null
+},
+{
+"id": "c423ab59c49",
+"at": 1183.0666666666666,
+"big": null
+},
+{
+"id": "c2925d8f3e0",
+"at": 1185.6333333333334,
+"big": null
+},
+{
+"id": "c284c6aaf87",
+"at": 1190.4,
+"big": null
+},
+{
+"id": "ccc01dc4e7d",
+"at": 1191.8333333333333,
+"big": null
+},
+{
+"id": "c1811c8cc97",
+"at": 1194.7,
+"big": null
+},
+{
+"id": "c7e6fe50454",
+"at": 1197.2333333333333,
+"big": null
+},
+{
+"id": "cfa4962d30b",
+"at": 1200.3,
+"big": null
+},
+{
+"id": "c2edb1fff82",
+"at": 1204.9666666666667,
+"big": null
+},
+{
+"id": "c06e4547011",
+"at": 1207.5,
+"big": null
+},
+{
+"id": "ccbe682a3c3",
+"at": 1210.8,
+"big": null
+},
+{
+"id": "c18a7c89ce0",
+"at": 1214.1333333333334,
+"big": null
+},
+{
+"id": "cb1f0901d81",
+"at": 1216.7666666666667,
+"big": null
+},
+{
+"id": "c094b5ef929",
+"at": 1220.3333333333333,
+"big": null
+},
+{
+"id": "c91acc08ee3",
+"at": 1221.9333333333334,
+"big": null
+},
+{
+"id": "c0b4d1962bd",
+"at": 1226.0,
+"big": null
+},
+{
+"id": "cfec736ce57",
+"at": 1228.8666666666666,
+"big": null
+},
+{
+"id": "cde9a331ac3",
+"at": 1234.5333333333333,
+"big": null
+},
+{
+"id": "c4b5764648c",
+"at": 1236.4666666666667,
+"big": null
+},
+{
+"id": "c43a09b9f90",
+"at": 1239.2,
+"big": null
+},
+{
+"id": "c9419c3b56b",
+"at": 1241.4,
+"big": null
+},
+{
+"id": "c223d856898",
+"at": 1248.1333333333334,
+"big": null
+},
+{
+"id": "cd006527d57",
+"at": 1251.8666666666666,
+"big": null
+},
+{
+"id": "c907c8160b2",
+"at": 1254.4,
+"big": null
+},
+{
+"id": "c560e89821f",
+"at": 1261.0333333333333,
+"big": null
+},
+{
+"id": "c74b8f841c6",
+"at": 1263.5666666666666,
+"big": null
+},
+{
+"id": "c3bba850934",
+"at": 1266.5,
+"big": null
+},
+{
+"id": "c6c63873ad9",
+"at": 1269.3666666666666,
+"big": null
+},
+{
+"id": "c43ab9b34ce",
+"at": 1275.6,
+"big": null
+},
+{
+"id": "ca01e72d0ff",
+"at": 1286.1666666666667,
+"big": null
+},
+{
+"id": "c69bfd7c7ba",
+"at": 1289.2333333333333,
+"big": null
+},
+{
+"id": "c8a98f96fde",
+"at": 1294.9,
+"big": null
+},
+{
+"id": "c13df248b69",
+"at": 1302.5,
+"big": null
+},
+{
+"id": "c0ae140454d",
+"at": 1309.3,
+"big": null
+},
+{
+"id": "cf8f9de7e00",
+"at": 1314.6,
+"big": null
+},
+{
+"id": "c69d27a3a6f",
+"at": 1317.3,
+"big": null
+},
+{
+"id": "c865ef7f53f",
+"at": 1319.5666666666666,
+"big": null
+},
+{
+"id": "c9d2e515b6c",
+"at": 1327.3333333333333,
+"big": null
+},
+{
+"id": "c5db6362084",
+"at": 1330.1666666666667,
+"big": null
+},
+{
+"id": "c0e7bede0b1",
+"at": 1333.7666666666667,
+"big": null
+},
+{
+"id": "ce43d23a984",
+"at": 1336.5666666666666,
+"big": "say less"
+},
+{
+"id": "cd2452e8d8a",
+"at": 1339.0,
+"big": null
+},
+{
+"id": "c91950f58b9",
+"at": 1343.2666666666667,
+"big": null
+},
+{
+"id": "c45c4ba7146",
+"at": 1348.1333333333334,
+"big": null
+},
+{
+"id": "cca364004bc",
+"at": 1353.3333333333333,
+"big": null
+},
+{
+"id": "c68101ab5f9",
+"at": 1360.6,
+"big": "your next sentence"
+},
+{
+"id": "c8c3158ff65",
+"at": 1364.0333333333333,
+"big": null
+},
+{
+"id": "c025050663e",
+"at": 1366.7666666666667,
+"big": null
+},
+{
+"id": "c0d8259ca86",
+"at": 1368.7666666666667,
+"big": null
+},
+{
+"id": "c498f9df437",
+"at": 1373.4333333333334,
+"big": null
+},
+{
+"id": "c8505d2ccfd",
+"at": 1375.0666666666666,
+"big": null
+},
+{
+"id": "c468128c424",
+"at": 1376.4666666666667,
+"big": null
+},
+{
+"id": "c0d4e165318",
+"at": 1378.4666666666667,
+"big": null
+},
+{
+"id": "c12aa9b74d6",
+"at": 1382.5666666666666,
+"big": null
+},
+{
+"id": "c97fc6d4c9b",
+"at": 1384.7333333333333,
+"big": null
+}
+],
+"caps": [
+{
+"at": 4.8,
+"end": 7.06,
+"text": "before people believe what you say",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 7.06,
+"end": 8.94,
+"text": "they decide who you are from how",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 8.94,
+"end": 9.85,
+"text": "you say it",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 10.933,
+"end": 12.453,
+"text": "think about the last time you met",
+"line": "c774eb932bb"
+},
+{
+"at": 12.453,
+"end": 13.713,
+"text": "someone and",
+"line": "c774eb932bb"
+},
+{
+"at": 13.713,
+"end": 14.433,
+"text": "within a minute",
+"line": "c774eb932bb"
+},
+{
+"at": 14.433,
+"end": 16.103,
+"text": "you had a sense of them",
+"line": "c774eb932bb"
+},
+{
+"at": 16.7,
+"end": 17.99,
+"text": "confident or nervous",
+"line": "c2950b9db2e"
+},
+{
+"at": 18.833,
+"end": 20.403,
+"text": "certain or unsure",
+"line": "c6255392135"
+},
+{
+"at": 21.2,
+"end": 22.7,
+"text": "someone to listen to",
+"line": "cba2eae848f"
+},
+{
+"at": 22.7,
+"end": 24.23,
+"text": "or someone to talk over",
+"line": "cba2eae848f"
+},
+{
+"at": 24.867,
+"end": 26.907,
+"text": "most of that impression didn't come from",
+"line": "c5a67778353"
+},
+{
+"at": 26.907,
+"end": 27.757,
+"text": "their ideas",
+"line": "c5a67778353"
+},
+{
+"at": 28.5,
+"end": 30.29,
+"text": "it came from their voice",
+"line": "c2ea2853ac1"
+},
+{
+"at": 31.133,
+"end": 31.883,
+"text": "the pace",
+"line": "c0eaaebc906"
+},
+{
+"at": 32.7,
+"end": 33.45,
+"text": "the pauses",
+"line": "cb3a81d7ac8"
+},
+{
+"at": 34.267,
+"end": 36.967,
+"text": "whether their sentences ended firmly or drifted",
+"line": "ccb91f820bc"
+},
+{
+"at": 36.967,
+"end": 38.237,
+"text": "up into a question",
+"line": "ccb91f820bc"
+},
+{
+"at": 39.0,
+"end": 41.43,
+"text": "whether they apologised before they spoke",
+"line": "c99af67b0f8"
+},
+{
+"at": 42.667,
+"end": 44.367,
+"text": "and people do the same thing to",
+"line": "c091bd34281"
+},
+{
+"at": 44.367,
+"end": 44.897,
+"text": "you",
+"line": "c091bd34281"
+},
+{
+"at": 45.5,
+"end": 47.26,
+"text": "every time you open your mouth",
+"line": "c90de37d300"
+},
+{
+"at": 47.26,
+"end": 49.02,
+"text": "you're telling the room who you think",
+"line": "c90de37d300"
+},
+{
+"at": 49.02,
+"end": 49.79,
+"text": "you are",
+"line": "c90de37d300"
+},
+{
+"at": 50.433,
+"end": 51.733,
+"text": "not in your words",
+"line": "c3b6ff85988"
+},
+{
+"at": 51.733,
+"end": 53.203,
+"text": "but in everything around them",
+"line": "c3b6ff85988"
+},
+{
+"at": 53.8,
+"end": 54.98,
+"text": "the person who says",
+"line": "cb0aea2293b"
+},
+{
+"at": 54.98,
+"end": 55.3,
+"text": "sorry",
+"line": "cb0aea2293b"
+},
+{
+"at": 55.3,
+"end": 57.18,
+"text": "this might be a stupid idea",
+"line": "cb0aea2293b"
+},
+{
+"at": 57.18,
+"end": 58.02,
+"text": "but maybe we could",
+"line": "cb0aea2293b"
+},
+{
+"at": 58.02,
+"end": 58.32,
+"text": "like",
+"line": "cb0aea2293b"
+},
+{
+"at": 58.02,
+"end": 61.78,
+"text": "try something different and the person who",
+"line": "cb0aea2293b"
+},
+{
+"at": 61.78,
+"end": 62.66,
+"text": "says",
+"line": "cb0aea2293b"
+},
+{
+"at": 62.66,
+"end": 65.14,
+"text": "let's try something different might be",
+"line": "cb0aea2293b"
+},
+{
+"at": 65.14,
+"end": 67.57,
+"text": "suggesting exactly the same thing",
+"line": "cb0aea2293b"
+},
+{
+"at": 68.233,
+"end": 69.933,
+"text": "they will not be heard the same",
+"line": "c12de9cdaac"
+},
+{
+"at": 69.933,
+"end": 70.523,
+"text": "way",
+"line": "c12de9cdaac"
+},
+{
+"at": 71.667,
+"end": 73.397,
+"text": "here's the part most people miss",
+"line": "cbd15729f12"
+},
+{
+"at": 74.167,
+"end": 76.547,
+"text": "the way you speak doesn't only shape",
+"line": "c1a87846559"
+},
+{
+"at": 76.547,
+"end": 77.977,
+"text": "how others see you",
+"line": "c1a87846559"
+},
+{
+"at": 78.567,
+"end": 80.597,
+"text": "it shapes how you see yourself",
+"line": "c139fcce81b"
+},
+{
+"at": 81.4,
+"end": 83.54,
+"text": "every sentence you say is also heard",
+"line": "c952104f6e5"
+},
+{
+"at": 83.54,
+"end": 84.33,
+"text": "by you",
+"line": "c952104f6e5"
+},
+{
+"at": 84.933,
+"end": 86.653,
+"text": "if you speak like someone who doubts",
+"line": "cf70cf83f73"
+},
+{
+"at": 86.653,
+"end": 87.893,
+"text": "themselves",
+"line": "cf70cf83f73"
+},
+{
+"at": 87.893,
+"end": 88.873,
+"text": "you hear a doubter",
+"line": "cf70cf83f73"
+},
+{
+"at": 88.873,
+"end": 90.143,
+"text": "day after day",
+"line": "cf70cf83f73"
+},
+{
+"at": 90.833,
+"end": 92.433,
+"text": "if you speak like someone who knows",
+"line": "cf4bbc75a26"
+},
+{
+"at": 92.433,
+"end": 93.533,
+"text": "who they are",
+"line": "cf4bbc75a26"
+},
+{
+"at": 93.533,
+"end": 94.153,
+"text": "you hear that",
+"line": "cf4bbc75a26"
+},
+{
+"at": 94.153,
+"end": 94.703,
+"text": "too",
+"line": "cf4bbc75a26"
+},
+{
+"at": 95.833,
+"end": 97.863,
+"text": "so this video is about one idea",
+"line": "c08a03b9eb5"
+},
+{
+"at": 98.633,
+"end": 100.333,
+"text": "the way you speak is your identity",
+"line": "cf2ec21a930"
+},
+{
+"at": 100.333,
+"end": 101.303,
+"text": "made audible",
+"line": "cf2ec21a930"
+},
+{
+"at": 102.167,
+"end": 103.747,
+"text": "change how you speak",
+"line": "c5425f5066d"
+},
+{
+"at": 103.747,
+"end": 106.067,
+"text": "deliberately and honestly",
+"line": "c5425f5066d"
+},
+{
+"at": 106.067,
+"end": 107.787,
+"text": "and both other people and you start",
+"line": "c5425f5066d"
+},
+{
+"at": 107.787,
+"end": 109.767,
+"text": "to treat you as the person you're",
+"line": "c5425f5066d"
+},
+{
+"at": 109.767,
+"end": 110.377,
+"text": "becoming",
+"line": "c5425f5066d"
+},
+{
+"at": 111.633,
+"end": 113.553,
+"text": "we'll look at a courtroom study that",
+"line": "cf69a56d9a6"
+},
+{
+"at": 113.553,
+"end": 116.353,
+"text": "measured exactly how speech style changes",
+"line": "cf69a56d9a6"
+},
+{
+"at": 116.353,
+"end": 117.163,
+"text": "credibility",
+"line": "cf69a56d9a6"
+},
+{
+"at": 118.067,
+"end": 120.747,
+"text": "a myth about communication that almost everyone",
+"line": "c3a7ff27029"
+},
+{
+"at": 120.747,
+"end": 121.497,
+"text": "repeats",
+"line": "c3a7ff27029"
+},
+{
+"at": 122.367,
+"end": 124.247,
+"text": "a young man with a weak voice",
+"line": "c3ec02f9b40"
+},
+{
+"at": 124.247,
+"end": 126.247,
+"text": "who became the greatest speaker of the",
+"line": "c3ec02f9b40"
+},
+{
+"at": 126.247,
+"end": 127.157,
+"text": "ancient world",
+"line": "c3ec02f9b40"
+},
+{
+"at": 127.833,
+"end": 130.283,
+"text": "what the Stoics said about speaking less",
+"line": "c3d6ab241d7"
+},
+{
+"at": 131.1,
+"end": 131.76,
+"text": "and then",
+"line": "c540779ea80"
+},
+{
+"at": 131.76,
+"end": 134.1,
+"text": "specific things you can change",
+"line": "c540779ea80"
+},
+{
+"at": 134.1,
+"end": 136.63,
+"text": "starting with your very next conversation",
+"line": "c540779ea80"
+},
+{
+"at": 142.133,
+"end": 143.853,
+"text": "in the nineteen seventies",
+"line": "c3dfc3f4b4a"
+},
+{
+"at": 143.853,
+"end": 146.513,
+"text": "the anthropologist William O'Barr and his",
+"line": "c3dfc3f4b4a"
+},
+{
+"at": 146.513,
+"end": 149.573,
+"text": "colleagues spent months recording real trials",
+"line": "c3dfc3f4b4a"
+},
+{
+"at": 149.573,
+"end": 151.623,
+"text": "in a North Carolina courtroom",
+"line": "c3dfc3f4b4a"
+},
+{
+"at": 152.333,
+"end": 154.803,
+"text": "they weren't interested in the legal arguments",
+"line": "c6363d13fde"
+},
+{
+"at": 155.6,
+"end": 158.05,
+"text": "they were interested in how witnesses talked",
+"line": "caabe6e914a"
+},
+{
+"at": 159.267,
+"end": 161.667,
+"text": "they noticed that some witnesses spoke in",
+"line": "ca7144b5a85"
+},
+{
+"at": 161.667,
+"end": 163.347,
+"text": "what they came to call a powerless",
+"line": "ca7144b5a85"
+},
+{
+"at": 163.347,
+"end": 164.177,
+"text": "style",
+"line": "ca7144b5a85"
+},
+{
+"at": 164.867,
+"end": 165.987,
+"text": "lots of hedges",
+"line": "c59e3cd4973"
+},
+{
+"at": 165.987,
+"end": 166.547,
+"text": "like kind of",
+"line": "c59e3cd4973"
+},
+{
+"at": 166.547,
+"end": 167.047,
+"text": "sort of",
+"line": "c59e3cd4973"
+},
+{
+"at": 167.047,
+"end": 167.657,
+"text": "I guess",
+"line": "c59e3cd4973"
+},
+{
+"at": 168.433,
+"end": 169.993,
+"text": "lots of hesitation",
+"line": "c93386cbf81"
+},
+{
+"at": 169.993,
+"end": 170.293,
+"text": "um",
+"line": "c93386cbf81"
+},
+{
+"at": 170.193,
+"end": 170.493,
+"text": "well",
+"line": "c93386cbf81"
+},
+{
+"at": 170.493,
+"end": 171.023,
+"text": "you know",
+"line": "c93386cbf81"
+},
+{
+"at": 171.7,
+"end": 174.82,
+"text": "polite forms and intensifiers like very",
+"line": "c99ae00cdae"
+},
+{
+"at": 174.82,
+"end": 175.12,
+"text": "very",
+"line": "c99ae00cdae"
+},
+{
+"at": 175.02,
+"end": 177.22,
+"text": "and a tendency to end statements with",
+"line": "c99ae00cdae"
+},
+{
+"at": 177.22,
+"end": 178.12,
+"text": "a rising tone",
+"line": "c99ae00cdae"
+},
+{
+"at": 178.12,
+"end": 180.15,
+"text": "as if asking for permission",
+"line": "c99ae00cdae"
+},
+{
+"at": 180.9,
+"end": 182.91,
+"text": "other witnesses spoke more plainly",
+"line": "c8b3e1cb634"
+},
+{
+"at": 183.667,
+"end": 184.067,
+"text": "short",
+"line": "cd1ecbe3f47"
+},
+{
+"at": 184.067,
+"end": 185.277,
+"text": "direct answers",
+"line": "cd1ecbe3f47"
+},
+{
+"at": 186.1,
+"end": 188.35,
+"text": "statements that ended like statements",
+"line": "c2e5ae68e6d"
+},
+{
+"at": 189.567,
+"end": 189.887,
+"text": "then",
+"line": "cff614f0c21"
+},
+{
+"at": 189.887,
+"end": 191.867,
+"text": "in nineteen seventy eight",
+"line": "cff614f0c21"
+},
+{
+"at": 191.867,
+"end": 192.627,
+"text": "Bonnie Erickson",
+"line": "cff614f0c21"
+},
+{
+"at": 192.627,
+"end": 195.127,
+"text": "Allan Lind and their colleagues ran an",
+"line": "cff614f0c21"
+},
+{
+"at": 195.127,
+"end": 195.877,
+"text": "experiment",
+"line": "cff614f0c21"
+},
+{
+"at": 196.7,
+"end": 198.36,
+"text": "they took the testimony of a witness",
+"line": "c99e6692e68"
+},
+{
+"at": 198.36,
+"end": 199.85,
+"text": "and recorded it twice",
+"line": "c99e6692e68"
+},
+{
+"at": 200.733,
+"end": 202.103,
+"text": "the facts were identical",
+"line": "c82a963e04f"
+},
+{
+"at": 202.867,
+"end": 204.557,
+"text": "only the style changed",
+"line": "c8238de02eb"
+},
+{
+"at": 205.267,
+"end": 207.187,
+"text": "one version was powerless",
+"line": "c91bdef9d0d"
+},
+{
+"at": 207.187,
+"end": 208.977,
+"text": "full of hedges and hesitations",
+"line": "c91bdef9d0d"
+},
+{
+"at": 209.9,
+"end": 211.62,
+"text": "the other was powerful",
+"line": "cd2387a7661"
+},
+{
+"at": 211.62,
+"end": 212.53,
+"text": "direct and plain",
+"line": "cd2387a7661"
+},
+{
+"at": 213.733,
+"end": 216.273,
+"text": "people who heard the powerful version rated",
+"line": "c5d1b169ded"
+},
+{
+"at": 216.273,
+"end": 218.613,
+"text": "the witness as more credible",
+"line": "c5d1b169ded"
+},
+{
+"at": 218.613,
+"end": 220.603,
+"text": "more competent and more convincing",
+"line": "c5d1b169ded"
+},
+{
+"at": 221.533,
+"end": 222.523,
+"text": "same facts",
+"line": "cae2691c218"
+},
+{
+"at": 223.333,
+"end": 224.323,
+"text": "same story",
+"line": "cc7896f7631"
+},
+{
+"at": 225.067,
+"end": 226.017,
+"text": "different speech",
+"line": "cd64fe4788b"
+},
+{
+"at": 226.833,
+"end": 228.543,
+"text": "different verdict on the person",
+"line": "cae45a1c599"
+},
+{
+"at": 229.733,
+"end": 231.673,
+"text": "think about how often this happens in",
+"line": "c09cc92464c"
+},
+{
+"at": 231.673,
+"end": 232.843,
+"text": "ordinary life",
+"line": "c09cc92464c"
+},
+{
+"at": 233.533,
+"end": 234.683,
+"text": "in job interviews",
+"line": "cbd2363650d"
+},
+{
+"at": 235.533,
+"end": 236.323,
+"text": "in meetings",
+"line": "c917ac5efd8"
+},
+{
+"at": 237.167,
+"end": 238.657,
+"text": "on first dates",
+"line": "c3b1abcc34a"
+},
+{
+"at": 239.467,
+"end": 240.617,
+"text": "with your own family",
+"line": "cf7ee468619"
+},
+{
+"at": 241.367,
+"end": 243.087,
+"text": "you might have the best idea in",
+"line": "c3e58c7082e"
+},
+{
+"at": 243.087,
+"end": 243.527,
+"text": "the room",
+"line": "c3e58c7082e"
+},
+{
+"at": 243.527,
+"end": 245.507,
+"text": "and lose the room to someone with",
+"line": "c3e58c7082e"
+},
+{
+"at": 245.507,
+"end": 248.017,
+"text": "a worse idea and a clearer voice",
+"line": "c3e58c7082e"
+},
+{
+"at": 249.3,
+"end": 250.37,
+"text": "that isn't fair",
+"line": "c1e8fc2fa97"
+},
+{
+"at": 251.067,
+"end": 252.237,
+"text": "but it's real",
+"line": "c7744a3584b"
+},
+{
+"at": 252.933,
+"end": 254.293,
+"text": "and the good news is that",
+"line": "cb48199322a"
+},
+{
+"at": 254.293,
+"end": 257.533,
+"text": "unlike your height or your background",
+"line": "cb48199322a"
+},
+{
+"at": 257.533,
+"end": 259.643,
+"text": "speech style is something you can change",
+"line": "cb48199322a"
+},
+{
+"at": 265.133,
+"end": 266.273,
+"text": "before we go further",
+"line": "cacfdcb82ce"
+},
+{
+"at": 266.273,
+"end": 267.373,
+"text": "we have to deal with a famous",
+"line": "cacfdcb82ce"
+},
+{
+"at": 267.373,
+"end": 267.983,
+"text": "myth",
+"line": "cacfdcb82ce"
+},
+{
+"at": 268.733,
+"end": 270.303,
+"text": "you've probably heard it",
+"line": "ca559bd7fd2"
+},
+{
+"at": 270.967,
+"end": 273.837,
+"text": "only seven percent of communication is words",
+"line": "cb06c39aedb"
+},
+{
+"at": 274.667,
+"end": 276.387,
+"text": "thirty eight percent is tone of voice",
+"line": "c48d09f0276"
+},
+{
+"at": 276.387,
+"end": 279.337,
+"text": "and fifty five percent is body language",
+"line": "c48d09f0276"
+},
+{
+"at": 280.6,
+"end": 283.62,
+"text": "that statistic comes from experiments by the",
+"line": "c15fa285acd"
+},
+{
+"at": 283.62,
+"end": 286.46,
+"text": "psychologist Albert Mehrabian in the late",
+"line": "c15fa285acd"
+},
+{
+"at": 286.46,
+"end": 287.81,
+"text": "nineteen sixties",
+"line": "c15fa285acd"
+},
+{
+"at": 288.467,
+"end": 290.637,
+"text": "but the experiments were very narrow",
+"line": "c8e1cf40b43"
+},
+{
+"at": 291.4,
+"end": 293.68,
+"text": "participants listened to single words",
+"line": "cd694a60755"
+},
+{
+"at": 293.68,
+"end": 295.6,
+"text": "like dear or terrible",
+"line": "cd694a60755"
+},
+{
+"at": 295.6,
+"end": 297.44,
+"text": "spoken in different tones",
+"line": "cd694a60755"
+},
+{
+"at": 297.44,
+"end": 300.09,
+"text": "and judged whether the speaker liked them",
+"line": "cd694a60755"
+},
+{
+"at": 300.667,
+"end": 304.027,
+"text": "Mehrabian was studying how we read feelings",
+"line": "ca7e118e092"
+},
+{
+"at": 304.027,
+"end": 306.147,
+"text": "and attitudes when the words and the",
+"line": "ca7e118e092"
+},
+{
+"at": 306.147,
+"end": 307.917,
+"text": "tone contradict each other",
+"line": "ca7e118e092"
+},
+{
+"at": 308.6,
+"end": 310.5,
+"text": "he has said himself that his findings",
+"line": "c9cbe695bea"
+},
+{
+"at": 310.5,
+"end": 313.28,
+"text": "don't mean words only count for seven",
+"line": "c9cbe695bea"
+},
+{
+"at": 313.28,
+"end": 314.97,
+"text": "percent of all communication",
+"line": "c9cbe695bea"
+},
+{
+"at": 316.367,
+"end": 317.167,
+"text": "so no",
+"line": "c08a8e32009"
+},
+{
+"at": 317.167,
+"end": 318.937,
+"text": "your words are not almost irrelevant",
+"line": "c08a8e32009"
+},
+{
+"at": 319.733,
+"end": 321.673,
+"text": "if you have nothing to say",
+"line": "c96331626c2"
+},
+{
+"at": 321.673,
+"end": 323.453,
+"text": "no amount of good tone will save",
+"line": "c96331626c2"
+},
+{
+"at": 323.453,
+"end": 323.963,
+"text": "you",
+"line": "c96331626c2"
+},
+{
+"at": 325.0,
+"end": 327.08,
+"text": "but there's a true idea hiding inside",
+"line": "c77ca898546"
+},
+{
+"at": 327.08,
+"end": 327.77,
+"text": "the myth",
+"line": "c77ca898546"
+},
+{
+"at": 328.533,
+"end": 331.413,
+"text": "when your words and your delivery disagree",
+"line": "c48e16bd2be"
+},
+{
+"at": 331.413,
+"end": 333.423,
+"text": "people tend to believe your delivery",
+"line": "c48e16bd2be"
+},
+{
+"at": 334.2,
+"end": 334.94,
+"text": "if you say",
+"line": "ce94b85f9a5"
+},
+{
+"at": 334.94,
+"end": 337.5,
+"text": "I'm confident about this in a small",
+"line": "ce94b85f9a5"
+},
+{
+"at": 337.5,
+"end": 340.1,
+"text": "hesitant voice that rises at the end",
+"line": "ce94b85f9a5"
+},
+{
+"at": 340.1,
+"end": 341.55,
+"text": "people believe the voice",
+"line": "ce94b85f9a5"
+},
+{
+"at": 342.367,
+"end": 342.927,
+"text": "if you say",
+"line": "c21dcae58de"
+},
+{
+"at": 342.927,
+"end": 345.827,
+"text": "I'm not sure calmly and clearly",
+"line": "c21dcae58de"
+},
+{
+"at": 345.827,
+"end": 347.547,
+"text": "people often trust you more for your",
+"line": "c21dcae58de"
+},
+{
+"at": 347.547,
+"end": 348.177,
+"text": "honesty",
+"line": "c21dcae58de"
+},
+{
+"at": 349.5,
+"end": 351.16,
+"text": "so the goal isn't to stop caring",
+"line": "c3f651e89ed"
+},
+{
+"at": 351.16,
+"end": 352.43,
+"text": "about what you say",
+"line": "c3f651e89ed"
+},
+{
+"at": 353.133,
+"end": 354.333,
+"text": "it's to make sure the way you",
+"line": "c17cadf236b"
+},
+{
+"at": 354.333,
+"end": 356.303,
+"text": "say it doesn't contradict it",
+"line": "c17cadf236b"
+},
+{
+"at": 356.933,
+"end": 358.793,
+"text": "to let your voice carry your words",
+"line": "c30edc024f3"
+},
+{
+"at": 358.793,
+"end": 361.003,
+"text": "instead of undermining them",
+"line": "c30edc024f3"
+},
+{
+"at": 366.267,
+"end": 368.987,
+"text": "over two thousand years ago in Athens",
+"line": "ca54a4b70a3"
+},
+{
+"at": 368.987,
+"end": 370.407,
+"text": "there was a young man who wanted",
+"line": "ca54a4b70a3"
+},
+{
+"at": 370.407,
+"end": 372.677,
+"text": "desperately to speak in the assembly",
+"line": "ca54a4b70a3"
+},
+{
+"at": 373.467,
+"end": 375.437,
+"text": "his name was Demosthenes",
+"line": "c43318aa2fc"
+},
+{
+"at": 376.133,
+"end": 377.413,
+"text": "and by most accounts",
+"line": "c03f276a649"
+},
+{
+"at": 377.413,
+"end": 378.803,
+"text": "he was terrible at it",
+"line": "c03f276a649"
+},
+{
+"at": 379.8,
+"end": 382.72,
+"text": "the Greek biographer Plutarch tells us that",
+"line": "c5a35d2e692"
+},
+{
+"at": 382.72,
+"end": 385.34,
+"text": "Demosthenes had a weak voice",
+"line": "c5a35d2e692"
+},
+{
+"at": 385.34,
+"end": 387.4,
+"text": "unclear pronunciation and short breath",
+"line": "c5a35d2e692"
+},
+{
+"at": 387.4,
+"end": 388.99,
+"text": "which broke up his sentences",
+"line": "c5a35d2e692"
+},
+{
+"at": 389.9,
+"end": 391.98,
+"text": "the first time he spoke in public",
+"line": "c28492ffad1"
+},
+{
+"at": 391.98,
+"end": 393.19,
+"text": "people laughed at him",
+"line": "c28492ffad1"
+},
+{
+"at": 393.767,
+"end": 395.217,
+"text": "he went home humiliated",
+"line": "cd835b81e08"
+},
+{
+"at": 396.433,
+"end": 398.563,
+"text": "what he did next became legendary",
+"line": "c455275671a"
+},
+{
+"at": 399.367,
+"end": 400.947,
+"text": "according to Plutarch",
+"line": "ced94cb6bc6"
+},
+{
+"at": 400.947,
+"end": 403.147,
+"text": "he built himself an underground study and",
+"line": "ced94cb6bc6"
+},
+{
+"at": 403.147,
+"end": 404.467,
+"text": "practised there",
+"line": "ced94cb6bc6"
+},
+{
+"at": 404.467,
+"end": 406.457,
+"text": "sometimes for months at a time",
+"line": "ced94cb6bc6"
+},
+{
+"at": 407.1,
+"end": 408.94,
+"text": "he shaved half his head so he",
+"line": "c16d2ffb686"
+},
+{
+"at": 408.94,
+"end": 410.62,
+"text": "would be too embarrassed to go out",
+"line": "c16d2ffb686"
+},
+{
+"at": 410.62,
+"end": 412.75,
+"text": "and would stay in and train",
+"line": "c16d2ffb686"
+},
+{
+"at": 413.5,
+"end": 415.36,
+"text": "he practised speaking with pebbles in his",
+"line": "cce3a57303c"
+},
+{
+"at": 415.36,
+"end": 418.71,
+"text": "mouth to force himself to pronounce clearly",
+"line": "cce3a57303c"
+},
+{
+"at": 419.4,
+"end": 421.98,
+"text": "he recited speeches while running uphill",
+"line": "c095f31c052"
+},
+{
+"at": 421.98,
+"end": 423.83,
+"text": "to strengthen his breath",
+"line": "c095f31c052"
+},
+{
+"at": 424.633,
+"end": 425.913,
+"text": "he went down to the sea and",
+"line": "ca57ad6ee0c"
+},
+{
+"at": 425.913,
+"end": 427.493,
+"text": "spoke over the crashing waves",
+"line": "ca57ad6ee0c"
+},
+{
+"at": 427.493,
+"end": 429.513,
+"text": "so that the noise of a crowd",
+"line": "ca57ad6ee0c"
+},
+{
+"at": 429.513,
+"end": 431.263,
+"text": "would never drown him out again",
+"line": "ca57ad6ee0c"
+},
+{
+"at": 432.0,
+"end": 433.78,
+"text": "he practised in front of a mirror",
+"line": "c4276d94b21"
+},
+{
+"at": 433.78,
+"end": 436.39,
+"text": "watching his own expressions and gestures",
+"line": "c4276d94b21"
+},
+{
+"at": 437.7,
+"end": 439.38,
+"text": "some of these stories may have grown",
+"line": "c73349c20b3"
+},
+{
+"at": 439.38,
+"end": 440.31,
+"text": "in the telling",
+"line": "c73349c20b3"
+},
+{
+"at": 440.967,
+"end": 442.647,
+"text": "but the core is clear",
+"line": "ca1edd6fc1e"
+},
+{
+"at": 442.647,
+"end": 444.107,
+"text": "and it is one of the most",
+"line": "ca1edd6fc1e"
+},
+{
+"at": 444.107,
+"end": 446.597,
+"text": "important lessons in this whole video",
+"line": "ca1edd6fc1e"
+},
+{
+"at": 447.333,
+"end": 449.463,
+"text": "Demosthenes was not born a great speaker",
+"line": "ce36d5d2c31"
+},
+{
+"at": 450.2,
+"end": 451.64,
+"text": "he built his voice the way an",
+"line": "c217c259624"
+},
+{
+"at": 451.64,
+"end": 453.11,
+"text": "athlete builds a body",
+"line": "c217c259624"
+},
+{
+"at": 453.9,
+"end": 454.3,
+"text": "deliberately",
+"line": "cdcd56493c6"
+},
+{
+"at": 454.3,
+"end": 455.34,
+"text": "through practice",
+"line": "cdcd56493c6"
+},
+{
+"at": 455.34,
+"end": 456.45,
+"text": "over years",
+"line": "cdcd56493c6"
+},
+{
+"at": 457.733,
+"end": 460.133,
+"text": "and he became the most celebrated orator",
+"line": "c76d7720fe7"
+},
+{
+"at": 460.133,
+"end": 461.443,
+"text": "of ancient greece",
+"line": "c76d7720fe7"
+},
+{
+"at": 462.3,
+"end": 464.31,
+"text": "his speeches were studied for centuries",
+"line": "cb1b5255ec9"
+},
+{
+"at": 465.233,
+"end": 466.153,
+"text": "Cicero",
+"line": "c5f8001e4ed"
+},
+{
+"at": 466.153,
+"end": 467.553,
+"text": "the great Roman orator",
+"line": "c5f8001e4ed"
+},
+{
+"at": 467.553,
+"end": 469.163,
+"text": "admired him above all others",
+"line": "c5f8001e4ed"
+},
+{
+"at": 470.333,
+"end": 471.853,
+"text": "if a man with a weak voice",
+"line": "c0d31725f37"
+},
+{
+"at": 471.853,
+"end": 473.973,
+"text": "and a stammer could do that with",
+"line": "c0d31725f37"
+},
+{
+"at": 473.973,
+"end": 475.773,
+"text": "pebbles and waves",
+"line": "c0d31725f37"
+},
+{
+"at": 475.773,
+"end": 477.493,
+"text": "you can change the way you speak",
+"line": "c0d31725f37"
+},
+{
+"at": 477.493,
+"end": 479.373,
+"text": "with a phone recorder and a little",
+"line": "c0d31725f37"
+},
+{
+"at": 479.373,
+"end": 480.123,
+"text": "attention",
+"line": "c0d31725f37"
+},
+{
+"at": 485.6,
+"end": 487.85,
+"text": "this is where speech connects to identity",
+"line": "c2a15932873"
+},
+{
+"at": 489.133,
+"end": 491.033,
+"text": "earlier on this channel we've talked about",
+"line": "c0f44fec77c"
+},
+{
+"at": 491.033,
+"end": 492.033,
+"text": "acting as if",
+"line": "c0f44fec77c"
+},
+{
+"at": 492.033,
+"end": 494.013,
+"text": "and about how you learn who you",
+"line": "c0f44fec77c"
+},
+{
+"at": 494.013,
+"end": 496.123,
+"text": "are by watching what you do",
+"line": "c0f44fec77c"
+},
+{
+"at": 496.8,
+"end": 499.52,
+"text": "the psychologist Daryl Bem called it self",
+"line": "c66a85f7af4"
+},
+{
+"at": 499.52,
+"end": 500.39,
+"text": "perception",
+"line": "c66a85f7af4"
+},
+{
+"at": 501.1,
+"end": 503.04,
+"text": "we infer our own character the same",
+"line": "c3f3be0d744"
+},
+{
+"at": 503.04,
+"end": 505.06,
+"text": "way we infer other people's",
+"line": "c3f3be0d744"
+},
+{
+"at": 505.06,
+"end": 505.85,
+"text": "from behaviour",
+"line": "c3f3be0d744"
+},
+{
+"at": 507.133,
+"end": 508.223,
+"text": "speech is behaviour",
+"line": "c04707e8bec"
+},
+{
+"at": 509.1,
+"end": 510.58,
+"text": "it might be the behaviour you do",
+"line": "cd82ffbb91b"
+},
+{
+"at": 510.58,
+"end": 512.67,
+"text": "most often in your entire life",
+"line": "cd82ffbb91b"
+},
+{
+"at": 513.5,
+"end": 515.42,
+"text": "every day you speak hundreds",
+"line": "c022a71785a"
+},
+{
+"at": 515.42,
+"end": 517.03,
+"text": "maybe thousands of sentences",
+"line": "c022a71785a"
+},
+{
+"at": 517.9,
+"end": 519.56,
+"text": "and every one of them is evidence",
+"line": "ce38feaea24"
+},
+{
+"at": 519.56,
+"end": 521.1,
+"text": "in your own mind",
+"line": "ce38feaea24"
+},
+{
+"at": 521.1,
+"end": 522.53,
+"text": "about who you are",
+"line": "ce38feaea24"
+},
+{
+"at": 523.633,
+"end": 525.593,
+"text": "if most of your sentences begin with",
+"line": "c7820cd6c73"
+},
+{
+"at": 525.593,
+"end": 527.013,
+"text": "an apology",
+"line": "c7820cd6c73"
+},
+{
+"at": 527.013,
+"end": 528.873,
+"text": "you are teaching yourself that your presence",
+"line": "c7820cd6c73"
+},
+{
+"at": 528.873,
+"end": 530.223,
+"text": "needs excusing",
+"line": "c7820cd6c73"
+},
+{
+"at": 530.967,
+"end": 532.747,
+"text": "if most of your opinions are wrapped",
+"line": "ceb78b234f5"
+},
+{
+"at": 532.747,
+"end": 534.767,
+"text": "in maybe and I don't know",
+"line": "ceb78b234f5"
+},
+{
+"at": 534.767,
+"end": 535.747,
+"text": "but",
+"line": "ceb78b234f5"
+},
+{
+"at": 535.747,
+"end": 537.827,
+"text": "you are teaching yourself that your thoughts",
+"line": "ceb78b234f5"
+},
+{
+"at": 537.827,
+"end": 539.717,
+"text": "are not worth standing behind",
+"line": "ceb78b234f5"
+},
+{
+"at": 540.5,
+"end": 541.94,
+"text": "if you rush",
+"line": "c3f7eb6fd3c"
+},
+{
+"at": 541.94,
+"end": 544.44,
+"text": "you're teaching yourself that other people's",
+"line": "c3f7eb6fd3c"
+},
+{
+"at": 544.44,
+"end": 546.4,
+"text": "time matters more than what you have",
+"line": "c3f7eb6fd3c"
+},
+{
+"at": 546.4,
+"end": 547.17,
+"text": "to say",
+"line": "c3f7eb6fd3c"
+},
+{
+"at": 548.367,
+"end": 549.917,
+"text": "and the reverse is true",
+"line": "c6621c165dc"
+},
+{
+"at": 550.633,
+"end": 552.353,
+"text": "if you begin to speak like the",
+"line": "c2465e4aadf"
+},
+{
+"at": 552.353,
+"end": 554.053,
+"text": "person you're becoming",
+"line": "c2465e4aadf"
+},
+{
+"at": 554.053,
+"end": 554.613,
+"text": "calm",
+"line": "c2465e4aadf"
+},
+{
+"at": 554.613,
+"end": 555.333,
+"text": "clear",
+"line": "c2465e4aadf"
+},
+{
+"at": 555.333,
+"end": 555.873,
+"text": "unhurried",
+"line": "c2465e4aadf"
+},
+{
+"at": 555.873,
+"end": 556.633,
+"text": "honest",
+"line": "c2465e4aadf"
+},
+{
+"at": 556.633,
+"end": 558.653,
+"text": "you don't just change how others hear",
+"line": "c2465e4aadf"
+},
+{
+"at": 558.653,
+"end": 559.223,
+"text": "you",
+"line": "c2465e4aadf"
+},
+{
+"at": 559.8,
+"end": 561.46,
+"text": "you give yourself a new stream of",
+"line": "c5ea6b67749"
+},
+{
+"at": 561.46,
+"end": 562.07,
+"text": "evidence",
+"line": "c5ea6b67749"
+},
+{
+"at": 562.867,
+"end": 564.447,
+"text": "hundreds of times a day",
+"line": "cc1add054a8"
+},
+{
+"at": 564.447,
+"end": 566.537,
+"text": "you hear yourself being that person",
+"line": "cc1add054a8"
+},
+{
+"at": 567.767,
+"end": 569.547,
+"text": "this is identity larping at its most",
+"line": "c6fcd7647b1"
+},
+{
+"at": 569.547,
+"end": 570.297,
+"text": "practical",
+"line": "c6fcd7647b1"
+},
+{
+"at": 571.0,
+"end": 572.51,
+"text": "you don't need a costume",
+"line": "c78b9739c40"
+},
+{
+"at": 573.3,
+"end": 574.73,
+"text": "you don't need a new city",
+"line": "c2d0f685567"
+},
+{
+"at": 575.533,
+"end": 577.713,
+"text": "you can start becoming someone different in",
+"line": "c5d336fc79b"
+},
+{
+"at": 577.713,
+"end": 579.443,
+"text": "the next sentence you say",
+"line": "c5d336fc79b"
+},
+{
+"at": 580.6,
+"end": 582.43,
+"text": "but there's an important condition",
+"line": "c0a387d587e"
+},
+{
+"at": 583.2,
+"end": 584.35,
+"text": "it has to be honest",
+"line": "cbb9dc4990c"
+},
+{
+"at": 585.1,
+"end": 586.43,
+"text": "we'll come back to that",
+"line": "c832ed6b221"
+},
+{
+"at": 591.7,
+"end": 593.1,
+"text": "the Stoics had a lot to say",
+"line": "c1f8dc8641f"
+},
+{
+"at": 593.1,
+"end": 594.38,
+"text": "about speech",
+"line": "c1f8dc8641f"
+},
+{
+"at": 594.38,
+"end": 595.66,
+"text": "and almost all of it can be",
+"line": "c1f8dc8641f"
+},
+{
+"at": 595.66,
+"end": 597.03,
+"text": "summed up in two words",
+"line": "c1f8dc8641f"
+},
+{
+"at": 597.867,
+"end": 598.777,
+"text": "say less",
+"line": "c3298aa7faf"
+},
+{
+"at": 600.033,
+"end": 601.973,
+"text": "the founder of stoicism",
+"line": "ca9f9c9843a"
+},
+{
+"at": 601.973,
+"end": 602.863,
+"text": "Zeno of Citium",
+"line": "ca9f9c9843a"
+},
+{
+"at": 602.863,
+"end": 604.853,
+"text": "is reported to have said that we",
+"line": "ca9f9c9843a"
+},
+{
+"at": 604.853,
+"end": 607.033,
+"text": "have two ears and one mouth so",
+"line": "ca9f9c9843a"
+},
+{
+"at": 607.033,
+"end": 608.433,
+"text": "that we can listen more and talk",
+"line": "ca9f9c9843a"
+},
+{
+"at": 608.433,
+"end": 609.003,
+"text": "less",
+"line": "ca9f9c9843a"
+},
+{
+"at": 609.833,
+"end": 611.193,
+"text": "Epictetus",
+"line": "c7cd2e2dc9e"
+},
+{
+"at": 611.193,
+"end": 612.313,
+"text": "centuries later",
+"line": "c7cd2e2dc9e"
+},
+{
+"at": 612.313,
+"end": 614.483,
+"text": "gave his students a rule for conversation",
+"line": "c7cd2e2dc9e"
+},
+{
+"at": 615.367,
+"end": 617.287,
+"text": "let silence be the general rule",
+"line": "cfa580bc4d7"
+},
+{
+"at": 617.287,
+"end": 618.127,
+"text": "he said",
+"line": "cfa580bc4d7"
+},
+{
+"at": 618.127,
+"end": 619.727,
+"text": "or say only what is necessary",
+"line": "cfa580bc4d7"
+},
+{
+"at": 619.727,
+"end": 620.997,
+"text": "and in few words",
+"line": "cfa580bc4d7"
+},
+{
+"at": 622.2,
+"end": 623.54,
+"text": "Marcus Aurelius",
+"line": "c7230ea8419"
+},
+{
+"at": 623.54,
+"end": 625.8,
+"text": "at the very start of his meditations",
+"line": "c7230ea8419"
+},
+{
+"at": 625.8,
+"end": 627.78,
+"text": "thanks his teachers for what they taught",
+"line": "c7230ea8419"
+},
+{
+"at": 627.78,
+"end": 628.29,
+"text": "him",
+"line": "c7230ea8419"
+},
+{
+"at": 628.867,
+"end": 629.827,
+"text": "from one of them",
+"line": "c77941b5ac3"
+},
+{
+"at": 629.827,
+"end": 631.167,
+"text": "a man named Rusticus",
+"line": "c77941b5ac3"
+},
+{
+"at": 631.167,
+"end": 633.227,
+"text": "he learned to avoid showy rhetoric and",
+"line": "c77941b5ac3"
+},
+{
+"at": 633.227,
+"end": 635.127,
+"text": "fine-sounding speeches",
+"line": "c77941b5ac3"
+},
+{
+"at": 635.127,
+"end": 636.777,
+"text": "and to write letters simply",
+"line": "c77941b5ac3"
+},
+{
+"at": 638.0,
+"end": 639.82,
+"text": "why does saying less make you sound",
+"line": "c1f94992b0f"
+},
+{
+"at": 639.82,
+"end": 641.13,
+"text": "more sure of yourself",
+"line": "c1f94992b0f"
+},
+{
+"at": 641.967,
+"end": 644.797,
+"text": "because over-explaining is a sign of anxiety",
+"line": "ca81f6a90e1"
+},
+{
+"at": 645.7,
+"end": 646.4,
+"text": "when we're unsure",
+"line": "cae3b0482cf"
+},
+{
+"at": 646.4,
+"end": 647.55,
+"text": "we keep talking",
+"line": "cae3b0482cf"
+},
+{
+"at": 648.3,
+"end": 650.08,
+"text": "we add justifications",
+"line": "c666fd88385"
+},
+{
+"at": 650.08,
+"end": 650.9,
+"text": "caveats",
+"line": "c666fd88385"
+},
+{
+"at": 650.9,
+"end": 652.22,
+"text": "extra examples",
+"line": "c666fd88385"
+},
+{
+"at": 652.22,
+"end": 653.76,
+"text": "as if trying to win approval with",
+"line": "c666fd88385"
+},
+{
+"at": 653.76,
+"end": 654.39,
+"text": "volume",
+"line": "c666fd88385"
+},
+{
+"at": 655.1,
+"end": 656.21,
+"text": "people sense it",
+"line": "cc32e71a9fb"
+},
+{
+"at": 656.833,
+"end": 657.273,
+"text": "a long",
+"line": "cc37dafa15a"
+},
+{
+"at": 657.273,
+"end": 659.753,
+"text": "nervous answer sounds like someone who needs",
+"line": "cc37dafa15a"
+},
+{
+"at": 659.753,
+"end": 660.683,
+"text": "to be believed",
+"line": "cc37dafa15a"
+},
+{
+"at": 661.533,
+"end": 662.253,
+"text": "a short",
+"line": "c2c69b94b73"
+},
+{
+"at": 662.253,
+"end": 664.373,
+"text": "clear answer sounds like someone who already",
+"line": "c2c69b94b73"
+},
+{
+"at": 664.373,
+"end": 665.603,
+"text": "believes themselves",
+"line": "c2c69b94b73"
+},
+{
+"at": 667.0,
+"end": 668.47,
+"text": "there's a famous example",
+"line": "c845ed2ffa2"
+},
+{
+"at": 669.2,
+"end": 671.04,
+"text": "in eighteen sixty three",
+"line": "cfcbae02899"
+},
+{
+"at": 671.04,
+"end": 673.12,
+"text": "at the dedication of the cemetery at",
+"line": "cfcbae02899"
+},
+{
+"at": 673.12,
+"end": 674.3,
+"text": "Gettysburg",
+"line": "cfcbae02899"
+},
+{
+"at": 674.3,
+"end": 676.9,
+"text": "the main speaker was Edward Everett",
+"line": "cfcbae02899"
+},
+{
+"at": 676.9,
+"end": 678.88,
+"text": "one of the most celebrated orators in",
+"line": "cfcbae02899"
+},
+{
+"at": 678.88,
+"end": 679.45,
+"text": "america",
+"line": "cfcbae02899"
+},
+{
+"at": 680.267,
+"end": 681.897,
+"text": "he spoke for about two hours",
+"line": "c0cecd01195"
+},
+{
+"at": 682.667,
+"end": 684.827,
+"text": "then Abraham Lincoln stood up and spoke",
+"line": "c91194ceca9"
+},
+{
+"at": 684.827,
+"end": 686.257,
+"text": "for about two minutes",
+"line": "c91194ceca9"
+},
+{
+"at": 687.067,
+"end": 688.897,
+"text": "around two hundred and seventy words",
+"line": "c9653883e64"
+},
+{
+"at": 690.233,
+"end": 692.833,
+"text": "Everett later wrote to Lincoln that he",
+"line": "c567a988a6f"
+},
+{
+"at": 692.833,
+"end": 694.213,
+"text": "wished he had come as close to",
+"line": "c567a988a6f"
+},
+{
+"at": 694.213,
+"end": 696.173,
+"text": "the central idea of the occasion in",
+"line": "c567a988a6f"
+},
+{
+"at": 696.173,
+"end": 698.373,
+"text": "two hours as Lincoln had in two",
+"line": "c567a988a6f"
+},
+{
+"at": 698.373,
+"end": 698.923,
+"text": "minutes",
+"line": "c567a988a6f"
+},
+{
+"at": 699.767,
+"end": 700.067,
+"text": "today",
+"line": "cf213ddddc7"
+},
+{
+"at": 700.067,
+"end": 702.617,
+"text": "almost no one remembers everett's speech",
+"line": "cf213ddddc7"
+},
+{
+"at": 703.367,
+"end": 705.317,
+"text": "lincoln's is carved in stone",
+"line": "ceb55e900dc"
+},
+{
+"at": 706.6,
+"end": 708.66,
+"text": "saying less is not about being cold",
+"line": "cee9b5eabcc"
+},
+{
+"at": 708.66,
+"end": 709.67,
+"text": "or withholding",
+"line": "cee9b5eabcc"
+},
+{
+"at": 710.433,
+"end": 712.713,
+"text": "it's about respecting your words enough not",
+"line": "c70b56371a5"
+},
+{
+"at": 712.713,
+"end": 713.783,
+"text": "to dilute them",
+"line": "c70b56371a5"
+},
+{
+"at": 719.0,
+"end": 721.57,
+"text": "so what exactly makes speech sound powerless",
+"line": "c394daa7ca2"
+},
+{
+"at": 722.467,
+"end": 723.947,
+"text": "here are the habits that come up",
+"line": "c582aec432d"
+},
+{
+"at": 723.947,
+"end": 725.097,
+"text": "again and again",
+"line": "c582aec432d"
+},
+{
+"at": 726.233,
+"end": 728.183,
+"text": "the first is the pre-apology",
+"line": "cdc0252870f"
+},
+{
+"at": 728.933,
+"end": 729.473,
+"text": "sorry",
+"line": "c813edeedad"
+},
+{
+"at": 729.473,
+"end": 731.303,
+"text": "this is probably a dumb question",
+"line": "c813edeedad"
+},
+{
+"at": 732.133,
+"end": 733.673,
+"text": "I don't know if this makes sense",
+"line": "cfcde984ddc"
+},
+{
+"at": 733.673,
+"end": 734.463,
+"text": "but",
+"line": "cfcde984ddc"
+},
+{
+"at": 734.733,
+"end": 735.903,
+"text": "this might be wrong",
+"line": "ce8b3f82658"
+},
+{
+"at": 736.6,
+"end": 738.81,
+"text": "these phrases are meant to protect you",
+"line": "cb947571f72"
+},
+{
+"at": 739.4,
+"end": 740.74,
+"text": "if the idea fails",
+"line": "c0f45dd8ab7"
+},
+{
+"at": 740.74,
+"end": 741.71,
+"text": "you warned everyone",
+"line": "c0f45dd8ab7"
+},
+{
+"at": 742.4,
+"end": 743.86,
+"text": "but they also tell the room",
+"line": "c11a77478d7"
+},
+{
+"at": 743.86,
+"end": 745.94,
+"text": "before you've even started",
+"line": "c11a77478d7"
+},
+{
+"at": 745.94,
+"end": 748.04,
+"text": "that you don't think your idea deserves",
+"line": "c11a77478d7"
+},
+{
+"at": 748.04,
+"end": 748.95,
+"text": "to be heard",
+"line": "c11a77478d7"
+},
+{
+"at": 749.7,
+"end": 750.66,
+"text": "most of the time",
+"line": "cf15636dfef"
+},
+{
+"at": 750.66,
+"end": 752.25,
+"text": "people take you at your word",
+"line": "cf15636dfef"
+},
+{
+"at": 753.4,
+"end": 754.83,
+"text": "the second is the hedge",
+"line": "c43de4a750e"
+},
+{
+"at": 755.667,
+"end": 757.627,
+"text": "kind of sort of I guess just",
+"line": "c58fd7c9c7e"
+},
+{
+"at": 757.627,
+"end": 758.397,
+"text": "maybe",
+"line": "c58fd7c9c7e"
+},
+{
+"at": 759.1,
+"end": 760.06,
+"text": "used occasionally",
+"line": "cc3b7a21b56"
+},
+{
+"at": 760.06,
+"end": 761.13,
+"text": "they're natural",
+"line": "cc3b7a21b56"
+},
+{
+"at": 761.8,
+"end": 763.52,
+"text": "used in every sentence",
+"line": "c2970a8abe0"
+},
+{
+"at": 763.52,
+"end": 765.87,
+"text": "they make everything you say sound tentative",
+"line": "c2970a8abe0"
+},
+{
+"at": 766.733,
+"end": 768.373,
+"text": "I just kind of think we should",
+"line": "c11788634fb"
+},
+{
+"at": 768.373,
+"end": 770.913,
+"text": "maybe try this is a very different",
+"line": "c11788634fb"
+},
+{
+"at": 770.913,
+"end": 772.853,
+"text": "sentence from I think we should try",
+"line": "c11788634fb"
+},
+{
+"at": 772.853,
+"end": 773.383,
+"text": "this",
+"line": "c11788634fb"
+},
+{
+"at": 774.533,
+"end": 776.303,
+"text": "the third is the rising ending",
+"line": "c072a021246"
+},
+{
+"at": 776.967,
+"end": 778.727,
+"text": "when a statement ends with your voice",
+"line": "c037900d229"
+},
+{
+"at": 778.727,
+"end": 779.767,
+"text": "going up",
+"line": "c037900d229"
+},
+{
+"at": 779.767,
+"end": 781.217,
+"text": "it sounds like a question",
+"line": "c037900d229"
+},
+{
+"at": 782.0,
+"end": 783.54,
+"text": "I'm a designer",
+"line": "cac41f0bed6"
+},
+{
+"at": 783.54,
+"end": 785.29,
+"text": "I've been working on this project",
+"line": "cac41f0bed6"
+},
+{
+"at": 786.033,
+"end": 788.203,
+"text": "it asks the listener to confirm you",
+"line": "c1b9071ced9"
+},
+{
+"at": 788.833,
+"end": 790.753,
+"text": "ending statements on a steady or falling",
+"line": "cdd5e11128c"
+},
+{
+"at": 790.753,
+"end": 793.553,
+"text": "tone sounds like you've already confirmed",
+"line": "cdd5e11128c"
+},
+{
+"at": 793.553,
+"end": 794.283,
+"text": "yourself",
+"line": "cdd5e11128c"
+},
+{
+"at": 795.5,
+"end": 796.61,
+"text": "the fourth is speed",
+"line": "cb2cfbd259b"
+},
+{
+"at": 797.367,
+"end": 798.367,
+"text": "when we're nervous",
+"line": "c601a12fe57"
+},
+{
+"at": 798.367,
+"end": 798.787,
+"text": "we rush",
+"line": "c601a12fe57"
+},
+{
+"at": 798.787,
+"end": 800.247,
+"text": "as if to get it over with",
+"line": "c601a12fe57"
+},
+{
+"at": 800.247,
+"end": 802.117,
+"text": "before anyone can interrupt",
+"line": "c601a12fe57"
+},
+{
+"at": 802.933,
+"end": 805.093,
+"text": "rushing tells people you don't expect to",
+"line": "c9815bc3782"
+},
+{
+"at": 805.093,
+"end": 806.243,
+"text": "be given the time",
+"line": "c9815bc3782"
+},
+{
+"at": 807.0,
+"end": 807.7,
+"text": "slowing down",
+"line": "c0522c52fd3"
+},
+{
+"at": 807.7,
+"end": 808.44,
+"text": "even a little",
+"line": "c0522c52fd3"
+},
+{
+"at": 808.44,
+"end": 810.37,
+"text": "tells them you know you have it",
+"line": "c0522c52fd3"
+},
+{
+"at": 811.4,
+"end": 812.89,
+"text": "and the fifth is the filler",
+"line": "cc2ec0edcd3"
+},
+{
+"at": 813.633,
+"end": 814.213,
+"text": "um",
+"line": "c4dbda82320"
+},
+{
+"at": 814.213,
+"end": 814.673,
+"text": "uh",
+"line": "c4dbda82320"
+},
+{
+"at": 814.673,
+"end": 815.013,
+"text": "like",
+"line": "c4dbda82320"
+},
+{
+"at": 815.013,
+"end": 815.583,
+"text": "you know",
+"line": "c4dbda82320"
+},
+{
+"at": 816.167,
+"end": 816.647,
+"text": "here",
+"line": "c5fc0bd47e6"
+},
+{
+"at": 816.647,
+"end": 818.427,
+"text": "the research is more interesting than the",
+"line": "c5fc0bd47e6"
+},
+{
+"at": 818.427,
+"end": 819.437,
+"text": "usual advice",
+"line": "c5fc0bd47e6"
+},
+{
+"at": 820.3,
+"end": 822.767,
+"text": "the psychologists Herbert Clark and Jean Fox",
+"line": "c86d95763cc"
+},
+{
+"at": 822.767,
+"end": 825.4,
+"text": "Tree found that uh and um aren't",
+"line": "c86d95763cc"
+},
+{
+"at": 825.4,
+"end": 826.53,
+"text": "meaningless noise",
+"line": "c86d95763cc"
+},
+{
+"at": 827.433,
+"end": 828.073,
+"text": "they're signals",
+"line": "c7560e6f598"
+},
+{
+"at": 828.073,
+"end": 830.913,
+"text": "telling the listener you're about to pause",
+"line": "c7560e6f598"
+},
+{
+"at": 830.913,
+"end": 833.043,
+"text": "a short pause or a longer one",
+"line": "c7560e6f598"
+},
+{
+"at": 833.7,
+"end": 834.9,
+"text": "in natural conversation",
+"line": "c2617304b1b"
+},
+{
+"at": 834.9,
+"end": 835.65,
+"text": "they help",
+"line": "c2617304b1b"
+},
+{
+"at": 836.333,
+"end": 839.083,
+"text": "the problem isn't the occasional um",
+"line": "c96575b557b"
+},
+{
+"at": 839.3,
+"end": 841.1,
+"text": "it's when fillers take over",
+"line": "cee5343993c"
+},
+{
+"at": 841.1,
+"end": 843.74,
+"text": "when they fill every gap because silence",
+"line": "cee5343993c"
+},
+{
+"at": 843.74,
+"end": 845.03,
+"text": "feels unbearable",
+"line": "cee5343993c"
+},
+{
+"at": 850.533,
+"end": 852.393,
+"text": "which brings us to the most underrated",
+"line": "cb266005d9c"
+},
+{
+"at": 852.393,
+"end": 854.023,
+"text": "tool in speaking",
+"line": "cb266005d9c"
+},
+{
+"at": 854.933,
+"end": 855.723,
+"text": "the pause",
+"line": "c75e31324aa"
+},
+{
+"at": 857.2,
+"end": 859.71,
+"text": "most nervous speakers are afraid of silence",
+"line": "c3a6da49074"
+},
+{
+"at": 860.667,
+"end": 862.187,
+"text": "a second of quiet feels like an",
+"line": "c3fc60162ae"
+},
+{
+"at": 862.187,
+"end": 862.797,
+"text": "hour",
+"line": "c3fc60162ae"
+},
+{
+"at": 863.6,
+"end": 864.89,
+"text": "so they fill it",
+"line": "cb0a62b910d"
+},
+{
+"at": 865.6,
+"end": 866.37,
+"text": "with um",
+"line": "c00e3db27a3"
+},
+{
+"at": 867.267,
+"end": 868.897,
+"text": "with repetition",
+"line": "c334ecbc190"
+},
+{
+"at": 869.867,
+"end": 871.097,
+"text": "with another apology",
+"line": "cc187a0f8f1"
+},
+{
+"at": 872.067,
+"end": 872.917,
+"text": "with speed",
+"line": "cd45d66f5b7"
+},
+{
+"at": 874.333,
+"end": 875.553,
+"text": "but to the listener",
+"line": "cbdf1ad6733"
+},
+{
+"at": 875.553,
+"end": 878.003,
+"text": "a pause sounds completely different",
+"line": "cbdf1ad6733"
+},
+{
+"at": 878.767,
+"end": 880.847,
+"text": "a pause before an important point sounds",
+"line": "caedaa293b9"
+},
+{
+"at": 880.847,
+"end": 881.717,
+"text": "like thought",
+"line": "caedaa293b9"
+},
+{
+"at": 882.467,
+"end": 884.507,
+"text": "a pause after a strong sentence gives",
+"line": "c462464d150"
+},
+{
+"at": 884.507,
+"end": 885.757,
+"text": "it room to land",
+"line": "c462464d150"
+},
+{
+"at": 886.633,
+"end": 888.793,
+"text": "a pause before answering a hard question",
+"line": "c475da7581f"
+},
+{
+"at": 888.793,
+"end": 892.073,
+"text": "sounds like someone taking it seriously",
+"line": "c475da7581f"
+},
+{
+"at": 892.073,
+"end": 893.603,
+"text": "not someone panicking",
+"line": "c475da7581f"
+},
+{
+"at": 895.0,
+"end": 897.66,
+"text": "great speakers use pauses the way musicians",
+"line": "c810bc7f999"
+},
+{
+"at": 897.66,
+"end": 898.85,
+"text": "use rests",
+"line": "c810bc7f999"
+},
+{
+"at": 899.7,
+"end": 901.61,
+"text": "the silence is part of the music",
+"line": "c2e96d1f5ea"
+},
+{
+"at": 902.467,
+"end": 903.207,
+"text": "without it",
+"line": "c1eac40cd9e"
+},
+{
+"at": 903.207,
+"end": 904.657,
+"text": "everything blurs together",
+"line": "c1eac40cd9e"
+},
+{
+"at": 906.1,
+"end": 908.35,
+"text": "here's a simple experiment you can try",
+"line": "c6bd433224d"
+},
+{
+"at": 909.1,
+"end": 910.84,
+"text": "next time you feel an um coming",
+"line": "cdb57d19368"
+},
+{
+"at": 910.84,
+"end": 912.07,
+"text": "just stop instead",
+"line": "cdb57d19368"
+},
+{
+"at": 912.933,
+"end": 913.983,
+"text": "close your mouth",
+"line": "c3fd89d2477"
+},
+{
+"at": 914.833,
+"end": 917.063,
+"text": "let the silence sit for a moment",
+"line": "c1b62693b4c"
+},
+{
+"at": 917.933,
+"end": 918.863,
+"text": "then continue",
+"line": "c25e20b8534"
+},
+{
+"at": 919.8,
+"end": 921.84,
+"text": "it will feel strange at first",
+"line": "c56aae3d13a"
+},
+{
+"at": 921.84,
+"end": 923.79,
+"text": "much longer than it really is",
+"line": "c56aae3d13a"
+},
+{
+"at": 924.7,
+"end": 926.64,
+"text": "but listen to a recording afterwards",
+"line": "c217471dd03"
+},
+{
+"at": 926.64,
+"end": 929.29,
+"text": "and you'll hear something surprising",
+"line": "c217471dd03"
+},
+{
+"at": 930.2,
+"end": 931.39,
+"text": "you sound calmer",
+"line": "cf476394574"
+},
+{
+"at": 932.167,
+"end": 933.297,
+"text": "more in control",
+"line": "ca2f645c6e8"
+},
+{
+"at": 934.1,
+"end": 935.82,
+"text": "more like someone who knows what they're",
+"line": "c7fc92322fb"
+},
+{
+"at": 935.82,
+"end": 936.97,
+"text": "going to say next",
+"line": "c7fc92322fb"
+},
+{
+"at": 938.367,
+"end": 940.027,
+"text": "the pause is also where you get",
+"line": "c7a64b5f173"
+},
+{
+"at": 940.027,
+"end": 941.547,
+"text": "to choose your words",
+"line": "c7a64b5f173"
+},
+{
+"at": 941.547,
+"end": 943.587,
+"text": "instead of letting nerves choose them for",
+"line": "c7a64b5f173"
+},
+{
+"at": 943.587,
+"end": 944.097,
+"text": "you",
+"line": "c7a64b5f173"
+},
+{
+"at": 944.833,
+"end": 948.013,
+"text": "in the gap between stimulus and reply",
+"line": "ccd3877e462"
+},
+{
+"at": 948.013,
+"end": 949.263,
+"text": "there's a moment of freedom",
+"line": "ccd3877e462"
+},
+{
+"at": 950.1,
+"end": 952.09,
+"text": "the Stoics would recognise that",
+"line": "c0cf9f0682e"
+},
+{
+"at": 952.733,
+"end": 955.333,
+"text": "Epictetus taught his students not to be",
+"line": "c7b9eda37fe"
+},
+{
+"at": 955.333,
+"end": 957.513,
+"text": "carried away by the first impression",
+"line": "c7b9eda37fe"
+},
+{
+"at": 957.513,
+"end": 959.383,
+"text": "but to pause and examine it",
+"line": "c7b9eda37fe"
+},
+{
+"at": 960.033,
+"end": 961.653,
+"text": "a pause in speech is the same",
+"line": "c19f3bd6f7d"
+},
+{
+"at": 961.653,
+"end": 962.153,
+"text": "discipline",
+"line": "c19f3bd6f7d"
+},
+{
+"at": 962.153,
+"end": 963.283,
+"text": "made audible",
+"line": "c19f3bd6f7d"
+},
+{
+"at": 968.767,
+"end": 970.217,
+"text": "what about the voice itself",
+"line": "c8d67c52938"
+},
+{
+"at": 971.1,
+"end": 971.92,
+"text": "its pitch",
+"line": "c5ddd68280f"
+},
+{
+"at": 971.92,
+"end": 972.54,
+"text": "its depth",
+"line": "c5ddd68280f"
+},
+{
+"at": 972.54,
+"end": 973.37,
+"text": "its resonance",
+"line": "c5ddd68280f"
+},
+{
+"at": 974.6,
+"end": 976.17,
+"text": "there is research on this",
+"line": "c9e963cc8a6"
+},
+{
+"at": 976.833,
+"end": 977.953,
+"text": "in twenty twelve",
+"line": "c6b12dfde90"
+},
+{
+"at": 977.953,
+"end": 980.933,
+"text": "the political scientist Casey Klofstad and",
+"line": "c6b12dfde90"
+},
+{
+"at": 980.933,
+"end": 983.593,
+"text": "his colleagues published a study called Sounds",
+"line": "c6b12dfde90"
+},
+{
+"at": 983.593,
+"end": 984.443,
+"text": "Like a Winner",
+"line": "c6b12dfde90"
+},
+{
+"at": 985.167,
+"end": 988.227,
+"text": "they recorded people saying a simple sentence",
+"line": "cbd32dc8912"
+},
+{
+"at": 988.227,
+"end": 989.627,
+"text": "I urge you to vote for me",
+"line": "cbd32dc8912"
+},
+{
+"at": 989.627,
+"end": 990.907,
+"text": "this November",
+"line": "cbd32dc8912"
+},
+{
+"at": 990.907,
+"end": 992.727,
+"text": "and digitally made each voice a little",
+"line": "cbd32dc8912"
+},
+{
+"at": 992.727,
+"end": 994.837,
+"text": "higher or a little lower",
+"line": "cbd32dc8912"
+},
+{
+"at": 995.533,
+"end": 996.053,
+"text": "listeners",
+"line": "ce0b0a76505"
+},
+{
+"at": 996.053,
+"end": 996.573,
+"text": "on average",
+"line": "ce0b0a76505"
+},
+{
+"at": 996.573,
+"end": 999.693,
+"text": "preferred the lower-pitched versions and judged",
+"line": "ce0b0a76505"
+},
+{
+"at": 999.693,
+"end": 1002.303,
+"text": "them as stronger and more competent leaders",
+"line": "ce0b0a76505"
+},
+{
+"at": 1003.667,
+"end": 1004.767,
+"text": "that's interesting",
+"line": "c98fef64c15"
+},
+{
+"at": 1004.767,
+"end": 1006.517,
+"text": "but it's easy to take too far",
+"line": "c98fef64c15"
+},
+{
+"at": 1007.2,
+"end": 1009.02,
+"text": "you shouldn't try to force your voice",
+"line": "c6eaafdab3c"
+},
+{
+"at": 1009.02,
+"end": 1011.37,
+"text": "into an unnatural deep rumble",
+"line": "c6eaafdab3c"
+},
+{
+"at": 1012.0,
+"end": 1013.72,
+"text": "that usually sounds fake",
+"line": "c71ce71d05e"
+},
+{
+"at": 1013.72,
+"end": 1015.85,
+"text": "and can strain your vocal cords",
+"line": "c71ce71d05e"
+},
+{
+"at": 1016.633,
+"end": 1017.293,
+"text": "many people",
+"line": "c328a2fb05d"
+},
+{
+"at": 1017.293,
+"end": 1017.933,
+"text": "though",
+"line": "c328a2fb05d"
+},
+{
+"at": 1017.933,
+"end": 1020.253,
+"text": "speak higher and tighter than their natural",
+"line": "c328a2fb05d"
+},
+{
+"at": 1020.253,
+"end": 1021.663,
+"text": "voice because of tension",
+"line": "c328a2fb05d"
+},
+{
+"at": 1022.467,
+"end": 1023.787,
+"text": "when we're nervous",
+"line": "cb3c0a3ee19"
+},
+{
+"at": 1023.787,
+"end": 1025.167,
+"text": "the muscles in the throat and chest",
+"line": "cb3c0a3ee19"
+},
+{
+"at": 1025.167,
+"end": 1026.247,
+"text": "tighten",
+"line": "cb3c0a3ee19"
+},
+{
+"at": 1026.247,
+"end": 1028.337,
+"text": "and the voice rises and thins",
+"line": "cb3c0a3ee19"
+},
+{
+"at": 1029.567,
+"end": 1031.027,
+"text": "so the goal isn't to fake a",
+"line": "c0a57e16f37"
+},
+{
+"at": 1031.027,
+"end": 1031.817,
+"text": "deep voice",
+"line": "c0a57e16f37"
+},
+{
+"at": 1032.667,
+"end": 1034.557,
+"text": "it's to find your relaxed voice",
+"line": "cd36ecbcc80"
+},
+{
+"at": 1035.4,
+"end": 1037.03,
+"text": "breathe from lower in your body",
+"line": "c9e585582cf"
+},
+{
+"at": 1037.767,
+"end": 1039.317,
+"text": "let your shoulders drop",
+"line": "c3e41063df2"
+},
+{
+"at": 1039.9,
+"end": 1041.15,
+"text": "speak a little slower",
+"line": "cbebe95d05e"
+},
+{
+"at": 1041.9,
+"end": 1042.9,
+"text": "for most people",
+"line": "cb05206ef86"
+},
+{
+"at": 1042.9,
+"end": 1045.42,
+"text": "the voice naturally settles a little lower",
+"line": "cb05206ef86"
+},
+{
+"at": 1045.42,
+"end": 1047.39,
+"text": "and fuller when they're calm",
+"line": "cb05206ef86"
+},
+{
+"at": 1048.167,
+"end": 1050.087,
+"text": "that's the voice of someone who isn't",
+"line": "c21e90259d5"
+},
+{
+"at": 1050.087,
+"end": 1050.877,
+"text": "under threat",
+"line": "c21e90259d5"
+},
+{
+"at": 1052.033,
+"end": 1055.093,
+"text": "Demosthenes ran uphill and spoke over waves",
+"line": "c239cbe39b5"
+},
+{
+"at": 1055.093,
+"end": 1056.723,
+"text": "to build breath and volume",
+"line": "c239cbe39b5"
+},
+{
+"at": 1057.433,
+"end": 1059.543,
+"text": "you don't need to go that far",
+"line": "caef23f5056"
+},
+{
+"at": 1060.2,
+"end": 1062.34,
+"text": "but a few slow breaths before an",
+"line": "c7afa37b809"
+},
+{
+"at": 1062.34,
+"end": 1063.9,
+"text": "important conversation",
+"line": "c7afa37b809"
+},
+{
+"at": 1063.9,
+"end": 1066.22,
+"text": "and speaking from your chest instead of",
+"line": "c7afa37b809"
+},
+{
+"at": 1066.22,
+"end": 1067.3,
+"text": "your throat",
+"line": "c7afa37b809"
+},
+{
+"at": 1067.3,
+"end": 1069.36,
+"text": "will change how you sound more than",
+"line": "c7afa37b809"
+},
+{
+"at": 1069.36,
+"end": 1070.27,
+"text": "any trick",
+"line": "c7afa37b809"
+},
+{
+"at": 1075.667,
+"end": 1075.967,
+"text": "now",
+"line": "cdd7cd25752"
+},
+{
+"at": 1075.847,
+"end": 1077.167,
+"text": "there is a danger in all of",
+"line": "cdd7cd25752"
+},
+{
+"at": 1077.167,
+"end": 1077.987,
+"text": "this",
+"line": "cdd7cd25752"
+},
+{
+"at": 1077.987,
+"end": 1079.377,
+"text": "and it's important to name it",
+"line": "cdd7cd25752"
+},
+{
+"at": 1080.433,
+"end": 1082.273,
+"text": "you can learn to sound confident without",
+"line": "cd93ee7a9ea"
+},
+{
+"at": 1082.273,
+"end": 1083.203,
+"text": "being honest",
+"line": "cd93ee7a9ea"
+},
+{
+"at": 1084.0,
+"end": 1086.69,
+"text": "plenty of manipulative people speak beautifully",
+"line": "cd4f8079ce4"
+},
+{
+"at": 1087.5,
+"end": 1089.48,
+"text": "plenty of con artists have calm",
+"line": "c8882ea648f"
+},
+{
+"at": 1089.48,
+"end": 1090.06,
+"text": "deep",
+"line": "c8882ea648f"
+},
+{
+"at": 1090.06,
+"end": 1091.15,
+"text": "unhurried voices",
+"line": "c8882ea648f"
+},
+{
+"at": 1091.967,
+"end": 1093.787,
+"text": "polished speech is a tool",
+"line": "c5c4f7d87a5"
+},
+{
+"at": 1093.787,
+"end": 1095.047,
+"text": "and like any tool it can be",
+"line": "c5c4f7d87a5"
+},
+{
+"at": 1095.047,
+"end": 1095.957,
+"text": "misused",
+"line": "c5c4f7d87a5"
+},
+{
+"at": 1097.133,
+"end": 1099.763,
+"text": "the ancient Romans worried about exactly this",
+"line": "cf185d4e056"
+},
+{
+"at": 1100.5,
+"end": 1101.32,
+"text": "Quintilian",
+"line": "cac2c42dceb"
+},
+{
+"at": 1101.32,
+"end": 1103.42,
+"text": "one of the great teachers of rhetoric",
+"line": "cac2c42dceb"
+},
+{
+"at": 1103.42,
+"end": 1105.62,
+"text": "defined the ideal speaker as a good",
+"line": "cac2c42dceb"
+},
+{
+"at": 1105.62,
+"end": 1106.44,
+"text": "man",
+"line": "cac2c42dceb"
+},
+{
+"at": 1106.44,
+"end": 1107.51,
+"text": "skilled in speaking",
+"line": "cac2c42dceb"
+},
+{
+"at": 1108.267,
+"end": 1109.437,
+"text": "a good man first",
+"line": "ce7c906cf05"
+},
+{
+"at": 1110.267,
+"end": 1111.377,
+"text": "skilled second",
+"line": "c776a56a563"
+},
+{
+"at": 1112.167,
+"end": 1114.527,
+"text": "he believed that eloquence without character",
+"line": "c1d95ff4636"
+},
+{
+"at": 1114.527,
+"end": 1115.827,
+"text": "was dangerous",
+"line": "c1d95ff4636"
+},
+{
+"at": 1115.827,
+"end": 1117.547,
+"text": "and that in the long run",
+"line": "c1d95ff4636"
+},
+{
+"at": 1117.547,
+"end": 1119.097,
+"text": "people sense the difference",
+"line": "c1d95ff4636"
+},
+{
+"at": 1120.4,
+"end": 1122.28,
+"text": "there's also a quieter version of this",
+"line": "cde3443a169"
+},
+{
+"at": 1122.28,
+"end": 1123.02,
+"text": "danger",
+"line": "cde3443a169"
+},
+{
+"at": 1123.02,
+"end": 1124.93,
+"text": "the one that matters most for you",
+"line": "cde3443a169"
+},
+{
+"at": 1125.567,
+"end": 1127.447,
+"text": "if you learn to speak with certainty",
+"line": "c7d9ab915dd"
+},
+{
+"at": 1127.447,
+"end": 1130.627,
+"text": "about things you aren't actually certain of",
+"line": "c7d9ab915dd"
+},
+{
+"at": 1130.627,
+"end": 1132.467,
+"text": "you'll create a gap between your voice",
+"line": "c7d9ab915dd"
+},
+{
+"at": 1132.467,
+"end": 1133.657,
+"text": "and your inner life",
+"line": "c7d9ab915dd"
+},
+{
+"at": 1134.4,
+"end": 1136.04,
+"text": "and that gap will make you feel",
+"line": "c07d9661fb7"
+},
+{
+"at": 1136.04,
+"end": 1137.01,
+"text": "like a fraud",
+"line": "c07d9661fb7"
+},
+{
+"at": 1138.233,
+"end": 1139.633,
+"text": "so the goal is not to sound",
+"line": "c4ff3315fb5"
+},
+{
+"at": 1139.633,
+"end": 1141.003,
+"text": "certain about everything",
+"line": "c4ff3315fb5"
+},
+{
+"at": 1141.8,
+"end": 1143.66,
+"text": "it's to sound exactly as certain as",
+"line": "c1ff6ed7519"
+},
+{
+"at": 1143.66,
+"end": 1144.48,
+"text": "you are",
+"line": "c1ff6ed7519"
+},
+{
+"at": 1144.48,
+"end": 1145.37,
+"text": "and no less",
+"line": "c1ff6ed7519"
+},
+{
+"at": 1146.2,
+"end": 1147.28,
+"text": "if you know something",
+"line": "c874777c17b"
+},
+{
+"at": 1147.28,
+"end": 1148.48,
+"text": "say it plainly",
+"line": "c874777c17b"
+},
+{
+"at": 1148.48,
+"end": 1149.49,
+"text": "without apology",
+"line": "c874777c17b"
+},
+{
+"at": 1150.233,
+"end": 1151.433,
+"text": "if you don't know",
+"line": "c65a0d65f3a"
+},
+{
+"at": 1151.433,
+"end": 1152.803,
+"text": "say that plainly too",
+"line": "c65a0d65f3a"
+},
+{
+"at": 1153.5,
+"end": 1154.78,
+"text": "I don't know",
+"line": "cf46c1c0d8c"
+},
+{
+"at": 1154.78,
+"end": 1156.46,
+"text": "I'll find out said calmly",
+"line": "cf46c1c0d8c"
+},
+{
+"at": 1156.46,
+"end": 1158.52,
+"text": "is one of the most confident sentences",
+"line": "cf46c1c0d8c"
+},
+{
+"at": 1158.52,
+"end": 1159.97,
+"text": "a person can speak",
+"line": "cf46c1c0d8c"
+},
+{
+"at": 1161.133,
+"end": 1162.773,
+"text": "that's what it means to speak like",
+"line": "cbc76d93b1b"
+},
+{
+"at": 1162.773,
+"end": 1164.363,
+"text": "you know who you are",
+"line": "cbc76d93b1b"
+},
+{
+"at": 1165.0,
+"end": 1166.55,
+"text": "not to perform confidence",
+"line": "c2984110437"
+},
+{
+"at": 1167.4,
+"end": 1169.82,
+"text": "to stop hiding behind uncertainty you don't",
+"line": "c798c2f6c8f"
+},
+{
+"at": 1169.82,
+"end": 1170.89,
+"text": "actually feel",
+"line": "c798c2f6c8f"
+},
+{
+"at": 1176.267,
+"end": 1177.737,
+"text": "so let's make it practical",
+"line": "c68ae9f41e6"
+},
+{
+"at": 1178.467,
+"end": 1180.387,
+"text": "here are five changes you can begin",
+"line": "c6ed7ecda57"
+},
+{
+"at": 1180.387,
+"end": 1181.817,
+"text": "in your next conversation",
+"line": "c6ed7ecda57"
+},
+{
+"at": 1183.067,
+"end": 1183.627,
+"text": "first",
+"line": "c423ab59c49"
+},
+{
+"at": 1183.627,
+"end": 1184.957,
+"text": "drop the pre-apology",
+"line": "c423ab59c49"
+},
+{
+"at": 1185.633,
+"end": 1187.613,
+"text": "notice when you're about to say sorry",
+"line": "c2925d8f3e0"
+},
+{
+"at": 1187.613,
+"end": 1189.683,
+"text": "but or this might be stupid",
+"line": "c2925d8f3e0"
+},
+{
+"at": 1190.4,
+"end": 1191.25,
+"text": "delete it",
+"line": "c284c6aaf87"
+},
+{
+"at": 1191.833,
+"end": 1193.583,
+"text": "start with the idea itself",
+"line": "ccc01dc4e7d"
+},
+{
+"at": 1194.7,
+"end": 1195.48,
+"text": "second",
+"line": "c1811c8cc97"
+},
+{
+"at": 1195.48,
+"end": 1196.73,
+"text": "end on a full stop",
+"line": "c1811c8cc97"
+},
+{
+"at": 1197.233,
+"end": 1199.483,
+"text": "say your next few statements as statements",
+"line": "c7e6fe50454"
+},
+{
+"at": 1200.3,
+"end": 1202.18,
+"text": "let your voice settle at the end",
+"line": "cfa4962d30b"
+},
+{
+"at": 1202.18,
+"end": 1204.23,
+"text": "of the sentence instead of rising",
+"line": "cfa4962d30b"
+},
+{
+"at": 1204.967,
+"end": 1206.917,
+"text": "it may feel blunt to you",
+"line": "c2edb1fff82"
+},
+{
+"at": 1207.5,
+"end": 1209.61,
+"text": "it won't sound blunt to anyone else",
+"line": "c06e4547011"
+},
+{
+"at": 1210.8,
+"end": 1211.46,
+"text": "third",
+"line": "ccbe682a3c3"
+},
+{
+"at": 1211.46,
+"end": 1213.39,
+"text": "replace one filler with one pause",
+"line": "ccbe682a3c3"
+},
+{
+"at": 1214.133,
+"end": 1216.083,
+"text": "you don't have to eliminate every um",
+"line": "c18a7c89ce0"
+},
+{
+"at": 1216.767,
+"end": 1217.647,
+"text": "just catch one",
+"line": "cb1f0901d81"
+},
+{
+"at": 1217.647,
+"end": 1219.637,
+"text": "and let it be silence instead",
+"line": "cb1f0901d81"
+},
+{
+"at": 1220.333,
+"end": 1221.263,
+"text": "then another",
+"line": "c094b5ef929"
+},
+{
+"at": 1221.933,
+"end": 1222.813,
+"text": "over time",
+"line": "c91acc08ee3"
+},
+{
+"at": 1222.813,
+"end": 1225.003,
+"text": "the pauses will start to feel natural",
+"line": "c91acc08ee3"
+},
+{
+"at": 1226.0,
+"end": 1226.64,
+"text": "fourth",
+"line": "c0b4d1962bd"
+},
+{
+"at": 1226.64,
+"end": 1227.42,
+"text": "answer first",
+"line": "c0b4d1962bd"
+},
+{
+"at": 1227.42,
+"end": 1228.17,
+"text": "then explain",
+"line": "c0b4d1962bd"
+},
+{
+"at": 1228.867,
+"end": 1231.247,
+"text": "when someone asks you a question",
+"line": "cfec736ce57"
+},
+{
+"at": 1231.247,
+"end": 1232.947,
+"text": "give the short answer in the first",
+"line": "cfec736ce57"
+},
+{
+"at": 1232.947,
+"end": 1233.697,
+"text": "sentence",
+"line": "cfec736ce57"
+},
+{
+"at": 1234.533,
+"end": 1235.783,
+"text": "yes no",
+"line": "cde9a331ac3"
+},
+{
+"at": 1236.467,
+"end": 1237.787,
+"text": "I think we should do the second",
+"line": "c4b5764648c"
+},
+{
+"at": 1237.787,
+"end": 1238.497,
+"text": "option",
+"line": "c4b5764648c"
+},
+{
+"at": 1239.2,
+"end": 1240.87,
+"text": "then explain if you need to",
+"line": "c43a09b9f90"
+},
+{
+"at": 1241.4,
+"end": 1244.02,
+"text": "most nervous speakers do the opposite",
+"line": "c9419c3b56b"
+},
+{
+"at": 1244.02,
+"end": 1245.68,
+"text": "building up to the answer through a",
+"line": "c9419c3b56b"
+},
+{
+"at": 1245.68,
+"end": 1247.27,
+"text": "long fog of context",
+"line": "c9419c3b56b"
+},
+{
+"at": 1248.133,
+"end": 1249.773,
+"text": "leading with it signals that you know",
+"line": "c223d856898"
+},
+{
+"at": 1249.773,
+"end": 1250.743,
+"text": "where you stand",
+"line": "c223d856898"
+},
+{
+"at": 1251.867,
+"end": 1252.887,
+"text": "and fifth",
+"line": "cd006527d57"
+},
+{
+"at": 1252.887,
+"end": 1253.717,
+"text": "record yourself",
+"line": "cd006527d57"
+},
+{
+"at": 1254.4,
+"end": 1255.18,
+"text": "once a week",
+"line": "c907c8160b2"
+},
+{
+"at": 1255.18,
+"end": 1257.48,
+"text": "record yourself talking for two minutes about",
+"line": "c907c8160b2"
+},
+{
+"at": 1257.48,
+"end": 1259.22,
+"text": "something you care about",
+"line": "c907c8160b2"
+},
+{
+"at": 1259.22,
+"end": 1260.31,
+"text": "and listen back",
+"line": "c907c8160b2"
+},
+{
+"at": 1261.033,
+"end": 1262.763,
+"text": "it will be uncomfortable",
+"line": "c560e89821f"
+},
+{
+"at": 1263.567,
+"end": 1265.777,
+"text": "Demosthenes watched himself in a mirror",
+"line": "c74b8f841c6"
+},
+{
+"at": 1266.5,
+"end": 1268.12,
+"text": "you can listen to yourself on your",
+"line": "c3bba850934"
+},
+{
+"at": 1268.12,
+"end": 1268.69,
+"text": "phone",
+"line": "c3bba850934"
+},
+{
+"at": 1269.367,
+"end": 1270.767,
+"text": "you'll hear the hedges",
+"line": "c6c63873ad9"
+},
+{
+"at": 1270.767,
+"end": 1271.527,
+"text": "the speed",
+"line": "c6c63873ad9"
+},
+{
+"at": 1271.527,
+"end": 1272.887,
+"text": "the rising endings",
+"line": "c6c63873ad9"
+},
+{
+"at": 1272.887,
+"end": 1274.487,
+"text": "in a way you never can in",
+"line": "c6c63873ad9"
+},
+{
+"at": 1274.487,
+"end": 1274.997,
+"text": "the moment",
+"line": "c6c63873ad9"
+},
+{
+"at": 1275.6,
+"end": 1276.68,
+"text": "and each week",
+"line": "c43ab9b34ce"
+},
+{
+"at": 1276.68,
+"end": 1279.14,
+"text": "you'll hear yourself getting closer to the",
+"line": "c43ab9b34ce"
+},
+{
+"at": 1279.14,
+"end": 1280.79,
+"text": "voice of the person you're becoming",
+"line": "c43ab9b34ce"
+},
+{
+"at": 1286.167,
+"end": 1288.017,
+"text": "let's come back to where we began",
+"line": "ca01e72d0ff"
+},
+{
+"at": 1289.233,
+"end": 1291.493,
+"text": "before people believe what you say",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 1291.493,
+"end": 1293.373,
+"text": "they decide who you are from how",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 1293.373,
+"end": 1294.283,
+"text": "you say it",
+"line": "c69bfd7c7ba"
+},
+{
+"at": 1294.9,
+"end": 1297.04,
+"text": "the witnesses in that courtroom told the",
+"line": "c8a98f96fde"
+},
+{
+"at": 1297.04,
+"end": 1297.88,
+"text": "same story",
+"line": "c8a98f96fde"
+},
+{
+"at": 1297.88,
+"end": 1300.74,
+"text": "and were judged completely differently because",
+"line": "c8a98f96fde"
+},
+{
+"at": 1300.74,
+"end": 1301.77,
+"text": "of their style",
+"line": "c8a98f96fde"
+},
+{
+"at": 1302.5,
+"end": 1304.68,
+"text": "the young Demosthenes was laughed off the",
+"line": "c13df248b69"
+},
+{
+"at": 1304.68,
+"end": 1305.14,
+"text": "stage",
+"line": "c13df248b69"
+},
+{
+"at": 1305.14,
+"end": 1307.58,
+"text": "and then built a voice that echoed",
+"line": "c13df248b69"
+},
+{
+"at": 1307.58,
+"end": 1308.51,
+"text": "through history",
+"line": "c13df248b69"
+},
+{
+"at": 1309.3,
+"end": 1311.58,
+"text": "Lincoln said in two minutes what others",
+"line": "c0ae140454d"
+},
+{
+"at": 1311.58,
+"end": 1313.33,
+"text": "couldn't say in two hours",
+"line": "c0ae140454d"
+},
+{
+"at": 1314.6,
+"end": 1315.88,
+"text": "you don't have to become a great",
+"line": "cf8f9de7e00"
+},
+{
+"at": 1315.88,
+"end": 1316.55,
+"text": "orator",
+"line": "cf8f9de7e00"
+},
+{
+"at": 1317.3,
+"end": 1318.67,
+"text": "you don't have to give speeches",
+"line": "c69d27a3a6f"
+},
+{
+"at": 1319.567,
+"end": 1321.727,
+"text": "you just have to notice that every",
+"line": "c865ef7f53f"
+},
+{
+"at": 1321.727,
+"end": 1324.247,
+"text": "sentence you speak is a small vote",
+"line": "c865ef7f53f"
+},
+{
+"at": 1324.247,
+"end": 1326.277,
+"text": "for the kind of person you are",
+"line": "c865ef7f53f"
+},
+{
+"at": 1327.333,
+"end": 1329.483,
+"text": "stop apologising for being in the room",
+"line": "c9d2e515b6c"
+},
+{
+"at": 1330.167,
+"end": 1331.967,
+"text": "stop asking permission at the end of",
+"line": "c5db6362084"
+},
+{
+"at": 1331.967,
+"end": 1332.897,
+"text": "your sentences",
+"line": "c5db6362084"
+},
+{
+"at": 1333.767,
+"end": 1335.897,
+"text": "let silence do some of the work",
+"line": "c0e7bede0b1"
+},
+{
+"at": 1336.567,
+"end": 1337.147,
+"text": "say less",
+"line": "ce43d23a984"
+},
+{
+"at": 1337.147,
+"end": 1338.497,
+"text": "and mean all of it",
+"line": "ce43d23a984"
+},
+{
+"at": 1339.0,
+"end": 1340.76,
+"text": "be exactly as sure as you are",
+"line": "cd2452e8d8a"
+},
+{
+"at": 1340.76,
+"end": 1342.11,
+"text": "and say so plainly",
+"line": "cd2452e8d8a"
+},
+{
+"at": 1343.267,
+"end": 1344.347,
+"text": "do that for a week",
+"line": "c91950f58b9"
+},
+{
+"at": 1344.347,
+"end": 1346.447,
+"text": "and people will start treating you a",
+"line": "c91950f58b9"
+},
+{
+"at": 1346.447,
+"end": 1347.297,
+"text": "little differently",
+"line": "c91950f58b9"
+},
+{
+"at": 1348.133,
+"end": 1349.073,
+"text": "do it for a year",
+"line": "c45c4ba7146"
+},
+{
+"at": 1349.073,
+"end": 1352.043,
+"text": "and you'll start treating yourself differently",
+"line": "c45c4ba7146"
+},
+{
+"at": 1353.333,
+"end": 1355.393,
+"text": "because the voice of the person you're",
+"line": "cca364004bc"
+},
+{
+"at": 1355.393,
+"end": 1357.733,
+"text": "becoming isn't somewhere in the future",
+"line": "cca364004bc"
+},
+{
+"at": 1357.733,
+"end": 1360.023,
+"text": "waiting for you to earn it",
+"line": "cca364004bc"
+},
+{
+"at": 1360.6,
+"end": 1362.73,
+"text": "it's available in your very next sentence",
+"line": "c68101ab5f9"
+},
+{
+"at": 1364.033,
+"end": 1365.173,
+"text": "all you have to do is use",
+"line": "c8c3158ff65"
+},
+{
+"at": 1365.173,
+"end": 1365.663,
+"text": "it",
+"line": "c8c3158ff65"
+},
+{
+"at": 1366.767,
+"end": 1367.877,
+"text": "so here's a challenge",
+"line": "c025050663e"
+},
+{
+"at": 1368.767,
+"end": 1370.087,
+"text": "in the comments",
+"line": "c0d8259ca86"
+},
+{
+"at": 1370.087,
+"end": 1372.267,
+"text": "write one sentence about something you believe",
+"line": "c0d8259ca86"
+},
+{
+"at": 1372.267,
+"end": 1372.817,
+"text": "in",
+"line": "c0d8259ca86"
+},
+{
+"at": 1373.433,
+"end": 1374.383,
+"text": "no I think",
+"line": "c498f9df437"
+},
+{
+"at": 1375.067,
+"end": 1375.737,
+"text": "no maybe",
+"line": "c8505d2ccfd"
+},
+{
+"at": 1376.467,
+"end": 1377.367,
+"text": "no sorry",
+"line": "c468128c424"
+},
+{
+"at": 1377.367,
+"end": 1378.237,
+"text": "but",
+"line": "c468128c424"
+},
+{
+"at": 1378.467,
+"end": 1379.647,
+"text": "just the sentence",
+"line": "c0d4e165318"
+},
+{
+"at": 1379.647,
+"end": 1380.987,
+"text": "stated plainly",
+"line": "c0d4e165318"
+},
+{
+"at": 1380.987,
+"end": 1381.997,
+"text": "like you mean it",
+"line": "c0d4e165318"
+},
+{
+"at": 1382.567,
+"end": 1383.897,
+"text": "then read a few others",
+"line": "c12aa9b74d6"
+},
+{
+"at": 1384.733,
+"end": 1386.693,
+"text": "you'll be surprised how different it feels",
+"line": "c97fc6d4c9b"
+},
+{
+"at": 1386.693,
+"end": 1387.453,
+"text": "to say it",
+"line": "c97fc6d4c9b"
+},
+{
+"at": 1387.453,
+"end": 1388.603,
+"text": "and to hear it",
+"line": "c97fc6d4c9b"
+}
+],
+"chaps": [
+{
+"at": 0.6,
+"end": 4.8,
+"num": "I",
+"title": "They hear who you are"
+},
+{
+"at": 137.93333333333334,
+"end": 142.13333333333333,
+"num": "II",
+"title": "Powerful and powerless speech"
+},
+{
+"at": 260.93333333333334,
+"end": 265.1333333333333,
+"num": "III",
+"title": "The myth of seven percent"
+},
+{
+"at": 362.06666666666666,
+"end": 366.26666666666665,
+"num": "IV",
+"title": "Demosthenes and the pebbles"
+},
+{
+"at": 481.4,
+"end": 485.6,
+"num": "V",
+"title": "The voice of the person you're becoming"
+},
+{
+"at": 587.5,
+"end": 591.7,
+"num": "VI",
+"title": "Say less"
+},
+{
+"at": 714.8,
+"end": 719.0,
+"num": "VII",
+"title": "The habits that give you away"
+},
+{
+"at": 846.3333333333334,
+"end": 850.5333333333333,
+"num": "VIII",
+"title": "The power of the pause"
+},
+{
+"at": 964.5666666666667,
+"end": 968.7666666666667,
+"num": "IX",
+"title": "Your voice itself"
+},
+{
+"at": 1071.4666666666667,
+"end": 1075.6666666666667,
+"num": "X",
+"title": "The counterfeit voice"
+},
+{
+"at": 1172.0666666666666,
+"end": 1176.2666666666667,
+"num": "XI",
+"title": "Five changes, starting today"
+},
+{
+"at": 1281.9666666666667,
+"end": 1286.1666666666667,
+"num": "XII",
+"title": "Speak as the person you're becoming"
+}
+],
+"end": {
+"at": 1389.6,
+"end": 1394.6
+}
+}

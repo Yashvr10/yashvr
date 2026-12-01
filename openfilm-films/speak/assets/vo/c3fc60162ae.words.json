@@ -1,0 +1,42 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "second",
+"start": 0.16,
+"end": 0.36
+},
+{
+"word": "of",
+"start": 0.36,
+"end": 0.54
+},
+{
+"word": "quiet",
+"start": 0.54,
+"end": 0.88
+},
+{
+"word": "feels",
+"start": 0.88,
+"end": 1.16
+},
+{
+"word": "like",
+"start": 1.16,
+"end": 1.38
+},
+{
+"word": "an",
+"start": 1.38,
+"end": 1.52
+},
+{
+"word": "hour.",
+"start": 1.52,
+"end": 1.88
+}
+]

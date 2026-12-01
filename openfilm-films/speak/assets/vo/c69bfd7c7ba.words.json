@@ -1,0 +1,82 @@
+[
+{
+"word": "Before",
+"start": 0.0,
+"end": 0.28
+},
+{
+"word": "people",
+"start": 0.28,
+"end": 0.6
+},
+{
+"word": "believe",
+"start": 0.6,
+"end": 0.96
+},
+{
+"word": "what",
+"start": 0.96,
+"end": 1.2
+},
+{
+"word": "you",
+"start": 1.2,
+"end": 1.38
+},
+{
+"word": "say,",
+"start": 1.38,
+"end": 1.74
+},
+{
+"word": "they",
+"start": 2.26,
+"end": 2.46
+},
+{
+"word": "decide",
+"start": 2.46,
+"end": 2.88
+},
+{
+"word": "who",
+"start": 2.88,
+"end": 3.14
+},
+{
+"word": "you",
+"start": 3.14,
+"end": 3.32
+},
+{
+"word": "are",
+"start": 3.32,
+"end": 3.66
+},
+{
+"word": "from",
+"start": 3.66,
+"end": 3.9
+},
+{
+"word": "how",
+"start": 3.9,
+"end": 4.14
+},
+{
+"word": "you",
+"start": 4.14,
+"end": 4.34
+},
+{
+"word": "say",
+"start": 4.34,
+"end": 4.6
+},
+{
+"word": "it.",
+"start": 4.6,
+"end": 4.8
+}
+]
