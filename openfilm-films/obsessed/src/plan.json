@@ -1,0 +1,10897 @@
+{
+"film": 1407.2666666666667,
+"shots": [
+{
+"at": 0.0,
+"len": 0.6,
+"kind": "black",
+"ch": 1
+},
+{
+"at": 0.6,
+"len": 4.2,
+"kind": "black",
+"ch": 1
+},
+{
+"at": 4.8,
+"len": 2.466666666666667,
+"ch": 1,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "07",
+"ss": 0.3
+},
+{
+"at": 7.266666666666667,
+"len": 2.8333333333333335,
+"ch": 1,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 0.3
+},
+{
+"at": 10.1,
+"len": 2.8,
+"ch": 1,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "22",
+"ss": 2.27
+},
+{
+"at": 12.9,
+"len": 4.066666666666666,
+"ch": 1,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 0.3
+},
+{
+"at": 16.966666666666665,
+"len": 4.033333333333333,
+"ch": 1,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 0.3
+},
+{
+"at": 21.0,
+"len": 5.1,
+"ch": 1,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "30",
+"ss": 0.3
+},
+{
+"at": 26.1,
+"len": 1.9333333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 0.3
+},
+{
+"at": 28.033333333333335,
+"len": 5.333333333333333,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 0.3
+},
+{
+"at": 33.36666666666667,
+"len": 6.2,
+"ch": 1,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 0.3
+},
+{
+"at": 39.56666666666667,
+"len": 3.533333333333333,
+"ch": 1,
+"th": [
+"night",
+"crowd"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:doubt-c8",
+"move": "in"
+},
+{
+"at": 43.1,
+"len": 3.4,
+"ch": 1,
+"th": [
+"night",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:night-c5",
+"move": "in"
+},
+{
+"at": 46.5,
+"len": 5.733333333333333,
+"ch": 1,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c1",
+"move": "in"
+},
+{
+"at": 52.233333333333334,
+"len": 4.433333333333334,
+"ch": 1,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:crowd-c12",
+"move": "in"
+},
+{
+"at": 56.666666666666664,
+"len": 4.3,
+"ch": 1,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c6",
+"move": "in"
+},
+{
+"at": 60.96666666666667,
+"len": 4.233333333333333,
+"ch": 1,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c7",
+"move": "in"
+},
+{
+"at": 65.2,
+"len": 4.566666666666666,
+"ch": 1,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "crowd-c8",
+"move": "left"
+},
+{
+"at": 69.76666666666667,
+"len": 4.366666666666666,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c15",
+"move": "in"
+},
+{
+"at": 74.13333333333334,
+"len": 6.0,
+"ch": 1,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 0.3
+},
+{
+"at": 80.13333333333334,
+"len": 2.7,
+"ch": 1,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c11",
+"move": "in"
+},
+{
+"at": 82.83333333333333,
+"len": 6.266666666666667,
+"ch": 1,
+"th": [
+"fire",
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "39",
+"ss": 0.3
+},
+{
+"at": 89.1,
+"len": 5.066666666666666,
+"ch": 1,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:grief-c22",
+"move": "left"
+},
+{
+"at": 94.16666666666667,
+"len": 2.1333333333333333,
+"ch": 1,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 4.53
+},
+{
+"at": 96.3,
+"len": 5.833333333333333,
+"ch": 1,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c8",
+"move": "left"
+},
+{
+"at": 102.13333333333334,
+"len": 3.966666666666667,
+"ch": 1,
+"th": [
+"study",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 0.3
+},
+{
+"at": 106.1,
+"len": 3.2666666666666666,
+"ch": 1,
+"th": [
+"study",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 0.3
+},
+{
+"at": 109.36666666666666,
+"len": 4.733333333333333,
+"ch": 1,
+"th": [
+"depths",
+"price"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "price-c1",
+"move": "in"
+},
+{
+"at": 114.1,
+"len": 4.566666666666666,
+"ch": 1,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 0.3
+},
+{
+"at": 118.66666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 2
+},
+{
+"at": 122.86666666666666,
+"len": 5.366666666666666,
+"ch": 2,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "o:mountain-c4",
+"move": "left"
+},
+{
+"at": 128.23333333333332,
+"len": 3.1333333333333333,
+"ch": 2,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "32",
+"ss": 0.3
+},
+{
+"at": 131.36666666666667,
+"len": 4.133333333333334,
+"ch": 2,
+"th": [
+"lab"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:alchemy-c2",
+"move": "in"
+},
+{
+"at": 135.5,
+"len": 3.433333333333333,
+"ch": 2,
+"th": [
+"lab"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c3",
+"move": "in"
+},
+{
+"at": 138.93333333333334,
+"len": 4.566666666666666,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "45",
+"ss": 0.3
+},
+{
+"at": 143.5,
+"len": 5.5,
+"ch": 2,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "08",
+"ss": 0.3
+},
+{
+"at": 149.0,
+"len": 5.233333333333333,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c4",
+"move": "left"
+},
+{
+"at": 154.23333333333332,
+"len": 2.933333333333333,
+"ch": 2,
+"th": [
+"lab",
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:mountain-c1",
+"move": "left"
+},
+{
+"at": 157.16666666666666,
+"len": 3.3333333333333335,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 0.3
+},
+{
+"at": 160.5,
+"len": 3.033333333333333,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 0.3
+},
+{
+"at": 163.53333333333333,
+"len": 5.733333333333333,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c3",
+"move": "out"
+},
+{
+"at": 169.26666666666668,
+"len": 2.3333333333333335,
+"ch": 2,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 0.3
+},
+{
+"at": 171.6,
+"len": 3.8,
+"ch": 2,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 0.3
+},
+{
+"at": 175.4,
+"len": 5.766666666666667,
+"ch": 2,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "crowd-c12",
+"move": "out"
+},
+{
+"at": 181.16666666666666,
+"len": 2.7,
+"ch": 2,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "curious-c1",
+"move": "out"
+},
+{
+"at": 183.86666666666667,
+"len": 5.733333333333333,
+"ch": 2,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "14",
+"ss": 0.3
+},
+{
+"at": 189.6,
+"len": 5.866666666666666,
+"ch": 2,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c2",
+"move": "left"
+},
+{
+"at": 195.46666666666667,
+"len": 1.9,
+"ch": 2,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "28",
+"ss": 0.3
+},
+{
+"at": 197.36666666666667,
+"len": 3.533333333333333,
+"ch": 2,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 0.3
+},
+{
+"at": 200.9,
+"len": 4.8,
+"ch": 2,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "forge-c6",
+"move": "in"
+},
+{
+"at": 205.7,
+"len": 4.233333333333333,
+"ch": 2,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:sage-c12",
+"move": "out"
+},
+{
+"at": 209.93333333333334,
+"len": 4.4,
+"ch": 2,
+"th": [
+"sage"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:sage-c5",
+"move": "left"
+},
+{
+"at": 214.33333333333334,
+"len": 3.3,
+"ch": 2,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27a",
+"ss": 0.3
+},
+{
+"at": 217.63333333333333,
+"len": 3.2333333333333334,
+"ch": 2,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 0.3
+},
+{
+"at": 220.86666666666667,
+"len": 2.6333333333333333,
+"ch": 2,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 0.3
+},
+{
+"at": 223.5,
+"len": 3.2666666666666666,
+"ch": 2,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 0.3
+},
+{
+"at": 226.76666666666668,
+"len": 3.2666666666666666,
+"ch": 2,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "forge-c2",
+"move": "left"
+},
+{
+"at": 230.03333333333333,
+"len": 4.2,
+"kind": "black",
+"ch": 3
+},
+{
+"at": 234.23333333333332,
+"len": 3.3666666666666667,
+"ch": 3,
+"th": [
+"newton"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "newton-c9",
+"move": "left"
+},
+{
+"at": 237.6,
+"len": 6.1,
+"ch": 3,
+"th": [
+"newton",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c7",
+"move": "out"
+},
+{
+"at": 243.7,
+"len": 4.5,
+"ch": 3,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "31",
+"ss": 0.3
+},
+{
+"at": 248.2,
+"len": 5.433333333333334,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "20",
+"ss": 0.3
+},
+{
+"at": 253.63333333333333,
+"len": 4.2,
+"ch": 3,
+"th": [
+"newton"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "newton-c10",
+"move": "left"
+},
+{
+"at": 257.8333333333333,
+"len": 6.133333333333334,
+"ch": 3,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "36",
+"ss": 0.3
+},
+{
+"at": 263.96666666666664,
+"len": 3.533333333333333,
+"ch": 3,
+"th": [
+"newton"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:farm-c5",
+"move": "in"
+},
+{
+"at": 267.5,
+"len": 6.0,
+"ch": 3,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 4.57
+},
+{
+"at": 273.5,
+"len": 5.166666666666667,
+"ch": 3,
+"th": [
+"flow",
+"price"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "flow-c7",
+"move": "right"
+},
+{
+"at": 278.6666666666667,
+"len": 3.3333333333333335,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 0.3
+},
+{
+"at": 282.0,
+"len": 3.5,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 0.3
+},
+{
+"at": 285.5,
+"len": 5.133333333333334,
+"ch": 3,
+"th": [
+"lab",
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "fire-c12",
+"move": "in"
+},
+{
+"at": 290.6333333333333,
+"len": 5.266666666666667,
+"ch": 3,
+"th": [
+"lab",
+"night"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c6",
+"move": "left"
+},
+{
+"at": 295.9,
+"len": 5.133333333333334,
+"ch": 3,
+"th": [
+"lab",
+"night"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c1",
+"move": "in"
+},
+{
+"at": 301.03333333333336,
+"len": 3.4,
+"ch": 3,
+"th": [
+"lab",
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:crowd-c11",
+"move": "out"
+},
+{
+"at": 304.43333333333334,
+"len": 5.166666666666667,
+"ch": 3,
+"th": [
+"lab",
+"road"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c4",
+"move": "left"
+},
+{
+"at": 309.6,
+"len": 5.133333333333334,
+"ch": 3,
+"th": [
+"lab",
+"road"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lab-c7",
+"move": "left"
+},
+{
+"at": 314.73333333333335,
+"len": 5.733333333333333,
+"ch": 3,
+"th": [
+"lab",
+"night"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c3",
+"move": "left"
+},
+{
+"at": 320.46666666666664,
+"len": 6.233333333333333,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 0.3
+},
+{
+"at": 326.7,
+"len": 4.133333333333334,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 2.43
+},
+{
+"at": 330.8333333333333,
+"len": 4.933333333333334,
+"ch": 3,
+"th": [
+"curious"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 3.77
+},
+{
+"at": 335.76666666666665,
+"len": 4.166666666666667,
+"ch": 3,
+"th": [
+"curious"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:learning-c5",
+"move": "left"
+},
+{
+"at": 339.93333333333334,
+"len": 5.1,
+"ch": 3,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 5.67
+},
+{
+"at": 345.03333333333336,
+"len": 2.8333333333333335,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "28",
+"ss": 2.4
+},
+{
+"at": 347.8666666666667,
+"len": 3.1333333333333333,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 3.83
+},
+{
+"at": 351.0,
+"len": 3.466666666666667,
+"ch": 3,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "36",
+"ss": 6.63
+},
+{
+"at": 354.46666666666664,
+"len": 4.2,
+"kind": "black",
+"ch": 4
+},
+{
+"at": 358.6666666666667,
+"len": 3.3666666666666667,
+"ch": 4,
+"th": [
+"curious"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "12",
+"ss": 8.9
+},
+{
+"at": 362.03333333333336,
+"len": 3.1666666666666665,
+"ch": 4,
+"th": [
+"curious"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:learning-c6",
+"move": "in"
+},
+{
+"at": 365.2,
+"len": 4.166666666666667,
+"ch": 4,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "27b",
+"ss": 0.3
+},
+{
+"at": 369.3666666666667,
+"len": 4.2,
+"ch": 4,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "44b",
+"ss": 0.3
+},
+{
+"at": 373.56666666666666,
+"len": 4.0,
+"ch": 4,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "37",
+"ss": 0.3
+},
+{
+"at": 377.56666666666666,
+"len": 5.033333333333333,
+"ch": 4,
+"th": [
+"study",
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c8",
+"move": "in"
+},
+{
+"at": 382.6,
+"len": 5.066666666666666,
+"ch": 4,
+"th": [
+"study",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 0.3
+},
+{
+"at": 387.6666666666667,
+"len": 3.1,
+"ch": 4,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c11",
+"move": "left"
+},
+{
+"at": 390.76666666666665,
+"len": 3.7,
+"ch": 4,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 9.34
+},
+{
+"at": 394.46666666666664,
+"len": 3.966666666666667,
+"ch": 4,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "artist-c7",
+"move": "in"
+},
+{
+"at": 398.43333333333334,
+"len": 4.0,
+"ch": 4,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 5.07
+},
+{
+"at": 402.43333333333334,
+"len": 3.566666666666667,
+"ch": 4,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "forge-c4",
+"move": "in"
+},
+{
+"at": 406.0,
+"len": 3.9,
+"ch": 4,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 4.53
+},
+{
+"at": 409.9,
+"len": 4.966666666666667,
+"ch": 4,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:learning-c9",
+"move": "left"
+},
+{
+"at": 414.8666666666667,
+"len": 3.8666666666666667,
+"ch": 4,
+"th": [
+"forge",
+"night"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 0.3
+},
+{
+"at": 418.73333333333335,
+"len": 3.7666666666666666,
+"ch": 4,
+"th": [
+"forge",
+"night"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c7",
+"move": "right"
+},
+{
+"at": 422.5,
+"len": 4.266666666666667,
+"ch": 4,
+"th": [
+"forge",
+"night"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 0.3
+},
+{
+"at": 426.76666666666665,
+"len": 2.6333333333333333,
+"ch": 4,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:crowd-c7",
+"move": "right"
+},
+{
+"at": 429.4,
+"len": 5.866666666666666,
+"ch": 4,
+"th": [
+"curious",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 0.3
+},
+{
+"at": 435.26666666666665,
+"len": 4.0,
+"ch": 4,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "forge-c5",
+"move": "left"
+},
+{
+"at": 439.26666666666665,
+"len": 6.1,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "45",
+"ss": 5.07
+},
+{
+"at": 445.3666666666667,
+"len": 4.533333333333333,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "night-c1",
+"move": "left"
+},
+{
+"at": 449.9,
+"len": 5.466666666666667,
+"ch": 4,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "crowd-c5",
+"move": "out"
+},
+{
+"at": 455.3666666666667,
+"len": 3.7,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "39",
+"ss": 6.77
+},
+{
+"at": 459.06666666666666,
+"len": 5.533333333333333,
+"ch": 4,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "41",
+"ss": 3.53
+},
+{
+"at": 464.6,
+"len": 4.233333333333333,
+"ch": 4,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c9",
+"move": "left"
+},
+{
+"at": 468.8333333333333,
+"len": 4.033333333333333,
+"ch": 4,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c10",
+"move": "right"
+},
+{
+"at": 472.8666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 5
+},
+{
+"at": 477.06666666666666,
+"len": 2.6666666666666665,
+"ch": 5,
+"th": [
+"night",
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "40",
+"ss": 4.3
+},
+{
+"at": 479.73333333333335,
+"len": 4.1,
+"ch": 5,
+"th": [
+"study",
+"curious"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "17",
+"ss": 5.57
+},
+{
+"at": 483.8333333333333,
+"len": 5.0,
+"ch": 5,
+"th": [
+"lab",
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c2",
+"move": "out"
+},
+{
+"at": 488.8333333333333,
+"len": 5.233333333333333,
+"ch": 5,
+"th": [
+"lab",
+"study"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c6",
+"move": "in"
+},
+{
+"at": 494.06666666666666,
+"len": 4.9,
+"ch": 5,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 3.13
+},
+{
+"at": 498.96666666666664,
+"len": 3.0,
+"ch": 5,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "24",
+"ss": 0.3
+},
+{
+"at": 501.96666666666664,
+"len": 4.066666666666666,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c3",
+"move": "in"
+},
+{
+"at": 506.03333333333336,
+"len": 4.066666666666666,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "02",
+"ss": 4.0
+},
+{
+"at": 510.1,
+"len": 4.566666666666666,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c8",
+"move": "in"
+},
+{
+"at": 514.6666666666666,
+"len": 4.633333333333334,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "20",
+"ss": 3.6
+},
+{
+"at": 519.3,
+"len": 5.133333333333334,
+"ch": 5,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 3.73
+},
+{
+"at": 524.4333333333333,
+"len": 3.1333333333333333,
+"ch": 5,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "o:grief-c2",
+"move": "out"
+},
+{
+"at": 527.5666666666667,
+"len": 4.866666666666666,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c7",
+"move": "out"
+},
+{
+"at": 532.4333333333333,
+"len": 2.466666666666667,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 4.33
+},
+{
+"at": 534.9,
+"len": 3.3666666666666667,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c6",
+"move": "out"
+},
+{
+"at": 538.2666666666667,
+"len": 5.5,
+"ch": 5,
+"th": [
+"night",
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "44a",
+"ss": 0.3
+},
+{
+"at": 543.7666666666667,
+"len": 3.933333333333333,
+"ch": 5,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c12",
+"move": "in"
+},
+{
+"at": 547.7,
+"len": 4.866666666666666,
+"ch": 5,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 4.37
+},
+{
+"at": 552.5666666666667,
+"len": 4.8,
+"ch": 5,
+"th": [
+"forge",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:work-c7",
+"move": "left"
+},
+{
+"at": 557.3666666666667,
+"len": 4.3,
+"ch": 5,
+"th": [
+"flow",
+"price"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "10",
+"ss": 0.3
+},
+{
+"at": 561.6666666666666,
+"len": 4.6,
+"ch": 5,
+"th": [
+"flow",
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "forge-c10",
+"move": "in"
+},
+{
+"at": 566.2666666666667,
+"len": 3.933333333333333,
+"ch": 5,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 0.3
+},
+{
+"at": 570.2,
+"len": 3.466666666666667,
+"ch": 5,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "fire-c11",
+"move": "out"
+},
+{
+"at": 573.6666666666666,
+"len": 3.566666666666667,
+"ch": 5,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 3.77
+},
+{
+"at": 577.2333333333333,
+"len": 3.566666666666667,
+"ch": 5,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "crowd-c11",
+"move": "out"
+},
+{
+"at": 580.8,
+"len": 3.2,
+"ch": 5,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 3.83
+},
+{
+"at": 584.0,
+"len": 4.866666666666666,
+"ch": 5,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "artist-c3",
+"move": "out"
+},
+{
+"at": 588.8666666666667,
+"len": 5.166666666666667,
+"ch": 5,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 13.24
+},
+{
+"at": 594.0333333333333,
+"len": 3.7333333333333334,
+"ch": 5,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "fire-c8",
+"move": "in"
+},
+{
+"at": 597.7666666666667,
+"len": 3.7333333333333334,
+"ch": 5,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "31",
+"ss": 5.0
+},
+{
+"at": 601.5,
+"len": 4.2,
+"kind": "black",
+"ch": 6
+},
+{
+"at": 605.7,
+"len": 4.066666666666666,
+"ch": 6,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "flow-c11",
+"move": "out"
+},
+{
+"at": 609.7666666666667,
+"len": 5.366666666666666,
+"ch": 6,
+"th": [
+"lab",
+"study"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:study-c1",
+"move": "out"
+},
+{
+"at": 615.1333333333333,
+"len": 4.9,
+"ch": 6,
+"th": [
+"lab",
+"study"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:sage-c10",
+"move": "in"
+},
+{
+"at": 620.0333333333333,
+"len": 4.033333333333333,
+"ch": 6,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "27b",
+"ss": 5.17
+},
+{
+"at": 624.0666666666667,
+"len": 5.866666666666666,
+"ch": 6,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 10.77
+},
+{
+"at": 629.9333333333333,
+"len": 3.933333333333333,
+"ch": 6,
+"th": [
+"flow",
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "31",
+"ss": 8.93
+},
+{
+"at": 633.8666666666667,
+"len": 4.366666666666666,
+"ch": 6,
+"th": [
+"flow",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "flow-c9",
+"move": "left"
+},
+{
+"at": 638.2333333333333,
+"len": 4.5,
+"ch": 6,
+"th": [
+"study",
+"night"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "37",
+"ss": 4.5
+},
+{
+"at": 642.7333333333333,
+"len": 4.033333333333333,
+"ch": 6,
+"th": [
+"study"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c11",
+"move": "out"
+},
+{
+"at": 646.7666666666667,
+"len": 3.7333333333333334,
+"ch": 6,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 9.27
+},
+{
+"at": 650.5,
+"len": 4.0,
+"ch": 6,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c6",
+"move": "in"
+},
+{
+"at": 654.5,
+"len": 3.0,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 3.83
+},
+{
+"at": 657.5,
+"len": 4.066666666666666,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 6.87
+},
+{
+"at": 661.5666666666667,
+"len": 6.066666666666666,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:work-c12",
+"move": "left"
+},
+{
+"at": 667.6333333333333,
+"len": 4.466666666666667,
+"ch": 6,
+"th": [
+"forge",
+"night"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "08",
+"ss": 6.0
+},
+{
+"at": 672.1,
+"len": 4.133333333333334,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c10",
+"move": "left"
+},
+{
+"at": 676.2333333333333,
+"len": 6.066666666666666,
+"ch": 6,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 8.63
+},
+{
+"at": 682.3,
+"len": 2.933333333333333,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "artist-c6",
+"move": "out"
+},
+{
+"at": 685.2333333333333,
+"len": 4.533333333333333,
+"ch": 6,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:crowd-c8",
+"move": "left"
+},
+{
+"at": 689.7666666666667,
+"len": 5.4,
+"ch": 6,
+"th": [
+"study",
+"flow"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "17",
+"ss": 9.87
+},
+{
+"at": 695.1666666666666,
+"len": 6.266666666666667,
+"ch": 6,
+"th": [
+"flow"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "forge-c9",
+"move": "left"
+},
+{
+"at": 701.4333333333333,
+"len": 3.533333333333333,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 14.83
+},
+{
+"at": 704.9666666666667,
+"len": 2.966666666666667,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c8",
+"move": "in"
+},
+{
+"at": 707.9333333333333,
+"len": 3.1,
+"ch": 6,
+"th": [
+"flow",
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "30",
+"ss": 3.7
+},
+{
+"at": 711.0333333333333,
+"len": 3.7,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "forge-c7",
+"move": "in"
+},
+{
+"at": 714.7333333333333,
+"len": 4.8,
+"ch": 6,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 11.13
+},
+{
+"at": 719.5333333333333,
+"len": 3.2333333333333334,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c4",
+"move": "left"
+},
+{
+"at": 722.7666666666667,
+"len": 2.6333333333333333,
+"ch": 6,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "20",
+"ss": 6.87
+},
+{
+"at": 725.4,
+"len": 5.666666666666667,
+"ch": 6,
+"th": [
+"forge",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "forge-c11",
+"move": "in"
+},
+{
+"at": 731.0666666666667,
+"len": 4.2,
+"kind": "black",
+"ch": 7
+},
+{
+"at": 735.2666666666667,
+"len": 2.7,
+"ch": 7,
+"th": [
+"depths",
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": true,
+"kind": "paint",
+"k": "o:alchemy-c1",
+"move": "out"
+},
+{
+"at": 737.9666666666667,
+"len": 2.533333333333333,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 7.03
+},
+{
+"at": 740.5,
+"len": 4.7,
+"ch": 7,
+"th": [
+"depths",
+"forge"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:alchemy-c13",
+"move": "in"
+},
+{
+"at": 745.2,
+"len": 4.533333333333333,
+"ch": 7,
+"th": [
+"depths",
+"forge"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c2",
+"move": "out"
+},
+{
+"at": 749.7333333333333,
+"len": 3.466666666666667,
+"ch": 7,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:alchemy-c4",
+"move": "left"
+},
+{
+"at": 753.2,
+"len": 3.3,
+"ch": 7,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c1",
+"move": "left"
+},
+{
+"at": 756.5,
+"len": 4.033333333333333,
+"ch": 7,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c5",
+"move": "right"
+},
+{
+"at": 760.5333333333333,
+"len": 2.8333333333333335,
+"ch": 7,
+"th": [
+"depths"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "depths-c5",
+"move": "out"
+},
+{
+"at": 763.3666666666667,
+"len": 5.066666666666666,
+"ch": 7,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 6.7
+},
+{
+"at": 768.4333333333333,
+"len": 5.933333333333334,
+"ch": 7,
+"th": [
+"forge",
+"price"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 6.37
+},
+{
+"at": 774.3666666666667,
+"len": 2.5,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "45",
+"ss": 11.37
+},
+{
+"at": 776.8666666666667,
+"len": 3.7333333333333334,
+"ch": 7,
+"th": [
+"newton",
+"night"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:night-c3",
+"move": "out"
+},
+{
+"at": 780.6,
+"len": 3.8666666666666667,
+"ch": 7,
+"th": [
+"newton",
+"night"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:farm-c4",
+"move": "in"
+},
+{
+"at": 784.4666666666667,
+"len": 5.066666666666666,
+"ch": 7,
+"th": [
+"depths",
+"night"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "depths-c2",
+"move": "in"
+},
+{
+"at": 789.5333333333333,
+"len": 4.933333333333334,
+"ch": 7,
+"th": [
+"depths",
+"road"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c14",
+"move": "in"
+},
+{
+"at": 794.4666666666667,
+"len": 4.866666666666666,
+"ch": 7,
+"th": [
+"depths",
+"road"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c4",
+"move": "out"
+},
+{
+"at": 799.3333333333334,
+"len": 3.8666666666666667,
+"ch": 7,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "07",
+"ss": 2.97
+},
+{
+"at": 803.2,
+"len": 4.133333333333334,
+"ch": 7,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "11",
+"ss": 4.77
+},
+{
+"at": 807.3333333333334,
+"len": 3.3666666666666667,
+"ch": 7,
+"th": [
+"depths",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c6",
+"move": "in"
+},
+{
+"at": 810.7,
+"len": 5.0,
+"ch": 7,
+"th": [
+"forge",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 3.33
+},
+{
+"at": 815.7,
+"len": 5.333333333333333,
+"ch": 7,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 2.83
+},
+{
+"at": 821.0333333333333,
+"len": 4.066666666666666,
+"ch": 7,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "15",
+"ss": 9.07
+},
+{
+"at": 825.1,
+"len": 4.5,
+"ch": 7,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 13.2
+},
+{
+"at": 829.6,
+"len": 4.033333333333333,
+"ch": 7,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 18.57
+},
+{
+"at": 833.6333333333333,
+"len": 5.4,
+"ch": 7,
+"th": [
+"depths",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "fire-c1",
+"move": "in"
+},
+{
+"at": 839.0333333333333,
+"len": 5.2,
+"ch": 7,
+"th": [
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 4.03
+},
+{
+"at": 844.2333333333333,
+"len": 2.3333333333333335,
+"ch": 7,
+"th": [
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 4.43
+},
+{
+"at": 846.5666666666667,
+"len": 4.366666666666666,
+"ch": 7,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 7.0
+},
+{
+"at": 850.9333333333333,
+"len": 4.2,
+"kind": "black",
+"ch": 8
+},
+{
+"at": 855.1333333333333,
+"len": 2.566666666666667,
+"ch": 8,
+"th": [
+"price"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "27a",
+"ss": 3.8
+},
+{
+"at": 857.7,
+"len": 3.8666666666666667,
+"ch": 8,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c4",
+"move": "right"
+},
+{
+"at": 861.5666666666667,
+"len": 5.3,
+"ch": 8,
+"th": [
+"price"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "44a",
+"ss": 6.0
+},
+{
+"at": 866.8666666666667,
+"len": 1.7666666666666666,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c6",
+"move": "out"
+},
+{
+"at": 868.6333333333333,
+"len": 3.6333333333333333,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "39",
+"ss": 8.53
+},
+{
+"at": 872.2666666666667,
+"len": 4.033333333333333,
+"ch": 8,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:work-c10",
+"move": "in"
+},
+{
+"at": 876.3,
+"len": 3.7666666666666666,
+"ch": 8,
+"th": [
+"forge",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 16.13
+},
+{
+"at": 880.0666666666667,
+"len": 3.1666666666666665,
+"ch": 8,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:crowd-c8",
+"move": "out"
+},
+{
+"at": 883.2333333333333,
+"len": 5.333333333333333,
+"ch": 8,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 7.17
+},
+{
+"at": 888.5666666666667,
+"len": 5.0,
+"ch": 8,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "crowd-c7",
+"move": "left"
+},
+{
+"at": 893.5666666666667,
+"len": 4.733333333333333,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 4.87
+},
+{
+"at": 898.3,
+"len": 4.8,
+"ch": 8,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:crowd-c6",
+"move": "in"
+},
+{
+"at": 903.1,
+"len": 6.433333333333334,
+"ch": 8,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "44b",
+"ss": 4.7
+},
+{
+"at": 909.5333333333333,
+"len": 4.7,
+"ch": 8,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "artist-c4",
+"move": "in"
+},
+{
+"at": 914.2333333333333,
+"len": 4.733333333333333,
+"ch": 8,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "artist-c8",
+"move": "left"
+},
+{
+"at": 918.9666666666667,
+"len": 4.466666666666667,
+"ch": 8,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "artist-c1",
+"move": "left"
+},
+{
+"at": 923.4333333333333,
+"len": 4.2,
+"ch": 8,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "artist-c2",
+"move": "in"
+},
+{
+"at": 927.6333333333333,
+"len": 5.066666666666666,
+"ch": 8,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "artist-c5",
+"move": "in"
+},
+{
+"at": 932.7,
+"len": 1.9,
+"ch": 8,
+"th": [
+"lab"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:science-c5",
+"move": "in"
+},
+{
+"at": 934.6,
+"len": 4.2,
+"ch": 8,
+"th": [
+"artist",
+"road"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:dawn-c9",
+"move": "left"
+},
+{
+"at": 938.8,
+"len": 4.266666666666667,
+"ch": 8,
+"th": [
+"artist",
+"road"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:dawn-c3",
+"move": "out"
+},
+{
+"at": 943.0666666666667,
+"len": 2.8,
+"ch": 8,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 8.37
+},
+{
+"at": 945.8666666666667,
+"len": 2.6666666666666665,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "36",
+"ss": 10.3
+},
+{
+"at": 948.5333333333333,
+"len": 2.6666666666666665,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "28",
+"ss": 5.43
+},
+{
+"at": 951.2,
+"len": 4.233333333333333,
+"ch": 8,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 17.9
+},
+{
+"at": 955.4333333333333,
+"len": 2.966666666666667,
+"ch": 8,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "43",
+"ss": 7.17
+},
+{
+"at": 958.4,
+"len": 4.166666666666667,
+"ch": 8,
+"th": [
+"forge",
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "24",
+"ss": 3.5
+},
+{
+"at": 962.5666666666667,
+"len": 4.233333333333333,
+"ch": 8,
+"th": [
+"forge",
+"price"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "44b",
+"ss": 11.33
+},
+{
+"at": 966.8,
+"len": 4.2,
+"kind": "black",
+"ch": 9
+},
+{
+"at": 971.0,
+"len": 3.2,
+"ch": 9,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "30",
+"ss": 7.0
+},
+{
+"at": 974.2,
+"len": 3.2,
+"ch": 9,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "14",
+"ss": 6.23
+},
+{
+"at": 977.4,
+"len": 4.2,
+"ch": 9,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "fire-c6",
+"move": "in"
+},
+{
+"at": 981.6,
+"len": 5.8,
+"ch": 9,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "32",
+"ss": 3.63
+},
+{
+"at": 987.4,
+"len": 6.3,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "night-c9",
+"move": "left"
+},
+{
+"at": 993.7,
+"len": 2.7333333333333334,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "20",
+"ss": 9.7
+},
+{
+"at": 996.4333333333333,
+"len": 4.033333333333333,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c10",
+"move": "right"
+},
+{
+"at": 1000.4666666666667,
+"len": 3.066666666666667,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "06",
+"ss": 9.77
+},
+{
+"at": 1003.5333333333333,
+"len": 2.6333333333333333,
+"ch": 9,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c12",
+"move": "out"
+},
+{
+"at": 1006.1666666666666,
+"len": 2.7,
+"ch": 9,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 22.8
+},
+{
+"at": 1008.8666666666667,
+"len": 3.1666666666666665,
+"ch": 9,
+"th": [
+"flow",
+"price"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:burden-c6",
+"move": "out"
+},
+{
+"at": 1012.0333333333333,
+"len": 3.3333333333333335,
+"ch": 9,
+"th": [
+"flow",
+"price"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "37",
+"ss": 9.2
+},
+{
+"at": 1015.3666666666667,
+"len": 2.466666666666667,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c1",
+"move": "in"
+},
+{
+"at": 1017.8333333333334,
+"len": 6.5,
+"ch": 9,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "01",
+"ss": 22.33
+},
+{
+"at": 1024.3333333333333,
+"len": 5.766666666666667,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c3",
+"move": "in"
+},
+{
+"at": 1030.1,
+"len": 2.8333333333333335,
+"ch": 9,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "12",
+"ss": 12.47
+},
+{
+"at": 1032.9333333333334,
+"len": 2.7,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c5",
+"move": "right"
+},
+{
+"at": 1035.6333333333334,
+"len": 2.6333333333333333,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 9.8
+},
+{
+"at": 1038.2666666666667,
+"len": 5.233333333333333,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c8",
+"move": "right"
+},
+{
+"at": 1043.5,
+"len": 4.966666666666667,
+"ch": 9,
+"th": [
+"fire",
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "32",
+"ss": 7.57
+},
+{
+"at": 1048.4666666666667,
+"len": 3.0,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c9",
+"move": "in"
+},
+{
+"at": 1051.4666666666667,
+"len": 3.2,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 11.57
+},
+{
+"at": 1054.6666666666667,
+"len": 3.3666666666666667,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c1",
+"move": "out"
+},
+{
+"at": 1058.0333333333333,
+"len": 4.933333333333334,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 12.63
+},
+{
+"at": 1062.9666666666667,
+"len": 2.1,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c5",
+"move": "right"
+},
+{
+"at": 1065.0666666666666,
+"len": 3.1,
+"ch": 9,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c9",
+"move": "right"
+},
+{
+"at": 1068.1666666666667,
+"len": 3.6,
+"ch": 9,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "42",
+"ss": 11.97
+},
+{
+"at": 1071.7666666666667,
+"len": 3.7,
+"ch": 9,
+"th": [
+"forge",
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c2",
+"move": "in"
+},
+{
+"at": 1075.4666666666667,
+"len": 3.4,
+"ch": 9,
+"th": [
+"forge",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 8.53
+},
+{
+"at": 1078.8666666666666,
+"len": 6.0,
+"ch": 9,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c6",
+"move": "in"
+},
+{
+"at": 1084.8666666666666,
+"len": 4.2,
+"kind": "black",
+"ch": 10
+},
+{
+"at": 1089.0666666666666,
+"len": 2.933333333333333,
+"ch": 10,
+"th": [
+"forge",
+"price"
+],
+"warm": false,
+"pos": 3,
+"flick": true,
+"burn": true,
+"kind": "clip",
+"clip": "44a",
+"ss": 9.87
+},
+{
+"at": 1092.0,
+"len": 3.6666666666666665,
+"ch": 10,
+"th": [
+"forge",
+"price"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "09",
+"ss": 6.97
+},
+{
+"at": 1095.6666666666667,
+"len": 3.533333333333333,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c11",
+"move": "in"
+},
+{
+"at": 1099.2,
+"len": 3.2333333333333334,
+"ch": 10,
+"th": [
+"study",
+"price"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "21",
+"ss": 9.43
+},
+{
+"at": 1102.4333333333334,
+"len": 5.433333333333334,
+"ch": 10,
+"th": [
+"study",
+"price"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:writing-c1",
+"move": "out"
+},
+{
+"at": 1107.8666666666666,
+"len": 2.6666666666666665,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "20",
+"ss": 12.63
+},
+{
+"at": 1110.5333333333333,
+"len": 5.366666666666666,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c3",
+"move": "in"
+},
+{
+"at": 1115.9,
+"len": 4.4,
+"ch": 10,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 20.1
+},
+{
+"at": 1120.3,
+"len": 4.033333333333333,
+"ch": 10,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "l:workshop-c4",
+"move": "in"
+},
+{
+"at": 1124.3333333333333,
+"len": 3.3,
+"ch": 10,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 18.6
+},
+{
+"at": 1127.6333333333334,
+"len": 5.233333333333333,
+"ch": 10,
+"th": [
+"forge",
+"flow"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 24.7
+},
+{
+"at": 1132.8666666666666,
+"len": 3.1,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c1",
+"move": "left"
+},
+{
+"at": 1135.9666666666667,
+"len": 2.533333333333333,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c9",
+"move": "left"
+},
+{
+"at": 1138.5,
+"len": 5.966666666666667,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "25",
+"ss": 14.97
+},
+{
+"at": 1144.4666666666667,
+"len": 3.3333333333333335,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "quiet-c15",
+"move": "out"
+},
+{
+"at": 1147.8,
+"len": 3.0,
+"ch": 10,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c1",
+"move": "right"
+},
+{
+"at": 1150.8,
+"len": 3.7666666666666666,
+"ch": 10,
+"th": [
+"price",
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "16",
+"ss": 8.23
+},
+{
+"at": 1154.5666666666666,
+"len": 2.7666666666666666,
+"ch": 10,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c18",
+"move": "out"
+},
+{
+"at": 1157.3333333333333,
+"len": 2.7666666666666666,
+"ch": 10,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c15",
+"move": "in"
+},
+{
+"at": 1160.1,
+"len": 3.533333333333333,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c10",
+"move": "in"
+},
+{
+"at": 1163.6333333333334,
+"len": 3.1333333333333333,
+"ch": 10,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "13",
+"ss": 7.53
+},
+{
+"at": 1166.7666666666667,
+"len": 2.8666666666666667,
+"ch": 10,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "10",
+"ss": 4.8
+},
+{
+"at": 1169.6333333333334,
+"len": 5.366666666666666,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c10",
+"move": "out"
+},
+{
+"at": 1175.0,
+"len": 3.6666666666666665,
+"ch": 10,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "night-c4",
+"move": "in"
+},
+{
+"at": 1178.6666666666667,
+"len": 2.9,
+"ch": 10,
+"th": [
+"night"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "26",
+"ss": 9.43
+},
+{
+"at": 1181.5666666666666,
+"len": 3.6,
+"ch": 10,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "30",
+"ss": 10.4
+},
+{
+"at": 1185.1666666666667,
+"len": 4.2,
+"ch": 10,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 25.7
+},
+{
+"at": 1189.3666666666666,
+"len": 3.7,
+"ch": 10,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c14",
+"move": "in"
+},
+{
+"at": 1193.0666666666666,
+"len": 2.8666666666666667,
+"ch": 10,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "23",
+"ss": 14.9
+},
+{
+"at": 1195.9333333333334,
+"len": 2.933333333333333,
+"ch": 10,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 30.1
+},
+{
+"at": 1198.8666666666666,
+"len": 4.2,
+"kind": "black",
+"ch": 11
+},
+{
+"at": 1203.0666666666666,
+"len": 2.8333333333333335,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "n:quiet-c8",
+"move": "in"
+},
+{
+"at": 1205.9,
+"len": 3.3333333333333335,
+"ch": 11,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 12.13
+},
+{
+"at": 1209.2333333333333,
+"len": 2.7666666666666666,
+"ch": 11,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "forge-c1",
+"move": "out"
+},
+{
+"at": 1212.0,
+"len": 3.433333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c3",
+"move": "in"
+},
+{
+"at": 1215.4333333333334,
+"len": 5.033333333333333,
+"ch": 11,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 33.23
+},
+{
+"at": 1220.4666666666667,
+"len": 5.0,
+"ch": 11,
+"th": [
+"crowd",
+"curious"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "study-c6",
+"move": "left"
+},
+{
+"at": 1225.4666666666667,
+"len": 4.366666666666666,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "03",
+"ss": 17.77
+},
+{
+"at": 1229.8333333333333,
+"len": 6.266666666666667,
+"ch": 11,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "35",
+"ss": 28.13
+},
+{
+"at": 1236.1,
+"len": 5.733333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c3",
+"move": "left"
+},
+{
+"at": 1241.8333333333333,
+"len": 4.333333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "n:quiet-c7",
+"move": "in"
+},
+{
+"at": 1246.1666666666667,
+"len": 5.4,
+"ch": 11,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 38.47
+},
+{
+"at": 1251.5666666666666,
+"len": 5.266666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c2",
+"move": "in"
+},
+{
+"at": 1256.8333333333333,
+"len": 3.7,
+"ch": 11,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "05",
+"ss": 11.37
+},
+{
+"at": 1260.5333333333333,
+"len": 5.166666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:night-c4",
+"move": "out"
+},
+{
+"at": 1265.7,
+"len": 3.3,
+"ch": 11,
+"th": [
+"curious"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "study-c9",
+"move": "in"
+},
+{
+"at": 1269.0,
+"len": 5.366666666666666,
+"ch": 11,
+"th": [
+"crowd",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": true,
+"burn": false,
+"kind": "clip",
+"clip": "34",
+"ss": 15.67
+},
+{
+"at": 1274.3666666666666,
+"len": 4.766666666666667,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "road-c7",
+"move": "left"
+},
+{
+"at": 1279.1333333333334,
+"len": 5.733333333333333,
+"ch": 11,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 22.1
+},
+{
+"at": 1284.8666666666666,
+"len": 2.033333333333333,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "04",
+"ss": 7.23
+},
+{
+"at": 1286.9,
+"len": 3.1333333333333333,
+"ch": 11,
+"th": [
+"crowd"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 44.07
+},
+{
+"at": 1290.0333333333333,
+"len": 4.066666666666666,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:dawn-c10",
+"move": "in"
+},
+{
+"at": 1294.1,
+"len": 4.1,
+"ch": 11,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:mountain-c3",
+"move": "left"
+},
+{
+"at": 1298.2,
+"len": 4.2,
+"kind": "black",
+"ch": 12
+},
+{
+"at": 1302.4,
+"len": 3.033333333333333,
+"ch": 12,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "clip",
+"clip": "11",
+"ss": 9.1
+},
+{
+"at": 1305.4333333333334,
+"len": 5.733333333333333,
+"ch": 12,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "33",
+"ss": 12.5
+},
+{
+"at": 1311.1666666666667,
+"len": 5.1,
+"ch": 12,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 4,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 47.4
+},
+{
+"at": 1316.2666666666667,
+"len": 2.1666666666666665,
+"ch": 12,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:fire-c6",
+"move": "out"
+},
+{
+"at": 1318.4333333333334,
+"len": 3.8,
+"ch": 12,
+"th": [
+"newton"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "lab-c1",
+"move": "left"
+},
+{
+"at": 1322.2333333333333,
+"len": 3.6,
+"ch": 12,
+"th": [
+"lab",
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:mountain-c2",
+"move": "right"
+},
+{
+"at": 1325.8333333333333,
+"len": 5.833333333333333,
+"ch": 12,
+"th": [
+"artist"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "artist-c6",
+"move": "left"
+},
+{
+"at": 1331.6666666666667,
+"len": 3.5,
+"ch": 12,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c24",
+"move": "in"
+},
+{
+"at": 1335.1666666666667,
+"len": 3.1,
+"ch": 12,
+"th": [
+"artist",
+"depths"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "o:metamorph-c21",
+"move": "left"
+},
+{
+"at": 1338.2666666666667,
+"len": 2.6,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:dawn-c4",
+"move": "left"
+},
+{
+"at": 1340.8666666666666,
+"len": 6.333333333333333,
+"ch": 12,
+"th": [
+"price",
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "24",
+"ss": 7.87
+},
+{
+"at": 1347.2,
+"len": 3.566666666666667,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "night-c6",
+"move": "in"
+},
+{
+"at": 1350.7666666666667,
+"len": 4.266666666666667,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c12",
+"move": "in"
+},
+{
+"at": 1355.0333333333333,
+"len": 3.3666666666666667,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c5",
+"move": "in"
+},
+{
+"at": 1358.4,
+"len": 4.7,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "road-c5",
+"move": "in"
+},
+{
+"at": 1363.1,
+"len": 3.6,
+"ch": 12,
+"th": [
+"forge"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "38",
+"ss": 52.7
+},
+{
+"at": 1366.7,
+"len": 2.8,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c6",
+"move": "in"
+},
+{
+"at": 1369.5,
+"len": 3.533333333333333,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "c:dawn-c7",
+"move": "out"
+},
+{
+"at": 1373.0333333333333,
+"len": 2.7,
+"ch": 12,
+"th": [
+"road"
+],
+"warm": false,
+"pos": 5,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "07",
+"ss": 7.03
+},
+{
+"at": 1375.7333333333333,
+"len": 3.1,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 0,
+"flick": false,
+"burn": true,
+"kind": "paint",
+"k": "c:road-c9",
+"move": "in"
+},
+{
+"at": 1378.8333333333333,
+"len": 4.733333333333333,
+"ch": 12,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "o:mountain-c8",
+"move": "left"
+},
+{
+"at": 1383.5666666666666,
+"len": 4.8,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 4,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "road-c2",
+"move": "out"
+},
+{
+"at": 1388.3666666666666,
+"len": 4.266666666666667,
+"ch": 13,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 1,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "19",
+"ss": 28.04
+},
+{
+"at": 1392.6333333333334,
+"len": 3.066666666666667,
+"ch": 13,
+"th": [
+"quiet"
+],
+"warm": false,
+"pos": 3,
+"flick": false,
+"burn": false,
+"kind": "paint",
+"k": "c:road-c3",
+"move": "left"
+},
+{
+"at": 1395.7,
+"len": 3.3333333333333335,
+"ch": 13,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 5,
+"flick": true,
+"burn": false,
+"kind": "paint",
+"k": "forge-c10",
+"move": "right"
+},
+{
+"at": 1399.0333333333333,
+"len": 3.2333333333333334,
+"ch": 13,
+"th": [
+"fire"
+],
+"warm": false,
+"pos": 2,
+"flick": false,
+"burn": false,
+"kind": "clip",
+"clip": "40",
+"ss": 12.7
+},
+{
+"at": 1402.2666666666667,
+"len": 5.0,
+"kind": "black",
+"ch": 12
+}
+],
+"vo": [
+{
+"id": "c2648d9c7ca",
+"at": 4.8,
+"big": null
+},
+{
+"id": "cb03da2edae",
+"at": 7.266666666666667,
+"big": null
+},
+{
+"id": "c267ef49c75",
+"at": 10.1,
+"big": null
+},
+{
+"id": "c2581245a34",
+"at": 12.9,
+"big": null
+},
+{
+"id": "cd7f2528e45",
+"at": 21.0,
+"big": null
+},
+{
+"id": "cdf85a3e1ec",
+"at": 24.2,
+"big": null
+},
+{
+"id": "c6eaa003a51",
+"at": 26.1,
+"big": null
+},
+{
+"id": "c3fa8f33876",
+"at": 28.033333333333335,
+"big": null
+},
+{
+"id": "c08e22f40e6",
+"at": 31.366666666666667,
+"big": null
+},
+{
+"id": "c479c2b3218",
+"at": 33.36666666666667,
+"big": null
+},
+{
+"id": "cb5f382e4d2",
+"at": 39.56666666666667,
+"big": null
+},
+{
+"id": "c03b3ca6a4a",
+"at": 46.5,
+"big": null
+},
+{
+"id": "ce85c1971ae",
+"at": 52.233333333333334,
+"big": null
+},
+{
+"id": "c4a04847ab1",
+"at": 65.2,
+"big": null
+},
+{
+"id": "cf05df51bf5",
+"at": 69.76666666666667,
+"big": null
+},
+{
+"id": "cc044b9d6f8",
+"at": 74.13333333333334,
+"big": null
+},
+{
+"id": "c0093179ed1",
+"at": 78.16666666666667,
+"big": null
+},
+{
+"id": "ce255112b66",
+"at": 80.13333333333334,
+"big": null
+},
+{
+"id": "cadd16b541d",
+"at": 82.83333333333333,
+"big": null
+},
+{
+"id": "cd67719a3b2",
+"at": 89.1,
+"big": null
+},
+{
+"id": "c057ae82abf",
+"at": 94.16666666666667,
+"big": null
+},
+{
+"id": "ca8c1828b34",
+"at": 96.3,
+"big": null
+},
+{
+"id": "c94321090c6",
+"at": 102.13333333333334,
+"big": null
+},
+{
+"id": "c847051e6dc",
+"at": 109.36666666666666,
+"big": null
+},
+{
+"id": "cf97ed4d837",
+"at": 114.1,
+"big": null
+},
+{
+"id": "c2e677c491e",
+"at": 122.86666666666666,
+"big": null
+},
+{
+"id": "cf37dd7fd6c",
+"at": 128.23333333333332,
+"big": null
+},
+{
+"id": "cc3068ca1ce",
+"at": 131.36666666666667,
+"big": null
+},
+{
+"id": "c3d0806d7c7",
+"at": 138.93333333333334,
+"big": null
+},
+{
+"id": "c29f1f3b634",
+"at": 143.5,
+"big": null
+},
+{
+"id": "c0559b485f3",
+"at": 149.0,
+"big": null
+},
+{
+"id": "c7ddcd328a8",
+"at": 152.16666666666666,
+"big": null
+},
+{
+"id": "ca498265932",
+"at": 154.23333333333332,
+"big": null
+},
+{
+"id": "c371522bc74",
+"at": 157.16666666666666,
+"big": null
+},
+{
+"id": "ceaa9b30c06",
+"at": 163.53333333333333,
+"big": null
+},
+{
+"id": "ca944739d81",
+"at": 169.26666666666668,
+"big": null
+},
+{
+"id": "c554cc1428b",
+"at": 171.6,
+"big": null
+},
+{
+"id": "c6ede4d1977",
+"at": 175.4,
+"big": null
+},
+{
+"id": "cefbcc915b7",
+"at": 178.06666666666666,
+"big": null
+},
+{
+"id": "cbe77f6da93",
+"at": 179.6,
+"big": null
+},
+{
+"id": "c6688f7220a",
+"at": 181.16666666666666,
+"big": null
+},
+{
+"id": "cda0078d626",
+"at": 183.86666666666667,
+"big": null
+},
+{
+"id": "c228869d009",
+"at": 189.6,
+"big": null
+},
+{
+"id": "c278f22775c",
+"at": 195.46666666666667,
+"big": null
+},
+{
+"id": "ccf708af86a",
+"at": 197.36666666666667,
+"big": null
+},
+{
+"id": "c779d257a42",
+"at": 200.9,
+"big": null
+},
+{
+"id": "ce1aba2a50b",
+"at": 205.7,
+"big": null
+},
+{
+"id": "ca7c02bb0f9",
+"at": 214.33333333333334,
+"big": null
+},
+{
+"id": "cafdb386cdf",
+"at": 220.86666666666667,
+"big": null
+},
+{
+"id": "c0db8b51d41",
+"at": 223.5,
+"big": null
+},
+{
+"id": "c81efecd165",
+"at": 234.23333333333332,
+"big": null
+},
+{
+"id": "cae64727eaf",
+"at": 237.6,
+"big": null
+},
+{
+"id": "c4b6b47fd20",
+"at": 243.7,
+"big": null
+},
+{
+"id": "c1c6ac59968",
+"at": 248.2,
+"big": "thinking on it continually"
+},
+{
+"id": "c64a834ebe8",
+"at": 251.3,
+"big": null
+},
+{
+"id": "c1a607512a3",
+"at": 253.63333333333333,
+"big": null
+},
+{
+"id": "c6221e059c9",
+"at": 257.8333333333333,
+"big": null
+},
+{
+"id": "c89a5cdf99f",
+"at": 263.96666666666664,
+"big": null
+},
+{
+"id": "c666158b681",
+"at": 267.5,
+"big": null
+},
+{
+"id": "c0d2d38e98e",
+"at": 273.5,
+"big": null
+},
+{
+"id": "c4d05bbc5cb",
+"at": 278.6666666666667,
+"big": null
+},
+{
+"id": "c9b49b7b96a",
+"at": 285.5,
+"big": null
+},
+{
+"id": "c281549013e",
+"at": 290.6333333333333,
+"big": null
+},
+{
+"id": "c390535f9cf",
+"at": 301.03333333333336,
+"big": null
+},
+{
+"id": "cc6ebf50730",
+"at": 304.43333333333334,
+"big": null
+},
+{
+"id": "c1b9c581656",
+"at": 314.73333333333335,
+"big": null
+},
+{
+"id": "cb1fe00a684",
+"at": 320.46666666666664,
+"big": null
+},
+{
+"id": "c9b9dbe2c7c",
+"at": 324.3,
+"big": null
+},
+{
+"id": "c904a1a33c2",
+"at": 326.7,
+"big": null
+},
+{
+"id": "c8d5dbfa9e7",
+"at": 328.93333333333334,
+"big": null
+},
+{
+"id": "c84375c6c7b",
+"at": 330.8333333333333,
+"big": null
+},
+{
+"id": "c7b98e3c362",
+"at": 339.93333333333334,
+"big": null
+},
+{
+"id": "c1b831b22d2",
+"at": 343.4,
+"big": null
+},
+{
+"id": "c0d1ff6fa28",
+"at": 345.03333333333336,
+"big": null
+},
+{
+"id": "cc6d77466b5",
+"at": 347.8666666666667,
+"big": null
+},
+{
+"id": "ced6d6baf2a",
+"at": 358.6666666666667,
+"big": "bus ticket"
+},
+{
+"id": "c2bec3f8710",
+"at": 365.2,
+"big": null
+},
+{
+"id": "cda8bfa20ff",
+"at": 377.56666666666666,
+"big": null
+},
+{
+"id": "c30986d66b9",
+"at": 387.6666666666667,
+"big": null
+},
+{
+"id": "c2594ea443b",
+"at": 390.76666666666665,
+"big": null
+},
+{
+"id": "c7937ce3a7b",
+"at": 398.43333333333334,
+"big": null
+},
+{
+"id": "c1f154291c7",
+"at": 409.9,
+"big": null
+},
+{
+"id": "cc4863fd3ad",
+"at": 414.8666666666667,
+"big": null
+},
+{
+"id": "cf421e6243d",
+"at": 426.76666666666665,
+"big": null
+},
+{
+"id": "c66f49b1ac4",
+"at": 429.4,
+"big": null
+},
+{
+"id": "ca697f2911b",
+"at": 435.26666666666665,
+"big": null
+},
+{
+"id": "c0ecb60e8d0",
+"at": 439.26666666666665,
+"big": null
+},
+{
+"id": "c3e65528c3a",
+"at": 445.3666666666667,
+"big": null
+},
+{
+"id": "cb049562eb0",
+"at": 449.9,
+"big": null
+},
+{
+"id": "c2d64c1a646",
+"at": 453.76666666666665,
+"big": null
+},
+{
+"id": "c22f9c758e2",
+"at": 455.3666666666667,
+"big": null
+},
+{
+"id": "c80d9659826",
+"at": 456.93333333333334,
+"big": null
+},
+{
+"id": "cd163bd048a",
+"at": 459.06666666666666,
+"big": null
+},
+{
+"id": "c10a7a43b9e",
+"at": 464.6,
+"big": null
+},
+{
+"id": "c475ff5575f",
+"at": 477.06666666666666,
+"big": null
+},
+{
+"id": "c62afa7083d",
+"at": 479.73333333333335,
+"big": null
+},
+{
+"id": "cb33dc0c5b0",
+"at": 483.8333333333333,
+"big": null
+},
+{
+"id": "c999d9379ea",
+"at": 494.06666666666666,
+"big": null
+},
+{
+"id": "c68b6b7d1d6",
+"at": 498.96666666666664,
+"big": "harmonious"
+},
+{
+"id": "c1dc85cf418",
+"at": 501.96666666666664,
+"big": null
+},
+{
+"id": "cad41645035",
+"at": 514.6666666666666,
+"big": null
+},
+{
+"id": "cb779f17419",
+"at": 517.7333333333333,
+"big": null
+},
+{
+"id": "cc2ab454ed7",
+"at": 519.3,
+"big": null
+},
+{
+"id": "c222a74b3e7",
+"at": 524.4333333333333,
+"big": "obsessive"
+},
+{
+"id": "c5ac798f5ad",
+"at": 527.5666666666667,
+"big": null
+},
+{
+"id": "c4286cac1cc",
+"at": 530.4,
+"big": null
+},
+{
+"id": "c0e0709a03b",
+"at": 532.4333333333333,
+"big": null
+},
+{
+"id": "c1aac8ee67e",
+"at": 534.9,
+"big": null
+},
+{
+"id": "cf4fb7d25f4",
+"at": 538.2666666666667,
+"big": null
+},
+{
+"id": "c416d68792d",
+"at": 543.7666666666667,
+"big": null
+},
+{
+"id": "c7168b1ce9c",
+"at": 547.7,
+"big": null
+},
+{
+"id": "c6aa95c776c",
+"at": 552.5666666666667,
+"big": null
+},
+{
+"id": "ca52883bf4f",
+"at": 557.3666666666667,
+"big": null
+},
+{
+"id": "ccd21a721e2",
+"at": 566.2666666666667,
+"big": null
+},
+{
+"id": "cd2b46773f5",
+"at": 577.2333333333333,
+"big": null
+},
+{
+"id": "c1db9e8949a",
+"at": 580.8,
+"big": null
+},
+{
+"id": "ca34bbe8d1d",
+"at": 584.0,
+"big": null
+},
+{
+"id": "cf1b36a6151",
+"at": 594.0333333333333,
+"big": null
+},
+{
+"id": "cf3a2388603",
+"at": 605.7,
+"big": null
+},
+{
+"id": "cdda5abedc1",
+"at": 609.7666666666667,
+"big": null
+},
+{
+"id": "cd15a9db5d8",
+"at": 620.0333333333333,
+"big": "deliberate practice"
+},
+{
+"id": "c328154c424",
+"at": 627.9333333333333,
+"big": null
+},
+{
+"id": "ca08be86805",
+"at": 629.9333333333333,
+"big": null
+},
+{
+"id": "c3c83103b35",
+"at": 638.2333333333333,
+"big": null
+},
+{
+"id": "c201ea331ae",
+"at": 642.7333333333333,
+"big": null
+},
+{
+"id": "cffc8481de4",
+"at": 646.7666666666667,
+"big": null
+},
+{
+"id": "c5c6184daab",
+"at": 654.5,
+"big": null
+},
+{
+"id": "cdfb49a8cc2",
+"at": 657.5,
+"big": null
+},
+{
+"id": "c500d55983f",
+"at": 665.3,
+"big": null
+},
+{
+"id": "cf858fedeb9",
+"at": 667.6333333333333,
+"big": null
+},
+{
+"id": "cef161d4bd2",
+"at": 672.1,
+"big": null
+},
+{
+"id": "cb9161df55d",
+"at": 676.2333333333333,
+"big": null
+},
+{
+"id": "cf238066da2",
+"at": 682.3,
+"big": null
+},
+{
+"id": "c44991651be",
+"at": 685.2333333333333,
+"big": null
+},
+{
+"id": "ccd8ad83acd",
+"at": 689.7666666666667,
+"big": "flow"
+},
+{
+"id": "ce6778fb5ac",
+"at": 695.1666666666666,
+"big": null
+},
+{
+"id": "c610d22bc49",
+"at": 701.4333333333333,
+"big": null
+},
+{
+"id": "c5e74baae93",
+"at": 707.9333333333333,
+"big": null
+},
+{
+"id": "c250d71862e",
+"at": 711.0333333333333,
+"big": null
+},
+{
+"id": "c2b44ffb885",
+"at": 714.7333333333333,
+"big": null
+},
+{
+"id": "c2e2a744f9a",
+"at": 719.5333333333333,
+"big": null
+},
+{
+"id": "cb7a5a2fb5e",
+"at": 722.7666666666667,
+"big": null
+},
+{
+"id": "c222dfea3bf",
+"at": 725.4,
+"big": null
+},
+{
+"id": "c267ee6a0cf",
+"at": 735.2666666666667,
+"big": null
+},
+{
+"id": "cdc4f001cf7",
+"at": 737.9666666666667,
+"big": null
+},
+{
+"id": "cdfdf784137",
+"at": 740.5,
+"big": null
+},
+{
+"id": "cf099d5bfc4",
+"at": 749.7333333333333,
+"big": null
+},
+{
+"id": "cebdbf8d719",
+"at": 760.5333333333333,
+"big": null
+},
+{
+"id": "c8101ab49f1",
+"at": 763.3666666666667,
+"big": null
+},
+{
+"id": "c0377b77dcc",
+"at": 768.4333333333333,
+"big": null
+},
+{
+"id": "cd6f5fab05f",
+"at": 774.3666666666667,
+"big": null
+},
+{
+"id": "cbdd2504237",
+"at": 776.8666666666667,
+"big": null
+},
+{
+"id": "c559b3e9e40",
+"at": 784.4666666666667,
+"big": null
+},
+{
+"id": "cdf931463e3",
+"at": 789.5333333333333,
+"big": null
+},
+{
+"id": "c4f54d3000b",
+"at": 799.3333333333334,
+"big": null
+},
+{
+"id": "c6d8cc93633",
+"at": 807.3333333333334,
+"big": null
+},
+{
+"id": "c3ebd86a6eb",
+"at": 810.7,
+"big": null
+},
+{
+"id": "c6df7662148",
+"at": 815.7,
+"big": null
+},
+{
+"id": "c6ecbbbc8b6",
+"at": 821.0333333333333,
+"big": null
+},
+{
+"id": "c3eaaa32229",
+"at": 833.6333333333333,
+"big": null
+},
+{
+"id": "c56b028acfa",
+"at": 839.0333333333333,
+"big": null
+},
+{
+"id": "c5c554e84e9",
+"at": 844.2333333333333,
+"big": null
+},
+{
+"id": "c20d0a447fa",
+"at": 846.5666666666667,
+"big": null
+},
+{
+"id": "cb0de3ddb82",
+"at": 855.1333333333333,
+"big": null
+},
+{
+"id": "cf9bd502108",
+"at": 857.7,
+"big": null
+},
+{
+"id": "c9ce3da101a",
+"at": 861.5666666666667,
+"big": null
+},
+{
+"id": "c06b412cd5a",
+"at": 865.2333333333333,
+"big": null
+},
+{
+"id": "cad80fde6b7",
+"at": 866.8666666666667,
+"big": null
+},
+{
+"id": "ca74702fe82",
+"at": 868.6333333333333,
+"big": null
+},
+{
+"id": "cffa0f9fabf",
+"at": 872.2666666666667,
+"big": null
+},
+{
+"id": "ca73e62e7c8",
+"at": 880.0666666666667,
+"big": null
+},
+{
+"id": "cef210c39ab",
+"at": 883.2333333333333,
+"big": null
+},
+{
+"id": "cfda0f96b8a",
+"at": 888.5666666666667,
+"big": null
+},
+{
+"id": "c21afc4f47b",
+"at": 893.5666666666667,
+"big": null
+},
+{
+"id": "c4b7ebe4e7c",
+"at": 898.3,
+"big": null
+},
+{
+"id": "cf3ea093732",
+"at": 903.1,
+"big": null
+},
+{
+"id": "c8ad2c1542a",
+"at": 909.5333333333333,
+"big": null
+},
+{
+"id": "ce063024f54",
+"at": 918.9666666666667,
+"big": null
+},
+{
+"id": "cb25b41cca6",
+"at": 927.6333333333333,
+"big": null
+},
+{
+"id": "c099d199c6b",
+"at": 932.7,
+"big": null
+},
+{
+"id": "ce8434526c1",
+"at": 934.6,
+"big": null
+},
+{
+"id": "c87aea1f8c4",
+"at": 943.0666666666667,
+"big": null
+},
+{
+"id": "c6665b19ba7",
+"at": 945.8666666666667,
+"big": null
+},
+{
+"id": "cda8a3f2af2",
+"at": 948.5333333333333,
+"big": null
+},
+{
+"id": "c4bcbb9545b",
+"at": 951.2,
+"big": null
+},
+{
+"id": "c6673c50f24",
+"at": 955.4333333333333,
+"big": null
+},
+{
+"id": "cacd01f42b5",
+"at": 958.4,
+"big": null
+},
+{
+"id": "c0b3783c599",
+"at": 971.0,
+"big": null
+},
+{
+"id": "cd415df1a68",
+"at": 974.2,
+"big": null
+},
+{
+"id": "cd6e395aedb",
+"at": 977.4,
+"big": null
+},
+{
+"id": "c9a29d80cc9",
+"at": 981.6,
+"big": null
+},
+{
+"id": "cecf10355e9",
+"at": 985.3333333333334,
+"big": null
+},
+{
+"id": "cfef25f877b",
+"at": 987.4,
+"big": null
+},
+{
+"id": "cf421e8dc63",
+"at": 989.9666666666667,
+"big": null
+},
+{
+"id": "c0e74a15fc7",
+"at": 991.7666666666667,
+"big": null
+},
+{
+"id": "c9eb08878d0",
+"at": 993.7,
+"big": null
+},
+{
+"id": "c013a4157bc",
+"at": 996.4333333333333,
+"big": null
+},
+{
+"id": "c0bb170236c",
+"at": 1000.4666666666667,
+"big": null
+},
+{
+"id": "c9982abbdb1",
+"at": 1003.5333333333333,
+"big": null
+},
+{
+"id": "c524fd425a1",
+"at": 1006.1666666666666,
+"big": null
+},
+{
+"id": "c448ce2703e",
+"at": 1008.8666666666667,
+"big": null
+},
+{
+"id": "c0b470b658e",
+"at": 1015.3666666666667,
+"big": null
+},
+{
+"id": "cacbf4ff91c",
+"at": 1017.8333333333334,
+"big": null
+},
+{
+"id": "c57494f1de6",
+"at": 1022.4,
+"big": null
+},
+{
+"id": "c3c9c28c1ef",
+"at": 1024.3333333333333,
+"big": null
+},
+{
+"id": "cb94100bbba",
+"at": 1028.0333333333333,
+"big": null
+},
+{
+"id": "cb212a2e512",
+"at": 1030.1,
+"big": null
+},
+{
+"id": "cef94ec4164",
+"at": 1032.9333333333334,
+"big": null
+},
+{
+"id": "c45b7d15166",
+"at": 1035.6333333333334,
+"big": null
+},
+{
+"id": "c2061e48f6d",
+"at": 1038.2666666666667,
+"big": null
+},
+{
+"id": "cda70f82ff8",
+"at": 1041.3333333333333,
+"big": null
+},
+{
+"id": "c5134813047",
+"at": 1043.5,
+"big": null
+},
+{
+"id": "cb074d05066",
+"at": 1046.3,
+"big": null
+},
+{
+"id": "ce753320974",
+"at": 1048.4666666666667,
+"big": null
+},
+{
+"id": "c6a137927d1",
+"at": 1051.4666666666667,
+"big": null
+},
+{
+"id": "c6bd02d8791",
+"at": 1054.6666666666667,
+"big": null
+},
+{
+"id": "c2a1ef31fa9",
+"at": 1058.0333333333333,
+"big": null
+},
+{
+"id": "c9e7ae9c793",
+"at": 1062.9666666666667,
+"big": null
+},
+{
+"id": "cc7fe215433",
+"at": 1065.0666666666666,
+"big": null
+},
+{
+"id": "cff66910911",
+"at": 1068.1666666666667,
+"big": null
+},
+{
+"id": "c326b427b1a",
+"at": 1071.7666666666667,
+"big": null
+},
+{
+"id": "cf7aea69656",
+"at": 1078.8666666666666,
+"big": null
+},
+{
+"id": "c68bb1229e1",
+"at": 1089.0666666666666,
+"big": null
+},
+{
+"id": "ca678fb8992",
+"at": 1095.6666666666667,
+"big": null
+},
+{
+"id": "cfa1667942b",
+"at": 1099.2,
+"big": null
+},
+{
+"id": "c2367fdd2f6",
+"at": 1105.9,
+"big": null
+},
+{
+"id": "ca401c27e84",
+"at": 1107.8666666666666,
+"big": null
+},
+{
+"id": "c8cf138a63a",
+"at": 1110.5333333333333,
+"big": null
+},
+{
+"id": "c1a936aaf4b",
+"at": 1115.9,
+"big": null
+},
+{
+"id": "cb9bb07bbd9",
+"at": 1120.3,
+"big": null
+},
+{
+"id": "ccd65881283",
+"at": 1124.3333333333333,
+"big": null
+},
+{
+"id": "c7291272e17",
+"at": 1130.8666666666666,
+"big": null
+},
+{
+"id": "c9374b2ab99",
+"at": 1132.8666666666666,
+"big": null
+},
+{
+"id": "cfbd6a8ab31",
+"at": 1134.3333333333333,
+"big": null
+},
+{
+"id": "c821cd1675a",
+"at": 1135.9666666666667,
+"big": null
+},
+{
+"id": "c73c9b3aec8",
+"at": 1138.5,
+"big": null
+},
+{
+"id": "cdc5b4864a9",
+"at": 1141.9333333333334,
+"big": null
+},
+{
+"id": "cc03bec5cee",
+"at": 1143.2333333333333,
+"big": null
+},
+{
+"id": "cfdec9c4661",
+"at": 1144.4666666666667,
+"big": null
+},
+{
+"id": "c49adfc74c0",
+"at": 1145.8,
+"big": null
+},
+{
+"id": "c28d8c793fd",
+"at": 1147.8,
+"big": null
+},
+{
+"id": "c6c6a021973",
+"at": 1150.8,
+"big": null
+},
+{
+"id": "c5fcc2f659c",
+"at": 1154.5666666666666,
+"big": null
+},
+{
+"id": "c4f82eaede4",
+"at": 1160.1,
+"big": null
+},
+{
+"id": "c73ca937989",
+"at": 1163.6333333333334,
+"big": null
+},
+{
+"id": "c346d14e81e",
+"at": 1169.6333333333334,
+"big": null
+},
+{
+"id": "c47470b19a8",
+"at": 1175.0,
+"big": null
+},
+{
+"id": "ca52455da68",
+"at": 1178.6666666666667,
+"big": null
+},
+{
+"id": "c392ef86f78",
+"at": 1181.5666666666666,
+"big": null
+},
+{
+"id": "c9e07ac36d3",
+"at": 1185.1666666666667,
+"big": null
+},
+{
+"id": "c19e9235468",
+"at": 1189.3666666666666,
+"big": null
+},
+{
+"id": "c3f083c2575",
+"at": 1193.0666666666666,
+"big": null
+},
+{
+"id": "c3f574021f9",
+"at": 1203.0666666666666,
+"big": null
+},
+{
+"id": "ce882a4830b",
+"at": 1205.9,
+"big": null
+},
+{
+"id": "c55ea4d3a51",
+"at": 1209.2333333333333,
+"big": null
+},
+{
+"id": "c64964ae089",
+"at": 1212.0,
+"big": null
+},
+{
+"id": "cc383cf78cb",
+"at": 1215.4333333333334,
+"big": null
+},
+{
+"id": "c272aa4d83d",
+"at": 1225.4666666666667,
+"big": null
+},
+{
+"id": "c2acd66c684",
+"at": 1227.8333333333333,
+"big": null
+},
+{
+"id": "c4345029bc6",
+"at": 1229.8333333333333,
+"big": null
+},
+{
+"id": "ccb23bb9e26",
+"at": 1232.3,
+"big": null
+},
+{
+"id": "cacf4cf61d1",
+"at": 1234.3,
+"big": null
+},
+{
+"id": "c701148d4ae",
+"at": 1236.1,
+"big": null
+},
+{
+"id": "c41d4abe85a",
+"at": 1241.8333333333333,
+"big": null
+},
+{
+"id": "c1c83f384d4",
+"at": 1246.1666666666667,
+"big": null
+},
+{
+"id": "c7e3b3f5cd5",
+"at": 1251.5666666666666,
+"big": null
+},
+{
+"id": "cc45066caf5",
+"at": 1254.4333333333334,
+"big": null
+},
+{
+"id": "cd46ea67f50",
+"at": 1256.8333333333333,
+"big": null
+},
+{
+"id": "cb2cb7d23cd",
+"at": 1260.5333333333333,
+"big": null
+},
+{
+"id": "cf087d600ed",
+"at": 1265.7,
+"big": null
+},
+{
+"id": "c92421155a6",
+"at": 1269.0,
+"big": null
+},
+{
+"id": "c40d49ffd9b",
+"at": 1274.3666666666666,
+"big": null
+},
+{
+"id": "cc4ea98409c",
+"at": 1279.1333333333334,
+"big": null
+},
+{
+"id": "c7db48d72ad",
+"at": 1284.8666666666666,
+"big": null
+},
+{
+"id": "c0bcd287ced",
+"at": 1286.9,
+"big": null
+},
+{
+"id": "cd858424881",
+"at": 1290.0333333333333,
+"big": null
+},
+{
+"id": "c1decf58114",
+"at": 1302.4,
+"big": null
+},
+{
+"id": "c2648d9c7ca",
+"at": 1305.4333333333334,
+"big": null
+},
+{
+"id": "cdbec4bcc2b",
+"at": 1307.9,
+"big": null
+},
+{
+"id": "cbb787ae7c5",
+"at": 1309.7,
+"big": null
+},
+{
+"id": "cfbc9e7b1f8",
+"at": 1311.1666666666667,
+"big": null
+},
+{
+"id": "c15ce8daaef",
+"at": 1316.2666666666667,
+"big": null
+},
+{
+"id": "c6333937670",
+"at": 1318.4333333333334,
+"big": null
+},
+{
+"id": "c5dabd8253e",
+"at": 1322.2333333333333,
+"big": null
+},
+{
+"id": "cf540810669",
+"at": 1325.8333333333333,
+"big": null
+},
+{
+"id": "ccb94ae0fe3",
+"at": 1331.6666666666667,
+"big": null
+},
+{
+"id": "cfd6d79ea48",
+"at": 1338.2666666666667,
+"big": null
+},
+{
+"id": "c79772c8465",
+"at": 1340.8666666666666,
+"big": null
+},
+{
+"id": "ce88a722cf7",
+"at": 1345.1333333333334,
+"big": null
+},
+{
+"id": "c8198cc95b6",
+"at": 1347.2,
+"big": null
+},
+{
+"id": "c49dae1905d",
+"at": 1350.7666666666667,
+"big": null
+},
+{
+"id": "c6f75d2dec2",
+"at": 1355.0333333333333,
+"big": null
+},
+{
+"id": "c9cbd1920f4",
+"at": 1358.4,
+"big": null
+},
+{
+"id": "c2e64e539a1",
+"at": 1361.6666666666667,
+"big": null
+},
+{
+"id": "ce4aa83e208",
+"at": 1363.1,
+"big": null
+},
+{
+"id": "cbec83e86e9",
+"at": 1366.7,
+"big": null
+},
+{
+"id": "ccf6da19a45",
+"at": 1369.5,
+"big": null
+},
+{
+"id": "c39c52844c1",
+"at": 1373.0333333333333,
+"big": null
+},
+{
+"id": "cd90664e709",
+"at": 1375.7333333333333,
+"big": "you can't put down"
+},
+{
+"id": "ccf8bc142de",
+"at": 1378.8333333333333,
+"big": null
+},
+{
+"id": "c9149d06a08",
+"at": 1382.0,
+"big": null
+},
+{
+"id": "c1b86aa0ff1",
+"at": 1383.5666666666666,
+"big": null
+},
+{
+"id": "caae08821f8",
+"at": 1388.3666666666666,
+"big": null
+},
+{
+"id": "c6492434f39",
+"at": 1392.6333333333334,
+"big": null
+},
+{
+"id": "c2f5e93894b",
+"at": 1395.7,
+"big": null
+}
+],
+"caps": [
+{
+"at": 4.8,
+"end": 6.53,
+"text": "motivation gets you started",
+"line": "c2648d9c7ca"
+},
+{
+"at": 7.267,
+"end": 8.837,
+"text": "obsession is what finishes",
+"line": "cb03da2edae"
+},
+{
+"at": 10.1,
+"end": 12.01,
+"text": "everyone has felt motivation",
+"line": "c267ef49c75"
+},
+{
+"at": 12.9,
+"end": 14.32,
+"text": "you watch a video",
+"line": "c2581245a34"
+},
+{
+"at": 14.32,
+"end": 15.62,
+"text": "read a story",
+"line": "c2581245a34"
+},
+{
+"at": 15.62,
+"end": 17.42,
+"text": "see someone who has built the life",
+"line": "c2581245a34"
+},
+{
+"at": 17.42,
+"end": 18.32,
+"text": "you want",
+"line": "c2581245a34"
+},
+{
+"at": 18.32,
+"end": 20.39,
+"text": "and something lights up inside you",
+"line": "c2581245a34"
+},
+{
+"at": 21.0,
+"end": 21.84,
+"text": "for a day",
+"line": "cd7f2528e45"
+},
+{
+"at": 21.84,
+"end": 22.5,
+"text": "maybe a week",
+"line": "cd7f2528e45"
+},
+{
+"at": 22.5,
+"end": 23.51,
+"text": "you're on fire",
+"line": "cd7f2528e45"
+},
+{
+"at": 24.2,
+"end": 25.39,
+"text": "you wake up early",
+"line": "cdf85a3e1ec"
+},
+{
+"at": 26.1,
+"end": 27.19,
+"text": "you make plans",
+"line": "c6eaa003a51"
+},
+{
+"at": 28.033,
+"end": 30.203,
+"text": "you tell yourself this time is different",
+"line": "c3fa8f33876"
+},
+{
+"at": 31.367,
+"end": 32.437,
+"text": "and then it fades",
+"line": "c08e22f40e6"
+},
+{
+"at": 33.367,
+"end": 34.747,
+"text": "not because you're weak",
+"line": "c479c2b3218"
+},
+{
+"at": 34.747,
+"end": 36.847,
+"text": "but because motivation is a feeling",
+"line": "c479c2b3218"
+},
+{
+"at": 36.847,
+"end": 38.677,
+"text": "and feelings change",
+"line": "c479c2b3218"
+},
+{
+"at": 39.567,
+"end": 42.187,
+"text": "they rise and fall with your sleep",
+"line": "cb5f382e4d2"
+},
+{
+"at": 42.187,
+"end": 43.107,
+"text": "your mood",
+"line": "cb5f382e4d2"
+},
+{
+"at": 43.107,
+"end": 43.927,
+"text": "the weather",
+"line": "cb5f382e4d2"
+},
+{
+"at": 43.927,
+"end": 45.897,
+"text": "the last thing someone said to you",
+"line": "cb5f382e4d2"
+},
+{
+"at": 46.5,
+"end": 48.94,
+"text": "building anything difficult on a feeling is",
+"line": "c03b3ca6a4a"
+},
+{
+"at": 48.94,
+"end": 51.01,
+"text": "like building a house on a tide",
+"line": "c03b3ca6a4a"
+},
+{
+"at": 52.233,
+"end": 53.813,
+"text": "the people who do things that look",
+"line": "ce85c1971ae"
+},
+{
+"at": 53.813,
+"end": 56.213,
+"text": "impossible from the outside",
+"line": "ce85c1971ae"
+},
+{
+"at": 56.213,
+"end": 58.053,
+"text": "who build what nobody thought could be",
+"line": "ce85c1971ae"
+},
+{
+"at": 58.053,
+"end": 59.053,
+"text": "built",
+"line": "ce85c1971ae"
+},
+{
+"at": 59.053,
+"end": 61.153,
+"text": "who become what nobody thought they could",
+"line": "ce85c1971ae"
+},
+{
+"at": 61.153,
+"end": 62.113,
+"text": "become",
+"line": "ce85c1971ae"
+},
+{
+"at": 62.113,
+"end": 64.343,
+"text": "are rarely running on motivation",
+"line": "ce85c1971ae"
+},
+{
+"at": 65.2,
+"end": 67.96,
+"text": "they're running on something stranger and",
+"line": "c4a04847ab1"
+},
+{
+"at": 67.96,
+"end": 68.93,
+"text": "more powerful",
+"line": "c4a04847ab1"
+},
+{
+"at": 69.767,
+"end": 71.727,
+"text": "something that keeps going on the days",
+"line": "cf05df51bf5"
+},
+{
+"at": 71.727,
+"end": 73.457,
+"text": "the feeling doesn't come",
+"line": "cf05df51bf5"
+},
+{
+"at": 74.133,
+"end": 75.933,
+"text": "something that makes the people around them",
+"line": "cc044b9d6f8"
+},
+{
+"at": 75.933,
+"end": 76.823,
+"text": "a little uneasy",
+"line": "cc044b9d6f8"
+},
+{
+"at": 78.167,
+"end": 78.977,
+"text": "obsession",
+"line": "c0093179ed1"
+},
+{
+"at": 80.133,
+"end": 82.103,
+"text": "this video is about one idea",
+"line": "ce255112b66"
+},
+{
+"at": 82.833,
+"end": 84.733,
+"text": "motivation gets you started",
+"line": "cadd16b541d"
+},
+{
+"at": 84.733,
+"end": 87.073,
+"text": "but obsession is what turns the impossible",
+"line": "cadd16b541d"
+},
+{
+"at": 87.073,
+"end": 88.403,
+"text": "into the possible",
+"line": "cadd16b541d"
+},
+{
+"at": 89.1,
+"end": 91.22,
+"text": "and the right kind of obsession",
+"line": "cd67719a3b2"
+},
+{
+"at": 91.22,
+"end": 92.24,
+"text": "aimed well",
+"line": "cd67719a3b2"
+},
+{
+"at": 92.24,
+"end": 93.57,
+"text": "doesn't burn you out",
+"line": "cd67719a3b2"
+},
+{
+"at": 94.167,
+"end": 95.177,
+"text": "it builds you",
+"line": "c057ae82abf"
+},
+{
+"at": 96.3,
+"end": 98.3,
+"text": "we'll look at how some of history's",
+"line": "ca8c1828b34"
+},
+{
+"at": 98.3,
+"end": 101.27,
+"text": "greatest minds described their own obsessions",
+"line": "ca8c1828b34"
+},
+{
+"at": 102.133,
+"end": 104.573,
+"text": "at a research finding that splits passion",
+"line": "c94321090c6"
+},
+{
+"at": 104.573,
+"end": 106.113,
+"text": "into two kinds",
+"line": "c94321090c6"
+},
+{
+"at": 106.113,
+"end": 107.953,
+"text": "one that lifts you and one that",
+"line": "c94321090c6"
+},
+{
+"at": 107.953,
+"end": 108.783,
+"text": "eats you",
+"line": "c94321090c6"
+},
+{
+"at": 109.367,
+"end": 111.287,
+"text": "at what Carl Jung did during the",
+"line": "c847051e6dc"
+},
+{
+"at": 111.287,
+"end": 113.377,
+"text": "most obsessive years of his life",
+"line": "c847051e6dc"
+},
+{
+"at": 114.1,
+"end": 115.06,
+"text": "and at how to find",
+"line": "cf97ed4d837"
+},
+{
+"at": 115.06,
+"end": 115.82,
+"text": "and aim",
+"line": "cf97ed4d837"
+},
+{
+"at": 115.82,
+"end": 117.61,
+"text": "an obsession of your own",
+"line": "cf97ed4d837"
+},
+{
+"at": 122.867,
+"end": 124.987,
+"text": "let's start by being honest about why",
+"line": "c2e677c491e"
+},
+{
+"at": 124.987,
+"end": 127.097,
+"text": "motivation keeps failing us",
+"line": "c2e677c491e"
+},
+{
+"at": 128.233,
+"end": 130.663,
+"text": "motivation is mostly about the reward",
+"line": "cf37dd7fd6c"
+},
+{
+"at": 131.367,
+"end": 133.407,
+"text": "you imagine the finished result",
+"line": "cc3068ca1ce"
+},
+{
+"at": 133.407,
+"end": 134.447,
+"text": "the body",
+"line": "cc3068ca1ce"
+},
+{
+"at": 134.447,
+"end": 135.487,
+"text": "the business",
+"line": "cc3068ca1ce"
+},
+{
+"at": 135.487,
+"end": 136.307,
+"text": "the respect",
+"line": "cc3068ca1ce"
+},
+{
+"at": 136.307,
+"end": 138.197,
+"text": "and that image pulls you forward",
+"line": "cc3068ca1ce"
+},
+{
+"at": 138.933,
+"end": 140.533,
+"text": "the problem is that the reward is",
+"line": "c3d0806d7c7"
+},
+{
+"at": 140.533,
+"end": 141.233,
+"text": "far away",
+"line": "c3d0806d7c7"
+},
+{
+"at": 141.233,
+"end": 142.863,
+"text": "and the work is right here",
+"line": "c3d0806d7c7"
+},
+{
+"at": 143.5,
+"end": 144.64,
+"text": "on a cold morning",
+"line": "c29f1f3b634"
+},
+{
+"at": 144.64,
+"end": 145.94,
+"text": "the image of a future you is",
+"line": "c29f1f3b634"
+},
+{
+"at": 145.94,
+"end": 146.28,
+"text": "weak",
+"line": "c29f1f3b634"
+},
+{
+"at": 146.28,
+"end": 148.29,
+"text": "and the warm bed is strong",
+"line": "c29f1f3b634"
+},
+{
+"at": 149.0,
+"end": 149.98,
+"text": "most of the time",
+"line": "c0559b485f3"
+},
+{
+"at": 149.98,
+"end": 150.85,
+"text": "the bed wins",
+"line": "c0559b485f3"
+},
+{
+"at": 152.167,
+"end": 153.517,
+"text": "there's a second problem",
+"line": "c7ddcd328a8"
+},
+{
+"at": 154.233,
+"end": 156.303,
+"text": "motivation needs to be refreshed",
+"line": "ca498265932"
+},
+{
+"at": 157.167,
+"end": 158.607,
+"text": "you need another video",
+"line": "c371522bc74"
+},
+{
+"at": 158.607,
+"end": 159.947,
+"text": "another quote",
+"line": "c371522bc74"
+},
+{
+"at": 159.947,
+"end": 162.207,
+"text": "another burst of inspiration to get going",
+"line": "c371522bc74"
+},
+{
+"at": 162.207,
+"end": 162.817,
+"text": "again",
+"line": "c371522bc74"
+},
+{
+"at": 163.533,
+"end": 165.993,
+"text": "you become dependent on the input",
+"line": "ceaa9b30c06"
+},
+{
+"at": 165.993,
+"end": 167.393,
+"text": "and the moment it stops",
+"line": "ceaa9b30c06"
+},
+{
+"at": 167.393,
+"end": 168.203,
+"text": "so do you",
+"line": "ceaa9b30c06"
+},
+{
+"at": 169.267,
+"end": 170.797,
+"text": "obsession works differently",
+"line": "ca944739d81"
+},
+{
+"at": 171.6,
+"end": 173.86,
+"text": "an obsessed person isn't mainly pulled by",
+"line": "c554cc1428b"
+},
+{
+"at": 173.86,
+"end": 174.65,
+"text": "the reward",
+"line": "c554cc1428b"
+},
+{
+"at": 175.4,
+"end": 177.13,
+"text": "they're pulled by the thing itself",
+"line": "c6ede4d1977"
+},
+{
+"at": 178.067,
+"end": 178.837,
+"text": "the problem",
+"line": "cefbcc915b7"
+},
+{
+"at": 179.6,
+"end": 180.35,
+"text": "the craft",
+"line": "cbe77f6da93"
+},
+{
+"at": 181.167,
+"end": 183.157,
+"text": "the question they can't stop asking",
+"line": "c6688f7220a"
+},
+{
+"at": 183.867,
+"end": 185.467,
+"text": "they don't need to be inspired to",
+"line": "cda0078d626"
+},
+{
+"at": 185.467,
+"end": 186.167,
+"text": "work on it",
+"line": "cda0078d626"
+},
+{
+"at": 186.167,
+"end": 188.737,
+"text": "because not working on it feels worse",
+"line": "cda0078d626"
+},
+{
+"at": 189.6,
+"end": 191.66,
+"text": "it's on their mind in the shower",
+"line": "c228869d009"
+},
+{
+"at": 191.66,
+"end": 192.7,
+"text": "on the walk",
+"line": "c228869d009"
+},
+{
+"at": 192.7,
+"end": 194.31,
+"text": "in the moment before sleep",
+"line": "c228869d009"
+},
+{
+"at": 195.467,
+"end": 196.497,
+"text": "that's the difference",
+"line": "c278f22775c"
+},
+{
+"at": 197.367,
+"end": 199.507,
+"text": "motivation is something you have to keep",
+"line": "ccf708af86a"
+},
+{
+"at": 199.507,
+"end": 200.217,
+"text": "finding",
+"line": "ccf708af86a"
+},
+{
+"at": 200.9,
+"end": 202.8,
+"text": "obsession is something you have to try",
+"line": "c779d257a42"
+},
+{
+"at": 202.8,
+"end": 203.46,
+"text": "to put down",
+"line": "c779d257a42"
+},
+{
+"at": 203.46,
+"end": 204.63,
+"text": "and can't",
+"line": "c779d257a42"
+},
+{
+"at": 205.7,
+"end": 206.44,
+"text": "Seneca",
+"line": "ce1aba2a50b"
+},
+{
+"at": 206.44,
+"end": 207.66,
+"text": "the roman philosopher",
+"line": "ce1aba2a50b"
+},
+{
+"at": 207.66,
+"end": 209.38,
+"text": "wrote in his very first letter to",
+"line": "ce1aba2a50b"
+},
+{
+"at": 209.38,
+"end": 212.04,
+"text": "his friend Lucilius that nothing is truly",
+"line": "ce1aba2a50b"
+},
+{
+"at": 212.04,
+"end": 213.57,
+"text": "ours except time",
+"line": "ce1aba2a50b"
+},
+{
+"at": 214.333,
+"end": 216.133,
+"text": "most people let it slip away in",
+"line": "ca7c02bb0f9"
+},
+{
+"at": 216.133,
+"end": 217.393,
+"text": "small pieces",
+"line": "ca7c02bb0f9"
+},
+{
+"at": 217.393,
+"end": 218.453,
+"text": "a little here",
+"line": "ca7c02bb0f9"
+},
+{
+"at": 218.453,
+"end": 219.033,
+"text": "a little there",
+"line": "ca7c02bb0f9"
+},
+{
+"at": 219.033,
+"end": 220.043,
+"text": "without noticing",
+"line": "ca7c02bb0f9"
+},
+{
+"at": 220.867,
+"end": 222.737,
+"text": "the obsessed person is different",
+"line": "cafdb386cdf"
+},
+{
+"at": 223.5,
+"end": 225.42,
+"text": "their time keeps flowing back to one",
+"line": "c0db8b51d41"
+},
+{
+"at": 225.42,
+"end": 226.26,
+"text": "place",
+"line": "c0db8b51d41"
+},
+{
+"at": 226.26,
+"end": 227.44,
+"text": "again and again",
+"line": "c0db8b51d41"
+},
+{
+"at": 227.44,
+"end": 228.69,
+"text": "without being forced",
+"line": "c0db8b51d41"
+},
+{
+"at": 234.233,
+"end": 236.823,
+"text": "there's a story told about Isaac Newton",
+"line": "c81efecd165"
+},
+{
+"at": 237.6,
+"end": 239.68,
+"text": "someone once asked him how he had",
+"line": "cae64727eaf"
+},
+{
+"at": 239.68,
+"end": 242.2,
+"text": "made his great discoveries about gravity and",
+"line": "cae64727eaf"
+},
+{
+"at": 242.2,
+"end": 242.79,
+"text": "motion",
+"line": "cae64727eaf"
+},
+{
+"at": 243.7,
+"end": 244.42,
+"text": "his answer",
+"line": "c4b6b47fd20"
+},
+{
+"at": 244.42,
+"end": 246.1,
+"text": "as it was reported by people who",
+"line": "c4b6b47fd20"
+},
+{
+"at": 246.1,
+"end": 246.76,
+"text": "knew him",
+"line": "c4b6b47fd20"
+},
+{
+"at": 246.76,
+"end": 247.51,
+"text": "was simple",
+"line": "c4b6b47fd20"
+},
+{
+"at": 248.2,
+"end": 249.95,
+"text": "by thinking on it continually",
+"line": "c1c6ac59968"
+},
+{
+"at": 251.3,
+"end": 252.85,
+"text": "not by genius alone",
+"line": "c64a834ebe8"
+},
+{
+"at": 253.633,
+"end": 255.793,
+"text": "not by a single flash of insight",
+"line": "c1a607512a3"
+},
+{
+"at": 255.793,
+"end": 257.123,
+"text": "under an apple tree",
+"line": "c1a607512a3"
+},
+{
+"at": 257.833,
+"end": 259.613,
+"text": "by returning to the same problem",
+"line": "c6221e059c9"
+},
+{
+"at": 259.613,
+"end": 260.653,
+"text": "over and over",
+"line": "c6221e059c9"
+},
+{
+"at": 260.653,
+"end": 261.313,
+"text": "for years",
+"line": "c6221e059c9"
+},
+{
+"at": 261.313,
+"end": 262.823,
+"text": "until it gave way",
+"line": "c6221e059c9"
+},
+{
+"at": 263.967,
+"end": 266.817,
+"text": "Newton was famously consumed by his work",
+"line": "c89a5cdf99f"
+},
+{
+"at": 267.5,
+"end": 269.64,
+"text": "people who lived with him described how",
+"line": "c666158b681"
+},
+{
+"at": 269.64,
+"end": 271.1,
+"text": "he would forget to eat",
+"line": "c666158b681"
+},
+{
+"at": 271.1,
+"end": 272.61,
+"text": "leaving meals untouched",
+"line": "c666158b681"
+},
+{
+"at": 273.5,
+"end": 275.08,
+"text": "how he would sit on the edge",
+"line": "c0d2d38e98e"
+},
+{
+"at": 275.08,
+"end": 277.02,
+"text": "of his bed half dressed",
+"line": "c0d2d38e98e"
+},
+{
+"at": 277.02,
+"end": 277.93,
+"text": "lost in thought",
+"line": "c0d2d38e98e"
+},
+{
+"at": 278.667,
+"end": 280.527,
+"text": "how his mind seemed always to be",
+"line": "c4d05bbc5cb"
+},
+{
+"at": 280.527,
+"end": 281.667,
+"text": "somewhere else",
+"line": "c4d05bbc5cb"
+},
+{
+"at": 281.667,
+"end": 283.587,
+"text": "working on something no one around him",
+"line": "c4d05bbc5cb"
+},
+{
+"at": 283.587,
+"end": 284.357,
+"text": "could see",
+"line": "c4d05bbc5cb"
+},
+{
+"at": 285.5,
+"end": 287.64,
+"text": "Marie Curie had a different kind of",
+"line": "c9b49b7b96a"
+},
+{
+"at": 287.64,
+"end": 288.48,
+"text": "obsession",
+"line": "c9b49b7b96a"
+},
+{
+"at": 288.48,
+"end": 289.83,
+"text": "but just as fierce",
+"line": "c9b49b7b96a"
+},
+{
+"at": 290.633,
+"end": 292.313,
+"text": "from eighteen ninety eight",
+"line": "c281549013e"
+},
+{
+"at": 292.313,
+"end": 294.273,
+"text": "she and her husband Pierre set out",
+"line": "c281549013e"
+},
+{
+"at": 294.273,
+"end": 296.873,
+"text": "to isolate a new radioactive element they",
+"line": "c281549013e"
+},
+{
+"at": 296.873,
+"end": 300.443,
+"text": "believed existed in a mineral called pitchblende",
+"line": "c281549013e"
+},
+{
+"at": 301.033,
+"end": 302.133,
+"text": "they worked in a leaking",
+"line": "c390535f9cf"
+},
+{
+"at": 302.133,
+"end": 303.703,
+"text": "poorly heated shed",
+"line": "c390535f9cf"
+},
+{
+"at": 304.433,
+"end": 307.013,
+"text": "Marie spent years processing tonnes of the",
+"line": "cc6ebf50730"
+},
+{
+"at": 307.013,
+"end": 307.953,
+"text": "material",
+"line": "cc6ebf50730"
+},
+{
+"at": 307.953,
+"end": 310.333,
+"text": "stirring huge vats with an iron rod",
+"line": "cc6ebf50730"
+},
+{
+"at": 310.333,
+"end": 312.173,
+"text": "nearly as big as herself",
+"line": "cc6ebf50730"
+},
+{
+"at": 312.173,
+"end": 314.003,
+"text": "refining it again and again",
+"line": "cc6ebf50730"
+},
+{
+"at": 314.733,
+"end": 316.273,
+"text": "in nineteen oh two",
+"line": "c1b9c581656"
+},
+{
+"at": 316.273,
+"end": 318.453,
+"text": "she finally isolated a tiny amount of",
+"line": "c1b9c581656"
+},
+{
+"at": 318.453,
+"end": 319.663,
+"text": "radium chloride",
+"line": "c1b9c581656"
+},
+{
+"at": 320.467,
+"end": 321.647,
+"text": "a fraction of a gram",
+"line": "cb1fe00a684"
+},
+{
+"at": 321.647,
+"end": 323.217,
+"text": "from tonnes of ore",
+"line": "cb1fe00a684"
+},
+{
+"at": 324.3,
+"end": 326.07,
+"text": "nobody needed to motivate her",
+"line": "c9b9dbe2c7c"
+},
+{
+"at": 326.7,
+"end": 328.11,
+"text": "there was no audience",
+"line": "c904a1a33c2"
+},
+{
+"at": 328.933,
+"end": 329.983,
+"text": "no one cheering",
+"line": "c8d5dbfa9e7"
+},
+{
+"at": 330.833,
+"end": 332.493,
+"text": "just a question she couldn't let go",
+"line": "c84375c6c7b"
+},
+{
+"at": 332.493,
+"end": 333.213,
+"text": "of",
+"line": "c84375c6c7b"
+},
+{
+"at": 333.213,
+"end": 334.553,
+"text": "and the stubborn",
+"line": "c84375c6c7b"
+},
+{
+"at": 334.553,
+"end": 337.313,
+"text": "almost unreasonable willingness to keep going",
+"line": "c84375c6c7b"
+},
+{
+"at": 337.313,
+"end": 338.763,
+"text": "until it was answered",
+"line": "c84375c6c7b"
+},
+{
+"at": 339.933,
+"end": 341.913,
+"text": "that's what obsession looks like from the",
+"line": "c7b98e3c362"
+},
+{
+"at": 341.913,
+"end": 342.603,
+"text": "inside",
+"line": "c7b98e3c362"
+},
+{
+"at": 343.4,
+"end": 344.27,
+"text": "not drama",
+"line": "c1b831b22d2"
+},
+{
+"at": 345.033,
+"end": 347.143,
+"text": "not intensity for its own sake",
+"line": "c0d1ff6fa28"
+},
+{
+"at": 347.867,
+"end": 349.427,
+"text": "a mind that keeps coming back to",
+"line": "cc6d77466b5"
+},
+{
+"at": 349.427,
+"end": 350.667,
+"text": "the same thing",
+"line": "cc6d77466b5"
+},
+{
+"at": 350.667,
+"end": 353.297,
+"text": "long after everyone else has moved on",
+"line": "cc6d77466b5"
+},
+{
+"at": 358.667,
+"end": 361.167,
+"text": "the essayist Paul Graham once wrote something",
+"line": "ced6d6baf2a"
+},
+{
+"at": 361.167,
+"end": 363.247,
+"text": "he called the bus ticket theory of",
+"line": "ced6d6baf2a"
+},
+{
+"at": 363.247,
+"end": 363.797,
+"text": "genius",
+"line": "ced6d6baf2a"
+},
+{
+"at": 365.2,
+"end": 367.48,
+"text": "he noticed that many great discoveries and",
+"line": "c2bec3f8710"
+},
+{
+"at": 367.48,
+"end": 370.24,
+"text": "achievements seem to come from people who",
+"line": "c2bec3f8710"
+},
+{
+"at": 370.24,
+"end": 372.58,
+"text": "were obsessively interested in something that",
+"line": "c2bec3f8710"
+},
+{
+"at": 372.58,
+"end": 374.74,
+"text": "other people found boring",
+"line": "c2bec3f8710"
+},
+{
+"at": 374.74,
+"end": 375.92,
+"text": "or pointless",
+"line": "c2bec3f8710"
+},
+{
+"at": 375.92,
+"end": 376.67,
+"text": "or strange",
+"line": "c2bec3f8710"
+},
+{
+"at": 377.567,
+"end": 378.547,
+"text": "the way some people",
+"line": "cda8bfa20ff"
+},
+{
+"at": 378.547,
+"end": 379.167,
+"text": "as children",
+"line": "cda8bfa20ff"
+},
+{
+"at": 379.167,
+"end": 381.847,
+"text": "collect old bus tickets",
+"line": "cda8bfa20ff"
+},
+{
+"at": 381.847,
+"end": 382.327,
+"text": "sorting them",
+"line": "cda8bfa20ff"
+},
+{
+"at": 382.327,
+"end": 382.967,
+"text": "studying them",
+"line": "cda8bfa20ff"
+},
+{
+"at": 382.967,
+"end": 385.607,
+"text": "caring about them far more than makes",
+"line": "cda8bfa20ff"
+},
+{
+"at": 385.607,
+"end": 386.457,
+"text": "any sense",
+"line": "cda8bfa20ff"
+},
+{
+"at": 387.667,
+"end": 390.057,
+"text": "most obsessions like that lead nowhere",
+"line": "c30986d66b9"
+},
+{
+"at": 390.767,
+"end": 391.607,
+"text": "but some of them",
+"line": "c2594ea443b"
+},
+{
+"at": 391.607,
+"end": 393.147,
+"text": "he argued",
+"line": "c2594ea443b"
+},
+{
+"at": 393.147,
+"end": 395.067,
+"text": "turn out to be about something important",
+"line": "c2594ea443b"
+},
+{
+"at": 395.067,
+"end": 397.777,
+"text": "that nobody else was paying attention to",
+"line": "c2594ea443b"
+},
+{
+"at": 398.433,
+"end": 400.833,
+"text": "and because the obsessed person cared so",
+"line": "c7937ce3a7b"
+},
+{
+"at": 400.833,
+"end": 401.213,
+"text": "much",
+"line": "c7937ce3a7b"
+},
+{
+"at": 401.213,
+"end": 402.433,
+"text": "for so long",
+"line": "c7937ce3a7b"
+},
+{
+"at": 402.433,
+"end": 404.953,
+"text": "about something no one else noticed",
+"line": "c7937ce3a7b"
+},
+{
+"at": 404.953,
+"end": 407.013,
+"text": "they ended up knowing more about it",
+"line": "c7937ce3a7b"
+},
+{
+"at": 407.013,
+"end": 408.643,
+"text": "than anyone in the world",
+"line": "c7937ce3a7b"
+},
+{
+"at": 409.9,
+"end": 412.06,
+"text": "this changes how you should think about",
+"line": "c1f154291c7"
+},
+{
+"at": 412.06,
+"end": 413.91,
+"text": "your own strange interests",
+"line": "c1f154291c7"
+},
+{
+"at": 414.867,
+"end": 417.387,
+"text": "the thing you can't stop thinking about",
+"line": "cc4863fd3ad"
+},
+{
+"at": 417.387,
+"end": 419.187,
+"text": "the subject you read about late at",
+"line": "cc4863fd3ad"
+},
+{
+"at": 419.187,
+"end": 420.107,
+"text": "night",
+"line": "cc4863fd3ad"
+},
+{
+"at": 420.107,
+"end": 421.747,
+"text": "the skill you practise when no one",
+"line": "cc4863fd3ad"
+},
+{
+"at": 421.747,
+"end": 423.367,
+"text": "is asking you to",
+"line": "cc4863fd3ad"
+},
+{
+"at": 423.367,
+"end": 425.567,
+"text": "might look useless to the people around",
+"line": "cc4863fd3ad"
+},
+{
+"at": 425.567,
+"end": 426.157,
+"text": "you",
+"line": "cc4863fd3ad"
+},
+{
+"at": 426.767,
+"end": 428.397,
+"text": "they might even make fun of it",
+"line": "cf421e6243d"
+},
+{
+"at": 429.4,
+"end": 431.82,
+"text": "but the bus ticket theory says that's",
+"line": "c66f49b1ac4"
+},
+{
+"at": 431.82,
+"end": 434.33,
+"text": "often exactly where something great begins",
+"line": "c66f49b1ac4"
+},
+{
+"at": 435.267,
+"end": 437.807,
+"text": "obsession isn't about choosing the most impressive",
+"line": "ca697f2911b"
+},
+{
+"at": 437.807,
+"end": 438.557,
+"text": "goal",
+"line": "ca697f2911b"
+},
+{
+"at": 439.267,
+"end": 441.387,
+"text": "it's about noticing what already has a",
+"line": "c0ecb60e8d0"
+},
+{
+"at": 441.387,
+"end": 442.087,
+"text": "grip on you",
+"line": "c0ecb60e8d0"
+},
+{
+"at": 442.087,
+"end": 444.037,
+"text": "and taking it seriously",
+"line": "c0ecb60e8d0"
+},
+{
+"at": 445.367,
+"end": 447.147,
+"text": "Graham also wrote about what he called",
+"line": "c3e65528c3a"
+},
+{
+"at": 447.147,
+"end": 449.137,
+"text": "the top idea in your mind",
+"line": "c3e65528c3a"
+},
+{
+"at": 449.9,
+"end": 451.9,
+"text": "the thing your thoughts drift back to",
+"line": "cb049562eb0"
+},
+{
+"at": 451.9,
+"end": 453.01,
+"text": "when they're free",
+"line": "cb049562eb0"
+},
+{
+"at": 453.767,
+"end": 454.657,
+"text": "in the shower",
+"line": "c2d64c1a646"
+},
+{
+"at": 455.367,
+"end": 456.177,
+"text": "on a walk",
+"line": "c22f9c758e2"
+},
+{
+"at": 456.933,
+"end": 458.323,
+"text": "when you're falling asleep",
+"line": "c80d9659826"
+},
+{
+"at": 459.067,
+"end": 461.087,
+"text": "he argued that you can't fully control",
+"line": "cd163bd048a"
+},
+{
+"at": 461.087,
+"end": 462.667,
+"text": "what that idea is",
+"line": "cd163bd048a"
+},
+{
+"at": 462.667,
+"end": 463.977,
+"text": "but you can protect it",
+"line": "cd163bd048a"
+},
+{
+"at": 464.6,
+"end": 466.38,
+"text": "you can stop filling every quiet moment",
+"line": "c10a7a43b9e"
+},
+{
+"at": 466.38,
+"end": 467.52,
+"text": "with noise",
+"line": "c10a7a43b9e"
+},
+{
+"at": 467.52,
+"end": 469.66,
+"text": "so that your mind has room to",
+"line": "c10a7a43b9e"
+},
+{
+"at": 469.66,
+"end": 471.57,
+"text": "keep working on the thing that matters",
+"line": "c10a7a43b9e"
+},
+{
+"at": 477.067,
+"end": 479.057,
+"text": "but obsession has a dark side",
+"line": "c475ff5575f"
+},
+{
+"at": 479.733,
+"end": 481.653,
+"text": "and this is where the research gets",
+"line": "c62afa7083d"
+},
+{
+"at": 481.653,
+"end": 482.643,
+"text": "really interesting",
+"line": "c62afa7083d"
+},
+{
+"at": 483.833,
+"end": 485.493,
+"text": "in two thousand and three",
+"line": "cb33dc0c5b0"
+},
+{
+"at": 485.493,
+"end": 488.153,
+"text": "the canadian psychologist Robert Vallerand",
+"line": "cb33dc0c5b0"
+},
+{
+"at": 488.153,
+"end": 490.733,
+"text": "and his colleagues published a study that",
+"line": "cb33dc0c5b0"
+},
+{
+"at": 490.733,
+"end": 493.343,
+"text": "has shaped decades of research on passion",
+"line": "cb33dc0c5b0"
+},
+{
+"at": 494.067,
+"end": 496.247,
+"text": "they proposed that passion comes in two",
+"line": "c999d9379ea"
+},
+{
+"at": 496.247,
+"end": 497.697,
+"text": "very different forms",
+"line": "c999d9379ea"
+},
+{
+"at": 498.967,
+"end": 501.237,
+"text": "the first they called harmonious passion",
+"line": "c68b6b7d1d6"
+},
+{
+"at": 501.967,
+"end": 503.427,
+"text": "this is when you love an activity",
+"line": "c1dc85cf418"
+},
+{
+"at": 503.427,
+"end": 504.767,
+"text": "deeply",
+"line": "c1dc85cf418"
+},
+{
+"at": 504.767,
+"end": 506.047,
+"text": "spend a great deal of time on",
+"line": "c1dc85cf418"
+},
+{
+"at": 506.047,
+"end": 506.427,
+"text": "it",
+"line": "c1dc85cf418"
+},
+{
+"at": 506.427,
+"end": 508.207,
+"text": "and it becomes part of who you",
+"line": "c1dc85cf418"
+},
+{
+"at": 508.207,
+"end": 509.327,
+"text": "are",
+"line": "c1dc85cf418"
+},
+{
+"at": 509.327,
+"end": 511.147,
+"text": "but you chose it freely",
+"line": "c1dc85cf418"
+},
+{
+"at": 511.147,
+"end": 512.807,
+"text": "and it lives in balance with the",
+"line": "c1dc85cf418"
+},
+{
+"at": 512.807,
+"end": 513.837,
+"text": "rest of your life",
+"line": "c1dc85cf418"
+},
+{
+"at": 514.667,
+"end": 516.247,
+"text": "you can put it down when you",
+"line": "cad41645035"
+},
+{
+"at": 516.247,
+"end": 517.077,
+"text": "need to",
+"line": "cad41645035"
+},
+{
+"at": 517.733,
+"end": 518.583,
+"text": "you can rest",
+"line": "cb779f17419"
+},
+{
+"at": 519.3,
+"end": 520.84,
+"text": "you can be with people you love",
+"line": "cc2ab454ed7"
+},
+{
+"at": 520.84,
+"end": 523.25,
+"text": "without your mind being torn away",
+"line": "cc2ab454ed7"
+},
+{
+"at": 524.433,
+"end": 526.843,
+"text": "the second they called obsessive passion",
+"line": "c222a74b3e7"
+},
+{
+"at": 527.567,
+"end": 527.867,
+"text": "here",
+"line": "c5ac798f5ad"
+},
+{
+"at": 527.807,
+"end": 529.717,
+"text": "the activity has taken control",
+"line": "c5ac798f5ad"
+},
+{
+"at": 530.4,
+"end": 531.89,
+"text": "you feel you have to do it",
+"line": "c4286cac1cc"
+},
+{
+"at": 532.433,
+"end": 534.263,
+"text": "your self-worth depends on it",
+"line": "c0e0709a03b"
+},
+{
+"at": 534.9,
+"end": 535.9,
+"text": "when you can't do it",
+"line": "c1aac8ee67e"
+},
+{
+"at": 535.9,
+"end": 537.51,
+"text": "you feel anxious or guilty",
+"line": "c1aac8ee67e"
+},
+{
+"at": 538.267,
+"end": 538.907,
+"text": "when you do it",
+"line": "cf4fb7d25f4"
+},
+{
+"at": 538.907,
+"end": 540.587,
+"text": "it often comes at the expense of",
+"line": "cf4fb7d25f4"
+},
+{
+"at": 540.587,
+"end": 541.487,
+"text": "sleep",
+"line": "cf4fb7d25f4"
+},
+{
+"at": 541.487,
+"end": 542.587,
+"text": "relationships",
+"line": "cf4fb7d25f4"
+},
+{
+"at": 542.587,
+"end": 543.017,
+"text": "health",
+"line": "cf4fb7d25f4"
+},
+{
+"at": 543.767,
+"end": 544.967,
+"text": "the passion owns you",
+"line": "c416d68792d"
+},
+{
+"at": 544.967,
+"end": 546.617,
+"text": "rather than you owning it",
+"line": "c416d68792d"
+},
+{
+"at": 547.7,
+"end": 548.84,
+"text": "over many studies",
+"line": "c7168b1ce9c"
+},
+{
+"at": 548.84,
+"end": 551.18,
+"text": "Vallerand and his colleagues found a striking",
+"line": "c7168b1ce9c"
+},
+{
+"at": 551.18,
+"end": 551.87,
+"text": "pattern",
+"line": "c7168b1ce9c"
+},
+{
+"at": 552.567,
+"end": 554.787,
+"text": "both kinds of passion can lead to",
+"line": "c6aa95c776c"
+},
+{
+"at": 554.787,
+"end": 556.557,
+"text": "a lot of effort and practice",
+"line": "c6aa95c776c"
+},
+{
+"at": 557.367,
+"end": 559.787,
+"text": "but harmonious passion tends to go with",
+"line": "ca52883bf4f"
+},
+{
+"at": 559.787,
+"end": 561.627,
+"text": "more positive emotions",
+"line": "ca52883bf4f"
+},
+{
+"at": 561.627,
+"end": 562.587,
+"text": "more flow",
+"line": "ca52883bf4f"
+},
+{
+"at": 562.587,
+"end": 563.807,
+"text": "better wellbeing",
+"line": "ca52883bf4f"
+},
+{
+"at": 563.807,
+"end": 565.277,
+"text": "and long-term performance",
+"line": "ca52883bf4f"
+},
+{
+"at": 566.267,
+"end": 569.147,
+"text": "obsessive passion is more often linked with",
+"line": "ccd21a721e2"
+},
+{
+"at": 569.147,
+"end": 569.647,
+"text": "burnout",
+"line": "ccd21a721e2"
+},
+{
+"at": 569.647,
+"end": 570.207,
+"text": "conflict",
+"line": "ccd21a721e2"
+},
+{
+"at": 570.207,
+"end": 573.667,
+"text": "rigid persistence even when something isn't",
+"line": "ccd21a721e2"
+},
+{
+"at": 573.667,
+"end": 574.327,
+"text": "working",
+"line": "ccd21a721e2"
+},
+{
+"at": 574.327,
+"end": 575.917,
+"text": "and emotional exhaustion",
+"line": "ccd21a721e2"
+},
+{
+"at": 577.233,
+"end": 579.013,
+"text": "so when we say become obsessed",
+"line": "cd2b46773f5"
+},
+{
+"at": 579.013,
+"end": 580.083,
+"text": "we have to be careful",
+"line": "cd2b46773f5"
+},
+{
+"at": 580.8,
+"end": 582.76,
+"text": "the goal isn't to let something consume",
+"line": "c1db9e8949a"
+},
+{
+"at": 582.76,
+"end": 583.35,
+"text": "you",
+"line": "c1db9e8949a"
+},
+{
+"at": 584.0,
+"end": 586.0,
+"text": "it's to find something you love so",
+"line": "ca34bbe8d1d"
+},
+{
+"at": 586.0,
+"end": 588.36,
+"text": "deeply that it pulls your time and",
+"line": "ca34bbe8d1d"
+},
+{
+"at": 588.36,
+"end": 589.56,
+"text": "attention naturally",
+"line": "ca34bbe8d1d"
+},
+{
+"at": 589.56,
+"end": 592.16,
+"text": "while you remain the one holding the",
+"line": "ca34bbe8d1d"
+},
+{
+"at": 592.16,
+"end": 592.65,
+"text": "reins",
+"line": "ca34bbe8d1d"
+},
+{
+"at": 594.033,
+"end": 595.913,
+"text": "the kind of obsession that scares other",
+"line": "cf1b36a6151"
+},
+{
+"at": 595.913,
+"end": 598.133,
+"text": "people should be the kind that makes",
+"line": "cf1b36a6151"
+},
+{
+"at": 598.133,
+"end": 599.433,
+"text": "you more alive",
+"line": "cf1b36a6151"
+},
+{
+"at": 599.433,
+"end": 600.323,
+"text": "not less",
+"line": "cf1b36a6151"
+},
+{
+"at": 605.7,
+"end": 607.12,
+"text": "so what does all that time and",
+"line": "cf3a2388603"
+},
+{
+"at": 607.12,
+"end": 608.63,
+"text": "attention actually do",
+"line": "cf3a2388603"
+},
+{
+"at": 609.767,
+"end": 611.407,
+"text": "in nineteen ninety three",
+"line": "cdda5abedc1"
+},
+{
+"at": 611.407,
+"end": 614.527,
+"text": "the psychologist Anders Ericsson and his colleagues",
+"line": "cdda5abedc1"
+},
+{
+"at": 614.527,
+"end": 617.487,
+"text": "published a famous study of violinists at",
+"line": "cdda5abedc1"
+},
+{
+"at": 617.487,
+"end": 619.157,
+"text": "a music academy in berlin",
+"line": "cdda5abedc1"
+},
+{
+"at": 620.033,
+"end": 622.533,
+"text": "they found that the best performers had",
+"line": "cd15a9db5d8"
+},
+{
+"at": 622.533,
+"end": 623.573,
+"text": "on average",
+"line": "cd15a9db5d8"
+},
+{
+"at": 623.573,
+"end": 625.373,
+"text": "spent far more hours in what they",
+"line": "cd15a9db5d8"
+},
+{
+"at": 625.373,
+"end": 627.063,
+"text": "called deliberate practice",
+"line": "cd15a9db5d8"
+},
+{
+"at": 627.933,
+"end": 629.083,
+"text": "not just playing",
+"line": "c328154c424"
+},
+{
+"at": 629.933,
+"end": 631.293,
+"text": "practising with full attention",
+"line": "ca08be86805"
+},
+{
+"at": 631.293,
+"end": 633.873,
+"text": "on the specific things they couldn't yet",
+"line": "ca08be86805"
+},
+{
+"at": 633.873,
+"end": 634.373,
+"text": "do",
+"line": "ca08be86805"
+},
+{
+"at": 634.373,
+"end": 635.513,
+"text": "with feedback",
+"line": "ca08be86805"
+},
+{
+"at": 635.513,
+"end": 637.063,
+"text": "again and again",
+"line": "ca08be86805"
+},
+{
+"at": 638.233,
+"end": 640.613,
+"text": "this research was later popularised as the",
+"line": "c3c83103b35"
+},
+{
+"at": 640.613,
+"end": 642.063,
+"text": "ten thousand hour rule",
+"line": "c3c83103b35"
+},
+{
+"at": 642.733,
+"end": 645.843,
+"text": "Ericsson himself thought that was an oversimplification",
+"line": "c201ea331ae"
+},
+{
+"at": 646.767,
+"end": 649.667,
+"text": "there's nothing magic about ten thousand hours",
+"line": "cffc8481de4"
+},
+{
+"at": 649.667,
+"end": 653.047,
+"text": "and the number varies hugely between fields",
+"line": "cffc8481de4"
+},
+{
+"at": 653.047,
+"end": 653.857,
+"text": "and people",
+"line": "cffc8481de4"
+},
+{
+"at": 654.5,
+"end": 656.2,
+"text": "but the core finding has held up",
+"line": "c5c6184daab"
+},
+{
+"at": 656.2,
+"end": 656.81,
+"text": "well",
+"line": "c5c6184daab"
+},
+{
+"at": 657.5,
+"end": 660.12,
+"text": "expertise is built through enormous amounts",
+"line": "cdfb49a8cc2"
+},
+{
+"at": 660.12,
+"end": 661.08,
+"text": "of focused",
+"line": "cdfb49a8cc2"
+},
+{
+"at": 661.08,
+"end": 663.48,
+"text": "effortful practice at the edge of your",
+"line": "cdfb49a8cc2"
+},
+{
+"at": 663.48,
+"end": 664.13,
+"text": "ability",
+"line": "cdfb49a8cc2"
+},
+{
+"at": 665.3,
+"end": 666.91,
+"text": "and here's the connection",
+"line": "c500d55983f"
+},
+{
+"at": 667.633,
+"end": 669.953,
+"text": "almost nobody does that kind of practice",
+"line": "cf858fedeb9"
+},
+{
+"at": 669.953,
+"end": 671.383,
+"text": "on motivation alone",
+"line": "cf858fedeb9"
+},
+{
+"at": 672.1,
+"end": 673.18,
+"text": "it's too long",
+"line": "cef161d4bd2"
+},
+{
+"at": 673.18,
+"end": 673.84,
+"text": "too hard",
+"line": "cef161d4bd2"
+},
+{
+"at": 673.84,
+"end": 675.45,
+"text": "too boring from the outside",
+"line": "cef161d4bd2"
+},
+{
+"at": 676.233,
+"end": 677.893,
+"text": "the people who put in those hours",
+"line": "cb9161df55d"
+},
+{
+"at": 677.893,
+"end": 680.413,
+"text": "are almost always the people who are",
+"line": "cb9161df55d"
+},
+{
+"at": 680.413,
+"end": 681.503,
+"text": "a little obsessed",
+"line": "cb9161df55d"
+},
+{
+"at": 682.3,
+"end": 684.45,
+"text": "who find the practice itself absorbing",
+"line": "cf238066da2"
+},
+{
+"at": 685.233,
+"end": 687.533,
+"text": "who keep going because they can't imagine",
+"line": "c44991651be"
+},
+{
+"at": 687.533,
+"end": 688.763,
+"text": "not doing it",
+"line": "c44991651be"
+},
+{
+"at": 689.767,
+"end": 693.127,
+"text": "the psychologist Mihaly Csikszentmihalyi studied",
+"line": "ccd8ad83acd"
+},
+{
+"at": 693.127,
+"end": 694.437,
+"text": "what he called flow",
+"line": "ccd8ad83acd"
+},
+{
+"at": 695.167,
+"end": 696.947,
+"text": "the state where you're so absorbed in",
+"line": "ce6778fb5ac"
+},
+{
+"at": 696.947,
+"end": 699.867,
+"text": "a challenging task that time seems to",
+"line": "ce6778fb5ac"
+},
+{
+"at": 699.867,
+"end": 700.617,
+"text": "disappear",
+"line": "ce6778fb5ac"
+},
+{
+"at": 701.433,
+"end": 703.153,
+"text": "he found that flow tends to happen",
+"line": "c610d22bc49"
+},
+{
+"at": 703.153,
+"end": 705.593,
+"text": "when the challenge is high and your",
+"line": "c610d22bc49"
+},
+{
+"at": 705.593,
+"end": 707.303,
+"text": "skill is high enough to meet it",
+"line": "c610d22bc49"
+},
+{
+"at": 707.933,
+"end": 710.383,
+"text": "obsession and flow feed each other",
+"line": "c5e74baae93"
+},
+{
+"at": 711.033,
+"end": 712.213,
+"text": "the more you practise",
+"line": "c250d71862e"
+},
+{
+"at": 712.213,
+"end": 714.003,
+"text": "the more often you can reach flow",
+"line": "c250d71862e"
+},
+{
+"at": 714.733,
+"end": 716.633,
+"text": "the more you reach flow",
+"line": "c2b44ffb885"
+},
+{
+"at": 716.633,
+"end": 718.263,
+"text": "the more you want to practise",
+"line": "c2b44ffb885"
+},
+{
+"at": 719.533,
+"end": 722.063,
+"text": "this is how the impossible becomes possible",
+"line": "c2e2a744f9a"
+},
+{
+"at": 722.767,
+"end": 724.777,
+"text": "not in one heroic leap",
+"line": "cb7a5a2fb5e"
+},
+{
+"at": 725.4,
+"end": 727.54,
+"text": "in thousands of hours that the obsessed",
+"line": "c222dfea3bf"
+},
+{
+"at": 727.54,
+"end": 729.81,
+"text": "person barely notices passing",
+"line": "c222dfea3bf"
+},
+{
+"at": 735.267,
+"end": 737.217,
+"text": "Carl Jung had his own obsession",
+"line": "c267ee6a0cf"
+},
+{
+"at": 737.967,
+"end": 739.397,
+"text": "and it was an inward one",
+"line": "cdc4f001cf7"
+},
+{
+"at": 740.5,
+"end": 741.96,
+"text": "starting in nineteen thirteen",
+"line": "cdfdf784137"
+},
+{
+"at": 741.96,
+"end": 744.56,
+"text": "after his break with Freud",
+"line": "cdfdf784137"
+},
+{
+"at": 744.56,
+"end": 746.02,
+"text": "Jung began a long",
+"line": "cdfdf784137"
+},
+{
+"at": 746.02,
+"end": 748.85,
+"text": "deliberate confrontation with his own unconscious",
+"line": "cdfdf784137"
+},
+{
+"at": 749.733,
+"end": 752.253,
+"text": "he wrote down his dreams and fantasies",
+"line": "cf099d5bfc4"
+},
+{
+"at": 752.253,
+"end": 754.833,
+"text": "painted strange and beautiful images",
+"line": "cf099d5bfc4"
+},
+{
+"at": 754.833,
+"end": 755.733,
+"text": "and copied them",
+"line": "cf099d5bfc4"
+},
+{
+"at": 755.733,
+"end": 757.433,
+"text": "in careful calligraphy",
+"line": "cf099d5bfc4"
+},
+{
+"at": 757.433,
+"end": 759.803,
+"text": "into a large red leather-bound book",
+"line": "cf099d5bfc4"
+},
+{
+"at": 760.533,
+"end": 762.113,
+"text": "it came to be called the Red",
+"line": "cebdbf8d719"
+},
+{
+"at": 762.113,
+"end": 762.603,
+"text": "Book",
+"line": "cebdbf8d719"
+},
+{
+"at": 763.367,
+"end": 764.727,
+"text": "he kept working on it",
+"line": "c8101ab49f1"
+},
+{
+"at": 764.727,
+"end": 765.507,
+"text": "on and off",
+"line": "c8101ab49f1"
+},
+{
+"at": 765.507,
+"end": 767.177,
+"text": "for around sixteen years",
+"line": "c8101ab49f1"
+},
+{
+"at": 768.433,
+"end": 770.013,
+"text": "he did this while running a busy",
+"line": "c0377b77dcc"
+},
+{
+"at": 770.013,
+"end": 770.913,
+"text": "practice",
+"line": "c0377b77dcc"
+},
+{
+"at": 770.913,
+"end": 772.093,
+"text": "raising a family",
+"line": "c0377b77dcc"
+},
+{
+"at": 772.093,
+"end": 773.503,
+"text": "and building his theories",
+"line": "c0377b77dcc"
+},
+{
+"at": 774.367,
+"end": 776.117,
+"text": "but the inner work came first",
+"line": "cd6f5fab05f"
+},
+{
+"at": 776.867,
+"end": 779.407,
+"text": "he returned to it night after night",
+"line": "cbdd2504237"
+},
+{
+"at": 779.407,
+"end": 780.607,
+"text": "image after image",
+"line": "cbdd2504237"
+},
+{
+"at": 780.607,
+"end": 783.177,
+"text": "the way Newton returned to his problems",
+"line": "cbdd2504237"
+},
+{
+"at": 784.467,
+"end": 785.867,
+"text": "many years later",
+"line": "c559b3e9e40"
+},
+{
+"at": 785.867,
+"end": 787.027,
+"text": "in his memoir",
+"line": "c559b3e9e40"
+},
+{
+"at": 787.027,
+"end": 788.717,
+"text": "Jung looked back on those years",
+"line": "c559b3e9e40"
+},
+{
+"at": 789.533,
+"end": 791.613,
+"text": "he wrote that the years when he",
+"line": "cdf931463e3"
+},
+{
+"at": 791.613,
+"end": 794.273,
+"text": "was pursuing the inner images were the",
+"line": "cdf931463e3"
+},
+{
+"at": 794.273,
+"end": 795.993,
+"text": "most important time of his life",
+"line": "cdf931463e3"
+},
+{
+"at": 795.993,
+"end": 798.313,
+"text": "and that everything else came out of",
+"line": "cdf931463e3"
+},
+{
+"at": 798.313,
+"end": 798.723,
+"text": "them",
+"line": "cdf931463e3"
+},
+{
+"at": 799.333,
+"end": 800.113,
+"text": "his later work",
+"line": "c4f54d3000b"
+},
+{
+"at": 800.113,
+"end": 800.933,
+"text": "he said",
+"line": "c4f54d3000b"
+},
+{
+"at": 800.933,
+"end": 803.193,
+"text": "was essentially the effort to put into",
+"line": "c4f54d3000b"
+},
+{
+"at": 803.193,
+"end": 805.613,
+"text": "ordinary language what had broken through",
+"line": "c4f54d3000b"
+},
+{
+"at": 805.613,
+"end": 806.203,
+"text": "then",
+"line": "c4f54d3000b"
+},
+{
+"at": 807.333,
+"end": 809.823,
+"text": "jung's obsession teaches something important",
+"line": "c6d8cc93633"
+},
+{
+"at": 810.7,
+"end": 812.88,
+"text": "not every obsession is about building a",
+"line": "c3ebd86a6eb"
+},
+{
+"at": 812.88,
+"end": 814.83,
+"text": "business or winning a competition",
+"line": "c3ebd86a6eb"
+},
+{
+"at": 815.7,
+"end": 818.58,
+"text": "some of the most powerful obsessions are",
+"line": "c6df7662148"
+},
+{
+"at": 818.58,
+"end": 820.19,
+"text": "about understanding yourself",
+"line": "c6df7662148"
+},
+{
+"at": 821.033,
+"end": 823.233,
+"text": "about following a question about who you",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 823.233,
+"end": 823.893,
+"text": "are",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 823.893,
+"end": 825.113,
+"text": "what you're for",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 825.113,
+"end": 827.273,
+"text": "what's happening beneath the surface of your",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 827.273,
+"end": 828.213,
+"text": "life",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 828.213,
+"end": 830.873,
+"text": "with the same intensity others bring to",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 830.873,
+"end": 832.383,
+"text": "a sport or a career",
+"line": "c6ecbbbc8b6"
+},
+{
+"at": 833.633,
+"end": 835.693,
+"text": "and notice that jung's obsession",
+"line": "c3eaaa32229"
+},
+{
+"at": 835.693,
+"end": 837.193,
+"text": "intense as it was",
+"line": "c3eaaa32229"
+},
+{
+"at": 837.193,
+"end": 838.323,
+"text": "sat inside a life",
+"line": "c3eaaa32229"
+},
+{
+"at": 839.033,
+"end": 840.213,
+"text": "he kept working",
+"line": "c56b028acfa"
+},
+{
+"at": 840.213,
+"end": 842.053,
+"text": "kept caring for his family",
+"line": "c56b028acfa"
+},
+{
+"at": 842.053,
+"end": 843.443,
+"text": "kept his feet on the ground",
+"line": "c56b028acfa"
+},
+{
+"at": 844.233,
+"end": 845.803,
+"text": "that's the harmonious kind",
+"line": "c5c554e84e9"
+},
+{
+"at": 846.567,
+"end": 846.947,
+"text": "deep",
+"line": "c20d0a447fa"
+},
+{
+"at": 846.947,
+"end": 847.667,
+"text": "consuming",
+"line": "c20d0a447fa"
+},
+{
+"at": 847.667,
+"end": 848.367,
+"text": "transformative",
+"line": "c20d0a447fa"
+},
+{
+"at": 848.367,
+"end": 849.817,
+"text": "and still held",
+"line": "c20d0a447fa"
+},
+{
+"at": 855.133,
+"end": 856.843,
+"text": "let's be honest about the cost",
+"line": "cb0de3ddb82"
+},
+{
+"at": 857.7,
+"end": 860.41,
+"text": "because obsession always costs something",
+"line": "cf9bd502108"
+},
+{
+"at": 861.567,
+"end": 863.067,
+"text": "it costs you time you could have",
+"line": "c9ce3da101a"
+},
+{
+"at": 863.067,
+"end": 864.377,
+"text": "spent on other things",
+"line": "c9ce3da101a"
+},
+{
+"at": 865.233,
+"end": 866.223,
+"text": "evenings out",
+"line": "c06b412cd5a"
+},
+{
+"at": 866.867,
+"end": 867.837,
+"text": "easy hobbies",
+"line": "cad80fde6b7"
+},
+{
+"at": 868.633,
+"end": 870.393,
+"text": "some of the comfortable rhythm of an",
+"line": "ca74702fe82"
+},
+{
+"at": 870.393,
+"end": 871.463,
+"text": "ordinary life",
+"line": "ca74702fe82"
+},
+{
+"at": 872.267,
+"end": 875.007,
+"text": "when you're obsessed with building something",
+"line": "cffa0f9fabf"
+},
+{
+"at": 875.007,
+"end": 876.607,
+"text": "you will say no to a lot",
+"line": "cffa0f9fabf"
+},
+{
+"at": 876.607,
+"end": 879.037,
+"text": "of things other people say yes to",
+"line": "cffa0f9fabf"
+},
+{
+"at": 880.067,
+"end": 881.827,
+"text": "it can cost you some understanding from",
+"line": "ca73e62e7c8"
+},
+{
+"at": 881.827,
+"end": 882.357,
+"text": "others",
+"line": "ca73e62e7c8"
+},
+{
+"at": 883.233,
+"end": 885.793,
+"text": "people who aren't obsessed with anything often",
+"line": "cef210c39ab"
+},
+{
+"at": 885.793,
+"end": 887.683,
+"text": "find obsession strange",
+"line": "cef210c39ab"
+},
+{
+"at": 888.567,
+"end": 890.327,
+"text": "they may think you're too intense",
+"line": "cfda0f96b8a"
+},
+{
+"at": 890.327,
+"end": 891.507,
+"text": "too serious",
+"line": "cfda0f96b8a"
+},
+{
+"at": 891.507,
+"end": 892.757,
+"text": "missing out on life",
+"line": "cfda0f96b8a"
+},
+{
+"at": 893.567,
+"end": 895.087,
+"text": "some of them will be right about",
+"line": "c21afc4f47b"
+},
+{
+"at": 895.087,
+"end": 896.147,
+"text": "some things",
+"line": "c21afc4f47b"
+},
+{
+"at": 896.147,
+"end": 897.577,
+"text": "and it's worth listening",
+"line": "c21afc4f47b"
+},
+{
+"at": 898.3,
+"end": 900.76,
+"text": "others will simply be uncomfortable that you",
+"line": "c4b7ebe4e7c"
+},
+{
+"at": 900.76,
+"end": 901.87,
+"text": "care so much",
+"line": "c4b7ebe4e7c"
+},
+{
+"at": 903.1,
+"end": 905.62,
+"text": "and it can cost you your body",
+"line": "cf3ea093732"
+},
+{
+"at": 905.62,
+"end": 906.4,
+"text": "and your peace",
+"line": "cf3ea093732"
+},
+{
+"at": 906.4,
+"end": 908.22,
+"text": "if you let the obsessive kind take",
+"line": "cf3ea093732"
+},
+{
+"at": 908.22,
+"end": 908.83,
+"text": "over",
+"line": "cf3ea093732"
+},
+{
+"at": 909.533,
+"end": 910.793,
+"text": "Michelangelo",
+"line": "c8ad2c1542a"
+},
+{
+"at": 910.793,
+"end": 912.933,
+"text": "while painting the ceiling of the Sistine",
+"line": "c8ad2c1542a"
+},
+{
+"at": 912.933,
+"end": 914.233,
+"text": "chapel",
+"line": "c8ad2c1542a"
+},
+{
+"at": 914.233,
+"end": 915.253,
+"text": "wrote a bitter",
+"line": "c8ad2c1542a"
+},
+{
+"at": 915.253,
+"end": 917.593,
+"text": "funny poem to a friend complaining about",
+"line": "c8ad2c1542a"
+},
+{
+"at": 917.593,
+"end": 918.283,
+"text": "the work",
+"line": "c8ad2c1542a"
+},
+{
+"at": 918.967,
+"end": 920.887,
+"text": "he described his beard pointing up at",
+"line": "ce063024f54"
+},
+{
+"at": 920.887,
+"end": 922.067,
+"text": "the sky",
+"line": "ce063024f54"
+},
+{
+"at": 922.067,
+"end": 923.427,
+"text": "his neck bent back",
+"line": "ce063024f54"
+},
+{
+"at": 923.427,
+"end": 925.107,
+"text": "paint dripping onto his face",
+"line": "ce063024f54"
+},
+{
+"at": 925.107,
+"end": 926.937,
+"text": "his body twisted like a bow",
+"line": "ce063024f54"
+},
+{
+"at": 927.633,
+"end": 928.813,
+"text": "he wrote that he was in the",
+"line": "cb25b41cca6"
+},
+{
+"at": 928.813,
+"end": 930.253,
+"text": "wrong place",
+"line": "cb25b41cca6"
+},
+{
+"at": 930.253,
+"end": 931.543,
+"text": "and he was no painter",
+"line": "cb25b41cca6"
+},
+{
+"at": 932.7,
+"end": 934.13,
+"text": "and yet he finished it",
+"line": "c099d199c6b"
+},
+{
+"at": 934.6,
+"end": 936.72,
+"text": "over about four years",
+"line": "ce8434526c1"
+},
+{
+"at": 936.72,
+"end": 938.56,
+"text": "he painted one of the greatest works",
+"line": "ce8434526c1"
+},
+{
+"at": 938.56,
+"end": 939.56,
+"text": "in human history",
+"line": "ce8434526c1"
+},
+{
+"at": 939.56,
+"end": 941.89,
+"text": "while complaining the whole time",
+"line": "ce8434526c1"
+},
+{
+"at": 943.067,
+"end": 945.017,
+"text": "that's an honest picture of obsession",
+"line": "c87aea1f8c4"
+},
+{
+"at": 945.867,
+"end": 947.797,
+"text": "it isn't always joyful",
+"line": "c6665b19ba7"
+},
+{
+"at": 948.533,
+"end": 950.403,
+"text": "it isn't always noble",
+"line": "cda8a3f2af2"
+},
+{
+"at": 951.2,
+"end": 953.26,
+"text": "it's often uncomfortable",
+"line": "c4bcbb9545b"
+},
+{
+"at": 953.26,
+"end": 954.73,
+"text": "frustrating and lonely",
+"line": "c4bcbb9545b"
+},
+{
+"at": 955.433,
+"end": 957.643,
+"text": "the point isn't to enjoy every moment",
+"line": "c6673c50f24"
+},
+{
+"at": 958.4,
+"end": 960.72,
+"text": "the point is that something in you",
+"line": "cacd01f42b5"
+},
+{
+"at": 960.72,
+"end": 962.18,
+"text": "won't let you stop",
+"line": "cacd01f42b5"
+},
+{
+"at": 962.18,
+"end": 964.14,
+"text": "and that the thing you're building is",
+"line": "cacd01f42b5"
+},
+{
+"at": 964.14,
+"end": 965.47,
+"text": "worth what it costs",
+"line": "cacd01f42b5"
+},
+{
+"at": 971.0,
+"end": 972.46,
+"text": "so how do you find an obsession",
+"line": "c0b3783c599"
+},
+{
+"at": 972.46,
+"end": 973.53,
+"text": "worth having",
+"line": "c0b3783c599"
+},
+{
+"at": 974.2,
+"end": 976.63,
+"text": "most people don't have one ready-made",
+"line": "cd415df1a68"
+},
+{
+"at": 977.4,
+"end": 979.48,
+"text": "and trying to force an obsession rarely",
+"line": "cd6e395aedb"
+},
+{
+"at": 979.48,
+"end": 980.39,
+"text": "works",
+"line": "cd6e395aedb"
+},
+{
+"at": 981.6,
+"end": 983.64,
+"text": "start by watching where your mind goes",
+"line": "c9a29d80cc9"
+},
+{
+"at": 983.64,
+"end": 984.63,
+"text": "when it's free",
+"line": "c9a29d80cc9"
+},
+{
+"at": 985.333,
+"end": 986.643,
+"text": "Paul graham's test",
+"line": "cecf10355e9"
+},
+{
+"at": 987.4,
+"end": 988.62,
+"text": "what do you think about in the",
+"line": "cfef25f877b"
+},
+{
+"at": 988.62,
+"end": 989.17,
+"text": "shower",
+"line": "cfef25f877b"
+},
+{
+"at": 989.967,
+"end": 991.117,
+"text": "on a long walk",
+"line": "cf421e8dc63"
+},
+{
+"at": 991.767,
+"end": 992.937,
+"text": "when you can't sleep",
+"line": "c0e74a15fc7"
+},
+{
+"at": 993.7,
+"end": 995.14,
+"text": "not what you think you should care",
+"line": "c9eb08878d0"
+},
+{
+"at": 995.14,
+"end": 995.71,
+"text": "about",
+"line": "c9eb08878d0"
+},
+{
+"at": 996.433,
+"end": 998.693,
+"text": "what you actually find yourself returning",
+"line": "c013a4157bc"
+},
+{
+"at": 998.693,
+"end": 999.363,
+"text": "to",
+"line": "c013a4157bc"
+},
+{
+"at": 1000.467,
+"end": 1001.847,
+"text": "look at what you do when nobody",
+"line": "c0bb170236c"
+},
+{
+"at": 1001.847,
+"end": 1002.777,
+"text": "is asking",
+"line": "c0bb170236c"
+},
+{
+"at": 1003.533,
+"end": 1005.303,
+"text": "the thing you read about for hours",
+"line": "c9982abbdb1"
+},
+{
+"at": 1006.167,
+"end": 1008.177,
+"text": "the skill you practise for fun",
+"line": "c524fd425a1"
+},
+{
+"at": 1008.867,
+"end": 1010.667,
+"text": "the question you keep bringing up in",
+"line": "c448ce2703e"
+},
+{
+"at": 1010.667,
+"end": 1012.027,
+"text": "conversations",
+"line": "c448ce2703e"
+},
+{
+"at": 1012.027,
+"end": 1014.517,
+"text": "long after everyone else has lost interest",
+"line": "c448ce2703e"
+},
+{
+"at": 1015.367,
+"end": 1016.577,
+"text": "that's often a clue",
+"line": "c0b470b658e"
+},
+{
+"at": 1017.833,
+"end": 1020.273,
+"text": "notice what other people find boring that",
+"line": "cacbf4ff91c"
+},
+{
+"at": 1020.273,
+"end": 1021.583,
+"text": "you find fascinating",
+"line": "cacbf4ff91c"
+},
+{
+"at": 1022.4,
+"end": 1023.57,
+"text": "that's the bus ticket",
+"line": "c57494f1de6"
+},
+{
+"at": 1024.333,
+"end": 1026.133,
+"text": "it might be a small corner of",
+"line": "c3c9c28c1ef"
+},
+{
+"at": 1026.133,
+"end": 1027.283,
+"text": "a large subject",
+"line": "c3c9c28c1ef"
+},
+{
+"at": 1028.033,
+"end": 1029.363,
+"text": "a particular craft",
+"line": "cb94100bbba"
+},
+{
+"at": 1030.1,
+"end": 1032.25,
+"text": "a strange historical question",
+"line": "cb212a2e512"
+},
+{
+"at": 1032.933,
+"end": 1034.903,
+"text": "a specific kind of problem",
+"line": "cef94ec4164"
+},
+{
+"at": 1035.633,
+"end": 1037.383,
+"text": "it doesn't have to sound impressive",
+"line": "c45b7d15166"
+},
+{
+"at": 1038.267,
+"end": 1039.807,
+"text": "it has to have a grip on",
+"line": "c2061e48f6d"
+},
+{
+"at": 1039.807,
+"end": 1040.297,
+"text": "you",
+"line": "c2061e48f6d"
+},
+{
+"at": 1041.333,
+"end": 1042.643,
+"text": "and be patient",
+"line": "cda70f82ff8"
+},
+{
+"at": 1043.5,
+"end": 1045.65,
+"text": "obsessions often start small",
+"line": "c5134813047"
+},
+{
+"at": 1046.3,
+"end": 1047.61,
+"text": "a curiosity",
+"line": "cb074d05066"
+},
+{
+"at": 1048.467,
+"end": 1050.087,
+"text": "a little more time spent than you",
+"line": "ce753320974"
+},
+{
+"at": 1050.087,
+"end": 1050.697,
+"text": "planned",
+"line": "ce753320974"
+},
+{
+"at": 1051.467,
+"end": 1053.367,
+"text": "a slight disappointment when you have to",
+"line": "c6a137927d1"
+},
+{
+"at": 1053.367,
+"end": 1053.957,
+"text": "stop",
+"line": "c6a137927d1"
+},
+{
+"at": 1054.667,
+"end": 1056.667,
+"text": "you don't need to be consumed on",
+"line": "c6bd02d8791"
+},
+{
+"at": 1056.667,
+"end": 1057.397,
+"text": "day one",
+"line": "c6bd02d8791"
+},
+{
+"at": 1058.033,
+"end": 1059.313,
+"text": "you need to notice the pull",
+"line": "c2a1ef31fa9"
+},
+{
+"at": 1059.313,
+"end": 1061.213,
+"text": "and follow it a little further each",
+"line": "c2a1ef31fa9"
+},
+{
+"at": 1061.213,
+"end": 1061.823,
+"text": "time",
+"line": "c2a1ef31fa9"
+},
+{
+"at": 1062.967,
+"end": 1064.177,
+"text": "there's one more test",
+"line": "c9e7ae9c793"
+},
+{
+"at": 1065.067,
+"end": 1067.437,
+"text": "a real obsession survives boredom",
+"line": "cc7fe215433"
+},
+{
+"at": 1068.167,
+"end": 1071.057,
+"text": "motivation disappears when the work gets repetitive",
+"line": "cff66910911"
+},
+{
+"at": 1071.767,
+"end": 1073.647,
+"text": "an obsession is still there on the",
+"line": "c326b427b1a"
+},
+{
+"at": 1073.647,
+"end": 1074.407,
+"text": "dull days",
+"line": "c326b427b1a"
+},
+{
+"at": 1074.407,
+"end": 1076.727,
+"text": "when the excitement has faded and only",
+"line": "c326b427b1a"
+},
+{
+"at": 1076.727,
+"end": 1078.137,
+"text": "the practice is left",
+"line": "c326b427b1a"
+},
+{
+"at": 1078.867,
+"end": 1081.087,
+"text": "if something keeps pulling you even through",
+"line": "cf7aea69656"
+},
+{
+"at": 1081.087,
+"end": 1082.487,
+"text": "the boring parts",
+"line": "cf7aea69656"
+},
+{
+"at": 1082.487,
+"end": 1083.577,
+"text": "take it seriously",
+"line": "cf7aea69656"
+},
+{
+"at": 1089.067,
+"end": 1090.207,
+"text": "once you've found it",
+"line": "c68bb1229e1"
+},
+{
+"at": 1090.207,
+"end": 1091.547,
+"text": "how do you make sure your obsession",
+"line": "c68bb1229e1"
+},
+{
+"at": 1091.547,
+"end": 1092.867,
+"text": "builds you",
+"line": "c68bb1229e1"
+},
+{
+"at": 1092.867,
+"end": 1094.517,
+"text": "instead of burning you out",
+"line": "c68bb1229e1"
+},
+{
+"at": 1095.667,
+"end": 1097.107,
+"text": "the first thing is to choose it",
+"line": "ca678fb8992"
+},
+{
+"at": 1097.107,
+"end": 1098.417,
+"text": "again and again",
+"line": "ca678fb8992"
+},
+{
+"at": 1099.2,
+"end": 1100.3,
+"text": "harmonious passion",
+"line": "cfa1667942b"
+},
+{
+"at": 1100.3,
+"end": 1101.32,
+"text": "Vallerand found",
+"line": "cfa1667942b"
+},
+{
+"at": 1101.32,
+"end": 1103.86,
+"text": "comes from freely choosing an activity as",
+"line": "cfa1667942b"
+},
+{
+"at": 1103.86,
+"end": 1105.23,
+"text": "part of who you are",
+"line": "cfa1667942b"
+},
+{
+"at": 1105.9,
+"end": 1107.07,
+"text": "so make it a choice",
+"line": "c2367fdd2f6"
+},
+{
+"at": 1107.867,
+"end": 1109.897,
+"text": "remind yourself why you do it",
+"line": "ca401c27e84"
+},
+{
+"at": 1110.533,
+"end": 1113.053,
+"text": "not because you have to prove something",
+"line": "c8cf138a63a"
+},
+{
+"at": 1113.053,
+"end": 1114.783,
+"text": "but because you want to",
+"line": "c8cf138a63a"
+},
+{
+"at": 1115.9,
+"end": 1117.58,
+"text": "the second is to protect the deep",
+"line": "c1a936aaf4b"
+},
+{
+"at": 1117.58,
+"end": 1118.28,
+"text": "work",
+"line": "c1a936aaf4b"
+},
+{
+"at": 1118.28,
+"end": 1119.51,
+"text": "not just the hours",
+"line": "c1a936aaf4b"
+},
+{
+"at": 1120.3,
+"end": 1122.46,
+"text": "deliberate practice is about focus",
+"line": "cb9bb07bbd9"
+},
+{
+"at": 1122.46,
+"end": 1123.57,
+"text": "not time spent",
+"line": "cb9bb07bbd9"
+},
+{
+"at": 1124.333,
+"end": 1126.113,
+"text": "a few hours of full attention on",
+"line": "ccd65881283"
+},
+{
+"at": 1126.113,
+"end": 1128.173,
+"text": "the hardest part of your craft beats",
+"line": "ccd65881283"
+},
+{
+"at": 1128.173,
+"end": 1130.103,
+"text": "a whole day of half-attention",
+"line": "ccd65881283"
+},
+{
+"at": 1130.867,
+"end": 1132.117,
+"text": "guard those hours",
+"line": "c7291272e17"
+},
+{
+"at": 1132.867,
+"end": 1133.637,
+"text": "no phone",
+"line": "c9374b2ab99"
+},
+{
+"at": 1134.333,
+"end": 1135.183,
+"text": "no noise",
+"line": "cfbd6a8ab31"
+},
+{
+"at": 1135.967,
+"end": 1137.337,
+"text": "just you and the problem",
+"line": "c821cd1675a"
+},
+{
+"at": 1138.5,
+"end": 1139.96,
+"text": "the third is to keep one foot",
+"line": "c73c9b3aec8"
+},
+{
+"at": 1139.96,
+"end": 1141.21,
+"text": "in ordinary life",
+"line": "c73c9b3aec8"
+},
+{
+"at": 1141.933,
+"end": 1142.583,
+"text": "sleep",
+"line": "cdc5b4864a9"
+},
+{
+"at": 1143.233,
+"end": 1143.783,
+"text": "food",
+"line": "cc03bec5cee"
+},
+{
+"at": 1144.467,
+"end": 1145.097,
+"text": "movement",
+"line": "cfdec9c4661"
+},
+{
+"at": 1145.8,
+"end": 1146.99,
+"text": "the people you love",
+"line": "c49adfc74c0"
+},
+{
+"at": 1147.8,
+"end": 1149.99,
+"text": "these aren't distractions from your obsession",
+"line": "c28d8c793fd"
+},
+{
+"at": 1150.8,
+"end": 1152.88,
+"text": "they're what keeps it harmonious instead of",
+"line": "c6c6a021973"
+},
+{
+"at": 1152.88,
+"end": 1153.73,
+"text": "destructive",
+"line": "c6c6a021973"
+},
+{
+"at": 1154.567,
+"end": 1156.647,
+"text": "Jung painted his inner world at night",
+"line": "c5fcc2f659c"
+},
+{
+"at": 1156.647,
+"end": 1158.917,
+"text": "and still saw patients in the morning",
+"line": "c5fcc2f659c"
+},
+{
+"at": 1160.1,
+"end": 1161.92,
+"text": "the fourth is to measure progress",
+"line": "c4f82eaede4"
+},
+{
+"at": 1161.92,
+"end": 1162.91,
+"text": "not just effort",
+"line": "c4f82eaede4"
+},
+{
+"at": 1163.633,
+"end": 1166.753,
+"text": "obsessive passion often shows up as stubbornly",
+"line": "c73ca937989"
+},
+{
+"at": 1166.753,
+"end": 1168.923,
+"text": "repeating something that isn't working",
+"line": "c73ca937989"
+},
+{
+"at": 1169.633,
+"end": 1171.013,
+"text": "every so often",
+"line": "c346d14e81e"
+},
+{
+"at": 1171.013,
+"end": 1173.453,
+"text": "step back and ask whether you're actually",
+"line": "c346d14e81e"
+},
+{
+"at": 1173.453,
+"end": 1174.343,
+"text": "getting better",
+"line": "c346d14e81e"
+},
+{
+"at": 1175.0,
+"end": 1175.74,
+"text": "if not",
+"line": "c47470b19a8"
+},
+{
+"at": 1175.74,
+"end": 1176.74,
+"text": "change the method",
+"line": "c47470b19a8"
+},
+{
+"at": 1176.74,
+"end": 1177.59,
+"text": "not the goal",
+"line": "c47470b19a8"
+},
+{
+"at": 1178.667,
+"end": 1179.927,
+"text": "and the fifth is to let it",
+"line": "ca52455da68"
+},
+{
+"at": 1179.927,
+"end": 1180.777,
+"text": "be quiet",
+"line": "ca52455da68"
+},
+{
+"at": 1181.567,
+"end": 1183.247,
+"text": "you don't need to announce your obsession",
+"line": "c392ef86f78"
+},
+{
+"at": 1183.247,
+"end": 1184.337,
+"text": "to the world",
+"line": "c392ef86f78"
+},
+{
+"at": 1185.167,
+"end": 1186.327,
+"text": "earlier on this channel",
+"line": "c9e07ac36d3"
+},
+{
+"at": 1186.327,
+"end": 1188.417,
+"text": "we talked about building in silence",
+"line": "c9e07ac36d3"
+},
+{
+"at": 1189.367,
+"end": 1191.427,
+"text": "the obsessed person doesn't need to explain",
+"line": "c19e9235468"
+},
+{
+"at": 1191.427,
+"end": 1192.197,
+"text": "themselves",
+"line": "c19e9235468"
+},
+{
+"at": 1193.067,
+"end": 1194.787,
+"text": "they just keep returning to the work",
+"line": "c3f083c2575"
+},
+{
+"at": 1194.787,
+"end": 1195.927,
+"text": "day after day",
+"line": "c3f083c2575"
+},
+{
+"at": 1195.927,
+"end": 1197.777,
+"text": "and let the results speak",
+"line": "c3f083c2575"
+},
+{
+"at": 1203.067,
+"end": 1204.587,
+"text": "let's talk about the title of this",
+"line": "c3f574021f9"
+},
+{
+"at": 1204.587,
+"end": 1205.237,
+"text": "video",
+"line": "c3f574021f9"
+},
+{
+"at": 1205.9,
+"end": 1208.25,
+"text": "become so obsessed it scares them",
+"line": "ce882a4830b"
+},
+{
+"at": 1209.233,
+"end": 1211.343,
+"text": "why would obsession scare anyone",
+"line": "c55ea4d3a51"
+},
+{
+"at": 1212.0,
+"end": 1214.45,
+"text": "because it shows them something about themselves",
+"line": "c64964ae089"
+},
+{
+"at": 1215.433,
+"end": 1217.933,
+"text": "when someone around them cares that much",
+"line": "cc383cf78cb"
+},
+{
+"at": 1217.933,
+"end": 1219.233,
+"text": "works that hard",
+"line": "cc383cf78cb"
+},
+{
+"at": 1219.233,
+"end": 1221.753,
+"text": "keeps going long after the motivation has",
+"line": "cc383cf78cb"
+},
+{
+"at": 1221.753,
+"end": 1222.633,
+"text": "faded",
+"line": "cc383cf78cb"
+},
+{
+"at": 1222.633,
+"end": 1224.743,
+"text": "it raises an uncomfortable question",
+"line": "cc383cf78cb"
+},
+{
+"at": 1225.467,
+"end": 1227.097,
+"text": "what am I doing with my time",
+"line": "c272aa4d83d"
+},
+{
+"at": 1227.833,
+"end": 1229.083,
+"text": "what am I avoiding",
+"line": "c2acd66c684"
+},
+{
+"at": 1229.833,
+"end": 1231.103,
+"text": "what could I have built",
+"line": "c4345029bc6"
+},
+{
+"at": 1232.3,
+"end": 1233.43,
+"text": "so people react",
+"line": "ccb23bb9e26"
+},
+{
+"at": 1234.3,
+"end": 1235.51,
+"text": "some will tease you",
+"line": "cacf4cf61d1"
+},
+{
+"at": 1236.1,
+"end": 1237.82,
+"text": "some will tell you to relax",
+"line": "c701148d4ae"
+},
+{
+"at": 1237.82,
+"end": 1239.04,
+"text": "to have more fun",
+"line": "c701148d4ae"
+},
+{
+"at": 1239.04,
+"end": 1240.93,
+"text": "that you're taking it too seriously",
+"line": "c701148d4ae"
+},
+{
+"at": 1241.833,
+"end": 1243.413,
+"text": "some will be genuinely worried",
+"line": "c41d4abe85a"
+},
+{
+"at": 1243.413,
+"end": 1245.463,
+"text": "and it's worth hearing them out",
+"line": "c41d4abe85a"
+},
+{
+"at": 1246.167,
+"end": 1248.647,
+"text": "others will simply be unsettled by watching",
+"line": "c1c83f384d4"
+},
+{
+"at": 1248.647,
+"end": 1250.437,
+"text": "someone refuse to settle",
+"line": "c1c83f384d4"
+},
+{
+"at": 1251.567,
+"end": 1253.227,
+"text": "you don't need to argue with any",
+"line": "c7e3b3f5cd5"
+},
+{
+"at": 1253.227,
+"end": 1253.817,
+"text": "of them",
+"line": "c7e3b3f5cd5"
+},
+{
+"at": 1254.433,
+"end": 1256.023,
+"text": "you don't need to prove anything",
+"line": "cc45066caf5"
+},
+{
+"at": 1256.833,
+"end": 1259.153,
+"text": "the obsessed person's answer is never a",
+"line": "cd46ea67f50"
+},
+{
+"at": 1259.153,
+"end": 1259.683,
+"text": "speech",
+"line": "cd46ea67f50"
+},
+{
+"at": 1260.533,
+"end": 1261.493,
+"text": "it's the work itself",
+"line": "cb2cb7d23cd"
+},
+{
+"at": 1261.493,
+"end": 1263.213,
+"text": "done again tomorrow",
+"line": "cb2cb7d23cd"
+},
+{
+"at": 1263.213,
+"end": 1264.623,
+"text": "and the day after that",
+"line": "cb2cb7d23cd"
+},
+{
+"at": 1265.7,
+"end": 1268.25,
+"text": "and something interesting happens over time",
+"line": "cf087d600ed"
+},
+{
+"at": 1269.0,
+"end": 1270.56,
+"text": "the same people who once said you",
+"line": "c92421155a6"
+},
+{
+"at": 1270.56,
+"end": 1272.9,
+"text": "were too intense start asking you how",
+"line": "c92421155a6"
+},
+{
+"at": 1272.9,
+"end": 1273.75,
+"text": "you did it",
+"line": "c92421155a6"
+},
+{
+"at": 1274.367,
+"end": 1276.207,
+"text": "the fear turns into respect",
+"line": "c40d49ffd9b"
+},
+{
+"at": 1276.207,
+"end": 1278.257,
+"text": "and sometimes into inspiration",
+"line": "c40d49ffd9b"
+},
+{
+"at": 1279.133,
+"end": 1281.333,
+"text": "your obsession gives them permission to take",
+"line": "cc4ea98409c"
+},
+{
+"at": 1281.333,
+"end": 1283.683,
+"text": "something seriously in their own lives",
+"line": "cc4ea98409c"
+},
+{
+"at": 1284.867,
+"end": 1286.177,
+"text": "that's the real goal",
+"line": "c7db48d72ad"
+},
+{
+"at": 1286.9,
+"end": 1288.68,
+"text": "not to scare people for its own",
+"line": "c0bcd287ced"
+},
+{
+"at": 1288.68,
+"end": 1289.35,
+"text": "sake",
+"line": "c0bcd287ced"
+},
+{
+"at": 1290.033,
+"end": 1292.073,
+"text": "to become so committed to something real",
+"line": "cd858424881"
+},
+{
+"at": 1292.073,
+"end": 1294.713,
+"text": "that your life itself becomes the proof",
+"line": "cd858424881"
+},
+{
+"at": 1294.713,
+"end": 1297.063,
+"text": "that the impossible is possible",
+"line": "cd858424881"
+},
+{
+"at": 1302.4,
+"end": 1304.25,
+"text": "let's come back to where we started",
+"line": "c1decf58114"
+},
+{
+"at": 1305.433,
+"end": 1307.163,
+"text": "motivation gets you started",
+"line": "c2648d9c7ca"
+},
+{
+"at": 1307.9,
+"end": 1308.89,
+"text": "it's a spark",
+"line": "cdbec4bcc2b"
+},
+{
+"at": 1309.7,
+"end": 1310.55,
+"text": "it's useful",
+"line": "cbb787ae7c5"
+},
+{
+"at": 1311.167,
+"end": 1312.247,
+"text": "but it fades",
+"line": "cfbc9e7b1f8"
+},
+{
+"at": 1312.247,
+"end": 1313.647,
+"text": "and you can't build a life on",
+"line": "cfbc9e7b1f8"
+},
+{
+"at": 1313.647,
+"end": 1314.897,
+"text": "something that fades",
+"line": "cfbc9e7b1f8"
+},
+{
+"at": 1316.267,
+"end": 1317.717,
+"text": "obsession is different",
+"line": "c15ce8daaef"
+},
+{
+"at": 1318.433,
+"end": 1321.423,
+"text": "it's Newton thinking on a problem continually",
+"line": "c6333937670"
+},
+{
+"at": 1322.233,
+"end": 1324.313,
+"text": "Curie stirring vats in a freezing shed",
+"line": "c5dabd8253e"
+},
+{
+"at": 1324.313,
+"end": 1325.143,
+"text": "for years",
+"line": "c5dabd8253e"
+},
+{
+"at": 1325.833,
+"end": 1328.153,
+"text": "Michelangelo complaining about his aching",
+"line": "cf540810669"
+},
+{
+"at": 1328.153,
+"end": 1328.473,
+"text": "neck",
+"line": "cf540810669"
+},
+{
+"at": 1328.473,
+"end": 1330.803,
+"text": "and finishing the ceiling anyway",
+"line": "cf540810669"
+},
+{
+"at": 1331.667,
+"end": 1333.807,
+"text": "Jung painting the images of his inner",
+"line": "ccb94ae0fe3"
+},
+{
+"at": 1333.807,
+"end": 1334.247,
+"text": "world",
+"line": "ccb94ae0fe3"
+},
+{
+"at": 1334.247,
+"end": 1335.567,
+"text": "night after night",
+"line": "ccb94ae0fe3"
+},
+{
+"at": 1335.567,
+"end": 1337.037,
+"text": "for sixteen years",
+"line": "ccb94ae0fe3"
+},
+{
+"at": 1338.267,
+"end": 1339.507,
+"text": "but remember the warning",
+"line": "cfd6d79ea48"
+},
+{
+"at": 1339.507,
+"end": 1340.157,
+"text": "too",
+"line": "cfd6d79ea48"
+},
+{
+"at": 1340.867,
+"end": 1343.027,
+"text": "the kind of obsession worth having is",
+"line": "c79772c8465"
+},
+{
+"at": 1343.027,
+"end": 1344.417,
+"text": "the harmonious kind",
+"line": "c79772c8465"
+},
+{
+"at": 1345.133,
+"end": 1346.383,
+"text": "the kind you choose",
+"line": "ce88a722cf7"
+},
+{
+"at": 1347.2,
+"end": 1349.3,
+"text": "the kind that makes you more alive",
+"line": "c8198cc95b6"
+},
+{
+"at": 1349.3,
+"end": 1349.99,
+"text": "not less",
+"line": "c8198cc95b6"
+},
+{
+"at": 1350.767,
+"end": 1352.587,
+"text": "the kind that sits inside a life",
+"line": "c49dae1905d"
+},
+{
+"at": 1352.587,
+"end": 1353.917,
+"text": "instead of eating it",
+"line": "c49dae1905d"
+},
+{
+"at": 1355.033,
+"end": 1356.733,
+"text": "so find the thing that already has",
+"line": "c6f75d2dec2"
+},
+{
+"at": 1356.733,
+"end": 1357.823,
+"text": "a grip on you",
+"line": "c6f75d2dec2"
+},
+{
+"at": 1358.4,
+"end": 1360.06,
+"text": "the thing your mind drifts back to",
+"line": "c9cbd1920f4"
+},
+{
+"at": 1360.06,
+"end": 1360.97,
+"text": "when it's free",
+"line": "c9cbd1920f4"
+},
+{
+"at": 1361.667,
+"end": 1362.277,
+"text": "protect it",
+"line": "c2e64e539a1"
+},
+{
+"at": 1363.1,
+"end": 1363.74,
+"text": "practise it",
+"line": "ce4aa83e208"
+},
+{
+"at": 1363.74,
+"end": 1364.2,
+"text": "deeply",
+"line": "ce4aa83e208"
+},
+{
+"at": 1364.2,
+"end": 1365.52,
+"text": "at the edge of what you can",
+"line": "ce4aa83e208"
+},
+{
+"at": 1365.52,
+"end": 1366.05,
+"text": "do",
+"line": "ce4aa83e208"
+},
+{
+"at": 1366.7,
+"end": 1368.89,
+"text": "keep one foot in ordinary life",
+"line": "cbec83e86e9"
+},
+{
+"at": 1369.5,
+"end": 1371.63,
+"text": "and let the results speak for themselves",
+"line": "ccf6da19a45"
+},
+{
+"at": 1373.033,
+"end": 1374.823,
+"text": "you don't need more motivation",
+"line": "c39c52844c1"
+},
+{
+"at": 1375.733,
+"end": 1377.703,
+"text": "you need something you can't put down",
+"line": "cd90664e709"
+},
+{
+"at": 1378.833,
+"end": 1380.253,
+"text": "and when you find it",
+"line": "ccf8bc142de"
+},
+{
+"at": 1380.253,
+"end": 1380.883,
+"text": "hold on",
+"line": "ccf8bc142de"
+},
+{
+"at": 1382.0,
+"end": 1382.91,
+"text": "so tell me",
+"line": "c9149d06a08"
+},
+{
+"at": 1383.567,
+"end": 1385.147,
+"text": "what's the one thing your mind keeps",
+"line": "c1b86aa0ff1"
+},
+{
+"at": 1385.147,
+"end": 1386.407,
+"text": "drifting back to",
+"line": "c1b86aa0ff1"
+},
+{
+"at": 1386.407,
+"end": 1387.617,
+"text": "when it's free",
+"line": "c1b86aa0ff1"
+},
+{
+"at": 1388.367,
+"end": 1390.247,
+"text": "the thing you could get obsessed with",
+"line": "caae08821f8"
+},
+{
+"at": 1390.247,
+"end": 1391.797,
+"text": "if you let yourself",
+"line": "caae08821f8"
+},
+{
+"at": 1392.633,
+"end": 1393.673,
+"text": "write it in the comments",
+"line": "c6492434f39"
+},
+{
+"at": 1393.673,
+"end": 1394.943,
+"text": "in a few words",
+"line": "c6492434f39"
+},
+{
+"at": 1395.7,
+"end": 1397.96,
+"text": "you might find someone else out there",
+"line": "c2f5e93894b"
+},
+{
+"at": 1397.96,
+"end": 1401.05,
+"text": "who's obsessed with exactly the same thing",
+"line": "c2f5e93894b"
+}
+],
+"chaps": [
+{
+"at": 0.6,
+"end": 4.8,
+"num": "I",
+"title": "Motivation is not enough"
+},
+{
+"at": 118.66666666666667,
+"end": 122.86666666666666,
+"num": "II",
+"title": "Why motivation fails"
+},
+{
+"at": 230.03333333333333,
+"end": 234.23333333333332,
+"num": "III",
+"title": "By thinking on it continually"
+},
+{
+"at": 354.46666666666664,
+"end": 358.6666666666667,
+"num": "IV",
+"title": "The bus ticket theory"
+},
+{
+"at": 472.8666666666667,
+"end": 477.06666666666666,
+"num": "V",
+"title": "Two kinds of passion"
+},
+{
+"at": 601.5,
+"end": 605.7,
+"num": "VI",
+"title": "What obsession actually builds"
+},
+{
+"at": 731.0666666666667,
+"end": 735.2666666666667,
+"num": "VII",
+"title": "Jung's years in the depths"
+},
+{
+"at": 850.9333333333333,
+"end": 855.1333333333333,
+"num": "VIII",
+"title": "The price"
+},
+{
+"at": 966.8,
+"end": 971.0,
+"num": "IX",
+"title": "Finding your obsession"
+},
+{
+"at": 1084.8666666666666,
+"end": 1089.0666666666666,
+"num": "X",
+"title": "Aiming it well"
+},
+{
+"at": 1198.8666666666666,
+"end": 1203.0666666666666,
+"num": "XI",
+"title": "Why it scares them"
+},
+{
+"at": 1298.2,
+"end": 1302.4,
+"num": "XII",
+"title": "The thing you can't put down"
+}
+],
+"end": {
+"at": 1402.2666666666667,
+"end": 1407.2666666666667
+}
+}

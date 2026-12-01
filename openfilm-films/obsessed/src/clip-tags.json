@@ -1,0 +1,301 @@
+{
+ "_note": "Themes for the owner's clips sent for video 09 (../_clips09), matched to the script's themes; skip = black stretches.",
+ "01": {
+  "th": [
+   "fire",
+   "crowd"
+  ]
+ },
+ "02": {
+  "th": [
+   "quiet",
+   "depths"
+  ]
+ },
+ "03": {
+  "th": [
+   "quiet",
+   "road",
+   "price"
+  ]
+ },
+ "04": {
+  "th": [
+   "night",
+   "quiet"
+  ]
+ },
+ "05": {
+  "th": [
+   "fire"
+  ]
+ },
+ "06": {
+  "th": [
+   "night",
+   "quiet"
+  ]
+ },
+ "07": {
+  "th": [
+   "road",
+   "night"
+  ]
+ },
+ "08": {
+  "th": [
+   "night",
+   "road"
+  ]
+ },
+ "09": {
+  "th": [
+   "depths",
+   "price"
+  ]
+ },
+ "10": {
+  "th": [
+   "price",
+   "depths"
+  ]
+ },
+ "11": {
+  "th": [
+   "night",
+   "road"
+  ]
+ },
+ "12": {
+  "th": [
+   "curious",
+   "flow"
+  ]
+ },
+ "13": {
+  "th": [
+   "fire",
+   "sage"
+  ]
+ },
+ "14": {
+  "th": [
+   "night",
+   "crowd"
+  ]
+ },
+ "15": {
+  "th": [
+   "price",
+   "crowd"
+  ]
+ },
+ "16": {
+  "th": [
+   "fire",
+   "price"
+  ]
+ },
+ "17": {
+  "th": [
+   "study",
+   "night"
+  ]
+ },
+ "19": {
+  "th": [
+   "fire",
+   "flow"
+  ],
+  "skip": [
+   [
+    4.97,
+    5.67
+   ]
+  ]
+ },
+ "20": {
+  "th": [
+   "road",
+   "quiet"
+  ]
+ },
+ "21": {
+  "th": [
+   "road",
+   "price"
+  ]
+ },
+ "22": {
+  "th": [
+   "road",
+   "crowd"
+  ],
+  "skip": [
+   [
+    1.53,
+    2.27
+   ]
+  ]
+ },
+ "23": {
+  "th": [
+   "night",
+   "crowd"
+  ]
+ },
+ "24": {
+  "th": [
+   "depths",
+   "price"
+  ]
+ },
+ "25": {
+  "th": [
+   "quiet",
+   "depths"
+  ]
+ },
+ "26": {
+  "th": [
+   "study",
+   "night"
+  ]
+ },
+ "27a": {
+  "th": [
+   "crowd",
+   "price"
+  ]
+ },
+ "27b": {
+  "th": [
+   "crowd",
+   "price"
+  ],
+  "skip": [
+   [
+    4.47,
+    5.17
+   ]
+  ]
+ },
+ "28": {
+  "th": [
+   "night",
+   "quiet"
+  ]
+ },
+ "29": {
+  "th": [
+   "depths",
+   "sage"
+  ]
+ },
+ "30": {
+  "th": [
+   "fire",
+   "depths"
+  ]
+ },
+ "31": {
+  "th": [
+   "price",
+   "crowd"
+  ]
+ },
+ "32": {
+  "th": [
+   "road",
+   "night"
+  ]
+ },
+ "33": {
+  "th": [
+   "price",
+   "road"
+  ]
+ },
+ "34": {
+  "th": [
+   "fire"
+  ]
+ },
+ "35": {
+  "th": [
+   "forge",
+   "fire"
+  ]
+ },
+ "36": {
+  "th": [
+   "quiet",
+   "road"
+  ]
+ },
+ "37": {
+  "th": [
+   "night",
+   "price"
+  ]
+ },
+ "38": {
+  "th": [
+   "forge",
+   "crowd"
+  ]
+ },
+ "39": {
+  "th": [
+   "road",
+   "quiet"
+  ]
+ },
+ "40": {
+  "th": [
+   "night",
+   "fire"
+  ]
+ },
+ "41": {
+  "th": [
+   "quiet"
+  ]
+ },
+ "42": {
+  "th": [
+   "night",
+   "road"
+  ]
+ },
+ "43": {
+  "th": [
+   "night",
+   "quiet"
+  ]
+ },
+ "44a": {
+  "th": [
+   "price",
+   "depths"
+  ],
+  "skip": [
+   [
+    13.53,
+    15.23
+   ]
+  ]
+ },
+ "44b": {
+  "th": [
+   "price",
+   "depths"
+  ]
+ },
+ "45": {
+  "th": [
+   "quiet",
+   "depths"
+  ]
+ }
+}
