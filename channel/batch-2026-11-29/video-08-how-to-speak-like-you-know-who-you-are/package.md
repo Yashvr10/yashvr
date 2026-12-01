@@ -36,3 +36,4 @@ how to speak like you know who you are, how to speak with confidence, how to spe
 
 ## Upload
 - Scheduled via Metricool on 1 Dec 2026 for 22:35 IST under the standing order: public, 720p, thumbnail.jpg, Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 449745527. Contains about 11.2 min of the owner's film/TV clips, so Content ID claims are likely.
+- PUBLISHED 1 Dec 2026 (22:35 IST): https://www.youtube.com/watch?v=hXjMIt1V_ZY
