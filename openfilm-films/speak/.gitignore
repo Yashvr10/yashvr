@@ -4,3 +4,4 @@ assets/clips/
 !video/*.mp4
 assets/photos/
 assets/photos169/
+*.log
