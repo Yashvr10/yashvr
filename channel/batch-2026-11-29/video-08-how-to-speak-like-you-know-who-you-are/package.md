@@ -1,4 +1,4 @@
-# Package: video 08 (thumbnail: owner supplies; footage: owner supplies clips, mixed with paintings as in video 07)
+# Package: video 08 (thumbnail: thumbnail.jpg, owner's painting with "Speak Confidently" in the glow + RGB-fringe style of their reference, text behind the heads; footage: owner supplies clips, mixed with paintings as in video 07)
 
 ## Title (pick one; A is recommended)
 A. How to Speak Like You Know Who You Are
