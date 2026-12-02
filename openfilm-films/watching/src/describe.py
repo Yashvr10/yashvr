@@ -52,7 +52,7 @@ Narration: the creator's own voice, generated with a voice model (tick YouTube's
 **Tags:** {tags}
 
 ## Film/TV clips (owner's clips; not for the public description)
-The whole picture ({round(sum(on.values()) / 60, 1)} min) is the owner's clips; no paintings (in muted colour with film grain, silent except the three speech clips, inset in the rounded
+The whole picture ({round(sum(on.values()) / 60, 1)} min) is the owner's clips; no paintings (in muted colour with film grain, silent except the speech clips, inset in the rounded
 frame). They are copyrighted film/TV/game footage and may draw Content ID claims. Sources as identified by eye:
 {clips}
 

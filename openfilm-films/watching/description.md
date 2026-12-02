@@ -40,7 +40,7 @@ Narration: the creator's own voice, generated with a voice model (tick YouTube's
 **Tags:** the man you are becoming, your future self is watching, future self, become the man, identity shift, reinvent yourself, seneca, stoicism, brian tracy, pursuit of happyness, protect your dream, hal hershfield future self, discipline, self improvement, motivation, carl jung, become who you are, delusional self belief, the person you're becoming, self respect
 
 ## Film/TV clips (owner's clips; not for the public description)
-The whole picture (9.4 min) is the owner's clips; no paintings (in muted colour with film grain, silent except the three speech clips, inset in the rounded
+The whole picture (9.4 min) is the owner's clips; no paintings (in muted colour with film grain, silent except the speech clips, inset in the rounded
 frame). They are copyrighted film/TV/game footage and may draw Content ID claims. Sources as identified by eye:
 - Yu Yu Hakusho (anime series, fan edit): 61 s on screen (clips 27)
 - city montage (unknown): 54 s on screen (clips 19)
