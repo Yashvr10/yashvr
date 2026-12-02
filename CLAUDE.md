@@ -19,3 +19,4 @@
 - Speech clips keep their captions (owner, 2026-12-02): don't crop or cut burned-in captions out of speech clips; show them whole (pillarbox if needed) with their own sound, and put no captions of ours over them. The caption-cropping rule applies to the other clips only.
 - No grain on images (owner, 2026-12-02): paintings/pictures and cards get no film grain (none in `look.py`, none in the whole-film pass). Grain stays only on the owner's clips.
 - Length (owner, 2026-12-02, via the strategy session): every video is now 8-12 min.
+- Video 11 (owner, 2026-12-02): make the whole picture from the owner's clips (plus the speech clips and chapter cards); no paintings.
