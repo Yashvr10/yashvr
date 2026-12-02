@@ -1,0 +1,13 @@
+{
+ "_note": "Themes for the owner's clips for video 10 (sent 2026-12-02, cleaned by ../_clips10/src/clips.py). skip = [[a, b]] stretches not to use.",
+ "01a": {"th": ["quiet", "nature", "grind"]}, "01b": {"th": ["quiet", "grind", "curious"]},
+ "02": {"th": ["quiet", "grind", "curious"]}, "03": {"th": ["quiet", "curious"]}, "04": {"th": ["grind", "quiet"]},
+ "06": {"th": ["nature", "curious", "quiet"]}, "07": {"th": ["nature", "quiet"]}, "08": {"th": ["nature", "curious", "fool", "child"]},
+ "09": {"th": ["music", "game", "quiet"]}, "10": {"th": ["study", "quiet"]}, "11": {"th": ["study", "grind"]}, "12": {"th": ["study"]},
+ "13a": {"th": ["fool", "game"]}, "13b": {"th": ["fool", "game"]}, "13": {"th": ["fool", "game"]}, "14": {"th": ["fool", "game"]}, "15": {"th": ["game", "fool"]},
+ "16": {"th": ["studio", "quiet"]}, "17": {"th": ["nature", "child", "fool"]}, "19": {"th": ["grind"]}, "20": {"th": ["quiet", "grind"]},
+ "21": {"th": ["curious", "nature"]}, "22": {"th": ["game"]}, "23": {"th": ["nature", "quiet"]}, "24": {"th": ["quiet", "curious"]},
+ "25": {"th": ["child", "nature", "game"]}, "26": {"th": ["game", "nature", "child"]}, "27": {"th": ["nature", "quiet"]},
+ "28": {"th": ["quiet", "nature"]}, "29": {"th": ["fool", "child", "studio"]}, "30": {"th": ["curious", "nature"]},
+ "31": {"th": ["music", "curious"]}, "32": {"th": ["nature", "child", "game"]}, "33": {"th": ["child", "fool", "game"]}
+}

@@ -1,0 +1,914 @@
+{
+ "quiet-c1": {
+  "title": "Interior with a Hanging Lamp",
+  "artist": "\u00c9douard Vuillard (French, 1868\u20131940)",
+  "date": "1899",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1951.65.5",
+  "kind": "Print"
+ },
+ "quiet-c2": {
+  "title": "Blessed Lord Buddha",
+  "artist": "Unknown",
+  "date": "c. 1825\u201350",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1949.152",
+  "kind": "Painting"
+ },
+ "quiet-c3": {
+  "title": "Interior of St. Mark's, Venice",
+  "artist": "David Dalhoff Neal",
+  "date": "1869",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/9",
+  "kind": "painting"
+ },
+ "quiet-c4": {
+  "title": "The Adoration of the Shepherds: With the Lamp",
+  "artist": "Rembrandt van Rijn",
+  "date": "c. 1654",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/29060",
+  "kind": "etching"
+ },
+ "quiet-c5": {
+  "title": "Interior with Hanging Lamp, plate four from Landscapes and Interiors",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/22740",
+  "kind": "lithograph"
+ },
+ "quiet-c6": {
+  "title": "The Adoration of the Shepherds: With the Lamp",
+  "artist": "Rembrandt van Rijn",
+  "date": "c. 1654",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/76311",
+  "kind": "etching"
+ },
+ "quiet-c7": {
+  "title": "Rue Transnonain, on April 15, 1834, October 2, 1834, plate 24 from L\u2019Association mensuelle",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "October 2, 1834",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79895",
+  "kind": "lithograph"
+ },
+ "quiet-c8": {
+  "title": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
+  "artist": "Carl Blechen",
+  "date": "1834",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/144969",
+  "kind": "oil on canvas"
+ },
+ "quiet-c9": {
+  "title": "The Girl by the Window",
+  "artist": "Edvard Munch",
+  "date": "1893",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/154235",
+  "kind": "oil on canvas"
+ },
+ "quiet-c10": {
+  "title": "Morning",
+  "artist": "Claude Joseph Vernet",
+  "date": "1760",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/16439",
+  "kind": "oil on canvas"
+ },
+ "quiet-c11": {
+  "title": "Penitent Saint Peter",
+  "artist": "Jusepe de Ribera",
+  "date": "c. 1630",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/120172",
+  "kind": "oil on canvas"
+ },
+ "quiet-c12": {
+  "title": "Early Morning, Tarpon Springs",
+  "artist": "George Inness",
+  "date": "1892",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/64729",
+  "kind": "painting"
+ },
+ "quiet-c13": {
+  "title": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1875\u201376",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/14574",
+  "kind": "painting"
+ },
+ "quiet-c14": {
+  "title": "Madam Pompadour",
+  "artist": "Amedeo Modigliani",
+  "date": "1915",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27281",
+  "kind": "oil on canvas"
+ },
+ "game-c1": {
+  "title": "The Chess Players",
+  "artist": "William Henry Fox Talbot",
+  "date": "c. 1843/47",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27083",
+  "kind": "salted paper print"
+ },
+ "game-c2": {
+  "title": "Chess-Players",
+  "artist": "Anders Zorn",
+  "date": "1891",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/41624",
+  "kind": "etching"
+ },
+ "game-c3": {
+  "title": "The Chess Players",
+  "artist": "William Henry Fox Talbot",
+  "date": "1847",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/38952",
+  "kind": "salted paper print"
+ },
+ "game-c4": {
+  "title": "The Double Bass Player",
+  "artist": "Alphonse Legros",
+  "date": "c. 1873",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/70",
+  "kind": "etching"
+ },
+ "game-c5": {
+  "title": "The Hurdy-Gurdy Player",
+  "artist": "Cornelis Visscher",
+  "date": "1648/58",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/9387",
+  "kind": "etching"
+ },
+ "game-c6": {
+  "title": "Joueur d'orgue (Organ Player)",
+  "artist": "Jean-Eug\u00e8ne-Auguste Atget",
+  "date": "1898/99",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/55394",
+  "kind": "gelatin silver printing-out-paper print"
+ },
+ "game-c7": {
+  "title": "The Rommel-Pot Player",
+  "artist": "Workshop of Frans Hals",
+  "date": "c. 1630",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/59894",
+  "kind": "oil on panel"
+ },
+ "game-c8": {
+  "title": "The Mandolin Player",
+  "artist": "Mary Cassatt",
+  "date": "c. 1889",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/126133",
+  "kind": "etching"
+ },
+ "game-c9": {
+  "title": "The Flageolet Player",
+  "artist": "David Teniers the Younger",
+  "date": "1635/40",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/16417",
+  "kind": "oil on panel"
+ },
+ "game-c10": {
+  "title": "The Organ Player and His Wife",
+  "artist": "Israhel van Meckenem, the younger",
+  "date": "1495/1503",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/3810",
+  "kind": "engraving"
+ },
+ "feynman-c1": {
+  "title": "A Strange Juggler",
+  "artist": "Odilon Redon (French, 1840\u20131916)",
+  "date": "1885",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1927.344.5",
+  "kind": "Print"
+ },
+ "feynman-c2": {
+  "title": "Carnival in the Snow",
+  "artist": "Paul Klee (German, 1879\u20131940)",
+  "date": "1923",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1969.46",
+  "kind": "Drawing"
+ },
+ "feynman-c3": {
+  "title": "A Strange Juggler, plate 5",
+  "artist": "Odilon Redon",
+  "date": "1885",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79368",
+  "kind": "lithograph"
+ },
+ "feynman-c4": {
+  "title": "A Strange Juggler, plate 5 from Homage to Goya",
+  "artist": "Odilon Redon",
+  "date": "1885",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/79370",
+  "kind": "lithograph"
+ },
+ "feynman-c5": {
+  "title": "Self-Portrait",
+  "artist": "Walter Shirlaw",
+  "date": "1878",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/11",
+  "kind": "painting"
+ },
+ "feynman-c6": {
+  "title": "Martin Vanden Bogaert Desjardins",
+  "artist": "G\u00e9rard Edelinck",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/111",
+  "kind": "engraving"
+ },
+ "feynman-c7": {
+  "title": "Remembrance of Italy",
+  "artist": "Jean Baptiste Camille Corot",
+  "date": "c. 1866",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27",
+  "kind": "etching"
+ },
+ "feynman-c8": {
+  "title": "A Sunday on La Grande Jatte \u2014 1884",
+  "artist": "Georges Seurat",
+  "date": "1884\u201386, border added 1888\u201389",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/27992",
+  "kind": "oil on canvas"
+ },
+ "einstein-c1": {
+  "title": "Portrait of Violinist Jean Vidal (1789\u20131867)",
+  "artist": "Adrien Victor Auger (French, 1787\u20131854)",
+  "date": "1808",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2013.47",
+  "kind": "Drawing"
+ },
+ "einstein-c2": {
+  "title": "Dr. Joachim",
+  "artist": "William Strang (British, 1859\u20131921)",
+  "date": "1887",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1946.369",
+  "kind": "Print"
+ },
+ "einstein-c3": {
+  "title": "Village Violinist",
+  "artist": "Anders Zorn",
+  "date": "1904",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/42006",
+  "kind": "etching"
+ },
+ "einstein-c4": {
+  "title": "Village Violinist",
+  "artist": "Anders Zorn",
+  "date": "1904",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/55445",
+  "kind": "etching"
+ },
+ "einstein-c5": {
+  "title": "Standing Violinist, from Diverse Figures from the Countryside",
+  "artist": "Stefano della Bella",
+  "date": "1649",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/104282",
+  "kind": "etching"
+ },
+ "einstein-c6": {
+  "title": "Nicolas Mori, Violinist",
+  "artist": "Alfred Edward Chalon",
+  "date": "c. 1840",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/115626",
+  "kind": "pen and ink drawings"
+ },
+ "einstein-c7": {
+  "title": "Village Violinist",
+  "artist": "Anders Zorn",
+  "date": "1904",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/42003",
+  "kind": "etching"
+ },
+ "einstein-c8": {
+  "title": "Fishing Craft near the Cliffs at Collioure",
+  "artist": "Adolphe Appian",
+  "date": "1878",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/65",
+  "kind": "etching"
+ },
+ "lab-c1": {
+  "title": "Friendship With a Great Chemist is Not Always a Godsend\u2026 \u201cI am so sure of my findings that I will now poison my best friend, Mr. Coquardeau, and I will retrieve",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1841",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/75214",
+  "kind": "lithograph"
+ },
+ "lab-c2": {
+  "title": "The Wells of Grenelle. \u201cAnd these scoundrels of chemists are claiming that it is good for children to bathe in the wells of Grenelle! Here is Dodolphe who has t",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1841",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/76330",
+  "kind": "lithograph"
+ },
+ "lab-c3": {
+  "title": "The Fall of the Giants",
+  "artist": "Salvator Rosa",
+  "date": "1663",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/16",
+  "kind": "etching"
+ },
+ "lab-c4": {
+  "title": "It Rocks but is Not Sunk",
+  "artist": "Charles Meryon",
+  "date": "1854",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20",
+  "kind": "etching"
+ },
+ "lab-c5": {
+  "title": "Souvenir of Tuscany",
+  "artist": "Jean Baptiste Camille Corot",
+  "date": "c. 1845",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/28",
+  "kind": "etching"
+ },
+ "lab-c6": {
+  "title": "Portrait of Edouard Mol\u00e9",
+  "artist": "Robert Nanteuil",
+  "date": "1653",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/24",
+  "kind": "engraving"
+ },
+ "lab-c7": {
+  "title": "View of Ponte Lugano on the Anio, from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1763, published 1800\u201307",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/19",
+  "kind": "etching"
+ },
+ "lab-c8": {
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "date": "1877",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20684",
+  "kind": "oil on canvas"
+ },
+ "stones-c1": {
+  "title": "Low Tide at Pourville, near Dieppe, 1882",
+  "artist": "Claude Monet (French, 1840\u20131926)",
+  "date": "1882",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1947.196",
+  "kind": "Painting"
+ },
+ "stones-c2": {
+  "title": "Boy with Anchor",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1873",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1954.128",
+  "kind": "Drawing"
+ },
+ "stones-c3": {
+  "title": "The Beach at Sainte-Adresse",
+  "artist": "Claude Monet",
+  "date": "1867",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/14598",
+  "kind": "painting"
+ },
+ "stones-c4": {
+  "title": "Boats on the Beach at \u00c9tretat",
+  "artist": "Claude Monet",
+  "date": "1885",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/59927",
+  "kind": "painting"
+ },
+ "stones-c5": {
+  "title": "\u00c9tretat: The Beach and the Falaise d'Amont",
+  "artist": "Claude Monet",
+  "date": "1885",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/20535",
+  "kind": "painting"
+ },
+ "stones-c6": {
+  "title": "Children on the Beach, Berneval",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "c. 1892",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/49261",
+  "kind": "etching"
+ },
+ "stones-c7": {
+  "title": "The Beach of Les Grands Sables at Le Pouldu",
+  "artist": "Paul S\u00e9rusier",
+  "date": "1890",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/212300",
+  "kind": "painting"
+ },
+ "stones-c8": {
+  "title": "The Beach at Sainte-Adresse",
+  "artist": "Gustave Le Gray",
+  "date": "1856/57",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/126482",
+  "kind": "albumen silver print"
+ },
+ "child-c1": {
+  "title": "Shipyard: Children Playing",
+  "artist": "Maurice Prendergast (American, born Newfoundland [now Canada], 1858\u20131924)",
+  "date": "1900\u20131902",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1982.166",
+  "kind": "Print"
+ },
+ "child-c2": {
+  "title": "Woman and Man Playing Cards (verso)",
+  "artist": "Benjamin West (American, born The Thirteen Colonies, 1738\u20131820)",
+  "date": "1792",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1967.130.b",
+  "kind": "Drawing"
+ },
+ "child-c3": {
+  "title": "Children Playing Ball",
+  "artist": "Pierre-Auguste Renoir (French, 1841\u20131919)",
+  "date": "1900",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1971.284",
+  "kind": "Print"
+ },
+ "child-c4": {
+  "title": "Under the Trees (from \"The Public Gardens\")",
+  "artist": "\u00c9douard Vuillard (French, 1868\u20131940)",
+  "date": "1894",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1953.212",
+  "kind": "Painting"
+ },
+ "child-c5": {
+  "title": "Head of a Screaming Man (recto); Woman and Man Playing Cards (verso)",
+  "artist": "Benjamin West (American, born The Thirteen Colonies, 1738\u20131820)",
+  "date": "1792",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1967.130",
+  "kind": "Drawing"
+ },
+ "child-c6": {
+  "title": "[Merchant in his stall with children playing]",
+  "artist": "Auguste Brouet (French, 1872\u20131941)",
+  "date": "c. 1902\u201341",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2009.516",
+  "kind": "Print"
+ },
+ "child-c7": {
+  "title": "Beach Scene",
+  "artist": "Eug\u00e8ne Boudin (French, 1824\u20131898)",
+  "date": "c. 1865\u20131867",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1917.63",
+  "kind": "Painting"
+ },
+ "child-c8": {
+  "title": "The Virgin and Child on a Grassy Bench",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "1503",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1934.335",
+  "kind": "Print"
+ },
+ "child-c9": {
+  "title": "The Coral Necklace",
+  "artist": "Frederick Sandys (British, 1829\u20131904)",
+  "date": "1871",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1997.7",
+  "kind": "Drawing"
+ },
+ "child-c10": {
+  "title": "Cameo, No. 1 (Mother and Child)",
+  "artist": "James McNeill Whistler (American, 1834\u20131903)",
+  "date": "c. 1890\u201393",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1923.29",
+  "kind": "Print"
+ },
+ "studio-c1": {
+  "title": "Portrait of a Woman",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "1635 or earlier",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1944.90",
+  "kind": "Painting"
+ },
+ "studio-c2": {
+  "title": "The Artist in His Room at the Villa Medici, Rome",
+  "artist": "L\u00e9on Cogniet (French, 1794\u20131880)",
+  "date": "1817",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1978.51",
+  "kind": "Painting"
+ },
+ "studio-c3": {
+  "title": "Twilight in the Wilderness",
+  "artist": "Frederic Edwin Church (American, 1826\u20131900)",
+  "date": "1860",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1965.233",
+  "kind": "Painting"
+ },
+ "studio-c4": {
+  "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+  "artist": "Thomas Cole (American, born England,1801\u20131848)",
+  "date": "1838",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1917.1335",
+  "kind": "Painting"
+ },
+ "studio-c5": {
+  "title": "Princess Marie d'Orl\u00e9ans in Her Studio",
+  "artist": "Ary Scheffer (Dutch, 1795\u20131858)",
+  "date": "c. 1838",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1977.119",
+  "kind": "Painting"
+ },
+ "studio-c6": {
+  "title": "In the Salon",
+  "artist": "Edgar Degas (French, 1834\u20131917)",
+  "date": "c. 1880s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1977.44",
+  "kind": "Print"
+ },
+ "studio-c7": {
+  "title": "Early Morning After a Storm at Sea",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1900\u20131903",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1924.195",
+  "kind": "Painting"
+ },
+ "studio-c8": {
+  "title": "Dana\u00eb",
+  "artist": "Orazio Gentileschi (Italian, 1563\u20131639)",
+  "date": "c. 1623",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1971.101",
+  "kind": "Painting"
+ },
+ "study-c1": {
+  "title": "Saint Jerome",
+  "artist": "Jusepe de Ribera (Spanish, 1591\u20131652)",
+  "date": "c. 1638\u201340",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1961.219",
+  "kind": "Painting"
+ },
+ "study-c2": {
+  "title": "Mrs. Sarah Siddons",
+  "artist": "Thomas Gainsborough (British, 1727\u20131788)",
+  "date": "1785",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1976.6",
+  "kind": "Drawing"
+ },
+ "study-c3": {
+  "title": "Cupid and Psyche",
+  "artist": "Jacques-Louis David (French, 1748\u20131825)",
+  "date": "1813",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2002.91",
+  "kind": "Drawing"
+ },
+ "study-c4": {
+  "title": "Woman in a Ruffled Cap",
+  "artist": "Edgar Degas (French, 1834\u20131917)",
+  "date": "1859\u201360",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2022.257",
+  "kind": "Print"
+ },
+ "study-c5": {
+  "title": "Madame Greuze Asleep",
+  "artist": "Jean-Michel the Younger Moreau (French, 1741\u20131814)",
+  "date": "1776",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1980.23",
+  "kind": "Print"
+ },
+ "study-c6": {
+  "title": "A Scholar in His Study (Faust)",
+  "artist": "Rembrandt van Rijn",
+  "date": "c. 1652",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/107865",
+  "kind": "etching"
+ },
+ "grind-c1": {
+  "title": "The Exhausted Ragpicker",
+  "artist": "Jean-Fran\u00e7ois Rafa\u00eblli",
+  "date": "1880",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/104245",
+  "kind": "etching"
+ },
+ "grind-c2": {
+  "title": "More marvels from the diamond hypnotist. Or, how to make the ladies pose in society in exhausting and not very gracious positions, plate 137 from Actualit\u00e9s",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1860",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/67125",
+  "kind": "lithograph"
+ },
+ "grind-c3": {
+  "title": "Simon Vouet",
+  "artist": "Robert van Voerst",
+  "date": "1630/36",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/100",
+  "kind": "engraving"
+ },
+ "grind-c4": {
+  "title": "Lame Beggar Asking for Alms, from T is al verwart-gaern (It's already confusing)",
+  "artist": "Pieter Jansz. Quast",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/81",
+  "kind": "engraving"
+ },
+ "grind-c5": {
+  "title": "Labourers",
+  "artist": "George Stubbs",
+  "date": "January 1, 1789",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/210864",
+  "kind": "etching"
+ },
+ "grind-c6": {
+  "title": "Rest for the Weary",
+  "artist": "Philip William May",
+  "date": "1902",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/47134",
+  "kind": "pen and ink drawings"
+ },
+ "grind-c7": {
+  "title": "\u201c- How do you know that I am a widower? After twenty years of forced labour, not marriage, I am slowly starting to pull myself together again, and there you are",
+  "artist": "Honor\u00e9-Victorin Daumier",
+  "date": "1841",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/76362",
+  "kind": "lithograph"
+ },
+ "grind-c8": {
+  "title": "Ox Working on a Treadmill",
+  "artist": "Unknown artist",
+  "date": "n.d.",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/84894",
+  "kind": "pen and ink drawings"
+ },
+ "fool-c1": {
+  "title": "Portrait of the Jester Calabazas",
+  "artist": "Diego Vel\u00e1zquez (Spanish, 1599\u20131660)",
+  "date": "c. 1631\u201332",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1965.15",
+  "kind": "Painting"
+ },
+ "fool-c2": {
+  "title": "The Jester",
+  "artist": "William Merritt Chase (American, 1849\u20131916)",
+  "date": "c. 1890",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1998.337",
+  "kind": "Print"
+ },
+ "fool-c3": {
+  "title": "Costumed Dancers Performing in a Garden Tavern",
+  "artist": "Gabriel de Saint-Aubin (French, 1724\u20131780)",
+  "date": "1756",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1966.124",
+  "kind": "Drawing"
+ },
+ "fool-c4": {
+  "title": "Stultitiam patiuntur opes (Wealth permits Stupidity), or, Allegory of Wealth, Lust, and Stupidity",
+  "artist": "Raphael Sadeler (Flemish, 1560/61\u20131628/32)",
+  "date": "1588",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2017.199",
+  "kind": "Print"
+ },
+ "fool-c5": {
+  "title": "Three Dancing Mummers including a Jester, from The Masquerades",
+  "artist": "Jacques de Gheyn, II",
+  "date": "1595-96",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/268001",
+  "kind": "engraving"
+ },
+ "fool-c6": {
+  "title": "Columbine and Harlequin",
+  "artist": "Jean Moyreau (French, 1690\u20131762)",
+  "date": "c. 1729",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1927.327",
+  "kind": "Print"
+ },
+ "fool-c7": {
+  "title": "Harlequin, Arabesque",
+  "artist": "Louis Cr\u00e9py (French)",
+  "date": "early 1700s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1927.322",
+  "kind": "Print"
+ },
+ "fool-c8": {
+  "title": "Pierrot in Criminal Court",
+  "artist": "Thomas Couture (French, 1815\u20131879)",
+  "date": "c. 1864\u201370",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1980.250",
+  "kind": "Painting"
+ },
+ "music-c1": {
+  "title": "Portrait of a Musician",
+  "artist": "Andrea Appiani (Italian, 1754\u20131817)",
+  "date": "c. 1800",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/2011.46",
+  "kind": "Painting"
+ },
+ "music-c2": {
+  "title": "The Holy Family with Two Musician Angels",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "1511",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1965.538",
+  "kind": "Print"
+ },
+ "music-c3": {
+  "title": "Orpheus",
+  "artist": "Odilon Redon (French, 1840\u20131916)",
+  "date": "c. 1903\u201310",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1926.25",
+  "kind": "Drawing"
+ },
+ "music-c4": {
+  "title": "The Strolling Musicians",
+  "artist": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+  "date": "c. 1635",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1976.54",
+  "kind": "Print"
+ },
+ "music-c5": {
+  "title": "Portrait of a Musician",
+  "artist": "Alessandro Longhi",
+  "date": "c. 1770",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/88374",
+  "kind": "painting"
+ },
+ "music-c6": {
+  "title": "Hindol Raga, page from a Garland of Musical Ragas (Ragamala) Set",
+  "artist": "Unknown",
+  "date": "c. 1750-1770",
+  "license": "Public domain (CC0, Art Institute of Chicago)",
+  "source": "https://www.artic.edu/artworks/129866",
+  "kind": "miniature painting"
+ },
+ "nature-c1": {
+  "title": "Rocky, Wooded Landscape with a Dell and Weir",
+  "artist": "Thomas Gainsborough (British, 1727\u20131788)",
+  "date": "c. 1782\u20131783",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1984.59",
+  "kind": "Painting"
+ },
+ "nature-c2": {
+  "title": "A Water Meadow",
+  "artist": "Francis Seymour Haden (British, 1818\u20131910)",
+  "date": "1859",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1947.397",
+  "kind": "Print"
+ },
+ "nature-c3": {
+  "title": "Water Meadow",
+  "artist": "Francis Seymour Haden (British, 1818\u20131910)",
+  "date": "1859",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1946.317",
+  "kind": "Print"
+ },
+ "nature-c4": {
+  "title": "Child, from On Death, Part I, Opus XI (Kind, Vom Tode, Erster Teil, Opus XI)",
+  "artist": "Max Klinger (German, 1857\u20131920)",
+  "date": "1889",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1933.126.5",
+  "kind": "Print"
+ },
+ "nature-c5": {
+  "title": "Reading",
+  "artist": "Berthe Morisot (French, 1841\u20131895)",
+  "date": "1873",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1950.89",
+  "kind": "Painting"
+ },
+ "nature-c6": {
+  "title": "Flirting on the Seashore and on the Meadow",
+  "artist": "Winslow Homer (American, 1836\u20131910)",
+  "date": "1874",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1942.1325",
+  "kind": "Print"
+ },
+ "curious-c1": {
+  "title": "Holy Family with the Butterfly",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "c. 1495",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1989.231",
+  "kind": "Print"
+ },
+ "curious-c2": {
+  "title": "The Holy Family with the Butterfly",
+  "artist": "Albrecht D\u00fcrer (German, 1471\u20131528)",
+  "date": "c. 1495",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1925.73",
+  "kind": "Print"
+ },
+ "curious-c3": {
+  "title": "Butterfly",
+  "artist": "Mary Altha Nims (American, 1817\u20131907)",
+  "date": "1800s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1934.140",
+  "kind": "Drawing"
+ },
+ "curious-c4": {
+  "title": "Cupid and Psyche",
+  "artist": "Jacques-Louis David (French, 1748\u20131825)",
+  "date": "1817",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1962.37",
+  "kind": "Painting"
+ },
+ "curious-c5": {
+  "title": "Rose Bush and Butterfly",
+  "artist": "Mary Altha Nims (American, 1817\u20131907)",
+  "date": "1800s",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1934.139",
+  "kind": "Drawing"
+ },
+ "curious-c6": {
+  "title": "They Have Flown, Plate 61",
+  "artist": "Francisco de Goya (Spanish, 1746\u20131828)",
+  "date": "1799",
+  "license": "Public domain (CC0, Cleveland Museum of Art)",
+  "source": "https://clevelandart.org/art/1956.272",
+  "kind": "Print"
+ }
+}

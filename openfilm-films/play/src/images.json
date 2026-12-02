@@ -1,0 +1,144 @@
+{
+ "quiet": [
+  "quiet-c1",
+  "quiet-c2",
+  "quiet-c3",
+  "quiet-c4",
+  "quiet-c5",
+  "quiet-c6",
+  "quiet-c7",
+  "quiet-c8",
+  "quiet-c9",
+  "quiet-c10",
+  "quiet-c11",
+  "quiet-c12",
+  "quiet-c13",
+  "quiet-c14"
+ ],
+ "game": [
+  "game-c1",
+  "game-c2",
+  "game-c3",
+  "game-c4",
+  "game-c5",
+  "game-c6",
+  "game-c7",
+  "game-c8",
+  "game-c9",
+  "game-c10"
+ ],
+ "feynman": [
+  "feynman-c1",
+  "feynman-c2",
+  "feynman-c3",
+  "feynman-c4",
+  "feynman-c5",
+  "feynman-c6",
+  "feynman-c7",
+  "feynman-c8"
+ ],
+ "einstein": [
+  "einstein-c1",
+  "einstein-c2",
+  "einstein-c3",
+  "einstein-c4",
+  "einstein-c5",
+  "einstein-c6",
+  "einstein-c7",
+  "einstein-c8"
+ ],
+ "lab": [
+  "lab-c1",
+  "lab-c2",
+  "lab-c3",
+  "lab-c4",
+  "lab-c5",
+  "lab-c6",
+  "lab-c7",
+  "lab-c8"
+ ],
+ "stones": [
+  "stones-c1",
+  "stones-c2",
+  "stones-c3",
+  "stones-c4",
+  "stones-c5",
+  "stones-c6",
+  "stones-c7",
+  "stones-c8"
+ ],
+ "child": [
+  "child-c1",
+  "child-c2",
+  "child-c3",
+  "child-c4",
+  "child-c5",
+  "child-c6",
+  "child-c7",
+  "child-c8",
+  "child-c9",
+  "child-c10"
+ ],
+ "studio": [
+  "studio-c1",
+  "studio-c2",
+  "studio-c3",
+  "studio-c4",
+  "studio-c5",
+  "studio-c6",
+  "studio-c7",
+  "studio-c8"
+ ],
+ "study": [
+  "study-c1",
+  "study-c2",
+  "study-c3",
+  "study-c4",
+  "study-c5",
+  "study-c6"
+ ],
+ "grind": [
+  "grind-c1",
+  "grind-c2",
+  "grind-c3",
+  "grind-c4",
+  "grind-c5",
+  "grind-c6",
+  "grind-c7",
+  "grind-c8"
+ ],
+ "fool": [
+  "fool-c1",
+  "fool-c2",
+  "fool-c3",
+  "fool-c4",
+  "fool-c5",
+  "fool-c6",
+  "fool-c7",
+  "fool-c8"
+ ],
+ "music": [
+  "music-c1",
+  "music-c2",
+  "music-c3",
+  "music-c4",
+  "music-c5",
+  "music-c6"
+ ],
+ "nature": [
+  "nature-c1",
+  "nature-c2",
+  "nature-c3",
+  "nature-c4",
+  "nature-c5",
+  "nature-c6"
+ ],
+ "curious": [
+  "curious-c1",
+  "curious-c2",
+  "curious-c3",
+  "curious-c4",
+  "curious-c5",
+  "curious-c6"
+ ]
+}

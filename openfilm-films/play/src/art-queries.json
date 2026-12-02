@@ -1,0 +1,16 @@
+{
+ "quiet":    [14, ["interior with a lamp", "morning light interior", "woman at a window", "quiet room", "still life", "reading by the window"]],
+ "game":     [10, ["chess players", "card players", "playing cards", "children's games", "dice players", "game of skittles"]],
+ "feynman":  [8,  ["juggler", "plates", "physicist", "lecture", "spinning top", "the scientist"]],
+ "einstein": [8,  ["violinist", "astronomer", "stars", "the cosmos", "starry night", "comet"]],
+ "lab":      [8,  ["chemist", "laboratory", "microscope", "alchemist", "experiment", "the naturalist"]],
+ "stones":   [8,  ["pebbles on the beach", "stones by the sea", "boy at the seashore", "building with blocks", "rocks on the shore", "lakeshore"]],
+ "child":    [10, ["children playing", "child with toy", "boy with kite", "girl with hoop", "children at play", "soap bubbles"]],
+ "studio":   [8,  ["artist in his studio", "painter at the easel", "sculptor", "the artist's studio", "drawing", "sketch"]],
+ "study":    [6,  ["scholar in his study", "man reading", "mathematician", "philosopher", "man writing"]],
+ "grind":    [8,  ["exhaustion", "weary labourer", "the treadmill", "factory", "fatigue", "melancholy"]],
+ "fool":     [8,  ["jester", "harlequin", "clown", "Pierrot", "the fool", "acrobat"]],
+ "music":    [6,  ["musician", "flute player", "piano", "lute player", "singing"]],
+ "nature":   [6,  ["meadow", "river landscape", "forest light", "sunlit field", "garden"]],
+ "curious":  [6,  ["butterfly", "seashells", "collector", "curiosity", "boy looking", "telescope"]]
+}
