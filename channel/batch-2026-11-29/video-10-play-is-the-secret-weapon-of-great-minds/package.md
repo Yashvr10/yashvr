@@ -12,19 +12,19 @@ Richard Feynman was burnt out, so he decided to play again, and his "piddling ar
 
 In this video:
 0:00 The plate in the cafeteria
-— The grind that empties you
-— Combinatory play (Einstein)
-— I play with microbes (Fleming)
-— Jung's stones by the lake
-— Fully human (Schiller, Plato, Huizinga)
-— What the research says
-— Why play makes you better
-— The magic circle
-— The fear of looking foolish
-— Play is not laziness
-— How to play again
-— Piddling around
-(Chapter timestamps get filled in from the final render.)
+1:52 The grind that empties you
+3:29 Combinatory play
+5:09 I play with microbes
+7:23 Jung's stones by the lake
+9:08 Fully human
+10:54 What the research says
+12:55 Why play makes you better
+14:41 The magic circle
+17:15 The fear of looking foolish
+19:03 Play is not laziness
+20:43 How to play again
+22:58 Piddling around
+(Final render: 24:53.)
 
 Referenced: Richard Feynman, "Surely You're Joking, Mr. Feynman!" (1985); Jacques Hadamard, The Psychology of Invention in the Mathematical Field (1945); Albert Einstein, Autobiographical Notes; C. G. Jung, Memories, Dreams, Reflections; Friedrich Schiller, Letters on the Aesthetic Education of Man (1795); Plato, Laws; Johan Huizinga, Homo Ludens (1938); Edward Deci (1971); Teresa Amabile (1985); Stuart Brown, Play (2009).
 
@@ -34,3 +34,6 @@ What did you love doing just for fun before life got serious? Write it in the co
 
 ## Tags
 play is the secret weapon of great minds, great minds, how geniuses think, combinatory play, richard feynman, feynman wobbling plate, albert einstein, alexander fleming, carl jung, homo ludens, having fun makes you successful, creativity, intrinsic motivation, burnout, polymath, become limitless, self improvement, identity shift, the man you are becoming, how to think like a genius
+
+## Upload
+- Scheduled via Metricool on 2 Dec 2026 for 22:27 IST: public, 720p, thumbnail.jpg, Education, synthetic content declared, all credits included. Metricool post id 451278729.
