@@ -1,0 +1,3696 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "The plate in the cafeteria",
+   "len": 4.2
+  },
+  {
+   "id": "cdf3852f1b9",
+   "text": "One of the most important discoveries in twentieth century physics started with a man watching someone throw a plate in a cafeteria.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ca19c768f7b",
+   "text": "His name was Richard Feynman.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c82a8c2a986",
+   "text": "He was a young physicist at Cornell University, and he was burnt out.",
+   "th": [
+    "feynman",
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c980a1b1d0f",
+   "text": "He had already worked on the atomic bomb at Los Alamos.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cfb808cc944",
+   "text": "He had a prestigious job.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c25d3469d97",
+   "text": "And he felt he couldn't do anything anymore.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cc54518dab2",
+   "text": "Physics, he later wrote, disgusted him a little.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c894389765a",
+   "text": "Then he asked himself a question.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c4891c12d3c",
+   "text": "Why did I used to enjoy physics?",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c39e93ae83c",
+   "text": "And the answer came to him.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c1613b702ab",
+   "text": "Because I used to play with it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ccbb01cef8c",
+   "text": "I did whatever I felt like doing, not because it was important, but because it was interesting and amusing.",
+   "th": [
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c602ba6a3aa",
+   "text": "So he decided to play again.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c4a016da32c",
+   "text": "And a few days later, in the cafeteria, a student threw a plate into the air.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c1897d18364",
+   "text": "As it spun, it wobbled, and Feynman noticed that the medallion on the plate seemed to rotate faster than the wobble.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ce97ae81754",
+   "text": "Just for fun, with no purpose at all, he started working out the equations of the wobbling plate.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce7a19797e3",
+   "text": "That piece of play led him back into questions about how electrons spin.",
+   "th": [
+    "feynman",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c80abcc8238",
+   "text": "And that, he said, led to the work that won him the Nobel Prize.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "caa87f88156",
+   "text": "In his own words, the diagrams and the whole business that he got the Nobel Prize for came from that piddling around with the wobbling plate.",
+   "th": [
+    "feynman",
+    "curious"
+   ],
+   "big": "piddling around",
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce255112b66",
+   "text": "This video is about one idea.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf62d065fbd",
+   "text": "The greatest minds didn't grind their way to their breakthroughs.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c7c8e8ebbc2",
+   "text": "They played their way there.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb647533564",
+   "text": "And play is not a luxury for children.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c5aee5e2245",
+   "text": "It's a skill, maybe the most powerful one you have, and you can take it back.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "The grind that empties you",
+   "len": 4.2
+  },
+  {
+   "id": "c174896b9f2",
+   "text": "We live in a culture that worships the grind.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c3119631a99",
+   "text": "Wake up at five.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccee748a02c",
+   "text": "Work harder than everyone.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c9c35c79977",
+   "text": "No days off.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c0a76a56273",
+   "text": "Hustle, discipline, sacrifice.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c127d736230",
+   "text": "Every hour must be productive.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c44adcb1890",
+   "text": "Every hobby must become a side income.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c35af0217c5",
+   "text": "Every walk must be a podcast.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cbaa8144287",
+   "text": "Rest is for the weak.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c9467492c19",
+   "text": "There's something true in that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c6247507804",
+   "text": "Hard work matters.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cba0d0c5198",
+   "text": "In the last video on this channel, we talked about obsession, and about the thousands of hours of deliberate practice behind every great skill.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c054f268a35",
+   "text": "But there's a trap hidden inside the grind.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c5773226820",
+   "text": "When everything becomes work, nothing feels alive anymore.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccad12eb663",
+   "text": "You keep pushing, keep producing, and slowly the thing you once loved turns grey.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2c5742a52",
+   "text": "You start to dread it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c427d487eaa",
+   "text": "You go through the motions.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cf7e2fc701d",
+   "text": "Like Feynman at Cornell, you look at the work you chose and feel almost disgusted by it.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c64f277abfe",
+   "text": "That isn't a failure of discipline.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c36c4329364",
+   "text": "It's a sign that something essential has been lost.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cdc658a100e",
+   "text": "The part of you that got curious, that tinkered, that tried things just to see what would happen.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c3d2d2a82d7",
+   "text": "The part that played.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c729b09b04c",
+   "text": "And without that part, the hours stop producing anything new.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c869d97f5b1",
+   "text": "You can work harder and harder and still go nowhere, because you've cut off the very thing that generates original ideas.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "Combinatory play",
+   "len": 4.2
+  },
+  {
+   "id": "c4b578a0158",
+   "text": "Albert Einstein described his own thinking in a way that surprises most people.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c4733d14376",
+   "text": "In nineteen forty five, the mathematician Jacques Hadamard asked famous scientists how they actually came up with their ideas.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0c131ed7b6",
+   "text": "Einstein wrote back.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0b1ab4ccdc",
+   "text": "He said that words and language didn't seem to play much role in his thinking.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ca373ad0100",
+   "text": "Instead, his mind worked with images and feelings, signs that he could combine and recombine freely.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c324eb7d7cc",
+   "text": "And then he wrote a phrase that has become famous.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd014432b1",
+   "text": "Combinatory play, he said, seems to be the essential feature in productive thought.",
+   "th": [
+    "einstein"
+   ],
+   "big": "combinatory play",
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ce2b7d7e06c",
+   "text": "Combinatory play.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cbca45aa2be",
+   "text": "Not combinatory work.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cac1b4c8a0f",
+   "text": "Not combinatory grind.",
+   "th": [
+    "einstein",
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ce4c4450f63",
+   "text": "Einstein's most famous early idea came from a game in his head.",
+   "th": [
+    "einstein",
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c9c4c920202",
+   "text": "As a teenager of about sixteen, he imagined what it would be like to chase a beam of light, to ride alongside it at the same speed.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cfcaf3972f6",
+   "text": "What would he see?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0c1170a259",
+   "text": "The light would seem frozen, which seemed impossible.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c5299454a5c",
+   "text": "That playful puzzle stayed with him for years, and it became one of the seeds of his theory of relativity.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c159caf4895",
+   "text": "Einstein was famously disciplined and could work for long hours.",
+   "th": [
+    "einstein",
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c40745bd506",
+   "text": "But the spark at the centre of his work was not discipline.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c255007b567",
+   "text": "It was imagination, playing freely with possibilities, asking what if, following a strange picture to see where it led.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cb33fa92b1b",
+   "text": "Play isn't the opposite of serious thinking.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cf23982318a",
+   "text": "For Einstein, it was the engine of it.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "I play with microbes",
+   "len": 4.2
+  },
+  {
+   "id": "ca9c5776f6f",
+   "text": "Alexander Fleming, the Scottish scientist who discovered penicillin, had a reputation in his laboratory.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c96457c83ea",
+   "text": "He was a bit messy.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc9f6fde793",
+   "text": "He liked to experiment.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c788a4d888a",
+   "text": "He didn't always clean up.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c2ff5e407fc",
+   "text": "He also painted with bacteria.",
+   "th": [
+    "lab",
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cdd0d764746",
+   "text": "Using different microbes that grew in different colours, he made what are now called germ paintings.",
+   "th": [
+    "lab",
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c139e22faeb",
+   "text": "Little pictures of houses, people and flowers, painted onto dishes of growth medium.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cbccf8dfe0b",
+   "text": "When the bacteria grew, the picture appeared.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c2e8b71bd02",
+   "text": "It was a game.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3a5acbda0b",
+   "text": "It had no practical purpose.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c9d9293940a",
+   "text": "Fleming is often reported to have described his work in just that spirit, saying that he played with microbes.",
+   "th": [
+    "lab"
+   ],
+   "big": "I play with microbes",
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cf82fe3e036",
+   "text": "Whatever the exact words, it fits the man.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3b9995cdf2",
+   "text": "He approached his laboratory with curiosity, with a willingness to fool around, to notice the odd thing instead of throwing it away.",
+   "th": [
+    "lab",
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c9803b74019",
+   "text": "And that's exactly how penicillin was found.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c71ccfa1773",
+   "text": "In nineteen twenty eight, Fleming came back from a holiday and noticed that one of his culture dishes had been contaminated by a mould.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c7ff69be7b6",
+   "text": "Around the mould, the bacteria had died.",
+   "th": [
+    "lab"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cede91ca099",
+   "text": "A more rigid scientist might have thrown the dish away as a ruined experiment.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c80108fea50",
+   "text": "Fleming was curious.",
+   "th": [
+    "lab",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c8a7b016852",
+   "text": "He looked closer.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc63f794a65",
+   "text": "He played with the mystery.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ccc0d6457be",
+   "text": "That dish led to one of the most important medical discoveries in history.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c9fb4e124bb",
+   "text": "A mind that plays notices things that a mind that only works will miss.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e7eccd8f4",
+   "text": "Because the working mind is focused on the plan.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cfdde1f2ac6",
+   "text": "The playing mind is open to surprise.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c4e55e1c88e",
+   "text": "Bob Ross, the painter who taught millions of people to paint on television, put it simply.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "spS013",
+   "speech": "S013",
+   "a": 0.0,
+   "b": 13.3,
+   "chap": 4
+  },
+  {
+   "id": "c17b239f82b",
+   "text": "Looking, but never seeing.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c33c48e7783",
+   "text": "That's what the grind does to us.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c405c2cee81",
+   "text": "And that's what play gives back.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Jung's stones by the lake",
+   "len": 4.2
+  },
+  {
+   "id": "c3df40e579a",
+   "text": "Carl Jung found his way back to play at the darkest moment of his life.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c0ba4fb83b7",
+   "text": "In nineteen thirteen, after his break with Freud, Jung felt lost.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c48531a807b",
+   "text": "He didn't know what to do, or where his work was going.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cdd5b65a297",
+   "text": "In his memoir, he describes searching his memories for some clue.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c525437bd4d",
+   "text": "And what came back to him was a scene from childhood.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c648562122e",
+   "text": "At around ten years old, he had loved building little houses and castles out of stones and mud.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c4c969fdb0c",
+   "text": "He realised, with some embarrassment, that this child still had something he had lost.",
+   "th": [
+    "child",
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb9fddfbb8",
+   "text": "A creative life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c4d9dce0e88",
+   "text": "And he decided, as a grown man and a respected psychiatrist, to go down to the shore of the lake and start building again.",
+   "th": [
+    "stones",
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c31bea04495",
+   "text": "Small stone houses.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cea1acb048b",
+   "text": "A little village.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c9e7acc6cb5",
+   "text": "A church.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ceec891c4cb",
+   "text": "He felt foolish doing it.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c3c7300d9dd",
+   "text": "But he did it every day after lunch, whenever he had time.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb2c77e054",
+   "text": "And he wrote that as he built, his thoughts cleared, and he began to get hold of the fantasies and ideas that he had been sensing.",
+   "th": [
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c20368ed39b",
+   "text": "The building game, he said, was only a beginning.",
+   "th": [
+    "stones",
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ce140f046d3",
+   "text": "It released a stream of fantasies that later became central to his work.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cee46c65a05",
+   "text": "Jung learned something important there, and kept it his whole life.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ce6e4b9bb9e",
+   "text": "When he was stuck, he would paint, or carve stone.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c4120682ed9",
+   "text": "He said that every time he came up against a blank wall, he painted a picture or worked in stone, and it always helped him move forward.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cd7a49459f5",
+   "text": "The most serious thinker of the psyche found that the way forward was through play.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Fully human",
+   "len": 4.2
+  },
+  {
+   "id": "c1bedda974a",
+   "text": "Philosophers have been saying this for a long time.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cfd760f3af4",
+   "text": "In seventeen ninety five, the German poet and philosopher Friedrich Schiller wrote a series of letters about how human beings become whole.",
+   "th": [
+    "lab",
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3fb7a6d6e0",
+   "text": "In one of them, he made a remarkable claim.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8d34b333cf",
+   "text": "Man only plays when he is in the fullest sense a human being, and he is only fully a human being when he plays.",
+   "th": [
+    "quiet"
+   ],
+   "big": "fully human",
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c848c3c3fbf",
+   "text": "Schiller believed that in play, the two sides of us, the side driven by feeling and the side driven by reason, finally come together.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c06177253fa",
+   "text": "We're free.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5bb1536f5f",
+   "text": "Not forced by need, not forced by rules.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf5945d53b9",
+   "text": "Just creating, for its own sake.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c712aa78fa0",
+   "text": "Over two thousand years earlier, Plato had suggested something similar.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c900a7af7af",
+   "text": "In his last work, the Laws, he wrote that life should be lived as a kind of play, through games, song and dance, and that this is how we win the favour of the gods.",
+   "th": [
+    "game",
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cef71f2e2af",
+   "text": "And in nineteen thirty eight, the Dutch historian Johan Huizinga published a book called Homo Ludens.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8e30da2e94",
+   "text": "Man the player.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c7f2d31aa3a",
+   "text": "He argued that play is older than culture itself.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c05f3d69572",
+   "text": "That law, art, poetry, philosophy and even war grew out of play, out of games with rules, contests and make-believe.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cfeb53bbc7e",
+   "text": "Animals play.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c95dca5ccce",
+   "text": "Children play.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c839c92aadc",
+   "text": "And the whole edifice of civilisation, he suggested, was built by a species that never stopped playing.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c43d80f2fb6",
+   "text": "So when you treat play as childish, as something you're supposed to grow out of, you're cutting yourself off from one of the deepest roots of what makes you human.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "What the research says",
+   "len": 4.2
+  },
+  {
+   "id": "c3fc454668e",
+   "text": "Modern psychology has looked at this, too, and the findings are striking.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "cb8b6bd5fe0",
+   "text": "In nineteen seventy one, the psychologist Edward Deci ran a now classic experiment.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c5ff782ffb1",
+   "text": "He gave students an interesting puzzle to solve.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c9407f0a599",
+   "text": "Some of them were paid for each puzzle they solved.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cc11d6aab91",
+   "text": "Others were not.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cb50e1a30a9",
+   "text": "Then the experimenter left the room for a few minutes, and the students were free to do whatever they wanted.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c53e357f6a5",
+   "text": "Read magazines.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "ca735e8c0c6",
+   "text": "Or keep playing with the puzzle.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c47951b0565",
+   "text": "The students who had been paid spent less time playing with the puzzle on their own than the ones who hadn't been paid.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c870f91128c",
+   "text": "The reward had turned the game into a job.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c24fa6be12d",
+   "text": "And once it was a job, they lost interest when no one was paying.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c3162699bb5",
+   "text": "The psychologist Teresa Amabile found something similar about creativity.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c3f240f4694",
+   "text": "In one study, she asked creative writers to write poems.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c57257b6315",
+   "text": "Before writing, some were asked to think about outside reasons for writing, like money, recognition, impressing teachers.",
+   "th": [
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cfa27066dc4",
+   "text": "Others thought about the inner joys of writing, like playing with words.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c1c5e52ebb3",
+   "text": "The poems written after thinking about outside rewards were judged, on average, as less creative.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "cb548be27e5",
+   "text": "The lesson isn't that money or recognition are bad.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c9b448a54cf",
+   "text": "It's that the creative spark tends to come from inside.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c0cc146b3f5",
+   "text": "From enjoyment, curiosity, play.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c11624f779e",
+   "text": "When we turn everything into a transaction, we risk smothering the very thing that makes our work original.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c5f4452c394",
+   "text": "The psychiatrist Stuart Brown, who spent decades studying play, went further.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cf5bb0c5312",
+   "text": "He argued that play is not optional for adults.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cd11045d876",
+   "text": "It's a biological need, like sleep.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c37d570d66e",
+   "text": "When it's missing for long enough, people tend to become rigid, joyless and less able to adapt.",
+   "th": [
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "ch8",
+   "card": "chapter",
+   "num": "VIII",
+   "title": "Why play makes you better",
+   "len": 4.2
+  },
+  {
+   "id": "c02d5b9683b",
+   "text": "So what exactly does play do that work alone doesn't?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c8ce1026629",
+   "text": "First, play lowers the stakes.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c0622843d09",
+   "text": "When you're playing, it doesn't matter if you fail.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c013a95a8e5",
+   "text": "You can try strange ideas, make mistakes, take wrong turns.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ca3253c51f4",
+   "text": "That freedom is exactly what you need to discover something new.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c292d8adfec",
+   "text": "Most original ideas look stupid at first.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c88c7514a6d",
+   "text": "In serious mode, you throw them away.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c2473f1f382",
+   "text": "In play mode, you follow them for a while to see what happens.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "c2b8ff09bcb",
+   "text": "Second, play keeps you coming back.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c01153dbea9",
+   "text": "You don't need discipline to play.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c1fb9b85fc0",
+   "text": "You want to do it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c7f78010c0b",
+   "text": "That's why the most productive people are often the ones who've found a way to make their work feel like a game.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf325299ebe",
+   "text": "They put in enormous hours, but it doesn't feel like suffering, because a part of it is fun.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "cfbb1cc1fe5",
+   "text": "Third, play connects unrelated things.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c80cfe50922",
+   "text": "Einstein's combinatory play.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cb9e6c0abf3",
+   "text": "Feynman's plate connected to electrons.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf1cdc9981f",
+   "text": "Fleming's paintings and his contaminated dish.",
+   "th": [
+    "lab",
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c1da0cf3f18",
+   "text": "Play lets the mind wander across boundaries that work would keep separate.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ca7215bbbbf",
+   "text": "And breakthroughs very often live exactly at those boundaries.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "ce3226eb71f",
+   "text": "And fourth, play protects you from burnout.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c697aa7c82a",
+   "text": "In the last video we talked about two kinds of passion.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf68225b3ac",
+   "text": "The harmonious kind that lifts you, and the obsessive kind that eats you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c5647ddb67c",
+   "text": "Play is one of the clearest signs of the harmonious kind.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cacfafd575e",
+   "text": "If you can still play with your work, it hasn't swallowed you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "ca80851f120",
+   "text": "When the play goes, that's often the first warning that something is going wrong.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  },
+  {
+   "id": "ch9",
+   "card": "chapter",
+   "num": "IX",
+   "title": "The magic circle",
+   "len": 4.2
+  },
+  {
+   "id": "c2b6ed54049",
+   "text": "Johan Huizinga had a beautiful idea about where play happens.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e9dd0201a",
+   "text": "He called it the magic circle.",
+   "th": [
+    "game"
+   ],
+   "big": "the magic circle",
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cfa7a186587",
+   "text": "When children start a game, something changes.",
+   "th": [
+    "game",
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c084d2735a5",
+   "text": "A patch of floor becomes lava.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "ce590e467d0",
+   "text": "A stick becomes a sword.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cbf05edd46d",
+   "text": "A line drawn in the dust becomes a border that cannot be crossed.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cd3fb5d7b52",
+   "text": "For as long as the game lasts, a separate little world exists, with its own rules, its own time and its own meaning.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cdbef0e76ac",
+   "text": "Huizinga saw this in every kind of play.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c56b68e6bba",
+   "text": "The chessboard, the stage, the sports field, the card table.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "ce237187eca",
+   "text": "Each one marks out a space where ordinary life is set aside for a while.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cdab22c5386",
+   "text": "Inside the magic circle, the normal pressures disappear.",
+   "th": [
+    "game",
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cd2d6a4f439",
+   "text": "It doesn't matter what your boss thinks, or what your bank balance is, or whether this will look good to anyone.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cc1d6bdcddf",
+   "text": "What matters is the game.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c92c98c36ed",
+   "text": "And that's exactly why people are so free and so inventive inside it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "c396a8371b1",
+   "text": "There's a scene in the film The Secret Life of Walter Mitty that captures this feeling.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c0614021fe7",
+   "text": "A photographer has waited days in the mountains for a rare snow leopard.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c0fabe6dd18",
+   "text": "When it finally appears in his lens, he doesn't take the picture.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c382764a10c",
+   "text": "He's asked why.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "spS017",
+   "speech": "S017",
+   "a": 0.0,
+   "b": 22.7,
+   "chap": 9
+  },
+  {
+   "id": "c3cda20090a",
+   "text": "That's what it's like inside the magic circle.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c6726dc65fb",
+   "text": "No audience.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c35ecfd8e81",
+   "text": "No distraction.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cba364da551",
+   "text": "You stay in it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cbcdf07420d",
+   "text": "You can build a magic circle for your own work.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c807451b422",
+   "text": "A particular desk, a particular hour, a particular notebook where you're allowed to try anything.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cda74b4464e",
+   "text": "Where nothing has to be useful yet.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c2f8aa02766",
+   "text": "Where failure is just part of the game.",
+   "th": [
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb27418eb2",
+   "text": "Some writers have a separate notebook for wild ideas.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c321773af0b",
+   "text": "Some engineers have a whiteboard where nothing gets erased and nothing gets judged.",
+   "th": [
+    "game",
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "cfa7cc0b1b9",
+   "text": "The point is to give your mind a place where it's safe to play.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.4
+  },
+  {
+   "id": "c0d982e1cc4",
+   "text": "Because a mind that never feels safe will only ever do what it already knows how to do.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 9,
+   "gap": 0.85
+  },
+  {
+   "id": "ch10",
+   "card": "chapter",
+   "num": "X",
+   "title": "The fear of looking foolish",
+   "len": 4.2
+  },
+  {
+   "id": "c17afe69909",
+   "text": "If play is so powerful, why do so many adults stop doing it?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c01807d8dfa",
+   "text": "Mostly, because we're afraid of looking foolish.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c8c09519d51",
+   "text": "Somewhere between childhood and adulthood, we learn that being serious is respectable, and being playful is not.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c1b01cc1a33",
+   "text": "We learn to perform competence.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e4896aa6c",
+   "text": "To always look like we know what we're doing.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb039352de",
+   "text": "To never try something we might be bad at, in front of other people.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c9638e78198",
+   "text": "Remember how Jung felt when he started building his stone village.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c4dc007ce00",
+   "text": "He was a respected doctor, in his late thirties, playing with stones like a ten year old.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cf1b2cbd613",
+   "text": "He felt that resistance.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c2fd37ad1bc",
+   "text": "And he did it anyway.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c06d41f03ba",
+   "text": "Feynman faced it too.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c871be4e9d4",
+   "text": "He went on to play with everything.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c7934f2d0c9",
+   "text": "He learned to pick locks and crack safes at Los Alamos, partly to show how poor the security was and partly just because it was fun.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c4cced842b9",
+   "text": "He played bongo drums.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "cb7881a89d4",
+   "text": "He learned to draw in his forties.",
+   "th": [
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c18f800671c",
+   "text": "Many people around him thought some of this was ridiculous.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c910e825997",
+   "text": "He didn't care.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c23a3f0bc34",
+   "text": "He had learned that his best ideas came when he was having fun.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "c7b2152d376",
+   "text": "On this channel we talk a lot about becoming a different person.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "ca43f98f4e9",
+   "text": "About acting as if, about the old self dying.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c0d8e6a80d9",
+   "text": "One of the bravest versions of that is becoming someone who is willing to play again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c9a54667a6f",
+   "text": "Someone who can be bad at something new.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c3b0b277cde",
+   "text": "Someone who can follow curiosity without needing it to be useful straight away.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ca701675a47",
+   "text": "The fear of looking foolish is the price of entry.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.4
+  },
+  {
+   "id": "c7f66799b05",
+   "text": "And the people who pay it are often the ones who end up looking like geniuses later.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 10,
+   "gap": 0.85
+  },
+  {
+   "id": "ch11",
+   "card": "chapter",
+   "num": "XI",
+   "title": "Play is not laziness",
+   "len": 4.2
+  },
+  {
+   "id": "c36f00fa75f",
+   "text": "Now, we need to be careful.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c64b9b71d92",
+   "text": "Because play can be misunderstood too.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "cf109e6cdde",
+   "text": "Play is not the same as scrolling.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "ce5f1943ac7",
+   "text": "It's not passive entertainment.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c7d049e8c33",
+   "text": "It's not escaping from life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c2487e1c3d7",
+   "text": "When you watch videos for three hours, you're not playing.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c01de2808f4",
+   "text": "You're consuming.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cc1352f0f5d",
+   "text": "Play is active.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c228063214b",
+   "text": "You're doing something.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c6d7d2da9bd",
+   "text": "Making, building, exploring, testing, imagining.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c8e991a0ef1",
+   "text": "Play is also not the opposite of hard work.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cb4acbe3f91",
+   "text": "Feynman's play with the wobbling plate involved serious mathematics.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c48a59b6a21",
+   "text": "Fleming's laboratory games still required years of training.",
+   "th": [
+    "lab",
+    "game"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c04f9901556",
+   "text": "Jung's stone building came from someone who had read and studied enormously.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c667287609d",
+   "text": "The greatest players are often also the hardest workers.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c9acc3d0754",
+   "text": "The difference is in the spirit of the work, not the amount.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c5434cff69f",
+   "text": "And play is not the same as having no direction.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "cc567783efa",
+   "text": "Even children's games have rules and goals.",
+   "th": [
+    "game",
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c683c53166e",
+   "text": "A playful mind still wants to understand something, make something, solve something.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c2be0c8b259",
+   "text": "It just holds that goal lightly.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c2c62996ed7",
+   "text": "It's willing to wander off the path for a while, because it trusts that the wandering might lead somewhere better.",
+   "th": [
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "c648aa39048",
+   "text": "So when we say great minds play, we don't mean they lounge around.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "c0fbd5eefaa",
+   "text": "We mean they work the way children play.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.4
+  },
+  {
+   "id": "ce0ede8c600",
+   "text": "Absorbed, curious, unafraid of mistakes, and more interested in the thing itself than in what anyone will think.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 11,
+   "gap": 0.85
+  },
+  {
+   "id": "ch12",
+   "card": "chapter",
+   "num": "XII",
+   "title": "How to play again",
+   "len": 4.2
+  },
+  {
+   "id": "cd34b920feb",
+   "text": "So how do you bring play back into your life and your work?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cd2a696c999",
+   "text": "Here are five ways to start.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c9becbae370",
+   "text": "The first is to ask Feynman's question.",
+   "th": [
+    "feynman",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cdc3e4a0f91",
+   "text": "Why did I used to enjoy this?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c4c518d2618",
+   "text": "Think back to when your work or your passion felt exciting.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c70335aa5d2",
+   "text": "What were you doing then?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cc1e0c362b4",
+   "text": "What were you free to try?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c71743a9596",
+   "text": "Often, the answer points straight at what you've lost.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cc8c9c39a75",
+   "text": "The second is to keep one useless project.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c732d94f5bf",
+   "text": "Something you do just because it's interesting, with no plan to make money from it, no audience, no goal beyond curiosity.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "ca6ebb80d77",
+   "text": "A strange question you want to explore.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c11f60b26e4",
+   "text": "A skill you want to try.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2c089e1f4",
+   "text": "A thing you want to build.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c4da88f487e",
+   "text": "Protect it from becoming productive.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c2d99875c07",
+   "text": "The third is to play inside your real work.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c7125bc0607",
+   "text": "Once a week, give yourself an hour to mess around.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c07b3d7ff52",
+   "text": "Try an approach you'd never normally try.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c5f52f2b88f",
+   "text": "Combine two ideas that don't seem to belong together.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c90bc76f5c2",
+   "text": "Ask what if, and follow the answer, even if it seems silly.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cdea129aaa8",
+   "text": "That's Einstein's combinatory play, made practical.",
+   "th": [
+    "einstein"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "cd0843aa958",
+   "text": "The fourth is to use your hands.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cedbfd670fd",
+   "text": "Jung built with stones, painted and carved.",
+   "th": [
+    "stones",
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cd3a3f05464",
+   "text": "Feynman drew and drummed.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c7647521a3f",
+   "text": "When your head is stuck, move your body or make something physical.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "cc7e34081e7",
+   "text": "It often unlocks thinking in a way that staring at a screen never will.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "c56dee11bc7",
+   "text": "And the fifth is to let yourself be bad.",
+   "th": [
+    "quiet"
+   ],
+   "big": "let yourself be bad",
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c9e23eebd51",
+   "text": "Pick up something you've never done.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c697da815cd",
+   "text": "An instrument, a sport, a language, a craft.",
+   "th": [
+    "music"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c02852598cc",
+   "text": "Let yourself be a beginner.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c25123a66fb",
+   "text": "The Shaolin master Shi Heng Yi describes this better than almost anyone.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "spS018",
+   "speech": "S018",
+   "a": 0.0,
+   "b": 18.9,
+   "chap": 12
+  },
+  {
+   "id": "c222e1cb20b",
+   "text": "Empty the cup.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.4
+  },
+  {
+   "id": "c47d2bb2b70",
+   "text": "The willingness to be bad at something is the doorway back to play.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 12,
+   "gap": 0.85
+  },
+  {
+   "id": "ch13",
+   "card": "chapter",
+   "num": "XIII",
+   "title": "Piddling around",
+   "len": 4.2
+  },
+  {
+   "id": "cd14de7e235",
+   "text": "Let's come back to the cafeteria at Cornell.",
+   "th": [
+    "feynman"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "cf422e19e7a",
+   "text": "A burnt-out young physicist watches a plate spin through the air.",
+   "th": [
+    "feynman",
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "cf4baccdf16",
+   "text": "He's not looking for a breakthrough.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c8225c00538",
+   "text": "He's not trying to be productive.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c258694c68b",
+   "text": "He's just curious.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c752ff6a86a",
+   "text": "So he plays.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "ce526f179d3",
+   "text": "And that piece of piddling around leads to a Nobel Prize.",
+   "th": [
+    "feynman",
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "c5ebb5f4fe1",
+   "text": "Einstein riding a beam of light in his imagination.",
+   "th": [
+    "einstein",
+    "nature"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "cc64e379284",
+   "text": "Fleming painting with bacteria and noticing a strange mould.",
+   "th": [
+    "lab",
+    "studio"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "cb228961a86",
+   "text": "Jung building a stone village by the lake when his life had fallen apart.",
+   "th": [
+    "stones"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c0dfba37cc4",
+   "text": "Again and again, the turning points in great lives came not from grinding harder, but from playing again.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "c943583f5e1",
+   "text": "The grind will tell you there's no time for play.",
+   "th": [
+    "grind"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c1764cdc06c",
+   "text": "That you need to be serious, focused, disciplined every hour of the day.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c5d3f08fd86",
+   "text": "And discipline matters.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c81144c6fc5",
+   "text": "But without play, discipline turns into a cage.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c1816ac7fe2",
+   "text": "You keep working, and the work stops giving anything back.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "cb25baf339a",
+   "text": "So take your play back.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "cf9197a7bd9",
+   "text": "Not instead of the work, but inside it, and alongside it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c728d876eb1",
+   "text": "Follow your curiosity.",
+   "th": [
+    "curious"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c8202544670",
+   "text": "Try silly things.",
+   "th": [
+    "fool"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.4
+  },
+  {
+   "id": "c1e900acddf",
+   "text": "Let yourself be a beginner again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "cdb0779bbbc",
+   "text": "Because the secret weapon of great minds was never that they took everything more seriously than everyone else.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "cf1fbbd587a",
+   "text": "It's that they never forgot how to play.",
+   "th": [
+    "quiet"
+   ],
+   "big": "never forgot how to play",
+   "red": false,
+   "chap": 13,
+   "gap": 0.85
+  },
+  {
+   "id": "c9149d06a08",
+   "text": "So tell me.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 14,
+   "gap": 0.4
+  },
+  {
+   "id": "cc5723af040",
+   "text": "What's one thing you used to love doing just for the fun of it, that you stopped doing when life got serious?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 14,
+   "gap": 0.4
+  },
+  {
+   "id": "c64946ecfb8",
+   "text": "Write it in the comments.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 14,
+   "gap": 0.4
+  },
+  {
+   "id": "c43f44ae3df",
+   "text": "And then, this week, go and do it again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 14,
+   "gap": 0.4
+  },
+  {
+   "id": "c6a8fe75056",
+   "text": "Just to play.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 14,
+   "gap": 0.85
+  }
+ ]
+}
