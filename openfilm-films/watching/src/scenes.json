@@ -1,0 +1,1586 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "The witness",
+   "len": 4.2
+  },
+  {
+   "id": "c3ce2ed14b9",
+   "text": "Somewhere in the future, there's a man watching every choice you make today.",
+   "th": [
+    "future",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c1f1b15d763",
+   "text": "He's you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c4fe9f6542e",
+   "text": "Five years from now, ten years from now.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd5d17c8402",
+   "text": "He's living with the results of what you're doing right now.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c11ad32e40f",
+   "text": "The hours you spend.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf55166c257",
+   "text": "The habits you build.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c565bb41683",
+   "text": "The promises you keep, and the ones you break.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c0baef9b6c6",
+   "text": "When you hit snooze for the third time, he feels it.",
+   "th": [
+    "target",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd0701a8915",
+   "text": "When you skip the work you said you'd do, he pays for it.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ce7c84a4dce",
+   "text": "When you choose the hard thing, the uncomfortable thing, the thing nobody sees, he's the one who gets to enjoy it.",
+   "th": [
+    "discipline",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c3be8595f14",
+   "text": "Most of us live as if that man doesn't exist.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c6f13b9db42",
+   "text": "As if tomorrow will somehow take care of itself.",
+   "th": [
+    "dawn",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ca3022205eb",
+   "text": "But he's real.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c97f48d860c",
+   "text": "And this video is about one idea.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c12ffff6a02",
+   "text": "Live today as if the man you're becoming is watching you.",
+   "th": [
+    "future",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c10452d5817",
+   "text": "Because in a very real sense, he is.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "A stranger in the future",
+   "len": 4.2
+  },
+  {
+   "id": "c299760b897",
+   "text": "Here's something strange that psychologists have found.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c66788b7adf",
+   "text": "Most of us don't really feel connected to our future selves.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c0e652bc22c",
+   "text": "In two thousand and nine, the psychologist Hal Hershfield and his colleagues scanned people's brains while they thought about themselves now, about other people, and about themselves ten years in the future.",
+   "th": [
+    "study",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd11c5d8a07",
+   "text": "When people thought about their future selves, the brain activity looked less like thinking about themselves and more like thinking about someone else.",
+   "th": [
+    "study",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c7f9eae1b3c",
+   "text": "For many people, the future self is treated almost like a stranger.",
+   "th": [
+    "mirror",
+    "future"
+   ],
+   "big": "a stranger",
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "cec74f8a948",
+   "text": "And that explains a lot.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c6ca7c0ee9a",
+   "text": "Why would you sacrifice tonight's comfort for a stranger?",
+   "th": [
+    "mirror",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c62c0a1bab8",
+   "text": "Why would you save money, train your body or study for a man you don't really know?",
+   "th": [
+    "study",
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c6c87cae830",
+   "text": "But Hershfield found something hopeful, too.",
+   "th": [
+    "study"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ced860173a4",
+   "text": "In another study, people were shown realistic, aged images of their own faces, what they might look like decades from now.",
+   "th": [
+    "study",
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c21c55850bd",
+   "text": "Afterwards, they chose to put more money aside for the future than people who saw only their current faces.",
+   "th": [
+    "study",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd7ba731296",
+   "text": "Once the future self became vivid and real, people started taking care of him.",
+   "th": [
+    "mirror",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "cb90f50b90a",
+   "text": "The lesson is simple.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c47a638c1af",
+   "text": "The more clearly you see the man you're becoming, the more you'll act on his behalf.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "Seneca's watcher",
+   "len": 4.2
+  },
+  {
+   "id": "c40f45054e3",
+   "text": "Two thousand years ago, Seneca gave his friend Lucilius a piece of advice that works exactly the same way.",
+   "th": [
+    "seneca",
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cb5124673a9",
+   "text": "He told him to choose a person of high character, someone he truly admired, and to keep that person always before his eyes.",
+   "th": [
+    "father",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cbcca255916",
+   "text": "To live as if that person were watching him, and to act as if they could see everything he did.",
+   "th": [
+    "father",
+    "watch"
+   ],
+   "big": "as if he were watching",
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c41a5e37589",
+   "text": "Seneca believed that most wrongdoing disappears when there's a witness.",
+   "th": [
+    "seneca"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c67ebb6eefe",
+   "text": "We behave better when someone we respect is looking.",
+   "th": [
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c8de83e83a1",
+   "text": "So, he said, give yourself a witness.",
+   "th": [
+    "seneca",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c8eeb341d31",
+   "text": "Even an imagined one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cf1ff221be5",
+   "text": "Now imagine taking Seneca's advice one step further.",
+   "th": [
+    "seneca"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1349293f2b",
+   "text": "What if the person watching you isn't a philosopher from history, but the best version of yourself?",
+   "th": [
+    "seneca",
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cc0e74eac60",
+   "text": "The man you're trying to become.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cf7c5ec3c82",
+   "text": "The one who has already built the life you want, who has the discipline, the calm, the strength.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c4cb2bfb3a4",
+   "text": "Every morning, he's there.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cea7813c33e",
+   "text": "Every choice, he sees.",
+   "th": [
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c9c35953f4a",
+   "text": "And he's not judging you with contempt.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cefd0a3d494",
+   "text": "He's hoping.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c7c2e9cd1db",
+   "text": "Hoping that today, you'll give him something to work with.",
+   "th": [
+    "discipline"
+   ],
+   "big": "give him something",
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c82c012cfe1",
+   "text": "This is very different from living for other people's eyes.",
+   "th": [
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c0f2ef304e5",
+   "text": "Other people judge you by who you were yesterday.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cb4add9d9fb",
+   "text": "They remember your old habits, your old mistakes, your old self.",
+   "th": [
+    "discipline",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c9f6fa09f24",
+   "text": "The man you're becoming only cares about one thing.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c40072987d9",
+   "text": "What you do next.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cad92a6d50a",
+   "text": "He's the one witness who's completely on your side, and the only one whose opinion of you will one day become your life.",
+   "th": [
+    "seneca"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "You can't hit what you can't see",
+   "len": 4.2
+  },
+  {
+   "id": "c6a7c29a54d",
+   "text": "But you can't be watched by someone you can't picture.",
+   "th": [
+    "mirror",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c81f38fa6c6",
+   "text": "If your future self is just a vague feeling, a blur of \"someday I'll be better\", he can't guide you.",
+   "th": [
+    "future",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c0dba64e888",
+   "text": "He has no face.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cf9e016768e",
+   "text": "No standards.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ccfde00f959",
+   "text": "No life you can point to.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cfcf6d29908",
+   "text": "So the first step is to see him clearly.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c159a50112b",
+   "text": "Brian Tracy, who spent decades teaching people about goals and achievement, put it like this.",
+   "th": [
+    "target",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "spS002",
+   "speech": "S002",
+   "a": 13.3,
+   "b": 25.6,
+   "chap": 4
+  },
+  {
+   "id": "c7429d3fac0",
+   "text": "You can't hit a target you can't see.",
+   "th": [
+    "target"
+   ],
+   "big": "you can't hit what you can't see",
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c7b15c5203a",
+   "text": "And you can't become a man you can't picture.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cf0b8a8b102",
+   "text": "So picture him.",
+   "th": [
+    "target",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c8f0347ec4b",
+   "text": "How does he wake up?",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "caba2e6769e",
+   "text": "How does he speak?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4e446cec87",
+   "text": "What does he do with his evenings?",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c768caaf09d",
+   "text": "How does he treat people?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c18debdd0a1",
+   "text": "What does his body look like?",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4ca2f91fbd",
+   "text": "What does his work look like?",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c68defbd957",
+   "text": "What does he refuse to tolerate anymore?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c00eaf0f31c",
+   "text": "The more detail you give him, the more real he becomes.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cd118576ec5",
+   "text": "And the more real he is, the harder it gets to let him down.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Protect him",
+   "len": 4.2
+  },
+  {
+   "id": "c5989b3a4f3",
+   "text": "There's one more thing about the man you're becoming.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cb662358d00",
+   "text": "Other people often can't see him.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ccf3c132d9c",
+   "text": "They see who you are now.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c509044e5ca",
+   "text": "Who you've always been.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c2fe76e17d3",
+   "text": "And when you start acting like someone new, some of them will doubt you.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cf54d7763b8",
+   "text": "Some will laugh.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c4e32029e52",
+   "text": "Some will tell you, gently or not, that it's not realistic.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c25e40067d3",
+   "text": "There's a scene in the film The Pursuit of Happyness where a father, who has almost nothing, tells his young son something every one of us needs to hear.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "spS029",
+   "speech": "S029",
+   "a": 0.0,
+   "b": 28.4,
+   "chap": 5
+  },
+  {
+   "id": "c4386f940c8",
+   "text": "The man you're becoming is fragile at first.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cabe91cbff4",
+   "text": "He exists mostly in your head, and in a few small habits.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c3572170d78",
+   "text": "If you let every doubter take a swing at him, he won't survive.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c0badf0488c",
+   "text": "So protect him.",
+   "th": [
+    "father"
+   ],
+   "big": "protect him",
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c616cce6649",
+   "text": "Not by arguing with people.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ccf96042905",
+   "text": "By quietly keeping your promises to him, day after day, until he's strong enough that nobody's doubt can touch him.",
+   "th": [
+    "father",
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Living under his eyes",
+   "len": 4.2
+  },
+  {
+   "id": "c83ca3cc8b8",
+   "text": "So how do you actually live this?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c51f94fca85",
+   "text": "Here are three simple practices, and one way to end each day.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c1e212f3034",
+   "text": "The first is the morning question.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cbeb8c6724d",
+   "text": "Before you check your phone, ask yourself: what would the man I'm becoming do today?",
+   "th": [
+    "dawn",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cae21bd7856",
+   "text": "Not the whole plan.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cecab870a34",
+   "text": "Just today.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c2a5c418d37",
+   "text": "One workout.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c08e7f5c736",
+   "text": "One hour of focused work.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c78d1b0ca4a",
+   "text": "One hard conversation.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c63ab3e83bd",
+   "text": "One thing he'd be proud of.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5ce4b6599c",
+   "text": "Then do it before the day takes over.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c00186d7828",
+   "text": "The second is the decision test.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c9c6c64cb91",
+   "text": "When you're stuck between the easy choice and the right one, picture him watching.",
+   "th": [
+    "target",
+    "mirror"
+   ],
+   "big": "watching",
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c598ab5bbdf",
+   "text": "Not with anger.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c36f164738d",
+   "text": "With quiet expectation.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8081bbb54b",
+   "text": "Ask: will he thank me for this, or will he have to clean it up?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca74a024f8e",
+   "text": "Most of the time, you'll know the answer instantly.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c0bd59feefb",
+   "text": "The third is a letter from the future.",
+   "th": [
+    "letter",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c44bbea3b34",
+   "text": "Once, sit down and write a letter from the man you'll be in five years, addressed to you today.",
+   "th": [
+    "letter",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce11ba6c567",
+   "text": "Let him tell you what he's grateful you started.",
+   "th": [
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cdbd1e72949",
+   "text": "What he wishes you'd stopped sooner.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c27cf4c2f49",
+   "text": "What he needs you to protect.",
+   "th": [
+    "father"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c11bc9c0b5c",
+   "text": "Keep that letter.",
+   "th": [
+    "letter"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c88ebaeeec7",
+   "text": "Read it when you're about to give up.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c5f012fb5f0",
+   "text": "And at night, close the loop.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3fe350a8b8",
+   "text": "Seneca reviewed his whole day every evening before sleep.",
+   "th": [
+    "seneca",
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c0ff7dd6b2e",
+   "text": "You can ask one simpler question.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca303c0d497",
+   "text": "Did I give him something today?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c21ef7bfee5",
+   "text": "Even one brick.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c92f7cfe240",
+   "text": "A kept promise, a finished task, a temptation refused.",
+   "th": [
+    "discipline",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c69ecfb63e3",
+   "text": "If the answer is yes, sleep well.",
+   "th": [
+    "dawn"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cbe57626951",
+   "text": "If it's no, don't punish yourself.",
+   "th": [
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c7ab9d37ba1",
+   "text": "Just decide what tomorrow's brick will be.",
+   "th": [
+    "dawn",
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c3f1413f9ef",
+   "text": "None of this is about being perfect.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb11423116d",
+   "text": "You'll let him down sometimes.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3f688c80ba",
+   "text": "Everybody does.",
+   "th": [
+    "discipline"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c7677d8a0da",
+   "text": "What matters is that you keep coming back to him, keep choosing in his direction, more often than not.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "He's waiting",
+   "len": 4.2
+  },
+  {
+   "id": "ce649810cfe",
+   "text": "Carl Jung believed that inside every person is a larger self, a wholeness we're slowly growing into over a lifetime.",
+   "th": [
+    "father",
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cd9352ef6a7",
+   "text": "Not a stranger, but the fullest version of who we already are.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "ce146c1752f",
+   "text": "In a way, that's the man who's watching you.",
+   "th": [
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c4df29f43e9",
+   "text": "He isn't someone else.",
+   "th": [
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c592839e9eb",
+   "text": "He's you, finished.",
+   "th": [
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c3315d9b353",
+   "text": "And everything you do today is either building him, or keeping him waiting.",
+   "th": [
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "cf61b004963",
+   "text": "So tomorrow morning, when you open your eyes, remember that he's there.",
+   "th": [
+    "dawn",
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cd0a24659a8",
+   "text": "Watching.",
+   "th": [
+    "watch"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cd86b083b42",
+   "text": "Hoping.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cda6cc09b50",
+   "text": "Counting on you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c57e04b1404",
+   "text": "Give him something to be grateful for.",
+   "th": [
+    "self"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c2e16e1ff19",
+   "text": "Write in the comments one thing the man you're becoming will thank you for doing today.",
+   "th": [
+    "letter",
+    "future"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf89ee76bc1",
+   "text": "Then go and do it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  }
+ ]
+}
