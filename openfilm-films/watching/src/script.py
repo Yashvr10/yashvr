@@ -55,6 +55,8 @@ for para in open("src/narration.txt").read().strip().split("\n"):
         last = i == len(sents) - 1
         S.append(dict(id="c" + hashlib.sha1(t.encode()).hexdigest()[:10], text=t, th=theme(t), big=big(t), red=False, chap=ch,
                       gap=round((0.85 if last else 0.4) * (1.0), 2)))
+for x in S:                                                   # real pauses between the closing fragments (chapter 7)
+    if x.get("text") in ("So tomorrow morning, when you open your eyes, remember that he's there.", "Watching.", "Hoping.", "Counting on you."): x["gap"] = 1.1
 json.dump(dict(scenes=S), open("src/scenes.json", "w"), indent=1, ensure_ascii=False)
 lines = {x["id"]: x["text"] for x in S if "text" in x}
 json.dump(lines, open("src/lines.json", "w"), indent=1, ensure_ascii=False)
