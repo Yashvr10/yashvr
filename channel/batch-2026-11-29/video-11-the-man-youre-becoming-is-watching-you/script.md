@@ -1,6 +1,6 @@
 # The Man You're Becoming Is Watching You
 
-Format: 16:9, 1920x1080. Target length: 8–12 min (about 1,320 narrated words plus about 40 s of speech clips, so about 10 min). Narration only under the headings; these header notes are not read.
+Format: 16:9, 1920x1080. Target length: 8–12 min (about 1,245 narrated words plus about 40 s of speech clips, so about 9.5 min). Narration only under the headings; these header notes are not read.
 SPEECH CLIPS: lines starting with "> [SPEECH" are NOT narrated. Play that clip from the owner's speeches library (channel/speeches) with its original sound, cut on the given word times, then continue the narration.
 One idea: **live today as if the man you're becoming is watching every choice you make, because in a real sense, he is.**
 Sources: Seneca, Letters 11 (keep a person of high character before your eyes "as if he were watching you"); Hal Ersner-Hershfield et al., "Saving for the future self", Social Cognitive and Affective Neuroscience (2009); Hal Hershfield et al., "Increasing saving behavior through age-progressed renderings of the future self", Journal of Marketing Research (2011); C. G. Jung on the Self; Seneca, On Anger 3.36 (evening review).
