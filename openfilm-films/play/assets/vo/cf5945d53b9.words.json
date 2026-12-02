@@ -2,31 +2,31 @@
 {
 "word": "Just",
 "start": 0.0,
-"end": 0.22
+"end": 0.24
 },
 {
 "word": "creating,",
-"start": 0.22,
+"start": 0.24,
 "end": 0.72
 },
 {
 "word": "for",
 "start": 0.72,
-"end": 1.2
+"end": 1.06
 },
 {
 "word": "its",
-"start": 1.2,
-"end": 1.38
+"start": 1.06,
+"end": 1.28
 },
 {
 "word": "own",
-"start": 1.38,
-"end": 1.54
+"start": 1.28,
+"end": 1.44
 },
 {
 "word": "sake.",
-"start": 1.54,
-"end": 1.88
+"start": 1.44,
+"end": 1.84
 }
 ]

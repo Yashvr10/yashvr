@@ -2,21 +2,21 @@
 {
 "word": "Work",
 "start": 0.0,
-"end": 0.24
+"end": 0.22
 },
 {
 "word": "harder",
-"start": 0.24,
-"end": 0.48
+"start": 0.22,
+"end": 0.64
 },
 {
 "word": "than",
-"start": 0.48,
-"end": 0.72
+"start": 0.64,
+"end": 0.86
 },
 {
 "word": "everyone.",
-"start": 0.72,
-"end": 1.18
+"start": 0.86,
+"end": 1.32
 }
 ]

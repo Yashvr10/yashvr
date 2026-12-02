@@ -2,26 +2,26 @@
 {
 "word": "Feynman's",
 "start": 0.0,
-"end": 0.58
+"end": 0.98
 },
 {
 "word": "plate",
-"start": 0.58,
-"end": 0.66
+"start": 0.98,
+"end": 1.18
 },
 {
 "word": "connected",
-"start": 0.66,
-"end": 0.94
+"start": 1.18,
+"end": 1.54
 },
 {
 "word": "to",
-"start": 0.94,
-"end": 1.16
+"start": 1.54,
+"end": 1.78
 },
 {
 "word": "electrons.",
-"start": 1.16,
-"end": 1.64
+"start": 1.78,
+"end": 2.28
 }
 ]
