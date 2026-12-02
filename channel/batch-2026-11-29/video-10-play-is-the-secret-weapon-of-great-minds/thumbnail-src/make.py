@@ -14,7 +14,7 @@ random.seed(4)
 y=-int(rowh*0.35); r=0
 while y<H:
     col=(235,235,235) if r%2==0 else (120,120,120)
-    x=-random.randint(0,int(uw))
+    x=int(sys.argv[4]) if len(sys.argv)>4 else 0
     while x<W: d.text((x,y-bb[1]),unit,font=f,fill=col); x+=uw
     y+=rowh; r+=1
 # halftone-ish texture on the text
