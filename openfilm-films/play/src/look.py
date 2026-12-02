@@ -1,5 +1,5 @@
 # Look for "Why Believing in Yourself Feels So Lonely": every picture made 1920x1080 without cutting off a face, then a warm,
-# dark, slightly contrasty grade with film grain (black-and-white prints stay black and white).
+# dark, slightly contrasty grade, no grain (owner, 2026-12-02; black-and-white prints stay black and white).
 #   faces     found with OpenCV's YuNet detector (src/models, from opencv_zoo, MIT licence), plus the Haar frontal and
 #             profile cascades as a back-up; each face gets room above (hair, hat) and below (chin, collar).
 #   wide      pictures (wider than 16:9) lose only their sides, and the crop is slid to keep every face in.
@@ -78,9 +78,7 @@ for k in sorted({k for v in P.values() for k in v if not k.startswith(("j-", "b-
     a = np.asarray(c).astype(np.float32) / 255
     if not bw: a = a * np.array([1.04, 0.99, 0.90])                            # warm
     a = a * 0.86                                                               # dark
-    rng = np.random.default_rng(abs(hash(k)) % 9999)
-    n = cv2.resize(rng.normal(0, 0.075, (540, 960)).astype(np.float32), (FW, FH))[..., None]
-    a = np.clip(a + n * (0.5 + 0.5 * (1 - a.mean(2, keepdims=True))), 0, 1)
+    a = np.clip(a, 0, 1)
     Image.fromarray((a * 255).astype(np.uint8)).save(f"assets/photos169/{k}.jpg", quality=88)
     print(k, how, nf, flush=True)
 json.dump(F, open("src/framing.json", "w"), indent=1)

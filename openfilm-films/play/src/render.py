@@ -8,7 +8,8 @@
 #     phrases as a whole caption in yellow;
 #   - chapter cards in the owner's 2026-12-02 style (src/chapter_card.py): red Anton capitals, letters flickering in one by
 #     one; no sound effect on a chapter;
-#   - look: the owner's clips keep their colour, gently muted, with film grain; the film inset on black, rounded corners.
+#   - look: the owner's clips keep their colour, gently muted, with film grain; paintings and cards have no grain
+#     (owner, 2026-12-02); the film inset on black, rounded corners.
 # Music: Kevin MacLeod (CC BY 4.0).
 #   python3 src/render.py plan | audio | shots [i0 i1] | part n i0 i1 | mux OUT n
 import json, os, re, sys, random, subprocess
@@ -26,12 +27,12 @@ MUSIC = [(1, ["bittersweet.mp3", "ossuary-air.mp3"]), (3, ["dreamer.mp3", "heali
 MV = 0.40; DUCK = 0.25                 # music level under a speech clip, relative; LUFS = -15
 PAINT_ONLY = {"feynman", "einstein", "lab", "stones"}   # history: always paintings
 WARM = set()
-ALIAS = {"quiet": ["quiet", "nature", "o:night", "n:quiet"], "game": ["game", "child", "fool"], "child": ["child", "game"],
-         "feynman": ["feynman", "lab", "study"], "einstein": ["einstein", "music", "study"], "lab": ["lab", "feynman", "l:science"],
-         "stones": ["stones", "nature", "child"], "studio": ["studio", "music"], "study": ["study", "curious", "n:study"],
-         "grind": ["grind", "o:grief", "c:burden", "n:workshop"], "fool": ["fool", "game"], "music": ["music", "studio"],
-         "nature": ["nature", "stones", "c:road"], "curious": ["curious", "study", "l:learning"]}
-LIB = {"o": "../old-self", "c": "../chosen-one", "l": "../think-in-loops-art", "n": "../never-explain"}
+ALIAS = {"quiet": ["quiet", "nature"], "game": ["game", "child", "fool"], "child": ["child", "game"],
+         "feynman": ["feynman", "lab", "study"], "einstein": ["einstein", "music", "study"], "lab": ["lab", "feynman"],
+         "stones": ["stones", "nature", "child"], "studio": ["studio", "music"], "study": ["study", "curious"],
+         "grind": ["grind"], "fool": ["fool", "game"], "music": ["music", "studio"],
+         "nature": ["nature", "stones"], "curious": ["curious", "study"]}
+LIB = {}   # only this film's own (grain-free) paintings; the older films' pictures have grain baked in
 NAMES = {"I", "I'm", "I've", "I'd", "I'll", "Richard", "Feynman", "Albert", "Einstein", "Jacques", "Hadamard", "Carl", "Jung",
          "Johan", "Huizinga", "Homo", "Ludens", "Friedrich", "Schiller", "Edward", "Deci", "Teresa", "Amabile", "Cornell", "Freud",
          "Bob", "Ross", "Zurich", "Princeton", "Nobel", "Prize", "Mozart", "Los", "Alamos", "Bollingen", "Stuart", "Brown"}
@@ -286,7 +287,7 @@ def video(out):
     ass(); frame_png(); fonts = os.path.abspath("fonts")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-f", "concat", "-safe", "0", "-i", f"{R}/shots.txt", "-i", f"{R}/sound.wav",
         "-loop", "1", "-i", f"{R}/frame.png",
-        "-filter_complex", f"[0:v]noise=alls=6:allf=t+u,noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,subtitles={R}/captions.ass:fontsdir={fonts},"
+        "-filter_complex", f"[0:v]noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,subtitles={R}/captions.ass:fontsdir={fonts},"
                            f"scale=1824:1026,pad=1920:1080:48:27:black[p];[p][2:v]overlay=shortest=1[v]",
         "-map", "[v]", "-map", "1:a", "-r", str(FPS), "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "2200k", "-bufsize", "4400k",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out])
@@ -300,7 +301,7 @@ def part(n, i0, i1):
     open(f"{R}/part{n}.txt", "w").write("\n".join(lst) + "\n")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-stats", "-f", "concat", "-safe", "0", "-i", f"{R}/part{n}.txt",
         "-loop", "1", "-i", f"{R}/frame.png",
-        "-filter_complex", f"[0:v]setpts=PTS+{t0}/TB,noise=alls=6:allf=t+u,noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,"
+        "-filter_complex", f"[0:v]setpts=PTS+{t0}/TB,noise=alls=10:allf=t:enable='{clip_spans()}',vignette=PI/5,"
                            f"subtitles={R}/captions.ass:fontsdir={fonts},setpts=PTS-STARTPTS,"
                            f"scale=1824:1026,pad=1920:1080:48:27:black[p];[p][1:v]overlay=shortest=1[v]",
         "-map", "[v]", "-r", str(FPS), "-c:v", "libx264", "-preset", "fast", "-crf", "21", "-maxrate", "2000k", "-bufsize", "4000k",
