@@ -21,3 +21,4 @@
   > [SPEECH Sxxx · source · in to out s · "quoted words"], keep each to about 20-30 s, set used_in, never reuse a clip.
 - Length (owner, 2 Dec 2026): "From now on each video should be 8-12 min long". Scripts target about 1,200-1,650
   narrated words (about 145 words a minute), counting any speech clips in the running time. Fewer chapters (6-8), one idea.
+  When briefing OpenFilm, copy each clip's reel link from index.json "url" (never retype ids; two mix-ups happened).
