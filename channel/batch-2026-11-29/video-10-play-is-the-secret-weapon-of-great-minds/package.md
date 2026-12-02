@@ -37,3 +37,4 @@ play is the secret weapon of great minds, great minds, how geniuses think, combi
 
 ## Upload
 - Scheduled via Metricool on 2 Dec 2026 for 22:27 IST: public, 720p, thumbnail.jpg, Education, synthetic content declared, all credits included. Metricool post id 451278729.
+- PUBLISHED 2 Dec 2026 (22:28 IST): https://www.youtube.com/watch?v=pNYqkwagWww
