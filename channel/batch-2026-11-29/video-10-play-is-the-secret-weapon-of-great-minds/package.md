@@ -1,4 +1,4 @@
-# Package: video 10 (thumbnail: owner supplies)
+# Package: video 10 (thumbnail: thumbnail.jpg, red duotone laughing man over rows of "IT'S ALL A GAME", in the style of the owner's reference)
 
 ## Title (pick one; A is recommended)
 A. Play Is the Secret Weapon of Great Minds
