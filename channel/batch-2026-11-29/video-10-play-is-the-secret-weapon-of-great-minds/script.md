@@ -134,7 +134,7 @@ Inside the magic circle, the normal pressures disappear. It doesn't matter what 
 
 There's a scene in the film The Secret Life of Walter Mitty that captures this feeling. A photographer has waited days in the mountains for a rare snow leopard. When it finally appears in his lens, he doesn't take the picture. He's asked why.
 
-> [SPEECH S017 · The Secret Life of Walter Mitty (2013), Sean Penn · 0.00 to 22.70 s · "If I like a moment, ... personally, I don't like to have the distraction ... So I stay in it. Beautiful things don't ask for attention."]
+> [SPEECH S017 · The Secret Life of Walter Mitty (2013), Sean Penn · 0.00 to 22.70 s · "If I like a moment, I mean me, personally, I don't like to have the distraction of the camera ... So I stay in it. ... Beautiful things don't ask for attention."]
 
 That's what it's like inside the magic circle. No audience. No distraction. You stay in it.
 
