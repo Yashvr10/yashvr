@@ -1,11 +1,162 @@
 {
  "_note": "Themes for the owner's clips for video 11 (sent 2026-12-02, cleaned by ../_clips11/src/clips.py).",
- "01": {"th": ["discipline", "study", "quiet"]}, "02": {"th": ["father", "self"]}, "03": {"th": ["future", "dawn"]},
- "04": {"th": ["quiet", "watch", "mirror"]}, "05": {"th": ["father", "quiet"]}, "06": {"th": ["future", "self", "quiet"]},
- "07": {"th": ["watch", "mirror", "self"]}, "08": {"th": ["mirror", "watch"]}, "09": {"th": ["dawn", "future"]},
- "11": {"th": ["letter", "mirror"]}, "12": {"th": ["dawn", "future", "quiet"]}, "13": {"th": ["future", "quiet"]},
- "14": {"th": ["dawn", "future", "target"]}, "15": {"th": ["watch", "future", "self"]}, "16": {"th": ["quiet", "watch"]},
- "17": {"th": ["future", "self", "target"]}, "18": {"th": ["watch", "self"]}, "19": {"th": ["quiet", "dawn"]},
- "20": {"th": ["future", "quiet"]}, "21": {"th": ["mirror", "self"]}, "22": {"th": ["watch", "quiet"]},
- "23": {"th": ["quiet", "future"]}, "24": {"th": ["watch", "future", "father"]}, "25": {"th": ["quiet", "letter"]}
+ "01": {
+  "th": [
+   "discipline",
+   "study",
+   "quiet"
+  ]
+ },
+ "02": {
+  "th": [
+   "father",
+   "self"
+  ]
+ },
+ "03": {
+  "th": [
+   "future",
+   "dawn"
+  ]
+ },
+ "04": {
+  "th": [
+   "quiet",
+   "watch",
+   "mirror"
+  ]
+ },
+ "05": {
+  "th": [
+   "father",
+   "quiet"
+  ]
+ },
+ "06": {
+  "th": [
+   "future",
+   "self",
+   "quiet"
+  ]
+ },
+ "07": {
+  "th": [
+   "watch",
+   "mirror",
+   "self"
+  ]
+ },
+ "08": {
+  "th": [
+   "mirror",
+   "watch"
+  ]
+ },
+ "09": {
+  "th": [
+   "dawn",
+   "future"
+  ]
+ },
+ "11": {
+  "th": [
+   "letter",
+   "mirror"
+  ]
+ },
+ "12": {
+  "th": [
+   "dawn",
+   "future",
+   "quiet"
+  ]
+ },
+ "13": {
+  "th": [
+   "future",
+   "quiet"
+  ]
+ },
+ "14": {
+  "th": [
+   "dawn",
+   "future",
+   "target"
+  ]
+ },
+ "15": {
+  "th": [
+   "watch",
+   "future",
+   "self"
+  ]
+ },
+ "16": {
+  "th": [
+   "quiet",
+   "watch"
+  ]
+ },
+ "17": {
+  "th": [
+   "future",
+   "self",
+   "target"
+  ]
+ },
+ "18": {
+  "th": [
+   "watch",
+   "self"
+  ]
+ },
+ "19": {
+  "th": [
+   "quiet",
+   "dawn"
+  ]
+ },
+ "20": {
+  "th": [
+   "future",
+   "quiet"
+  ]
+ },
+ "21": {
+  "th": [
+   "mirror",
+   "self"
+  ]
+ },
+ "22": {
+  "th": [
+   "watch",
+   "quiet"
+  ]
+ },
+ "23": {
+  "th": [
+   "quiet",
+   "future"
+  ]
+ },
+ "24": {
+  "th": [
+   "watch",
+   "future",
+   "father"
+  ]
+ },
+ "25": {
+  "th": [
+   "quiet",
+   "letter"
+  ]
+ },
+ "27": {
+  "th": [
+   "self",
+   "future"
+  ]
+ }
 }
