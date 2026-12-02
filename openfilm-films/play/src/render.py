@@ -248,8 +248,8 @@ def ass():
     out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           "Style: Cap,Inter,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,1.2,2,560,560,110,1",
-           "Style: Acc,Inter,50,&H003CD2E6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,1.2,2,560,560,110,1",
+           "Style: Cap,Inter,50,&H00FFFFFF,&H00FFFFFF,&H80000000,&H78000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,560,560,110,1",
+           "Style: Acc,Inter,50,&H003CD2E6,&H00FFFFFF,&H80000000,&H78000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,560,560,110,1",
            *chapter_card.STYLES, "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     big = {v["id"]: v.get("big") for v in P["vo"]}; done = set()
@@ -257,9 +257,9 @@ def ass():
         b = big.get(c["line"]); low = " " + c["text"].lower() + " "; txt = c["text"]
         if b and c["line"] not in done and f" {max(re.findall(r'[a-z]+', b.lower()), key=len)} " in low:
             done.add(c["line"])
-            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'])},Acc,,0,0,0,,{{\\fad(200,120)}}{txt[:1].upper() + txt[1:]}")
+            out.append(f"Dialogue: 1,{ts(c['at'])},{ts(c['end'])},Acc,,0,0,0,,{{\\fad(200,120)\\blur4}}{txt[:1].upper() + txt[1:]}")
         else:
-            out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\fad(200,120)}}{txt}")
+            out.append(f"Dialogue: 0,{ts(c['at'])},{ts(c['end'])},Cap,,0,0,0,,{{\\fad(200,120)\\blur4}}{txt}")
     for n, c in enumerate(P["chaps"]):                          # red Anton, letters flicker in one by one (owner, 2026-12-02)
         out += chapter_card.events(c["at"] + 0.3, c["end"] - 0.15, c["num"], c["title"], ts, 11 * n + 3)
     e = P["end"]; a, b = chapter_card.split2(TITLE.upper())
