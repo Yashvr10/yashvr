@@ -37,3 +37,4 @@ become so obsessed it scares them, obsession, how to become obsessed, motivation
 ## Upload
 - Scheduled via Metricool on 2 Dec 2026 for 05:08 IST at the owner's instruction: public, 720p, thumbnail.jpg (eyes stack 01), Education, not made for kids, synthetic content declared, music and art credits included. Metricool post id 450242186. Contains about 11 min of the owner's film/TV/anime clips, so Content ID claims are likely.
 - PUBLISHED 2 Dec 2026 (05:09 IST): https://www.youtube.com/watch?v=nwCWrJdtvB8
+- REMOVED by the owner on 2 Dec 2026 (they didn't like it; not a copyright takedown).
