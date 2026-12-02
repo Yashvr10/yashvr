@@ -1,0 +1,62 @@
+[
+{
+"word": "Here",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "are",
+"start": 0.2,
+"end": 0.38
+},
+{
+"word": "three",
+"start": 0.38,
+"end": 0.58
+},
+{
+"word": "simple",
+"start": 0.58,
+"end": 0.98
+},
+{
+"word": "practices,",
+"start": 0.98,
+"end": 1.52
+},
+{
+"word": "and",
+"start": 1.52,
+"end": 2.0
+},
+{
+"word": "one",
+"start": 2.0,
+"end": 2.22
+},
+{
+"word": "way",
+"start": 2.22,
+"end": 2.44
+},
+{
+"word": "to",
+"start": 2.44,
+"end": 2.64
+},
+{
+"word": "end",
+"start": 2.64,
+"end": 2.9
+},
+{
+"word": "each",
+"start": 2.9,
+"end": 3.2
+},
+{
+"word": "day.",
+"start": 3.2,
+"end": 3.56
+}
+]

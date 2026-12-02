@@ -1,0 +1,42 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "can't",
+"start": 0.18,
+"end": 0.58
+},
+{
+"word": "hit",
+"start": 0.58,
+"end": 0.68
+},
+{
+"word": "a",
+"start": 0.68,
+"end": 0.86
+},
+{
+"word": "target",
+"start": 0.86,
+"end": 1.12
+},
+{
+"word": "you",
+"start": 1.4,
+"end": 1.48
+},
+{
+"word": "can't",
+"start": 1.48,
+"end": 1.88
+},
+{
+"word": "see.",
+"start": 1.88,
+"end": 2.18
+}
+]

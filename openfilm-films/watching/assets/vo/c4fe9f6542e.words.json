@@ -1,0 +1,42 @@
+[
+{
+"word": "Five",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "years",
+"start": 0.34,
+"end": 0.54
+},
+{
+"word": "from",
+"start": 0.54,
+"end": 0.8
+},
+{
+"word": "now,",
+"start": 0.8,
+"end": 1.02
+},
+{
+"word": "ten",
+"start": 1.02,
+"end": 1.28
+},
+{
+"word": "years",
+"start": 1.28,
+"end": 1.48
+},
+{
+"word": "from",
+"start": 1.48,
+"end": 1.76
+},
+{
+"word": "now.",
+"start": 1.76,
+"end": 1.96
+}
+]

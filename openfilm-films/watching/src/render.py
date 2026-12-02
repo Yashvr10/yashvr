@@ -157,7 +157,7 @@ def plan():
     pics = [s for s in shots if s["kind"] in ("clip", "paint")]
     print(f"{mm(film)} ({film:.1f}s): {len(pics)} shots, mean {sum(s['len'] for s in pics) / len(pics):.1f}s; "
           + ", ".join(f"{k} {mm(v)} ({sum(1 for s in shots if s['kind'] == k)})" for k, v in kinds.items())
-          + f"; clips used {len({s['clip'] for s in shots if s['kind'] == 'clip'})}/{len(CL)}; max painting reuse {max(uses.values())}; {len(caps)} captions")
+          + f"; clips used {len({s['clip'] for s in shots if s['kind'] == 'clip'})}/{len(CL)}; max painting reuse {max(uses.values(), default=0)}; {len(caps)} captions")
     print("chapters: " + " | ".join(f"{mm(c['at'])} {c['num']} {c['title']}" for c in chaps))
 
 def audio():
