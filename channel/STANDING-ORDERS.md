@@ -19,3 +19,5 @@
   to incorporate them see if the scene or speech fits the topic." Library: channel/speeches (index.json has
   transcripts, word timings, sources, themes; clips/ is git-ignored). Mark each used clip in the script as
   > [SPEECH Sxxx · source · in to out s · "quoted words"], keep each to about 20-30 s, set used_in, never reuse a clip.
+- Length (owner, 2 Dec 2026): "From now on each video should be 8-12 min long". Scripts target about 1,200-1,650
+  narrated words (about 145 words a minute), counting any speech clips in the running time. Fewer chapters (6-8), one idea.

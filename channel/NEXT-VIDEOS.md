@@ -1,4 +1,4 @@
-# Upcoming videos (planned 2 Dec 2026)
+# Upcoming videos (planned 2 Dec 2026; from #11 on, each 8-12 min)
 
 Built from: the channel's winners (becoming / inner battle / identity), viral patterns in the niche
 (topics-v3.md), and the owner's speeches library (channel/speeches; clips are never reused).
