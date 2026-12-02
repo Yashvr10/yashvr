@@ -12,13 +12,13 @@ Brain scans suggest most of us treat our future selves almost like strangers, wh
 
 In this video:
 0:00 The witness
-— A stranger in the future
-— Seneca's watcher
-— You can't hit what you can't see
-— Protect him
-— Living under his eyes
-— He's waiting
-(Chapter timestamps get filled in from the final render.)
+1:01 A stranger in the future
+2:30 Seneca's watcher
+4:10 You can't hit what you can't see
+5:29 Protect him
+7:00 Living under his eyes
+9:00 He's waiting
+(Final render: 10:00. Picture is entirely the owner's clips, so there's no art credit.)
 
 Referenced: Ersner-Hershfield et al., Social Cognitive and Affective Neuroscience (2009); Hershfield et al., Journal of Marketing Research (2011); Seneca, Letters 11 and On Anger 3.36; C. G. Jung.
 Clips: Brian Tracy (seminar); The Pursuit of Happyness (2006), Columbia Pictures.
@@ -29,3 +29,7 @@ What will the man you're becoming thank you for doing today? Write it in the com
 
 ## Tags
 the man you are becoming, your future self is watching, future self, become the man, identity shift, reinvent yourself, seneca, stoicism, brian tracy, pursuit of happyness, protect your dream, hal hershfield future self, discipline, self improvement, motivation, carl jung, become who you are, delusional self belief, the person you're becoming, self respect
+
+## Ready to upload (waiting for the owner's thumbnail)
+- File: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/watching/video/The-Man-Youre-Becoming-Is-Watching-You.mp4
+- Music: "Ossuary 1 - A Beginning", "Echoes of Time v2", "Interloper", "Ossuary 5 - Rest", "Lasting Hope", "Lord of the Land" (Kevin MacLeod, CC BY 4.0)
