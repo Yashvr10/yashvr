@@ -14,3 +14,8 @@
     thumbnail"). When the video is done but no thumbnail has arrived, tell the owner it's ready and
     upload as soon as the thumbnail comes.
   - After posting: confirm it published, record the link in package.md, tell the owner.
+- Speeches library (2 Dec 2026, owner's words via OpenFilm): "I'll be sending you random movie clips of monologue and
+  speeches. When I tell you to write script incorporate these monologue and speeches in the script. It is not mandatory
+  to incorporate them see if the scene or speech fits the topic." Library: channel/speeches (index.json has
+  transcripts, word timings, sources, themes; clips/ is git-ignored). Mark each used clip in the script as
+  > [SPEECH Sxxx · source · in to out s · "quoted words"], keep each to about 20-30 s, set used_in, never reuse a clip.

@@ -1,8 +1,10 @@
 # Play Is the Secret Weapon of Great Minds
 
 Format: 16:9, 1920x1080. Target length: 20–25 min. Narration only under the headings; these header notes are not read.
+SPEECH CLIPS: lines starting with "> [SPEECH" are NOT narrated. Play that clip from the owner's speeches library (channel/speeches) with its original sound, cut on the given word times, then continue the narration.
 One idea: **the greatest minds didn't grind their way to their breakthroughs; they played their way there, and play is a skill you can take back.**
 Quotes are short and attributed. Sources: Richard Feynman, "Surely You're Joking, Mr. Feynman!" (1985; the wobbling plate); Albert Einstein's letter to Jacques Hadamard, in Hadamard, The Psychology of Invention in the Mathematical Field (1945; "combinatory play"), and his Autobiographical Notes (the light-beam thought experiment); Alexander Fleming's "germ paintings" and his description of his work as play; C. G. Jung, Memories, Dreams, Reflections (the building game, 1913); Friedrich Schiller, Letters on the Aesthetic Education of Man, Letter 15 (1795); Plato, Laws 803e; Johan Huizinga, Homo Ludens (1938); Edward Deci (1971) on intrinsic motivation; Teresa Amabile's creativity research (1985); Stuart Brown, Play (2009).
+Speech clips used: S013 (Bob Ross), S017 (The Secret Life of Walter Mitty), S018 (Shi Heng Yi). About 55 s of original audio in total.
 
 ---
 
@@ -61,6 +63,12 @@ And that's exactly how penicillin was found. In nineteen twenty eight, Fleming c
 That dish led to one of the most important medical discoveries in history.
 
 A mind that plays notices things that a mind that only works will miss. Because the working mind is focused on the plan. The playing mind is open to surprise.
+
+Bob Ross, the painter who taught millions of people to paint on television, put it simply.
+
+> [SPEECH S013 · Bob Ross, The Joy of Painting · 0.00 to 13.30 s · "We spend so much of our life walking around looking, but never, never, never seen. And if painting teaches you nothing else, it will teach you to see nature and to appreciate some of the beauty that's around us every day that we take for granted."]
+
+Looking, but never seeing. That's what the grind does to us. And that's what play gives back.
 
 ## Chapter 5: Jung's stones by the lake
 
@@ -124,6 +132,12 @@ When children start a game, something changes. A patch of floor becomes lava. A 
 
 Inside the magic circle, the normal pressures disappear. It doesn't matter what your boss thinks, or what your bank balance is, or whether this will look good to anyone. What matters is the game. And that's exactly why people are so free and so inventive inside it.
 
+There's a scene in the film The Secret Life of Walter Mitty that captures this feeling. A photographer has waited days in the mountains for a rare snow leopard. When it finally appears in his lens, he doesn't take the picture. He's asked why.
+
+> [SPEECH S017 · The Secret Life of Walter Mitty (2013), Sean Penn · 0.00 to 22.70 s · "If I like a moment, ... personally, I don't like to have the distraction ... So I stay in it. Beautiful things don't ask for attention."]
+
+That's what it's like inside the magic circle. No audience. No distraction. You stay in it.
+
 You can build a magic circle for your own work. A particular desk, a particular hour, a particular notebook where you're allowed to try anything. Where nothing has to be useful yet. Where failure is just part of the game. Some writers have a separate notebook for wild ideas. Some engineers have a whiteboard where nothing gets erased and nothing gets judged.
 
 The point is to give your mind a place where it's safe to play. Because a mind that never feels safe will only ever do what it already knows how to do.
@@ -168,7 +182,11 @@ The third is to play inside your real work. Once a week, give yourself an hour t
 
 The fourth is to use your hands. Jung built with stones, painted and carved. Feynman drew and drummed. When your head is stuck, move your body or make something physical. It often unlocks thinking in a way that staring at a screen never will.
 
-And the fifth is to let yourself be bad. Pick up something you've never done. An instrument, a sport, a language, a craft. Let yourself be a beginner. The willingness to be bad at something is the doorway back to play.
+And the fifth is to let yourself be bad. Pick up something you've never done. An instrument, a sport, a language, a craft. Let yourself be a beginner. The Shaolin master Shi Heng Yi describes this better than almost anyone.
+
+> [SPEECH S018 · Shi Heng Yi, interview · 0.00 to 18.90 s · "In order for something new to come, something old must go. And that old can sometimes mean let go of what you know until now. Empty the cup and start from the beginning."]
+
+Empty the cup. The willingness to be bad at something is the doorway back to play.
 
 ## Chapter 13: Piddling around
 
