@@ -1,0 +1,52 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "can",
+"start": 0.14,
+"end": 0.28
+},
+{
+"word": "try",
+"start": 0.28,
+"end": 0.52
+},
+{
+"word": "strange",
+"start": 0.52,
+"end": 0.92
+},
+{
+"word": "ideas,",
+"start": 0.92,
+"end": 1.48
+},
+{
+"word": "make",
+"start": 1.8,
+"end": 1.92
+},
+{
+"word": "mistakes,",
+"start": 1.92,
+"end": 2.38
+},
+{
+"word": "take",
+"start": 2.64,
+"end": 2.86
+},
+{
+"word": "wrong",
+"start": 2.86,
+"end": 3.1
+},
+{
+"word": "turns.",
+"start": 3.1,
+"end": 3.54
+}
+]

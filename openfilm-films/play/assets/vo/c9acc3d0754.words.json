@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.4
+},
+{
+"word": "difference",
+"start": 0.4,
+"end": 0.62
+},
+{
+"word": "is",
+"start": 0.62,
+"end": 0.86
+},
+{
+"word": "in",
+"start": 0.86,
+"end": 1.0
+},
+{
+"word": "the",
+"start": 1.0,
+"end": 1.12
+},
+{
+"word": "spirit",
+"start": 1.12,
+"end": 1.48
+},
+{
+"word": "of",
+"start": 1.48,
+"end": 1.7
+},
+{
+"word": "the",
+"start": 1.7,
+"end": 1.82
+},
+{
+"word": "work,",
+"start": 1.82,
+"end": 2.2
+},
+{
+"word": "not",
+"start": 2.8,
+"end": 2.98
+},
+{
+"word": "the",
+"start": 2.98,
+"end": 3.14
+},
+{
+"word": "amount.",
+"start": 3.14,
+"end": 3.46
+}
+]

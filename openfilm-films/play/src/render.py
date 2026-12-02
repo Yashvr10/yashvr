@@ -24,7 +24,7 @@ SHOT = 4.0; SHOTS = {2: 4.6, 9: 3.6, 13: 3.6}    # seconds per shot
 CLIP_SHARE = 0.55                       # at most this share of picture time from the owner's clips
 MUSIC = [(1, ["bittersweet.mp3", "ossuary-air.mp3"]), (3, ["dreamer.mp3", "healing.mp3"]),
          (8, ["long-note-two.mp3", "lightless-dawn.mp3"]), (11, ["eternal-hope.mp3", "long-note-three.mp3"])]
-MV = 0.40; DUCK = 0.25                 # music level under a speech clip, relative; LUFS = -15
+MV = 0.40; DUCK = 0.25; LUFS = -15     # DUCK: music level under a speech clip, relative
 PAINT_ONLY = {"feynman", "einstein", "lab", "stones"}   # history: always paintings
 WARM = set()
 ALIAS = {"quiet": ["quiet", "nature"], "game": ["game", "child", "fool"], "child": ["child", "game"],
@@ -222,6 +222,7 @@ def shots(i0=0, i1=None):
             Z = 0.04; f0 = f"assets/clips/clip{s['clip']}.mp4" if s["kind"] == "clip" else f"assets/clips/{s['clip']}.mp4"
             a = ["-ss", str(s["ss"]), "-i", f0]
             vf = (f"fps={FPS},scale=2016:1134,crop=1920:1080:'48*t/{L:.2f}':'27*t/{L:.2f}',{grade('clip', s['ch'])}")
+            if s["kind"] == "speech": vf = f"fps={FPS},scale=1920:1080,{grade('clip', s['ch'])}"   # whole frame, captions kept
         elif s["kind"] == "paint":
             Z = 0.05; m = s["move"]
             z = {"in": f"1+{Z}*on/{n}", "out": f"{1 + Z}-{Z}*on/{n}"}.get(m, f"{1 + Z * 0.8}")

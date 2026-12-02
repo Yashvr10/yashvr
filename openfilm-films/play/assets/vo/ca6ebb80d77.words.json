@@ -1,0 +1,37 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "strange",
+"start": 0.2,
+"end": 0.62
+},
+{
+"word": "question",
+"start": 0.62,
+"end": 1.04
+},
+{
+"word": "you",
+"start": 1.04,
+"end": 1.46
+},
+{
+"word": "want",
+"start": 1.46,
+"end": 1.64
+},
+{
+"word": "to",
+"start": 1.64,
+"end": 1.82
+},
+{
+"word": "explore.",
+"start": 1.82,
+"end": 2.26
+}
+]
