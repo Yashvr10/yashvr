@@ -1,0 +1,62 @@
+[
+{
+"word": "Einstein's",
+"start": 0.0,
+"end": 0.72
+},
+{
+"word": "most",
+"start": 0.72,
+"end": 0.86
+},
+{
+"word": "famous",
+"start": 0.86,
+"end": 1.26
+},
+{
+"word": "early",
+"start": 1.26,
+"end": 1.56
+},
+{
+"word": "idea",
+"start": 1.56,
+"end": 2.02
+},
+{
+"word": "came",
+"start": 2.02,
+"end": 2.3
+},
+{
+"word": "from",
+"start": 2.3,
+"end": 2.52
+},
+{
+"word": "a",
+"start": 2.52,
+"end": 2.66
+},
+{
+"word": "game",
+"start": 2.66,
+"end": 2.84
+},
+{
+"word": "in",
+"start": 2.84,
+"end": 2.98
+},
+{
+"word": "his",
+"start": 2.98,
+"end": 3.16
+},
+{
+"word": "head.",
+"start": 3.16,
+"end": 3.44
+}
+]

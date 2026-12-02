@@ -1,0 +1,67 @@
+[
+{
+"word": "Albert",
+"start": 0.0,
+"end": 0.28
+},
+{
+"word": "Einstein",
+"start": 0.28,
+"end": 0.74
+},
+{
+"word": "described",
+"start": 0.74,
+"end": 1.28
+},
+{
+"word": "his",
+"start": 1.62,
+"end": 1.82
+},
+{
+"word": "own",
+"start": 1.82,
+"end": 2.06
+},
+{
+"word": "thinking",
+"start": 2.06,
+"end": 2.46
+},
+{
+"word": "in",
+"start": 2.46,
+"end": 2.72
+},
+{
+"word": "a",
+"start": 2.72,
+"end": 2.82
+},
+{
+"word": "way",
+"start": 2.82,
+"end": 2.98
+},
+{
+"word": "that",
+"start": 2.98,
+"end": 3.14
+},
+{
+"word": "surprises",
+"start": 3.14,
+"end": 3.56
+},
+{
+"word": "most",
+"start": 3.56,
+"end": 3.88
+},
+{
+"word": "people.",
+"start": 3.88,
+"end": 4.32
+}
+]

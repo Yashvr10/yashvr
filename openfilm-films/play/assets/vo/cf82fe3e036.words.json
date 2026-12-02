@@ -1,0 +1,42 @@
+[
+{
+"word": "Whatever",
+"start": 0.0,
+"end": 0.26
+},
+{
+"word": "the",
+"start": 0.26,
+"end": 0.46
+},
+{
+"word": "exact",
+"start": 0.46,
+"end": 0.8
+},
+{
+"word": "words,",
+"start": 0.8,
+"end": 1.14
+},
+{
+"word": "it",
+"start": 1.4,
+"end": 1.48
+},
+{
+"word": "fits",
+"start": 1.48,
+"end": 1.7
+},
+{
+"word": "the",
+"start": 1.7,
+"end": 1.94
+},
+{
+"word": "man.",
+"start": 1.94,
+"end": 2.2
+}
+]
