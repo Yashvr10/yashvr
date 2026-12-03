@@ -1,0 +1,1747 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "Seventeen falls an hour",
+   "len": 4.2
+  },
+  {
+   "id": "c7ff52e061f",
+   "text": "Every person who has ever walked learned by falling.",
+   "th": [
+    "child",
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c73f60e13a9",
+   "text": "In two thousand and twelve, the psychologist Karen Adolph and her team followed toddlers who were learning to walk.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ca9cfffb66b",
+   "text": "They counted everything.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c5af0994e0f",
+   "text": "The steps.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c491db703d8",
+   "text": "The distance.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c9eb1ac6f3f",
+   "text": "And the falls.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c1f8c4ed3a1",
+   "text": "The infants took thousands of steps a day.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c04f2e2e919",
+   "text": "And they fell, on average, around seventeen times an hour.",
+   "th": [
+    "child",
+    "fall"
+   ],
+   "big": "seventeen falls an hour",
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "cab47e0666d",
+   "text": "Seventeen times an hour.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 1.1
+  },
+  {
+   "id": "c26aca5ddf4",
+   "text": "And not one of them decided that walking wasn't for them.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c3fcdac43a8",
+   "text": "They got up, every time, and tried again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c42484486a3",
+   "text": "Falling wasn't a sign they were failing at walking.",
+   "th": [
+    "child",
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cb3fba2455c",
+   "text": "Falling was how they learned to walk.",
+   "th": [
+    "child",
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c2e94021ce9",
+   "text": "Somewhere along the way, most of us forget that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c41ab7d5ab9",
+   "text": "We start to treat every fall as a verdict.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cfb5dac6010",
+   "text": "Proof that we're not good enough.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c42b499163e",
+   "text": "Proof that we should stop.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ce255112b66",
+   "text": "This video is about one idea.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ceaa4b7bde8",
+   "text": "Falling isn't the opposite of becoming strong.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c9084b0dc24",
+   "text": "It's how strength is built.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c84e174256b",
+   "text": "And what matters isn't whether you fall.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb7cbc6cbd",
+   "text": "It's how you rebuild.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Why do we fall?",
+   "len": 4.2
+  },
+  {
+   "id": "c3ab9fb3c57",
+   "text": "There's a scene in Batman Begins that has stayed with people for years.",
+   "th": [
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c12d5697432",
+   "text": "Bruce Wayne has lost almost everything.",
+   "th": [
+    "fall",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c670d52e30a",
+   "text": "His home is burning.",
+   "th": [
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c3fa6ec777e",
+   "text": "He feels he's failed everyone who believed in him.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c90d4a4816d",
+   "text": "And his butler, Alfred, asks him the question his father once asked him as a boy.",
+   "th": [
+    "child",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "spS006-0.00",
+   "speech": "S006",
+   "a": 0.0,
+   "b": 7.2,
+   "chap": 2
+  },
+  {
+   "id": "spS006-17.30",
+   "speech": "S006",
+   "a": 17.3,
+   "b": 24.9,
+   "chap": 2
+  },
+  {
+   "id": "c3838373704",
+   "text": "So that we can learn to pick ourselves up.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 1.1
+  },
+  {
+   "id": "c0ca9a7cc28",
+   "text": "In the film, Bruce first heard those words as a small boy.",
+   "th": [
+    "child",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cb7644f2da1",
+   "text": "He had fallen down a dry well, terrified, alone in the dark.",
+   "th": [
+    "fall",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c09584c010e",
+   "text": "His father climbed down, carried him out, and asked him that question.",
+   "th": [
+    "fall",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cff49223f9c",
+   "text": "Years later, after a much bigger fall, the question comes back to him.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c9949054530",
+   "text": "The same words.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c1334c1233e",
+   "text": "A different kind of well.",
+   "th": [
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c840cb044e5",
+   "text": "That's how falls work in a life.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c47aec40558",
+   "text": "The first ones are small.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c8ec8ccff1a",
+   "text": "A scraped knee.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cc94ce45e4b",
+   "text": "A failed test.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c4648693e6b",
+   "text": "A rejection.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c090ec1f88e",
+   "text": "But each one is practice for the bigger falls that come later.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c504b2590f6",
+   "text": "If you learn to get up from the small ones, you'll know how to get up from the big ones.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c8f304e0293",
+   "text": "It's a simple answer.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccc6e020416",
+   "text": "But notice what it does.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cdcbdc04252",
+   "text": "It turns the fall from an ending into a lesson.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cc88ee08f4b",
+   "text": "The fall isn't the point.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd5fc678b0c",
+   "text": "The getting up is the point.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c79944414fe",
+   "text": "And you can't learn to get up if you never go down.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "Fire tests gold",
+   "len": 4.2
+  },
+  {
+   "id": "c85d4cfdf5a",
+   "text": "The Stoics understood this two thousand years ago.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c84a8f634e0",
+   "text": "Seneca wrote a whole essay on why good people suffer hardship.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd2f5eded6",
+   "text": "His answer was that difficulty is training.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c45f0c802a6",
+   "text": "He wrote that fire tests gold, and misfortune tests brave men.",
+   "th": [
+    "fire"
+   ],
+   "big": "fire tests gold",
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ca3e9cc518f",
+   "text": "A person who has never faced anything hard has never found out what they're made of.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ce0b495494c",
+   "text": "They don't know their own strength, because nothing has ever asked for it.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c8f8148abbe",
+   "text": "Marcus Aurelius, the emperor, gave himself an image for hard times.",
+   "th": [
+    "fire"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c235f932463",
+   "text": "Be like the rocky headland, he wrote, on which the waves keep breaking.",
+   "th": [
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ccf7981ddaa",
+   "text": "It stands firm, and the sea around it falls quiet.",
+   "th": [
+    "fall",
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c3d6cff837d",
+   "text": "Notice that the rock doesn't avoid the waves.",
+   "th": [
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cfd5d6839fb",
+   "text": "It doesn't run from the storm.",
+   "th": [
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c2d1f4791bb",
+   "text": "It stands in it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c6df9e114e7",
+   "text": "And over time, the waves don't destroy it.",
+   "th": [
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cc4e1e0395d",
+   "text": "They shape it.",
+   "th": [
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c29a4b142aa",
+   "text": "That's what falling does to a person who keeps getting up.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c2f15410be0",
+   "text": "It doesn't break them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c181930a6a0",
+   "text": "It forms them.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "Face it",
+   "len": 4.2
+  },
+  {
+   "id": "c6b6a399f35",
+   "text": "But there's a way of falling that doesn't teach you anything.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c7ab0e24358",
+   "text": "It's when you fall, and then look away.",
+   "th": [
+    "fall",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c548f4fb406",
+   "text": "You fail, and you pretend it didn't matter.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ce497d900e4",
+   "text": "You get hurt, and you distract yourself until the feeling goes quiet.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca7e0f0ab5d",
+   "text": "You run into the same wall again and again, because you never stopped to look at it.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c02f0ba497c",
+   "text": "The Shaolin master Shi Heng Yi describes the other way.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cdd94a3c83b",
+   "text": "The harder way.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "spS020-0.00",
+   "speech": "S020",
+   "a": 0.0,
+   "b": 20.2,
+   "chap": 4
+  },
+  {
+   "id": "c804c321982",
+   "text": "Solved for this lifetime.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 1.1
+  },
+  {
+   "id": "c93bd8d3391",
+   "text": "That's the reward for facing the fall instead of running from it.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": "face it",
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cc683cd712d",
+   "text": "The lesson doesn't have to be learned again and again.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c9cf6d38a23",
+   "text": "Once you've really looked at why you fell, and found your way through it, that particular wall stops being a wall.",
+   "th": [
+    "fall",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "Triumph and disaster",
+   "len": 4.2
+  },
+  {
+   "id": "ca6603a3d92",
+   "text": "Over a century ago, Rudyard Kipling wrote a poem called If.",
+   "th": [
+    "triumph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c31480d81af",
+   "text": "It's a father's advice to his son about what it means to become a man.",
+   "th": [
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c0b5a18d317",
+   "text": "And some of its most famous lines are about exactly this.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "spS030-18.86",
+   "speech": "S030",
+   "a": 18.86,
+   "b": 38.0,
+   "chap": 5
+  },
+  {
+   "id": "c6bb319822d",
+   "text": "Triumph and disaster.",
+   "th": [
+    "triumph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 1.1
+  },
+  {
+   "id": "cf405d7e7f5",
+   "text": "Two impostors.",
+   "th": [
+    "triumph"
+   ],
+   "big": "two impostors",
+   "red": false,
+   "chap": 5,
+   "gap": 1.1
+  },
+  {
+   "id": "c5a95690134",
+   "text": "Kipling's point is that neither one tells you who you really are.",
+   "th": [
+    "triumph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c6aa88661bc",
+   "text": "Success can make you arrogant.",
+   "th": [
+    "triumph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cba01a40f2c",
+   "text": "Failure can make you feel worthless.",
+   "th": [
+    "triumph"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c170dec9c03",
+   "text": "Both are lying.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c6f45c44ae8",
+   "text": "What tells you who you are is what you do next.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c4c7cf7da90",
+   "text": "Whether you can lose everything, start again at your beginnings, and keep your mouth shut about it while you rebuild.",
+   "th": [
+    "triumph",
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cc27d4a3c68",
+   "text": "That's not coldness.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c57bf7c1f13",
+   "text": "It's strength.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c31b34633f3",
+   "text": "The kind that doesn't need to announce its wounds, because it's too busy healing them.",
+   "th": [
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "Brick for brick",
+   "len": 4.2
+  },
+  {
+   "id": "c025331704d",
+   "text": "So how do you actually get up?",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c6175650739",
+   "text": "Here are five things to do after a fall.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c4c6ec2600e",
+   "text": "First, let it hurt.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c4cca323a1f",
+   "text": "Don't pretend it didn't matter.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb7b788b337",
+   "text": "Pretending is how you skip the lesson.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c469ddf7b6d",
+   "text": "Give yourself a day, or a week, to feel it honestly.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ca8be950dcf",
+   "text": "Second, look at it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cab5ea81df0",
+   "text": "Ask what actually happened, without blaming yourself or anyone else.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5dcf86bb3c",
+   "text": "What did you misjudge?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca83aa6c601",
+   "text": "What did you avoid?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cca512b72c2",
+   "text": "What would you do differently?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c0a1d21cde2",
+   "text": "Write it down.",
+   "th": [
+    "fall",
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c4ad01c58b0",
+   "text": "This is Shi Heng Yi's facing it.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf004f10d1a",
+   "text": "It's how the lesson becomes yours for life.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ce5bb6a5034",
+   "text": "Third, rebuild small.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8d87d6d9a9",
+   "text": "Bruce Wayne doesn't say he'll rebuild everything tomorrow.",
+   "th": [
+    "well",
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce907334f4b",
+   "text": "He says brick for brick.",
+   "th": [
+    "rebuild"
+   ],
+   "big": "brick for brick",
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ced1ad66f19",
+   "text": "After a fall, don't try to win back everything at once.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c57e8c94a36",
+   "text": "Lay one brick.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c2a5c418d37",
+   "text": "One workout.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c1c5f075d68",
+   "text": "One honest conversation.",
+   "th": [
+    "help"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c5d50c82045",
+   "text": "One day of the new habit.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c094b5ef929",
+   "text": "Then another.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c01ffae7670",
+   "text": "Fourth, let someone help.",
+   "th": [
+    "help"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c08715160b6",
+   "text": "Even Bruce Wayne didn't climb out of the well alone.",
+   "th": [
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce43b830568",
+   "text": "His father came down for him.",
+   "th": [
+    "fall",
+    "well"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c69d23d74cd",
+   "text": "Later, Alfred stayed.",
+   "th": [
+    "well",
+    "help"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cfb44a4f2b3",
+   "text": "Getting up doesn't mean doing it by yourself.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cdbb5a44b2c",
+   "text": "Sometimes the strongest thing you can do after a fall is to tell one person the truth and let them hand you a brick.",
+   "th": [
+    "fall",
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c45509a39e0",
+   "text": "And fifth, keep the scar.",
+   "th": [
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c0e6d86965f",
+   "text": "In Japan there's a tradition called kintsugi.",
+   "th": [
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c1a810df0a2",
+   "text": "When a bowl breaks, it's repaired with gold along the cracks.",
+   "th": [
+    "fire",
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2c1e84433",
+   "text": "The break isn't hidden.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c9d58dfac93",
+   "text": "It becomes the most beautiful part of the bowl.",
+   "th": [
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cab6ea8931b",
+   "text": "Psychologists have even found something similar in people.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cae306769e3",
+   "text": "Richard Tedeschi and Lawrence Calhoun, who studied what they called post-traumatic growth, found that many people who go through great difficulty later describe real positive changes.",
+   "th": [
+    "scar"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c85eda88e6a",
+   "text": "Deeper relationships.",
+   "th": [
+    "help"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c251330e9b6",
+   "text": "A clearer sense of what matters.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ca1fc0b39f6",
+   "text": "More strength than they knew they had.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c84df61d35b",
+   "text": "Not everyone, and never because the pain was good.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cf7f6e113e7",
+   "text": "But because of how they rebuilt.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "Get up",
+   "len": 4.2
+  },
+  {
+   "id": "ca248c02e0b",
+   "text": "Let's come back to the toddler.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c90845b738f",
+   "text": "Seventeen falls an hour.",
+   "th": [
+    "child",
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cdee89c9039",
+   "text": "Thousands of steps a day.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cae249b54a8",
+   "text": "Not one of them thinking about giving up.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cb8cd7669a2",
+   "text": "Not one of them ashamed.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c6425ed0ce2",
+   "text": "Just falling, and getting up, and falling, and getting up, until one day they're running.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c38a937c6e7",
+   "text": "You were that child once.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c1b3339edcd",
+   "text": "You already know how to do this.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c6edaf707b1",
+   "text": "You did it before you could even speak.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c4727a38a2b",
+   "text": "So the next time you fall, and you will, remember the question.",
+   "th": [
+    "fall"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cb43a7feb33",
+   "text": "Why do we fall?",
+   "th": [
+    "fall"
+   ],
+   "big": "why do we fall",
+   "red": false,
+   "chap": 7,
+   "gap": 1.1
+  },
+  {
+   "id": "c3838373704",
+   "text": "So that we can learn to pick ourselves up.",
+   "th": [
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 1.1
+  },
+  {
+   "id": "c6b29ab4f29",
+   "text": "Then get up.",
+   "th": [
+    "rise"
+   ],
+   "big": "get up",
+   "red": false,
+   "chap": 7,
+   "gap": 1.1
+  },
+  {
+   "id": "c40b70920f4",
+   "text": "And rebuild it.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cbf7cef2ce4",
+   "text": "Brick for brick.",
+   "th": [
+    "rebuild"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c3e36d3edb8",
+   "text": "Write in the comments one fall that ended up making you stronger.",
+   "th": [
+    "fall",
+    "rise"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "cf192a9438e",
+   "text": "You don't have to tell the whole story.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c6b7077d60d",
+   "text": "Just one line.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c9698bd34e9",
+   "text": "Someone reading it might be on the ground right now, and need to know that people get back up.",
+   "th": [
+    "fall",
+    "help"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  }
+ ]
+}
