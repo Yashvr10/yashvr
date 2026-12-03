@@ -1,4 +1,4 @@
-# Package: video 11 (thumbnail: owner supplies)
+# Package: video 11 (thumbnail: thumbnail.jpg, the owner's three-figure manga image cropped to 16:9 from the top; original kept as thumbnail-original.jpg)
 
 ## Title (pick one; A is recommended)
 A. The Man You're Becoming Is Watching You
