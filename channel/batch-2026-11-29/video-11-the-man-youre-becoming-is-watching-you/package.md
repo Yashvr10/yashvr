@@ -33,3 +33,4 @@ the man you are becoming, your future self is watching, future self, become the 
 ## Ready to upload (waiting for the owner's thumbnail)
 - File: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/watching/video/The-Man-Youre-Becoming-Is-Watching-You.mp4
 - Music: "Ossuary 1 - A Beginning", "Echoes of Time v2", "Interloper", "Ossuary 5 - Rest", "Lasting Hope", "Lord of the Land" (Kevin MacLeod, CC BY 4.0)
+- Scheduled via Metricool on 3 Dec 2026 for 08:40 IST (post id 451929859): public, 720p, thumbnail.jpg, Education, synthetic content declared.
