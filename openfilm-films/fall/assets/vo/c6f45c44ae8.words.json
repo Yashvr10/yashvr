@@ -1,0 +1,57 @@
+[
+{
+"word": "What",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "tells",
+"start": 0.5,
+"end": 0.7
+},
+{
+"word": "you",
+"start": 0.7,
+"end": 0.9
+},
+{
+"word": "who",
+"start": 0.9,
+"end": 1.04
+},
+{
+"word": "you",
+"start": 1.04,
+"end": 1.18
+},
+{
+"word": "are",
+"start": 1.18,
+"end": 1.54
+},
+{
+"word": "is",
+"start": 1.54,
+"end": 1.74
+},
+{
+"word": "what",
+"start": 1.74,
+"end": 1.9
+},
+{
+"word": "you",
+"start": 1.9,
+"end": 2.06
+},
+{
+"word": "do",
+"start": 2.06,
+"end": 2.2
+},
+{
+"word": "next.",
+"start": 2.2,
+"end": 2.56
+}
+]

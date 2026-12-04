@@ -1,0 +1,32 @@
+[
+{
+"word": "Bruce",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "Wayne",
+"start": 0.5,
+"end": 0.82
+},
+{
+"word": "has",
+"start": 0.82,
+"end": 1.02
+},
+{
+"word": "lost",
+"start": 1.02,
+"end": 1.34
+},
+{
+"word": "almost",
+"start": 1.34,
+"end": 1.72
+},
+{
+"word": "everything.",
+"start": 1.72,
+"end": 2.28
+}
+]

@@ -1,0 +1,82 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.76
+},
+{
+"word": "person",
+"start": 0.76,
+"end": 1.02
+},
+{
+"word": "who",
+"start": 1.02,
+"end": 1.24
+},
+{
+"word": "has",
+"start": 1.24,
+"end": 1.36
+},
+{
+"word": "never",
+"start": 1.36,
+"end": 1.6
+},
+{
+"word": "faced",
+"start": 1.6,
+"end": 1.88
+},
+{
+"word": "anything",
+"start": 1.88,
+"end": 2.32
+},
+{
+"word": "hard",
+"start": 2.32,
+"end": 2.76
+},
+{
+"word": "has",
+"start": 2.76,
+"end": 3.36
+},
+{
+"word": "never",
+"start": 3.36,
+"end": 3.68
+},
+{
+"word": "found",
+"start": 3.68,
+"end": 4.0
+},
+{
+"word": "out",
+"start": 4.0,
+"end": 4.28
+},
+{
+"word": "what",
+"start": 4.28,
+"end": 4.52
+},
+{
+"word": "they're",
+"start": 4.52,
+"end": 4.76
+},
+{
+"word": "made",
+"start": 4.76,
+"end": 4.9
+},
+{
+"word": "of.",
+"start": 4.9,
+"end": 5.16
+}
+]

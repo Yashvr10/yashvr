@@ -1,0 +1,42 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "fail,",
+"start": 0.14,
+"end": 0.52
+},
+{
+"word": "and",
+"start": 0.52,
+"end": 1.08
+},
+{
+"word": "you",
+"start": 1.08,
+"end": 1.2
+},
+{
+"word": "pretend",
+"start": 1.2,
+"end": 1.54
+},
+{
+"word": "it",
+"start": 1.54,
+"end": 1.74
+},
+{
+"word": "didn't",
+"start": 1.74,
+"end": 2.08
+},
+{
+"word": "matter.",
+"start": 2.08,
+"end": 2.28
+}
+]

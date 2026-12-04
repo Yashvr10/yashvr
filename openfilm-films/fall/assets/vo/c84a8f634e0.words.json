@@ -1,0 +1,57 @@
+[
+{
+"word": "Seneca",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "wrote",
+"start": 0.5,
+"end": 0.74
+},
+{
+"word": "a",
+"start": 0.74,
+"end": 0.88
+},
+{
+"word": "whole",
+"start": 0.88,
+"end": 1.16
+},
+{
+"word": "essay",
+"start": 1.16,
+"end": 1.58
+},
+{
+"word": "on",
+"start": 1.58,
+"end": 1.8
+},
+{
+"word": "why",
+"start": 1.8,
+"end": 2.12
+},
+{
+"word": "good",
+"start": 2.12,
+"end": 2.4
+},
+{
+"word": "people",
+"start": 2.4,
+"end": 2.8
+},
+{
+"word": "suffer",
+"start": 2.8,
+"end": 3.14
+},
+{
+"word": "hardship.",
+"start": 3.14,
+"end": 3.7
+}
+]
