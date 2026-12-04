@@ -12,16 +12,19 @@ Toddlers learning to walk fall around seventeen times an hour, and none of them 
 
 In this video:
 0:00 Seventeen falls an hour
-— Why do we fall?
-— Fire tests gold
-— Face it
-— Triumph and disaster
-— Brick for brick
-— Get up
-(Chapter timestamps get filled in from the final render.)
+1:15 Why do we fall?
+3:03 Fire tests gold
+4:12 Face it
+5:25 Triumph and disaster
+6:44 Brick for brick
+9:04 Get up
 
 Referenced: Adolph et al., Psychological Science (2012); Seneca, On Providence; Marcus Aurelius, Meditations 4.49; Rudyard Kipling, "If—" (1910); Tedeschi & Calhoun on post-traumatic growth (1996).
-Clips: Batman Begins (2005), Warner Bros.; Shi Heng Yi; a reading of Kipling's "If—".
+Clips: Batman Begins (2005), Warner Bros.; Shi Heng Yi; a reading of Kipling's "If—". Baby footage: Mixkit (free stock licence).
+
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/):
+"Sincerely", "Study and Relax", "Chill Wave", "Too Cool".
+Sound effects: Pixabay.
 
 Write one fall that made you stronger in the comments.
 
