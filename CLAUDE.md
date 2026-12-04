@@ -20,3 +20,5 @@
 - No grain on images (owner, 2026-12-02): paintings/pictures and cards get no film grain (none in `look.py`, none in the whole-film pass). Grain stays only on the owner's clips.
 - Length (owner, 2026-12-02, via the strategy session): every video is now 8-12 min.
 - Video 11 (owner, 2026-12-02): make the whole picture from the owner's clips (plus the speech clips and chapter cards); no paintings.
+- Reference style from video 12 on (owner, 2026-12-04, "The cure to feeling lost in life"): follow `openfilm-films/_styles/lost/STYLE.md`. Captions sparse (key phrases only, not every line): heavy white lower-case sans, words pop on as spoken, short phrases placed beside the subject, accent words in bold italic or a light serif, red full-screen text cards. Chapters are small typed "PART N: title." labels over footage with a key click per word (replaces the red Anton chapter cards). Fast cuts, flicker bursts, whip/flash transitions; music a warm lo-fi/hip-hop bed (MacLeod) that drops out before key lines; pops/hits on red cards and accents, whooshes on flicker bursts.
+- Narration voice (2026-12-04): "Yash Voice" in VoiceStudio from video 12 on (replaces "My Voice").
