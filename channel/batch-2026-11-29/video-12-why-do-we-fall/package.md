@@ -1,4 +1,4 @@
-# Package: video 12 (thumbnail: owner supplies; footage: owner sends clips)
+# Package: video 12 (thumbnail: thumbnail.jpg, owner's "just one life bro, don't give up" image, resized to 1280x720; footage: owner sends clips)
 
 ## Title (pick one; A is recommended)
 A. Why Do We Fall?
