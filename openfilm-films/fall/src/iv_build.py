@@ -9,7 +9,10 @@ E = sys.argv[1]; STEPS = sys.argv[2:] or ["place", "text", "trans", "audio"]
 P = json.load(open("src/plan.json")); USES = json.load(open("src/uses.json")); FPS = P["fps"]
 F = lambda s: round(s * FPS)
 ST = ".render/iv-state.json"; state = json.load(open(ST)) if os.path.exists(ST) else {}
-def run(*a): return json.loads(subprocess.check_output(["invideo", *a, "--json"]))
+def run(*a):
+    r = subprocess.run(["invideo", *a, "--json"], capture_output=True, text=True)
+    try: return json.loads(r.stdout)
+    except Exception: raise SystemExit("invideo: " + r.stdout[:800] + r.stderr[:800])
 tok = run("edit", "show", E, "--mode", "overview")["state_token"]
 def change(ops, tag):
     global tok
@@ -40,7 +43,7 @@ if "place" in STEPS:
         if f1 <= f0: continue
         a = s["src"] - USES[s["clip"]][0]
         place.append(dict(op="place_media", asset=ids[s["clip"]], track="V1", at_f=f0, source_start_seconds=round(a, 4),
-                          source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech")), **({"audio_track": "A5"} if s.get("speech") else {})))
+                          source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech")), **({"audio_track": "A4"} if s.get("speech") else {})))
     made = []
     for c in chunks(place): made += change(c, "place"); print("placed", len(made), flush=True)
     vclips = [m["id"] for m in made if m["kind"] == "clip"]; aclips = [m["id"] for m in made if m["kind"] == "audio_clip"]
@@ -52,8 +55,9 @@ if "place" in STEPS:
                 source_end_seconds=round(P["end"], 3), mode="overwrite", linked_audio=False)]
     snd += [dict(op="place_media", asset=ids[m["name"]], track="A2", at_f=F(m["at"]), source_start_seconds=m["src"],
                  source_end_seconds=round(m["src"] + m["dur"], 3), mode="overwrite", linked_audio=False) for m in P["music"]]
-    sfx = [dict(op="place_media", asset=ids[x["name"]], track="A3" if j % 2 == 0 else "A4", at_f=F(x["at"]), source_start_seconds=0,
-                source_end_seconds=0.6 if x["name"] in ("key-press", "pop", "whoosh-short") else 1.6, mode="overwrite", linked_audio=False)
+    SFXLEN = {n: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"assets/sfx/{n}.mp3"])) for n in set(x["name"] for x in P["sfx"])}
+    sfx = [dict(op="place_media", asset=ids[x["name"]], track="A3" if j % 2 == 0 else "A5", at_f=F(x["at"]), source_start_seconds=0,
+                source_end_seconds=round(SFXLEN[x["name"]] - 0.02, 3), mode="overwrite", linked_audio=False)
            for j, x in enumerate(P["sfx"])]
     made = []
     for c in chunks(snd + sfx): made += change(c, "sound")
@@ -61,11 +65,11 @@ if "place" in STEPS:
     state["narration"] = au[0]; state["music"] = au[1:1 + len(P["music"])]; state["sfx"] = au[1 + len(P["music"]):]
     json.dump(state, open(ST, "w")); print("placed pictures, cards, sound", flush=True)
 # ---------------------------------------------------------------- text
-FONTS = {"plain": ("InterDisplay-Black", "fonts/InterDisplay-Black.otf", 50),
-         "serif": ("InstrumentSerif-Italic", "fonts/InstrumentSerif-Italic.ttf", 64),
-         "accent": ("InterDisplay-BlackItalic", "fonts/InterDisplay-BlackItalic.otf", 92),
-         "part": ("InterDisplay-Black", "fonts/InterDisplay-Black.otf", 36),
-         "card": ("InterDisplay-Black", "fonts/InterDisplay-Black.otf", 72)}
+FONTS = {"plain": ("Inter Display Black", "fonts/InterDisplay-Black.otf", 50),
+         "serif": ("Instrument Serif Italic", "fonts/InstrumentSerif-Italic.ttf", 64),
+         "accent": ("Inter Display Black Italic", "fonts/InterDisplay-BlackItalic.otf", 92),
+         "part": ("Inter Display Black", "fonts/InterDisplay-Black.otf", 36),
+         "card": ("Inter Display Black", "fonts/InterDisplay-Black.otf", 72)}
 def width(kind, s):
     _, path, size = FONTS[kind]; return ImageFont.truetype(path, size).getlength(s)
 if "text" in STEPS:
@@ -84,13 +88,13 @@ if "text" in STEPS:
         if k == "card": left = -full / 2
         for x in g:
             w = width(k, x["text"])
-            style = dict(font=font_id, font_size=FONTS[k][2], color="#FFFFFF", align="left",
+            style = dict(font=font_id, font_size=FONTS[k][2], color="#FFFFFF", align="center",
                          shadow=k != "card", shadow_color="#000000a0", shadow_blur=14)
             adds.append(dict(op="add_text", track="V2", start_f=F(x["at"]), end_f=max(F(x["end"]), F(x["at"]) + 2), text=x["text"], style=style))
             posn.append((round(left + w / 2), x["y"]))
     tid = state.get("texts", [])
     for i in range(len(tid), len(adds), 40):
-        made = [m["id"] for m in change(adds[i:i + 40], "text")]
+        made = [m["id"] for m in change(adds[i:i + 40], "text") if m["kind"] == "clip"]
         change([dict(op="set_position", clip=c, x=px, y=py) for c, (px, py) in zip(made, posn[i:i + 40])], "pos")
         tid += made; state["texts"] = tid; json.dump(state, open(ST, "w")); print("text", len(tid), "/", len(adds), flush=True)
 # ---------------------------------------------------------------- transitions

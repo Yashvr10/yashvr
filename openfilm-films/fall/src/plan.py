@@ -158,7 +158,7 @@ for i, it in enumerate(items):
         n = len(acc.split()); m = [j for j in range(len(ws)) if " ".join(v[0].lower().strip(".,?!") for v in ws[j:j + n]) == acc]
         if m:
             j = m[0]; sub = [(v[0].lower().strip(".,"), v[1], v[2]) for v in ws[j:j + n]]
-            if acc.endswith("fall"): sub[-1] = (sub[-1][0] + "?", sub[-1][1], sub[-1][2])
+            if acc.endswith("fall") and not sub[-1][0].endswith("?"): sub[-1] = (sub[-1][0] + "?", sub[-1][1], sub[-1][2])
             phrase_states(sub, end + 0.4, "accent", 120, 150, "accent")
             sfx.append(dict(name="pop", at=sub[0][1], gain=-10)); continue
     if len(ws) <= 6 and not it["red"]:
