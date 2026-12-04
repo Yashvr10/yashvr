@@ -1,0 +1,9388 @@
+{
+"fps": 30,
+"end": 614.8919999999997,
+"items": [
+{
+"kind": "chapter",
+"ch": 1,
+"at": 0.0,
+"title": "seventeen falls an hour."
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 0,
+"id": "c7ff52e061f",
+"text": "Every person who has ever walked learned by falling.",
+"at": 1.4,
+"dur": 3.552,
+"th": [
+"child",
+"fall"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 1,
+"id": "c73f60e13a9",
+"text": "In two thousand and twelve, the psychologist Karen Adolph and her team followed toddlers who were learning to walk.",
+"at": 5.802,
+"dur": 7.68,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 2,
+"id": "ca9cfffb66b",
+"text": "They counted everything.",
+"at": 13.882,
+"dur": 2.136,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 3,
+"id": "c5af0994e0f",
+"text": "The steps.",
+"at": 16.418,
+"dur": 1.416,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 4,
+"id": "c491db703d8",
+"text": "The distance.",
+"at": 18.233999999999998,
+"dur": 1.584,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 5,
+"id": "c9eb1ac6f3f",
+"text": "And the falls.",
+"at": 20.217999999999996,
+"dur": 1.368,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 6,
+"id": "c1f8c4ed3a1",
+"text": "The infants took thousands of steps a day.",
+"at": 21.985999999999997,
+"dur": 2.88,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 7,
+"id": "c04f2e2e919",
+"text": "And they fell, on average, around seventeen times an hour.",
+"at": 25.266,
+"dur": 3.744,
+"th": [
+"child",
+"fall"
+],
+"big": "seventeen falls an hour",
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 8,
+"id": "cab47e0666d",
+"text": "Seventeen times an hour.",
+"at": 30.36,
+"dur": 2.016,
+"th": [
+"child"
+],
+"big": null,
+"red": true,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 9,
+"id": "c26aca5ddf4",
+"text": "And not one of them decided that walking wasn't for them.",
+"at": 33.476,
+"dur": 3.624,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 10,
+"id": "c3fcdac43a8",
+"text": "They got up, every time, and tried again.",
+"at": 37.5,
+"dur": 2.736,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 11,
+"id": "c42484486a3",
+"text": "Falling wasn't a sign they were failing at walking.",
+"at": 40.636,
+"dur": 3.216,
+"th": [
+"child",
+"fall"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 12,
+"id": "cb3fba2455c",
+"text": "Falling was how they learned to walk.",
+"at": 44.252,
+"dur": 2.448,
+"th": [
+"child",
+"fall"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 13,
+"id": "c2e94021ce9",
+"text": "Somewhere along the way, most of us forget that.",
+"at": 47.550000000000004,
+"dur": 3.072,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 14,
+"id": "c41ab7d5ab9",
+"text": "We start to treat every fall as a verdict.",
+"at": 51.022000000000006,
+"dur": 2.808,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 15,
+"id": "cfb5dac6010",
+"text": "Proof that we're not good enough.",
+"at": 54.230000000000004,
+"dur": 2.424,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 16,
+"id": "c42b499163e",
+"text": "Proof that we should stop.",
+"at": 57.054,
+"dur": 2.232,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 17,
+"id": "ce255112b66",
+"text": "This video is about one idea.",
+"at": 60.136,
+"dur": 2.232,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 18,
+"id": "ceaa4b7bde8",
+"text": "Falling isn't the opposite of becoming strong.",
+"at": 62.768,
+"dur": 3.24,
+"th": [
+"fall",
+"rise"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 19,
+"id": "c9084b0dc24",
+"text": "It's how strength is built.",
+"at": 66.408,
+"dur": 2.088,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 20,
+"id": "c84e174256b",
+"text": "And what matters isn't whether you fall.",
+"at": 68.896,
+"dur": 2.832,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 21,
+"id": "cbb7cbc6cbd",
+"text": "It's how you rebuild.",
+"at": 72.128,
+"dur": 2.088,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "chapter",
+"ch": 2,
+"at": 75.666,
+"title": "why do we fall?"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 0,
+"id": "c3ab9fb3c57",
+"text": "There's a scene in Batman Begins that has stayed with people for years.",
+"at": 77.066,
+"dur": 4.752,
+"th": [
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 1,
+"id": "c12d5697432",
+"text": "Bruce Wayne has lost almost everything.",
+"at": 82.218,
+"dur": 2.856,
+"th": [
+"fall",
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 2,
+"id": "c670d52e30a",
+"text": "His home is burning.",
+"at": 85.474,
+"dur": 2.016,
+"th": [
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 3,
+"id": "c3fa6ec777e",
+"text": "He feels he's failed everyone who believed in him.",
+"at": 87.89,
+"dur": 3.432,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 4,
+"id": "c90d4a4816d",
+"text": "And his butler, Alfred, asks him the question his father once asked him as a boy.",
+"at": 91.722,
+"dur": 5.232,
+"th": [
+"child",
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "speech",
+"ch": 2,
+"clip": "S006",
+"a": 0.0,
+"b": 7.4,
+"at": 98.10399999999998,
+"dur": 7.4
+},
+{
+"kind": "speech",
+"ch": 2,
+"clip": "S006",
+"a": 17.1,
+"b": 25.2,
+"at": 106.30399999999999,
+"dur": 8.099999999999998
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 5,
+"id": "c3838373704",
+"text": "So that we can learn to pick ourselves up.",
+"at": 115.40399999999998,
+"dur": 2.784,
+"th": [
+"rise"
+],
+"big": null,
+"red": true,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 6,
+"id": "c0ca9a7cc28",
+"text": "In the film, Bruce first heard those words as a small boy.",
+"at": 119.28799999999998,
+"dur": 3.816,
+"th": [
+"child",
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 7,
+"id": "cb7644f2da1",
+"text": "He had fallen down a dry well, terrified, alone in the dark.",
+"at": 123.50399999999998,
+"dur": 3.864,
+"th": [
+"fall",
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 8,
+"id": "c09584c010e",
+"text": "His father climbed down, carried him out, and asked him that question.",
+"at": 127.76799999999997,
+"dur": 4.68,
+"th": [
+"fall",
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 9,
+"id": "cff49223f9c",
+"text": "Years later, after a much bigger fall, the question comes back to him.",
+"at": 132.84799999999998,
+"dur": 4.536,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 10,
+"id": "c9949054530",
+"text": "The same words.",
+"at": 137.784,
+"dur": 1.872,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 11,
+"id": "c1334c1233e",
+"text": "A different kind of well.",
+"at": 140.05599999999998,
+"dur": 2.016,
+"th": [
+"well"
+],
+"big": null,
+"red": false,
+"where": "batman"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 12,
+"id": "c840cb044e5",
+"text": "That's how falls work in a life.",
+"at": 142.922,
+"dur": 2.28,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 13,
+"id": "c47aec40558",
+"text": "The first ones are small.",
+"at": 145.602,
+"dur": 2.04,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 14,
+"id": "c8ec8ccff1a",
+"text": "A scraped knee.",
+"at": 148.042,
+"dur": 1.704,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 15,
+"id": "cc94ce45e4b",
+"text": "A failed test.",
+"at": 150.14600000000002,
+"dur": 1.776,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 16,
+"id": "c4648693e6b",
+"text": "A rejection.",
+"at": 152.322,
+"dur": 1.848,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 17,
+"id": "c090ec1f88e",
+"text": "But each one is practice for the bigger falls that come later.",
+"at": 154.57,
+"dur": 4.056,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 18,
+"id": "c504b2590f6",
+"text": "If you learn to get up from the small ones, you'll know how to get up from the big ones.",
+"at": 159.02599999999998,
+"dur": 5.232,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 19,
+"id": "c8f304e0293",
+"text": "It's a simple answer.",
+"at": 165.10799999999998,
+"dur": 1.92,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 20,
+"id": "ccc6e020416",
+"text": "But notice what it does.",
+"at": 167.42799999999997,
+"dur": 2.088,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 21,
+"id": "cdcbdc04252",
+"text": "It turns the fall from an ending into a lesson.",
+"at": 169.91599999999997,
+"dur": 3.168,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 22,
+"id": "cc88ee08f4b",
+"text": "The fall isn't the point.",
+"at": 173.48399999999998,
+"dur": 2.28,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 23,
+"id": "cd5fc678b0c",
+"text": "The getting up is the point.",
+"at": 176.164,
+"dur": 1.992,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 24,
+"id": "c79944414fe",
+"text": "And you can't learn to get up if you never go down.",
+"at": 178.55599999999998,
+"dur": 3.312,
+"th": [
+"fall",
+"rise"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "chapter",
+"ch": 3,
+"at": 183.31799999999998,
+"title": "fire tests gold."
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 0,
+"id": "c85d4cfdf5a",
+"text": "The Stoics understood this two thousand years ago.",
+"at": 184.718,
+"dur": 3.552,
+"th": [
+"fire"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 1,
+"id": "c84a8f634e0",
+"text": "Seneca wrote a whole essay on why good people suffer hardship.",
+"at": 189.11999999999998,
+"dur": 4.224,
+"th": [
+"fire"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 2,
+"id": "ccd2f5eded6",
+"text": "His answer was that difficulty is training.",
+"at": 193.74399999999997,
+"dur": 3.024,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 3,
+"id": "c45f0c802a6",
+"text": "He wrote that fire tests gold, and misfortune tests brave men.",
+"at": 197.16799999999998,
+"dur": 4.008,
+"th": [
+"fire"
+],
+"big": "fire tests gold",
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 4,
+"id": "ca3e9cc518f",
+"text": "A person who has never faced anything hard has never found out what they're made of.",
+"at": 201.57599999999996,
+"dur": 5.64,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 5,
+"id": "ce0b495494c",
+"text": "They don't know their own strength, because nothing has ever asked for it.",
+"at": 207.61599999999996,
+"dur": 5.016,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 6,
+"id": "c8f8148abbe",
+"text": "Marcus Aurelius, the emperor, gave himself an image for hard times.",
+"at": 213.48199999999997,
+"dur": 4.584,
+"th": [
+"fire"
+],
+"big": null,
+"red": false,
+"where": "stoic"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 7,
+"id": "c235f932463",
+"text": "Be like the rocky headland, he wrote, on which the waves keep breaking.",
+"at": 218.46599999999998,
+"dur": 4.536,
+"th": [
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 8,
+"id": "ccf7981ddaa",
+"text": "It stands firm, and the sea around it falls quiet.",
+"at": 223.402,
+"dur": 3.336,
+"th": [
+"fall",
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 9,
+"id": "c3d6cff837d",
+"text": "Notice that the rock doesn't avoid the waves.",
+"at": 227.588,
+"dur": 3.192,
+"th": [
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 10,
+"id": "cfd5d6839fb",
+"text": "It doesn't run from the storm.",
+"at": 231.18,
+"dur": 2.376,
+"th": [
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 11,
+"id": "c2d1f4791bb",
+"text": "It stands in it.",
+"at": 233.95600000000002,
+"dur": 1.92,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 12,
+"id": "c6df9e114e7",
+"text": "And over time, the waves don't destroy it.",
+"at": 236.276,
+"dur": 2.832,
+"th": [
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 13,
+"id": "cc4e1e0395d",
+"text": "They shape it.",
+"at": 239.508,
+"dur": 1.824,
+"th": [
+"storm"
+],
+"big": null,
+"red": false,
+"where": "waves"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 14,
+"id": "c29a4b142aa",
+"text": "That's what falling does to a person who keeps getting up.",
+"at": 242.18200000000002,
+"dur": 4.008,
+"th": [
+"fall",
+"rise"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 15,
+"id": "c2f15410be0",
+"text": "It doesn't break them.",
+"at": 246.59,
+"dur": 2.112,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 16,
+"id": "c181930a6a0",
+"text": "It forms them.",
+"at": 249.102,
+"dur": 1.824,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "chapter",
+"ch": 4,
+"at": 252.376,
+"title": "face it."
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 0,
+"id": "c6b6a399f35",
+"text": "But there's a way of falling that doesn't teach you anything.",
+"at": 253.776,
+"dur": 4.08,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 1,
+"id": "c7ab0e24358",
+"text": "It's when you fall, and then look away.",
+"at": 258.25600000000003,
+"dur": 2.568,
+"th": [
+"fall",
+"face"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 2,
+"id": "c548f4fb406",
+"text": "You fail, and you pretend it didn't matter.",
+"at": 261.67400000000004,
+"dur": 2.784,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 3,
+"id": "ce497d900e4",
+"text": "You get hurt, and you distract yourself until the feeling goes quiet.",
+"at": 264.85800000000006,
+"dur": 4.536,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 4,
+"id": "ca7e0f0ab5d",
+"text": "You run into the same wall again and again, because you never stopped to look at it.",
+"at": 269.79400000000004,
+"dur": 5.4,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 5,
+"id": "c02f0ba497c",
+"text": "The Shaolin master Shi Heng Yi describes the other way.",
+"at": 276.04400000000004,
+"dur": 3.72,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 6,
+"id": "cdd94a3c83b",
+"text": "The harder way.",
+"at": 280.16400000000004,
+"dur": 1.752,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "speech",
+"ch": 4,
+"clip": "S020",
+"a": 0.0,
+"b": 20.7,
+"at": 283.06600000000003,
+"dur": 20.7
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 7,
+"id": "c804c321982",
+"text": "Solved for this lifetime.",
+"at": 304.766,
+"dur": 2.232,
+"th": [
+"quiet"
+],
+"big": null,
+"red": true,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 8,
+"id": "c93bd8d3391",
+"text": "That's the reward for facing the fall instead of running from it.",
+"at": 308.098,
+"dur": 4.176,
+"th": [
+"fall",
+"rise"
+],
+"big": "face it",
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 9,
+"id": "cc683cd712d",
+"text": "The lesson doesn't have to be learned again and again.",
+"at": 312.67400000000004,
+"dur": 3.576,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 10,
+"id": "c9cf6d38a23",
+"text": "Once you've really looked at why you fell, and found your way through it, that particular wall stops being a wall.",
+"at": 316.65000000000003,
+"dur": 7.44,
+"th": [
+"fall",
+"face"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "chapter",
+"ch": 5,
+"at": 325.5400000000001,
+"title": "triumph and disaster."
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 0,
+"id": "ca6603a3d92",
+"text": "Over a century ago, Rudyard Kipling wrote a poem called If.",
+"at": 326.94000000000005,
+"dur": 3.984,
+"th": [
+"triumph"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 1,
+"id": "c31480d81af",
+"text": "It's a father's advice to his son about what it means to become a man.",
+"at": 331.32400000000007,
+"dur": 4.512,
+"th": [
+"well"
+],
+"big": null,
+"red": false,
+"where": "well"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 2,
+"id": "c0b5a18d317",
+"text": "And some of its most famous lines are about exactly this.",
+"at": 336.23600000000005,
+"dur": 3.792,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "speech",
+"ch": 5,
+"clip": "S030",
+"a": 18.7,
+"b": 38.45,
+"at": 341.17800000000005,
+"dur": 19.750000000000004
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 3,
+"id": "c6bb319822d",
+"text": "Triumph and disaster.",
+"at": 361.42800000000005,
+"dur": 2.112,
+"th": [
+"triumph"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 4,
+"id": "cf405d7e7f5",
+"text": "Two impostors.",
+"at": 365.14000000000004,
+"dur": 1.488,
+"th": [
+"triumph"
+],
+"big": "two impostors",
+"red": true,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 5,
+"id": "c5a95690134",
+"text": "Kipling's point is that neither one tells you who you really are.",
+"at": 367.72800000000007,
+"dur": 4.344,
+"th": [
+"triumph"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 6,
+"id": "c6aa88661bc",
+"text": "Success can make you arrogant.",
+"at": 372.4720000000001,
+"dur": 2.376,
+"th": [
+"triumph"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 7,
+"id": "cba01a40f2c",
+"text": "Failure can make you feel worthless.",
+"at": 375.2480000000001,
+"dur": 2.616,
+"th": [
+"triumph"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 8,
+"id": "c170dec9c03",
+"text": "Both are lying.",
+"at": 378.2640000000001,
+"dur": 1.872,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 9,
+"id": "c6f45c44ae8",
+"text": "What tells you who you are is what you do next.",
+"at": 380.5360000000001,
+"dur": 3.168,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 10,
+"id": "c4c7cf7da90",
+"text": "Whether you can lose everything, start again at your beginnings, and keep your mouth shut about it while you rebuild.",
+"at": 384.1040000000001,
+"dur": 7.632,
+"th": [
+"triumph",
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "triumph"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 11,
+"id": "cc27d4a3c68",
+"text": "That's not coldness.",
+"at": 392.5860000000001,
+"dur": 1.464,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 12,
+"id": "c57bf7c1f13",
+"text": "It's strength.",
+"at": 394.4500000000001,
+"dur": 1.8,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 13,
+"id": "c31b34633f3",
+"text": "The kind that doesn't need to announce its wounds, because it's too busy healing them.",
+"at": 396.6500000000001,
+"dur": 5.664,
+"th": [
+"scar"
+],
+"big": null,
+"red": false,
+"where": "scar"
+},
+{
+"kind": "chapter",
+"ch": 6,
+"at": 403.7640000000001,
+"title": "brick for brick."
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 0,
+"id": "c025331704d",
+"text": "So how do you actually get up?",
+"at": 405.1640000000001,
+"dur": 2.16,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 1,
+"id": "c6175650739",
+"text": "Here are five things to do after a fall.",
+"at": 407.7240000000001,
+"dur": 2.712,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 2,
+"id": "c4c6ec2600e",
+"text": "First, let it hurt.",
+"at": 411.2860000000001,
+"dur": 2.016,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 3,
+"id": "c4cca323a1f",
+"text": "Don't pretend it didn't matter.",
+"at": 413.7020000000001,
+"dur": 2.184,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 4,
+"id": "cb7b788b337",
+"text": "Pretending is how you skip the lesson.",
+"at": 416.2860000000001,
+"dur": 2.544,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 5,
+"id": "c469ddf7b6d",
+"text": "Give yourself a day, or a week, to feel it honestly.",
+"at": 419.23000000000013,
+"dur": 3.384,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 6,
+"id": "ca8be950dcf",
+"text": "Second, look at it.",
+"at": 423.4640000000001,
+"dur": 2.064,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 7,
+"id": "cab5ea81df0",
+"text": "Ask what actually happened, without blaming yourself or anyone else.",
+"at": 425.9280000000001,
+"dur": 4.704,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 8,
+"id": "c5dcf86bb3c",
+"text": "What did you misjudge?",
+"at": 431.0320000000001,
+"dur": 2.016,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 9,
+"id": "ca83aa6c601",
+"text": "What did you avoid?",
+"at": 433.4480000000001,
+"dur": 2.088,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 10,
+"id": "cca512b72c2",
+"text": "What would you do differently?",
+"at": 435.9360000000001,
+"dur": 2.28,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 11,
+"id": "c0a1d21cde2",
+"text": "Write it down.",
+"at": 438.6160000000001,
+"dur": 1.896,
+"th": [
+"fall",
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 12,
+"id": "c4ad01c58b0",
+"text": "This is Shi Heng Yi's facing it.",
+"at": 440.9120000000001,
+"dur": 2.04,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 13,
+"id": "cf004f10d1a",
+"text": "It's how the lesson becomes yours for life.",
+"at": 443.3520000000001,
+"dur": 2.88,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 14,
+"id": "ce5bb6a5034",
+"text": "Third, rebuild small.",
+"at": 447.0820000000001,
+"dur": 2.088,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 15,
+"id": "c8d87d6d9a9",
+"text": "Bruce Wayne doesn't say he'll rebuild everything tomorrow.",
+"at": 449.5700000000001,
+"dur": 3.984,
+"th": [
+"well",
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "well"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 16,
+"id": "ce907334f4b",
+"text": "He says brick for brick.",
+"at": 453.9540000000001,
+"dur": 2.064,
+"th": [
+"rebuild"
+],
+"big": "brick for brick",
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 17,
+"id": "ced1ad66f19",
+"text": "After a fall, don't try to win back everything at once.",
+"at": 456.4180000000001,
+"dur": 3.432,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 18,
+"id": "c57e8c94a36",
+"text": "Lay one brick.",
+"at": 460.2500000000001,
+"dur": 1.848,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 19,
+"id": "c2a5c418d37",
+"text": "One workout.",
+"at": 462.4980000000001,
+"dur": 1.32,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 20,
+"id": "c1c5f075d68",
+"text": "One honest conversation.",
+"at": 464.21800000000013,
+"dur": 2.184,
+"th": [
+"help"
+],
+"big": null,
+"red": false,
+"where": "help"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 21,
+"id": "c5d50c82045",
+"text": "One day of the new habit.",
+"at": 466.80200000000013,
+"dur": 2.064,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 22,
+"id": "c094b5ef929",
+"text": "Then another.",
+"at": 469.26600000000013,
+"dur": 1.728,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 23,
+"id": "c01ffae7670",
+"text": "Fourth, let someone help.",
+"at": 471.8440000000001,
+"dur": 2.208,
+"th": [
+"help"
+],
+"big": null,
+"red": false,
+"where": "help"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 24,
+"id": "c08715160b6",
+"text": "Even Bruce Wayne didn't climb out of the well alone.",
+"at": 474.4520000000001,
+"dur": 3.336,
+"th": [
+"well"
+],
+"big": null,
+"red": false,
+"where": "well"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 25,
+"id": "ce43b830568",
+"text": "His father came down for him.",
+"at": 478.1880000000001,
+"dur": 2.16,
+"th": [
+"fall",
+"well"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 26,
+"id": "c69d23d74cd",
+"text": "Later, Alfred stayed.",
+"at": 480.7480000000001,
+"dur": 2.016,
+"th": [
+"well",
+"help"
+],
+"big": null,
+"red": false,
+"where": "well"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 27,
+"id": "cfb44a4f2b3",
+"text": "Getting up doesn't mean doing it by yourself.",
+"at": 483.1640000000001,
+"dur": 3.0,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 28,
+"id": "cdbb5a44b2c",
+"text": "Sometimes the strongest thing you can do after a fall is to tell one person the truth and let them hand you a brick.",
+"at": 486.5640000000001,
+"dur": 7.488,
+"th": [
+"fall",
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 29,
+"id": "c45509a39e0",
+"text": "And fifth, keep the scar.",
+"at": 494.9020000000001,
+"dur": 2.136,
+"th": [
+"scar"
+],
+"big": null,
+"red": false,
+"where": "scar"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 30,
+"id": "c0e6d86965f",
+"text": "In Japan there's a tradition called kintsugi.",
+"at": 497.4380000000001,
+"dur": 3.072,
+"th": [
+"scar"
+],
+"big": null,
+"red": false,
+"where": "scar"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 31,
+"id": "c1a810df0a2",
+"text": "When a bowl breaks, it's repaired with gold along the cracks.",
+"at": 500.9100000000001,
+"dur": 4.008,
+"th": [
+"fire",
+"scar"
+],
+"big": null,
+"red": false,
+"where": "fire"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 32,
+"id": "cb2c1e84433",
+"text": "The break isn't hidden.",
+"at": 505.3180000000001,
+"dur": 2.016,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 33,
+"id": "c9d58dfac93",
+"text": "It becomes the most beautiful part of the bowl.",
+"at": 507.7340000000001,
+"dur": 3.048,
+"th": [
+"scar"
+],
+"big": null,
+"red": false,
+"where": "scar"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 34,
+"id": "cab6ea8931b",
+"text": "Psychologists have even found something similar in people.",
+"at": 511.6320000000001,
+"dur": 4.08,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 35,
+"id": "cae306769e3",
+"text": "Richard Tedeschi and Lawrence Calhoun, who studied what they called post-traumatic growth, found that many people who go through great difficulty later describe real positive changes.",
+"at": 516.1120000000001,
+"dur": 12.336,
+"th": [
+"scar"
+],
+"big": null,
+"red": false,
+"where": "scar"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 36,
+"id": "c85eda88e6a",
+"text": "Deeper relationships.",
+"at": 528.8480000000001,
+"dur": 2.184,
+"th": [
+"help"
+],
+"big": null,
+"red": false,
+"where": "help"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 37,
+"id": "c251330e9b6",
+"text": "A clearer sense of what matters.",
+"at": 531.432,
+"dur": 2.28,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 38,
+"id": "ca1fc0b39f6",
+"text": "More strength than they knew they had.",
+"at": 534.112,
+"dur": 2.64,
+"th": [
+"rise"
+],
+"big": null,
+"red": false,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 39,
+"id": "c84df61d35b",
+"text": "Not everyone, and never because the pain was good.",
+"at": 537.1519999999999,
+"dur": 3.36,
+"th": [
+"face"
+],
+"big": null,
+"red": false,
+"where": "face"
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 40,
+"id": "cf7f6e113e7",
+"text": "But because of how they rebuilt.",
+"at": 540.9119999999999,
+"dur": 2.256,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "chapter",
+"ch": 7,
+"at": 544.6179999999999,
+"title": "get up."
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 0,
+"id": "ca248c02e0b",
+"text": "Let's come back to the toddler.",
+"at": 546.0179999999999,
+"dur": 2.424,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 1,
+"id": "c90845b738f",
+"text": "Seventeen falls an hour.",
+"at": 549.2919999999999,
+"dur": 2.208,
+"th": [
+"child",
+"fall"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 2,
+"id": "cdee89c9039",
+"text": "Thousands of steps a day.",
+"at": 551.8999999999999,
+"dur": 2.208,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 3,
+"id": "cae249b54a8",
+"text": "Not one of them thinking about giving up.",
+"at": 554.5079999999998,
+"dur": 2.952,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 4,
+"id": "cb8cd7669a2",
+"text": "Not one of them ashamed.",
+"at": 557.8599999999998,
+"dur": 2.136,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 5,
+"id": "c6425ed0ce2",
+"text": "Just falling, and getting up, and falling, and getting up, until one day they're running.",
+"at": 560.3959999999997,
+"dur": 5.376,
+"th": [
+"fall",
+"rise"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 6,
+"id": "c38a937c6e7",
+"text": "You were that child once.",
+"at": 566.6219999999997,
+"dur": 2.328,
+"th": [
+"child"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 7,
+"id": "c1b3339edcd",
+"text": "You already know how to do this.",
+"at": 569.3499999999997,
+"dur": 2.16,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 8,
+"id": "c6edaf707b1",
+"text": "You did it before you could even speak.",
+"at": 571.9099999999996,
+"dur": 2.688,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "baby"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 9,
+"id": "c4727a38a2b",
+"text": "So the next time you fall, and you will, remember the question.",
+"at": 575.4479999999996,
+"dur": 4.248,
+"th": [
+"fall"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 10,
+"id": "cb43a7feb33",
+"text": "Why do we fall?",
+"at": 580.0959999999997,
+"dur": 1.704,
+"th": [
+"fall"
+],
+"big": "why do we fall",
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 11,
+"id": "c3838373704",
+"text": "So that we can learn to pick ourselves up.",
+"at": 583.3999999999996,
+"dur": 2.784,
+"th": [
+"rise"
+],
+"big": null,
+"red": true,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 12,
+"id": "c6b29ab4f29",
+"text": "Then get up.",
+"at": 587.7839999999997,
+"dur": 1.704,
+"th": [
+"rise"
+],
+"big": "get up",
+"red": true,
+"where": "rise"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 13,
+"id": "c40b70920f4",
+"text": "And rebuild it.",
+"at": 590.5879999999996,
+"dur": 1.992,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 14,
+"id": "cbf7cef2ce4",
+"text": "Brick for brick.",
+"at": 592.9799999999997,
+"dur": 1.944,
+"th": [
+"rebuild"
+],
+"big": null,
+"red": false,
+"where": "rebuild"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 15,
+"id": "c3e36d3edb8",
+"text": "Write in the comments one fall that ended up making you stronger.",
+"at": 595.7739999999997,
+"dur": 4.272,
+"th": [
+"fall",
+"rise"
+],
+"big": null,
+"red": false,
+"where": "fall"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 16,
+"id": "cf192a9438e",
+"text": "You don't have to tell the whole story.",
+"at": 600.4459999999997,
+"dur": 2.472,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 17,
+"id": "c6b7077d60d",
+"text": "Just one line.",
+"at": 603.3179999999996,
+"dur": 1.776,
+"th": [
+"quiet"
+],
+"big": null,
+"red": false,
+"where": "quiet"
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 18,
+"id": "c9698bd34e9",
+"text": "Someone reading it might be on the ground right now, and need to know that people get back up.",
+"at": 605.4939999999997,
+"dur": 6.048,
+"th": [
+"fall",
+"help"
+],
+"big": null,
+"red": false,
+"where": "fall"
+}
+],
+"shots": [
+{
+"clip": "02",
+"src": 0.05,
+"at": 0.0,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M11670",
+"src": 0.05,
+"at": 0.1,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "37",
+"src": 0.05,
+"at": 0.2,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M21713",
+"src": 0.05,
+"at": 0.3,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M11554",
+"src": 0.05,
+"at": 0.4,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "30",
+"src": 0.05,
+"at": 0.5,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M48171",
+"src": 0.05,
+"at": 0.6,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M27551",
+"src": 0.05,
+"at": 0.7,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "12",
+"src": 0.05,
+"at": 0.8,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "02",
+"src": 0.15,
+"at": 0.9,
+"dur": 0.5,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 0.15,
+"at": 1.4,
+"dur": 1.1,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 0.05,
+"at": 2.5,
+"dur": 2.2,
+"pool": "baby"
+},
+{
+"clip": "M21713",
+"src": 0.15,
+"at": 4.7,
+"dur": 1.102,
+"pool": "baby"
+},
+{
+"clip": "M11554",
+"src": 0.15,
+"at": 5.802,
+"dur": 1.4,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 0.05,
+"at": 7.202,
+"dur": 1.9,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 0.15,
+"at": 9.102,
+"dur": 1.2,
+"pool": "baby"
+},
+{
+"clip": "M27551",
+"src": 0.15,
+"at": 10.302,
+"dur": 2.4,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 0.05,
+"at": 12.702,
+"dur": 1.18,
+"pool": "baby"
+},
+{
+"clip": "M49952",
+"src": 0.05,
+"at": 13.882,
+"dur": 1.7,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 0.65,
+"at": 15.582,
+"dur": 0.836,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 1.25,
+"at": 16.418,
+"dur": 1.1,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 2.25,
+"at": 17.518,
+"dur": 0.716,
+"pool": "baby"
+},
+{
+"clip": "M21713",
+"src": 1.252,
+"at": 18.234,
+"dur": 0.9,
+"pool": "baby"
+},
+{
+"clip": "M11554",
+"src": 1.55,
+"at": 19.134,
+"dur": 1.084,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 1.95,
+"at": 20.218,
+"dur": 1.768,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 1.35,
+"at": 21.986,
+"dur": 1.2,
+"pool": "baby"
+},
+{
+"clip": "M27551",
+"src": 2.55,
+"at": 23.186,
+"dur": 2.08,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 1.23,
+"at": 25.266,
+"dur": 1.0,
+"pool": "baby"
+},
+{
+"clip": "M49952",
+"src": 1.75,
+"at": 26.266,
+"dur": 1.7,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 1.486,
+"at": 27.966,
+"dur": 1.6,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 2.35,
+"at": 29.566,
+"dur": 0.694,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 2.966,
+"at": 32.726,
+"dur": 0.75,
+"pool": "baby"
+},
+{
+"clip": "M21713",
+"src": 2.152,
+"at": 33.476,
+"dur": 0.9,
+"pool": "baby"
+},
+{
+"clip": "M11554",
+"src": 2.634,
+"at": 34.376,
+"dur": 1.4,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 3.718,
+"at": 35.776,
+"dur": 1.724,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 2.55,
+"at": 37.5,
+"dur": 1.2,
+"pool": "baby"
+},
+{
+"clip": "M27551",
+"src": 4.63,
+"at": 38.7,
+"dur": 1.936,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 2.23,
+"at": 40.636,
+"dur": 1.0,
+"pool": "baby"
+},
+{
+"clip": "M49952",
+"src": 3.45,
+"at": 41.636,
+"dur": 1.7,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 3.086,
+"at": 43.336,
+"dur": 0.916,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 3.144,
+"at": 44.252,
+"dur": 1.1,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 3.716,
+"at": 45.352,
+"dur": 2.198,
+"pool": "baby"
+},
+{
+"clip": "11",
+"src": 0.05,
+"at": 47.55,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "35",
+"src": 0.05,
+"at": 48.45,
+"dur": 1.4,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 0.15,
+"at": 49.85,
+"dur": 1.172,
+"pool": "quiet"
+},
+{
+"clip": "19",
+"src": 0.05,
+"at": 51.022,
+"dur": 1.2,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 0.32,
+"at": 52.222,
+"dur": 2.008,
+"pool": "fall"
+},
+{
+"clip": "42",
+"src": 0.05,
+"at": 54.23,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "21",
+"src": 0.05,
+"at": 55.23,
+"dur": 1.824,
+"pool": "quiet"
+},
+{
+"clip": "30",
+"src": 0.15,
+"at": 57.054,
+"dur": 1.6,
+"pool": "quiet"
+},
+{
+"clip": "23",
+"src": 0.05,
+"at": 58.654,
+"dur": 1.482,
+"pool": "quiet"
+},
+{
+"clip": "17",
+"src": 0.05,
+"at": 60.136,
+"dur": 2.632,
+"pool": "quiet"
+},
+{
+"clip": "32",
+"src": 0.05,
+"at": 62.768,
+"dur": 0.9,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 0.05,
+"at": 63.668,
+"dur": 1.4,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 0.05,
+"at": 65.068,
+"dur": 1.34,
+"pool": "fall"
+},
+{
+"clip": "15",
+"src": 0.05,
+"at": 66.408,
+"dur": 1.2,
+"pool": "rise"
+},
+{
+"clip": "33",
+"src": 0.05,
+"at": 67.608,
+"dur": 1.288,
+"pool": "rise"
+},
+{
+"clip": "45",
+"src": 1.25,
+"at": 68.896,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 0.05,
+"at": 69.896,
+"dur": 2.232,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 1.45,
+"at": 72.128,
+"dur": 1.6,
+"pool": "rebuild"
+},
+{
+"clip": "21",
+"src": 1.874,
+"at": 73.728,
+"dur": 1.1,
+"pool": "rebuild"
+},
+{
+"clip": "35",
+"src": 1.45,
+"at": 74.828,
+"dur": 0.838,
+"pool": "rebuild"
+},
+{
+"clip": "04",
+"src": 0.05,
+"at": 75.666,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "05",
+"src": 0.05,
+"at": 75.766,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "43",
+"src": 0.05,
+"at": 75.866,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "03",
+"src": 0.05,
+"at": 75.966,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "04",
+"src": 0.15,
+"at": 76.066,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "27",
+"src": 0.05,
+"at": 76.166,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "06",
+"src": 0.98,
+"at": 76.266,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "03",
+"src": 0.15,
+"at": 76.366,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "11",
+"src": 0.95,
+"at": 76.466,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "03",
+"src": 0.25,
+"at": 76.566,
+"dur": 0.5,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 0.25,
+"at": 77.066,
+"dur": 1.4,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 0.15,
+"at": 78.466,
+"dur": 1.9,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 1.08,
+"at": 80.366,
+"dur": 1.2,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 0.75,
+"at": 81.566,
+"dur": 0.652,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 1.65,
+"at": 82.218,
+"dur": 1.0,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 2.05,
+"at": 83.218,
+"dur": 2.256,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 2.28,
+"at": 85.474,
+"dur": 1.6,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 1.402,
+"at": 87.074,
+"dur": 0.816,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 2.65,
+"at": 87.89,
+"dur": 2.2,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 4.306,
+"at": 90.09,
+"dur": 0.9,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 3.88,
+"at": 90.99,
+"dur": 0.732,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 2.218,
+"at": 91.722,
+"dur": 1.9,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 4.85,
+"at": 93.622,
+"dur": 1.2,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 5.206,
+"at": 94.822,
+"dur": 2.4,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 7.85,
+"at": 97.222,
+"dur": 0.882,
+"pool": "batman"
+},
+{
+"clip": "S006",
+"src": 0.0,
+"at": 98.10399999999998,
+"dur": 7.4,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "12",
+"src": 0.15,
+"at": 105.504,
+"dur": 0.8,
+"pool": "quiet"
+},
+{
+"clip": "S006",
+"src": 17.1,
+"at": 106.30399999999999,
+"dur": 8.1,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "41",
+"src": 0.38,
+"at": 114.404,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "03",
+"src": 4.118,
+"at": 118.538,
+"dur": 0.75,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 6.05,
+"at": 119.288,
+"dur": 2.2,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 7.606,
+"at": 121.488,
+"dur": 0.9,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 8.732,
+"at": 122.388,
+"dur": 1.116,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 4.868,
+"at": 123.504,
+"dur": 1.9,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 8.25,
+"at": 125.404,
+"dur": 1.2,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 8.506,
+"at": 126.604,
+"dur": 1.164,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 9.848,
+"at": 127.768,
+"dur": 1.0,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 6.768,
+"at": 128.768,
+"dur": 1.7,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 9.45,
+"at": 130.468,
+"dur": 1.6,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 9.67,
+"at": 132.068,
+"dur": 0.78,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 10.848,
+"at": 132.848,
+"dur": 2.2,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 8.468,
+"at": 135.048,
+"dur": 0.9,
+"pool": "batman"
+},
+{
+"clip": "04",
+"src": 11.05,
+"at": 135.948,
+"dur": 1.836,
+"pool": "batman"
+},
+{
+"clip": "05",
+"src": 10.45,
+"at": 137.784,
+"dur": 2.272,
+"pool": "batman"
+},
+{
+"clip": "06",
+"src": 13.048,
+"at": 140.056,
+"dur": 1.2,
+"pool": "batman"
+},
+{
+"clip": "03",
+"src": 9.368,
+"at": 141.256,
+"dur": 1.666,
+"pool": "batman"
+},
+{
+"clip": "47",
+"src": 0.05,
+"at": 142.922,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 1.25,
+"at": 143.922,
+"dur": 1.68,
+"pool": "fall"
+},
+{
+"clip": "14",
+"src": 0.05,
+"at": 145.602,
+"dur": 1.6,
+"pool": "quiet"
+},
+{
+"clip": "43",
+"src": 0.15,
+"at": 147.202,
+"dur": 0.84,
+"pool": "quiet"
+},
+{
+"clip": "20",
+"src": 0.05,
+"at": 148.042,
+"dur": 2.104,
+"pool": "quiet"
+},
+{
+"clip": "28",
+"src": 2.328,
+"at": 150.146,
+"dur": 0.9,
+"pool": "fall"
+},
+{
+"clip": "32",
+"src": 0.95,
+"at": 151.046,
+"dur": 1.276,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 2.282,
+"at": 152.322,
+"dur": 2.248,
+"pool": "quiet"
+},
+{
+"clip": "22",
+"src": 3.05,
+"at": 154.57,
+"dur": 1.2,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 1.39,
+"at": 155.77,
+"dur": 2.4,
+"pool": "fall"
+},
+{
+"clip": "45",
+"src": 2.25,
+"at": 158.17,
+"dur": 0.856,
+"pool": "fall"
+},
+{
+"clip": "46",
+"src": 0.05,
+"at": 159.026,
+"dur": 1.7,
+"pool": "rise"
+},
+{
+"clip": "39",
+"src": 0.05,
+"at": 160.726,
+"dur": 1.6,
+"pool": "rise"
+},
+{
+"clip": "25",
+"src": 4.53,
+"at": 162.326,
+"dur": 1.1,
+"pool": "rise"
+},
+{
+"clip": "15",
+"src": 1.25,
+"at": 163.426,
+"dur": 1.682,
+"pool": "rise"
+},
+{
+"clip": "27",
+"src": 0.15,
+"at": 165.108,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "24",
+"src": 0.05,
+"at": 166.008,
+"dur": 1.42,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 1.05,
+"at": 167.428,
+"dur": 2.488,
+"pool": "quiet"
+},
+{
+"clip": "25",
+"src": 5.63,
+"at": 169.916,
+"dur": 1.2,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 3.538,
+"at": 171.116,
+"dur": 2.368,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 2.93,
+"at": 173.484,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 3.228,
+"at": 174.484,
+"dur": 1.68,
+"pool": "fall"
+},
+{
+"clip": "33",
+"src": 1.338,
+"at": 176.164,
+"dur": 1.6,
+"pool": "rise"
+},
+{
+"clip": "46",
+"src": 1.75,
+"at": 177.764,
+"dur": 0.792,
+"pool": "rise"
+},
+{
+"clip": "32",
+"src": 2.226,
+"at": 178.556,
+"dur": 2.2,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 4.25,
+"at": 180.756,
+"dur": 0.9,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 3.79,
+"at": 181.656,
+"dur": 1.662,
+"pool": "fall"
+},
+{
+"clip": "08",
+"src": 0.05,
+"at": 183.318,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "07",
+"src": 0.05,
+"at": 183.418,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "42",
+"src": 1.05,
+"at": 183.518,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "08",
+"src": 0.15,
+"at": 183.618,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "07",
+"src": 0.15,
+"at": 183.718,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "23",
+"src": 1.532,
+"at": 183.818,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "08",
+"src": 0.25,
+"at": 183.918,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "07",
+"src": 0.25,
+"at": 184.018,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "41",
+"src": 1.38,
+"at": 184.118,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "08",
+"src": 0.35,
+"at": 184.218,
+"dur": 0.5,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 0.35,
+"at": 184.718,
+"dur": 1.2,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 14.248,
+"at": 185.918,
+"dur": 2.4,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 0.85,
+"at": 188.318,
+"dur": 0.802,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 1.55,
+"at": 189.12,
+"dur": 1.7,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 16.648,
+"at": 190.82,
+"dur": 1.6,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 1.652,
+"at": 192.42,
+"dur": 1.324,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 3.25,
+"at": 193.744,
+"dur": 2.2,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 18.248,
+"at": 195.944,
+"dur": 1.224,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 2.976,
+"at": 197.168,
+"dur": 1.4,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 5.45,
+"at": 198.568,
+"dur": 1.9,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 19.472,
+"at": 200.468,
+"dur": 1.108,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 4.376,
+"at": 201.576,
+"dur": 2.4,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 7.35,
+"at": 203.976,
+"dur": 1.0,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 20.58,
+"at": 204.976,
+"dur": 1.7,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 6.776,
+"at": 206.676,
+"dur": 0.94,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 8.35,
+"at": 207.616,
+"dur": 1.1,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 22.28,
+"at": 208.716,
+"dur": 2.2,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 7.716,
+"at": 210.916,
+"dur": 0.9,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 9.45,
+"at": 211.816,
+"dur": 1.666,
+"pool": "stoic"
+},
+{
+"clip": "06",
+"src": 24.48,
+"at": 213.482,
+"dur": 1.9,
+"pool": "stoic"
+},
+{
+"clip": "08",
+"src": 8.616,
+"at": 215.382,
+"dur": 1.2,
+"pool": "stoic"
+},
+{
+"clip": "07",
+"src": 11.116,
+"at": 216.582,
+"dur": 1.884,
+"pool": "stoic"
+},
+{
+"clip": "09",
+"src": 0.05,
+"at": 218.466,
+"dur": 1.0,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 0.05,
+"at": 219.466,
+"dur": 1.7,
+"pool": "waves"
+},
+{
+"clip": "09",
+"src": 1.05,
+"at": 221.166,
+"dur": 1.6,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 1.75,
+"at": 222.766,
+"dur": 0.636,
+"pool": "waves"
+},
+{
+"clip": "09",
+"src": 2.65,
+"at": 223.402,
+"dur": 2.2,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 2.386,
+"at": 225.602,
+"dur": 0.9,
+"pool": "waves"
+},
+{
+"clip": "09",
+"src": 4.85,
+"at": 226.502,
+"dur": 1.086,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 3.286,
+"at": 227.588,
+"dur": 1.9,
+"pool": "waves"
+},
+{
+"clip": "09",
+"src": 5.936,
+"at": 229.488,
+"dur": 1.692,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 5.186,
+"at": 231.18,
+"dur": 2.776,
+"pool": "waves"
+},
+{
+"clip": "09",
+"src": 7.628,
+"at": 233.956,
+"dur": 1.0,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 7.962,
+"at": 234.956,
+"dur": 1.32,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 9.282,
+"at": 236.276,
+"dur": 1.6,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 10.882,
+"at": 237.876,
+"dur": 1.632,
+"pool": "waves"
+},
+{
+"clip": "10",
+"src": 12.514,
+"at": 239.508,
+"dur": 2.674,
+"pool": "waves"
+},
+{
+"clip": "45",
+"src": 3.106,
+"at": 242.182,
+"dur": 0.9,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 6.83,
+"at": 243.082,
+"dur": 1.4,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 5.906,
+"at": 244.482,
+"dur": 2.108,
+"pool": "fall"
+},
+{
+"clip": "11",
+"src": 1.05,
+"at": 246.59,
+"dur": 1.2,
+"pool": "quiet"
+},
+{
+"clip": "35",
+"src": 2.288,
+"at": 247.79,
+"dur": 1.312,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 1.322,
+"at": 249.102,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "42",
+"src": 1.15,
+"at": 250.102,
+"dur": 2.274,
+"pool": "quiet"
+},
+{
+"clip": "22",
+"src": 5.15,
+"at": 252.376,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "13",
+"src": 5.452,
+"at": 252.476,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "20",
+"src": 2.154,
+"at": 252.576,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "25",
+"src": 8.23,
+"at": 252.676,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "47",
+"src": 8.014,
+"at": 252.776,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "24",
+"src": 1.47,
+"at": 252.876,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "28",
+"src": 4.908,
+"at": 252.976,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "32",
+"src": 4.426,
+"at": 253.076,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "35",
+"src": 3.6,
+"at": 253.176,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "19",
+"src": 3.93,
+"at": 253.276,
+"dur": 0.5,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 5.008,
+"at": 253.776,
+"dur": 1.1,
+"pool": "fall"
+},
+{
+"clip": "32",
+"src": 4.526,
+"at": 254.876,
+"dur": 2.2,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 5.25,
+"at": 257.076,
+"dur": 1.18,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 5.552,
+"at": 258.256,
+"dur": 1.4,
+"pool": "fall"
+},
+{
+"clip": "45",
+"src": 4.006,
+"at": 259.656,
+"dur": 2.018,
+"pool": "fall"
+},
+{
+"clip": "12",
+"src": 0.95,
+"at": 261.674,
+"dur": 1.2,
+"pool": "face"
+},
+{
+"clip": "26",
+"src": 0.05,
+"at": 262.874,
+"dur": 1.984,
+"pool": "face"
+},
+{
+"clip": "36",
+"src": 0.05,
+"at": 264.858,
+"dur": 1.0,
+"pool": "face"
+},
+{
+"clip": "45",
+"src": 6.024,
+"at": 265.858,
+"dur": 1.7,
+"pool": "face"
+},
+{
+"clip": "18",
+"src": 0.05,
+"at": 267.558,
+"dur": 1.6,
+"pool": "face"
+},
+{
+"clip": "13",
+"src": 6.952,
+"at": 269.158,
+"dur": 0.636,
+"pool": "face"
+},
+{
+"clip": "12",
+"src": 2.15,
+"at": 269.794,
+"dur": 2.2,
+"pool": "face"
+},
+{
+"clip": "26",
+"src": 2.034,
+"at": 271.994,
+"dur": 0.9,
+"pool": "face"
+},
+{
+"clip": "36",
+"src": 1.05,
+"at": 272.894,
+"dur": 1.4,
+"pool": "face"
+},
+{
+"clip": "45",
+"src": 7.724,
+"at": 274.294,
+"dur": 1.75,
+"pool": "face"
+},
+{
+"clip": "18",
+"src": 1.65,
+"at": 276.044,
+"dur": 1.2,
+"pool": "face"
+},
+{
+"clip": "13",
+"src": 7.588,
+"at": 277.244,
+"dur": 2.92,
+"pool": "face"
+},
+{
+"clip": "21",
+"src": 2.974,
+"at": 280.164,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "30",
+"src": 1.75,
+"at": 281.164,
+"dur": 1.902,
+"pool": "quiet"
+},
+{
+"clip": "S020",
+"src": 0.0,
+"at": 283.06600000000003,
+"dur": 20.7,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "23",
+"src": 1.632,
+"at": 303.766,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "17",
+"src": 2.682,
+"at": 307.348,
+"dur": 0.75,
+"pool": "quiet"
+},
+{
+"clip": "25",
+"src": 8.33,
+"at": 308.098,
+"dur": 2.2,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 8.114,
+"at": 310.298,
+"dur": 0.9,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 4.43,
+"at": 311.198,
+"dur": 1.476,
+"pool": "fall"
+},
+{
+"clip": "12",
+"src": 4.35,
+"at": 312.674,
+"dur": 1.9,
+"pool": "quiet"
+},
+{
+"clip": "41",
+"src": 1.48,
+"at": 314.574,
+"dur": 1.2,
+"pool": "quiet"
+},
+{
+"clip": "14",
+"src": 1.65,
+"at": 315.774,
+"dur": 0.876,
+"pool": "quiet"
+},
+{
+"clip": "28",
+"src": 6.108,
+"at": 316.65,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "32",
+"src": 6.726,
+"at": 317.65,
+"dur": 1.7,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 6.43,
+"at": 319.35,
+"dur": 1.6,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 10.508,
+"at": 320.95,
+"dur": 1.1,
+"pool": "fall"
+},
+{
+"clip": "45",
+"src": 9.474,
+"at": 322.05,
+"dur": 2.2,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 10.53,
+"at": 324.25,
+"dur": 1.29,
+"pool": "fall"
+},
+{
+"clip": "40",
+"src": 0.05,
+"at": 325.54,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "27",
+"src": 1.05,
+"at": 325.64,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "21",
+"src": 3.974,
+"at": 325.74,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "18",
+"src": 2.85,
+"at": 325.84,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "29",
+"src": 0.05,
+"at": 325.94,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "17",
+"src": 3.432,
+"at": 326.04,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "27",
+"src": 1.15,
+"at": 326.14,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "20",
+"src": 2.254,
+"at": 326.24,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "14",
+"src": 2.526,
+"at": 326.34,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "29",
+"src": 0.15,
+"at": 326.44,
+"dur": 0.5,
+"pool": "triumph"
+},
+{
+"clip": "40",
+"src": 0.15,
+"at": 326.94,
+"dur": 1.9,
+"pool": "triumph"
+},
+{
+"clip": "27",
+"src": 1.25,
+"at": 328.84,
+"dur": 1.2,
+"pool": "triumph"
+},
+{
+"clip": "20",
+"src": 2.354,
+"at": 330.04,
+"dur": 1.284,
+"pool": "triumph"
+},
+{
+"clip": "03",
+"src": 11.034,
+"at": 331.324,
+"dur": 1.0,
+"pool": "well"
+},
+{
+"clip": "04",
+"src": 12.886,
+"at": 332.324,
+"dur": 1.7,
+"pool": "well"
+},
+{
+"clip": "05",
+"src": 12.722,
+"at": 334.024,
+"dur": 1.6,
+"pool": "well"
+},
+{
+"clip": "03",
+"src": 12.034,
+"at": 335.624,
+"dur": 0.612,
+"pool": "well"
+},
+{
+"clip": "43",
+"src": 0.99,
+"at": 336.236,
+"dur": 2.2,
+"pool": "quiet"
+},
+{
+"clip": "20",
+"src": 3.638,
+"at": 338.436,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "25",
+"src": 11.82,
+"at": 339.336,
+"dur": 1.842,
+"pool": "quiet"
+},
+{
+"clip": "S030",
+"src": 18.7,
+"at": 341.17800000000005,
+"dur": 19.75,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "27",
+"src": 2.45,
+"at": 360.928,
+"dur": 0.5,
+"pool": "quiet"
+},
+{
+"clip": "18",
+"src": 2.95,
+"at": 361.428,
+"dur": 1.2,
+"pool": "triumph"
+},
+{
+"clip": "29",
+"src": 0.65,
+"at": 362.628,
+"dur": 2.412,
+"pool": "triumph"
+},
+{
+"clip": "40",
+"src": 2.05,
+"at": 366.978,
+"dur": 0.75,
+"pool": "triumph"
+},
+{
+"clip": "27",
+"src": 2.95,
+"at": 367.728,
+"dur": 1.7,
+"pool": "triumph"
+},
+{
+"clip": "20",
+"src": 4.538,
+"at": 369.428,
+"dur": 1.6,
+"pool": "triumph"
+},
+{
+"clip": "18",
+"src": 4.15,
+"at": 371.028,
+"dur": 1.444,
+"pool": "triumph"
+},
+{
+"clip": "29",
+"src": 3.162,
+"at": 372.472,
+"dur": 2.776,
+"pool": "triumph"
+},
+{
+"clip": "40",
+"src": 2.8,
+"at": 375.248,
+"dur": 0.9,
+"pool": "triumph"
+},
+{
+"clip": "27",
+"src": 4.65,
+"at": 376.148,
+"dur": 1.4,
+"pool": "triumph"
+},
+{
+"clip": "20",
+"src": 6.138,
+"at": 377.548,
+"dur": 0.716,
+"pool": "triumph"
+},
+{
+"clip": "24",
+"src": 1.57,
+"at": 378.264,
+"dur": 1.2,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 9.014,
+"at": 379.464,
+"dur": 1.072,
+"pool": "quiet"
+},
+{
+"clip": "11",
+"src": 2.25,
+"at": 380.536,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "35",
+"src": 3.7,
+"at": 381.536,
+"dur": 1.7,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 2.322,
+"at": 383.236,
+"dur": 0.868,
+"pool": "quiet"
+},
+{
+"clip": "18",
+"src": 5.594,
+"at": 384.104,
+"dur": 1.1,
+"pool": "triumph"
+},
+{
+"clip": "29",
+"src": 5.938,
+"at": 385.204,
+"dur": 2.2,
+"pool": "triumph"
+},
+{
+"clip": "40",
+"src": 3.7,
+"at": 387.404,
+"dur": 0.9,
+"pool": "triumph"
+},
+{
+"clip": "27",
+"src": 6.05,
+"at": 388.304,
+"dur": 1.4,
+"pool": "triumph"
+},
+{
+"clip": "20",
+"src": 6.854,
+"at": 389.704,
+"dur": 1.9,
+"pool": "triumph"
+},
+{
+"clip": "18",
+"src": 6.694,
+"at": 391.604,
+"dur": 0.982,
+"pool": "triumph"
+},
+{
+"clip": "42",
+"src": 3.424,
+"at": 392.586,
+"dur": 1.864,
+"pool": "quiet"
+},
+{
+"clip": "39",
+"src": 1.65,
+"at": 394.45,
+"dur": 1.0,
+"pool": "rise"
+},
+{
+"clip": "25",
+"src": 13.662,
+"at": 395.45,
+"dur": 1.2,
+"pool": "rise"
+},
+{
+"clip": "44",
+"src": 0.05,
+"at": 396.65,
+"dur": 1.6,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 0.05,
+"at": 398.25,
+"dur": 1.1,
+"pool": "scar"
+},
+{
+"clip": "47",
+"src": 10.086,
+"at": 399.35,
+"dur": 2.2,
+"pool": "scar"
+},
+{
+"clip": "44",
+"src": 1.65,
+"at": 401.55,
+"dur": 0.9,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 1.15,
+"at": 402.45,
+"dur": 1.314,
+"pool": "scar"
+},
+{
+"clip": "15",
+"src": 2.932,
+"at": 403.764,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "33",
+"src": 2.938,
+"at": 403.864,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "25",
+"src": 14.862,
+"at": 403.964,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "39",
+"src": 2.65,
+"at": 404.064,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "25",
+"src": 14.962,
+"at": 404.164,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "47",
+"src": 12.286,
+"at": 404.264,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "33",
+"src": 3.038,
+"at": 404.364,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "46",
+"src": 2.542,
+"at": 404.464,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "37",
+"src": 3.19,
+"at": 404.564,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "15",
+"src": 3.032,
+"at": 404.664,
+"dur": 0.5,
+"pool": "rise"
+},
+{
+"clip": "33",
+"src": 3.138,
+"at": 405.164,
+"dur": 1.2,
+"pool": "rise"
+},
+{
+"clip": "46",
+"src": 2.642,
+"at": 406.364,
+"dur": 1.36,
+"pool": "rise"
+},
+{
+"clip": "47",
+"src": 12.386,
+"at": 407.724,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 5.906,
+"at": 408.724,
+"dur": 1.7,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 7.108,
+"at": 410.424,
+"dur": 0.862,
+"pool": "fall"
+},
+{
+"clip": "21",
+"src": 4.074,
+"at": 411.286,
+"dur": 1.1,
+"pool": "quiet"
+},
+{
+"clip": "30",
+"src": 3.652,
+"at": 412.386,
+"dur": 1.316,
+"pool": "quiet"
+},
+{
+"clip": "12",
+"src": 6.25,
+"at": 413.702,
+"dur": 0.9,
+"pool": "face"
+},
+{
+"clip": "26",
+"src": 2.934,
+"at": 414.602,
+"dur": 1.684,
+"pool": "face"
+},
+{
+"clip": "36",
+"src": 2.45,
+"at": 416.286,
+"dur": 1.9,
+"pool": "face"
+},
+{
+"clip": "45",
+"src": 11.674,
+"at": 418.186,
+"dur": 1.044,
+"pool": "face"
+},
+{
+"clip": "23",
+"src": 2.632,
+"at": 419.23,
+"dur": 2.4,
+"pool": "quiet"
+},
+{
+"clip": "17",
+"src": 3.532,
+"at": 421.63,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "12",
+"src": 7.15,
+"at": 422.63,
+"dur": 0.834,
+"pool": "quiet"
+},
+{
+"clip": "41",
+"src": 2.68,
+"at": 423.464,
+"dur": 1.6,
+"pool": "quiet"
+},
+{
+"clip": "14",
+"src": 2.626,
+"at": 425.064,
+"dur": 0.864,
+"pool": "quiet"
+},
+{
+"clip": "43",
+"src": 3.19,
+"at": 425.928,
+"dur": 2.2,
+"pool": "quiet"
+},
+{
+"clip": "20",
+"src": 8.754,
+"at": 428.128,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "25",
+"src": 15.062,
+"at": 429.028,
+"dur": 1.4,
+"pool": "quiet"
+},
+{
+"clip": "27",
+"src": 7.45,
+"at": 430.428,
+"dur": 0.604,
+"pool": "quiet"
+},
+{
+"clip": "24",
+"src": 2.77,
+"at": 431.032,
+"dur": 1.2,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 13.386,
+"at": 432.232,
+"dur": 1.216,
+"pool": "quiet"
+},
+{
+"clip": "11",
+"src": 3.25,
+"at": 433.448,
+"dur": 1.0,
+"pool": "quiet"
+},
+{
+"clip": "35",
+"src": 5.4,
+"at": 434.448,
+"dur": 1.488,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 3.29,
+"at": 435.936,
+"dur": 1.6,
+"pool": "quiet"
+},
+{
+"clip": "42",
+"src": 5.288,
+"at": 437.536,
+"dur": 1.08,
+"pool": "quiet"
+},
+{
+"clip": "32",
+"src": 8.426,
+"at": 438.616,
+"dur": 2.296,
+"pool": "fall"
+},
+{
+"clip": "18",
+"src": 7.676,
+"at": 440.912,
+"dur": 0.9,
+"pool": "face"
+},
+{
+"clip": "13",
+"src": 11.608,
+"at": 441.812,
+"dur": 1.54,
+"pool": "face"
+},
+{
+"clip": "21",
+"src": 5.174,
+"at": 443.352,
+"dur": 1.9,
+"pool": "quiet"
+},
+{
+"clip": "30",
+"src": 4.968,
+"at": 445.252,
+"dur": 1.2,
+"pool": "quiet"
+},
+{
+"clip": "23",
+"src": 5.032,
+"at": 446.452,
+"dur": 0.63,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 4.89,
+"at": 447.082,
+"dur": 1.0,
+"pool": "rebuild"
+},
+{
+"clip": "42",
+"src": 6.368,
+"at": 448.082,
+"dur": 1.488,
+"pool": "rebuild"
+},
+{
+"clip": "04",
+"src": 14.586,
+"at": 449.57,
+"dur": 1.6,
+"pool": "well"
+},
+{
+"clip": "05",
+"src": 14.322,
+"at": 451.17,
+"dur": 1.1,
+"pool": "well"
+},
+{
+"clip": "03",
+"src": 12.646,
+"at": 452.27,
+"dur": 1.684,
+"pool": "well"
+},
+{
+"clip": "22",
+"src": 8.03,
+"at": 453.954,
+"dur": 0.9,
+"pool": "rebuild"
+},
+{
+"clip": "21",
+"src": 7.074,
+"at": 454.854,
+"dur": 1.564,
+"pool": "rebuild"
+},
+{
+"clip": "22",
+"src": 8.93,
+"at": 456.418,
+"dur": 1.9,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 13.148,
+"at": 458.318,
+"dur": 1.2,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 16.462,
+"at": 459.518,
+"dur": 0.732,
+"pool": "fall"
+},
+{
+"clip": "35",
+"src": 6.888,
+"at": 460.25,
+"dur": 1.0,
+"pool": "rebuild"
+},
+{
+"clip": "37",
+"src": 5.89,
+"at": 461.25,
+"dur": 1.248,
+"pool": "rebuild"
+},
+{
+"clip": "42",
+"src": 7.856,
+"at": 462.498,
+"dur": 1.72,
+"pool": "rebuild"
+},
+{
+"clip": "24",
+"src": 3.97,
+"at": 464.218,
+"dur": 1.1,
+"pool": "help"
+},
+{
+"clip": "43",
+"src": 5.39,
+"at": 465.318,
+"dur": 1.484,
+"pool": "help"
+},
+{
+"clip": "22",
+"src": 10.83,
+"at": 466.802,
+"dur": 0.9,
+"pool": "rebuild"
+},
+{
+"clip": "21",
+"src": 8.638,
+"at": 467.702,
+"dur": 1.564,
+"pool": "rebuild"
+},
+{
+"clip": "17",
+"src": 4.532,
+"at": 469.266,
+"dur": 1.9,
+"pool": "quiet"
+},
+{
+"clip": "12",
+"src": 7.984,
+"at": 471.166,
+"dur": 0.678,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 14.602,
+"at": 471.844,
+"dur": 2.608,
+"pool": "help"
+},
+{
+"clip": "04",
+"src": 16.186,
+"at": 474.452,
+"dur": 1.0,
+"pool": "well"
+},
+{
+"clip": "05",
+"src": 15.422,
+"at": 475.452,
+"dur": 1.7,
+"pool": "well"
+},
+{
+"clip": "03",
+"src": 14.33,
+"at": 477.152,
+"dur": 1.036,
+"pool": "well"
+},
+{
+"clip": "47",
+"src": 17.21,
+"at": 478.188,
+"dur": 1.1,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 7.606,
+"at": 479.288,
+"dur": 1.46,
+"pool": "fall"
+},
+{
+"clip": "04",
+"src": 17.186,
+"at": 480.748,
+"dur": 0.9,
+"pool": "well"
+},
+{
+"clip": "05",
+"src": 17.122,
+"at": 481.648,
+"dur": 1.516,
+"pool": "well"
+},
+{
+"clip": "39",
+"src": 2.75,
+"at": 483.164,
+"dur": 1.9,
+"pool": "rise"
+},
+{
+"clip": "25",
+"src": 17.194,
+"at": 485.064,
+"dur": 1.5,
+"pool": "rise"
+},
+{
+"clip": "28",
+"src": 7.97,
+"at": 486.564,
+"dur": 2.4,
+"pool": "fall"
+},
+{
+"clip": "32",
+"src": 10.722,
+"at": 488.964,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "22",
+"src": 11.73,
+"at": 489.964,
+"dur": 1.7,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 14.348,
+"at": 491.664,
+"dur": 1.6,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 18.694,
+"at": 493.264,
+"dur": 1.638,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 18.31,
+"at": 494.902,
+"dur": 2.536,
+"pool": "scar"
+},
+{
+"clip": "44",
+"src": 2.55,
+"at": 497.438,
+"dur": 0.9,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 2.464,
+"at": 498.338,
+"dur": 1.4,
+"pool": "scar"
+},
+{
+"clip": "47",
+"src": 20.846,
+"at": 499.738,
+"dur": 1.172,
+"pool": "scar"
+},
+{
+"clip": "32",
+"src": 11.722,
+"at": 500.91,
+"dur": 1.2,
+"pool": "fire"
+},
+{
+"clip": "08",
+"src": 9.816,
+"at": 502.11,
+"dur": 2.4,
+"pool": "fire"
+},
+{
+"clip": "32",
+"src": 12.922,
+"at": 504.51,
+"dur": 0.808,
+"pool": "fire"
+},
+{
+"clip": "41",
+"src": 4.28,
+"at": 505.318,
+"dur": 1.7,
+"pool": "quiet"
+},
+{
+"clip": "14",
+"src": 3.49,
+"at": 507.018,
+"dur": 0.716,
+"pool": "quiet"
+},
+{
+"clip": "44",
+"src": 3.45,
+"at": 507.734,
+"dur": 1.1,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 3.864,
+"at": 508.834,
+"dur": 2.798,
+"pool": "scar"
+},
+{
+"clip": "43",
+"src": 6.874,
+"at": 511.632,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "20",
+"src": 9.654,
+"at": 512.532,
+"dur": 1.4,
+"pool": "quiet"
+},
+{
+"clip": "25",
+"src": 20.332,
+"at": 513.932,
+"dur": 2.18,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 22.018,
+"at": 516.112,
+"dur": 1.2,
+"pool": "scar"
+},
+{
+"clip": "44",
+"src": 4.55,
+"at": 517.312,
+"dur": 2.4,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 6.662,
+"at": 519.712,
+"dur": 1.0,
+"pool": "scar"
+},
+{
+"clip": "47",
+"src": 23.218,
+"at": 520.712,
+"dur": 1.7,
+"pool": "scar"
+},
+{
+"clip": "44",
+"src": 6.95,
+"at": 522.412,
+"dur": 1.6,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 7.662,
+"at": 524.012,
+"dur": 1.1,
+"pool": "scar"
+},
+{
+"clip": "47",
+"src": 24.918,
+"at": 525.112,
+"dur": 2.2,
+"pool": "scar"
+},
+{
+"clip": "44",
+"src": 8.55,
+"at": 527.312,
+"dur": 0.9,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 8.762,
+"at": 528.212,
+"dur": 0.636,
+"pool": "scar"
+},
+{
+"clip": "38",
+"src": 9.398,
+"at": 528.848,
+"dur": 1.9,
+"pool": "help"
+},
+{
+"clip": "40",
+"src": 4.6,
+"at": 530.748,
+"dur": 0.684,
+"pool": "help"
+},
+{
+"clip": "27",
+"src": 8.054,
+"at": 531.432,
+"dur": 2.68,
+"pool": "quiet"
+},
+{
+"clip": "15",
+"src": 3.532,
+"at": 534.112,
+"dur": 1.0,
+"pool": "rise"
+},
+{
+"clip": "33",
+"src": 4.338,
+"at": 535.112,
+"dur": 2.04,
+"pool": "rise"
+},
+{
+"clip": "12",
+"src": 8.662,
+"at": 537.152,
+"dur": 1.6,
+"pool": "face"
+},
+{
+"clip": "26",
+"src": 4.618,
+"at": 538.752,
+"dur": 1.1,
+"pool": "face"
+},
+{
+"clip": "36",
+"src": 4.35,
+"at": 539.852,
+"dur": 1.06,
+"pool": "face"
+},
+{
+"clip": "24",
+"src": 5.07,
+"at": 540.912,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "47",
+"src": 27.118,
+"at": 541.812,
+"dur": 1.4,
+"pool": "quiet"
+},
+{
+"clip": "11",
+"src": 4.25,
+"at": 543.212,
+"dur": 1.406,
+"pool": "quiet"
+},
+{
+"clip": "M11554",
+"src": 4.034,
+"at": 544.618,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M7754",
+"src": 5.442,
+"at": 544.718,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "30",
+"src": 6.168,
+"at": 544.818,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M27551",
+"src": 6.566,
+"at": 544.918,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M7763",
+"src": 3.23,
+"at": 545.018,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "12",
+"src": 10.262,
+"at": 545.118,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "02",
+"src": 4.002,
+"at": 545.218,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M11670",
+"src": 4.244,
+"at": 545.318,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "43",
+"src": 7.774,
+"at": 545.418,
+"dur": 0.1,
+"pool": "burst"
+},
+{
+"clip": "M21713",
+"src": 3.052,
+"at": 545.518,
+"dur": 0.5,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 5.542,
+"at": 546.018,
+"dur": 2.4,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 3.75,
+"at": 548.418,
+"dur": 0.874,
+"pool": "baby"
+},
+{
+"clip": "M27551",
+"src": 6.666,
+"at": 549.292,
+"dur": 1.7,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 3.33,
+"at": 550.992,
+"dur": 0.908,
+"pool": "baby"
+},
+{
+"clip": "M49952",
+"src": 5.15,
+"at": 551.9,
+"dur": 1.1,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 4.102,
+"at": 553.0,
+"dur": 1.508,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 4.344,
+"at": 554.508,
+"dur": 0.9,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 5.914,
+"at": 555.408,
+"dur": 1.4,
+"pool": "baby"
+},
+{
+"clip": "M21713",
+"src": 3.552,
+"at": 556.808,
+"dur": 1.052,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 7.942,
+"at": 557.86,
+"dur": 1.2,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 4.624,
+"at": 559.06,
+"dur": 1.336,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 4.238,
+"at": 560.396,
+"dur": 1.0,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 5.61,
+"at": 561.396,
+"dur": 1.7,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 5.244,
+"at": 563.096,
+"dur": 1.6,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 7.314,
+"at": 564.696,
+"dur": 1.1,
+"pool": "baby"
+},
+{
+"clip": "M21713",
+"src": 4.604,
+"at": 565.796,
+"dur": 0.826,
+"pool": "baby"
+},
+{
+"clip": "M7754",
+"src": 9.142,
+"at": 566.622,
+"dur": 0.9,
+"pool": "baby"
+},
+{
+"clip": "M48171",
+"src": 5.96,
+"at": 567.522,
+"dur": 1.828,
+"pool": "baby"
+},
+{
+"clip": "M7763",
+"src": 5.238,
+"at": 569.35,
+"dur": 1.9,
+"pool": "baby"
+},
+{
+"clip": "02",
+"src": 7.31,
+"at": 571.25,
+"dur": 0.66,
+"pool": "baby"
+},
+{
+"clip": "M11670",
+"src": 6.844,
+"at": 571.91,
+"dur": 2.4,
+"pool": "baby"
+},
+{
+"clip": "01",
+"src": 8.414,
+"at": 574.31,
+"dur": 1.138,
+"pool": "baby"
+},
+{
+"clip": "47",
+"src": 28.518,
+"at": 575.448,
+"dur": 1.7,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 9.066,
+"at": 577.148,
+"dur": 1.6,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 10.37,
+"at": 578.748,
+"dur": 1.348,
+"pool": "fall"
+},
+{
+"clip": "32",
+"src": 13.73,
+"at": 580.096,
+"dur": 2.2,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 15.948,
+"at": 582.296,
+"dur": 1.004,
+"pool": "fall"
+},
+{
+"clip": "46",
+"src": 4.002,
+"at": 586.534,
+"dur": 1.15,
+"pool": "rise"
+},
+{
+"clip": "39",
+"src": 4.65,
+"at": 589.838,
+"dur": 0.75,
+"pool": "rise"
+},
+{
+"clip": "35",
+"src": 7.888,
+"at": 590.588,
+"dur": 1.2,
+"pool": "rebuild"
+},
+{
+"clip": "37",
+"src": 7.138,
+"at": 591.788,
+"dur": 1.192,
+"pool": "rebuild"
+},
+{
+"clip": "42",
+"src": 9.576,
+"at": 592.98,
+"dur": 1.0,
+"pool": "rebuild"
+},
+{
+"clip": "21",
+"src": 10.202,
+"at": 593.98,
+"dur": 1.794,
+"pool": "rebuild"
+},
+{
+"clip": "25",
+"src": 22.512,
+"at": 595.774,
+"dur": 1.6,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 30.218,
+"at": 597.374,
+"dur": 1.1,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 10.666,
+"at": 598.474,
+"dur": 1.972,
+"pool": "fall"
+},
+{
+"clip": "35",
+"src": 9.088,
+"at": 600.446,
+"dur": 0.9,
+"pool": "quiet"
+},
+{
+"clip": "37",
+"src": 8.33,
+"at": 601.346,
+"dur": 1.972,
+"pool": "quiet"
+},
+{
+"clip": "42",
+"src": 10.576,
+"at": 603.318,
+"dur": 2.176,
+"pool": "quiet"
+},
+{
+"clip": "28",
+"src": 11.718,
+"at": 605.494,
+"dur": 1.2,
+"pool": "fall"
+},
+{
+"clip": "13",
+"src": 17.052,
+"at": 606.694,
+"dur": 2.4,
+"pool": "fall"
+},
+{
+"clip": "25",
+"src": 24.112,
+"at": 609.094,
+"dur": 1.0,
+"pool": "fall"
+},
+{
+"clip": "47",
+"src": 31.318,
+"at": 610.094,
+"dur": 1.7,
+"pool": "fall"
+},
+{
+"clip": "19",
+"src": 12.638,
+"at": 611.794,
+"dur": 1.6,
+"pool": "fall"
+},
+{
+"clip": "28",
+"src": 12.918,
+"at": 613.394,
+"dur": 1.498,
+"pool": "fall"
+}
+],
+"cards": [
+{
+"at": 30.259999999999998,
+"end": 32.726
+},
+{
+"at": 115.30399999999999,
+"end": 118.53799999999998
+},
+{
+"at": 304.666,
+"end": 307.34800000000007
+},
+{
+"at": 365.04,
+"end": 366.97800000000007
+},
+{
+"at": 583.2999999999996,
+"end": 586.5339999999997
+},
+{
+"at": 587.6839999999996,
+"end": 589.8379999999996
+}
+],
+"texts": [
+{
+"text": "PART",
+"at": 0.15,
+"end": 0.31,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 1:",
+"at": 0.31,
+"end": 0.47,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 1: seventeen",
+"at": 0.47,
+"end": 0.63,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 1: seventeen falls",
+"at": 0.63,
+"end": 0.79,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 1: seventeen falls an",
+"at": 0.79,
+"end": 0.95,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 1: seventeen falls an hour.",
+"at": 0.95,
+"end": 4.0,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "they",
+"at": 13.882,
+"end": 14.502,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "they counted",
+"at": 14.502,
+"end": 14.842,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "they counted everything",
+"at": 14.842,
+"end": 16.268,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 16.418,
+"end": 16.598,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "the steps",
+"at": 16.598,
+"end": 18.084,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 18.234,
+"end": 18.774,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "the distance",
+"at": 18.774,
+"end": 20.068,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "and",
+"at": 20.218,
+"end": 20.478,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "and the",
+"at": 20.478,
+"end": 20.618,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "and the falls",
+"at": 20.618,
+"end": 21.836,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "seventeen",
+"at": 30.36,
+"end": 31.04,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "seventeen times",
+"at": 31.04,
+"end": 31.32,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "seventeen times an",
+"at": 31.32,
+"end": 31.56,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "seventeen times an hour",
+"at": 31.56,
+"end": 32.726,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "proof",
+"at": 54.23,
+"end": 55.01,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof that",
+"at": 55.01,
+"end": 55.29,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof that we're",
+"at": 55.29,
+"end": 55.51,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof that we're not",
+"at": 55.51,
+"end": 55.63,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof that we're not good",
+"at": 55.63,
+"end": 55.81,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof that we're not good enough",
+"at": 55.81,
+"end": 56.904,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "proof",
+"at": 57.054,
+"end": 57.534,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "proof that",
+"at": 57.534,
+"end": 58.114,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "proof that we",
+"at": 58.114,
+"end": 58.254,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "proof that we should",
+"at": 58.254,
+"end": 58.414,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "proof that we should stop",
+"at": 58.414,
+"end": 59.536,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "this",
+"at": 60.136,
+"end": 60.376,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "this video",
+"at": 60.376,
+"end": 60.736,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "this video is",
+"at": 60.736,
+"end": 60.956,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "this video is about",
+"at": 60.956,
+"end": 61.196,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "this video is about one",
+"at": 61.196,
+"end": 61.476,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "this video is about one idea",
+"at": 61.476,
+"end": 62.618,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "it's",
+"at": 66.408,
+"end": 66.968,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it's how",
+"at": 66.968,
+"end": 67.088,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it's how strength",
+"at": 67.088,
+"end": 67.408,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it's how strength is",
+"at": 67.408,
+"end": 67.668,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it's how strength is built",
+"at": 67.668,
+"end": 68.746,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it's",
+"at": 72.128,
+"end": 72.708,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it's how",
+"at": 72.708,
+"end": 72.968,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it's how you",
+"at": 72.968,
+"end": 73.188,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it's how you rebuild",
+"at": 73.188,
+"end": 74.466,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "PART",
+"at": 75.816,
+"end": 75.976,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 2:",
+"at": 75.976,
+"end": 76.136,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 2: why",
+"at": 76.136,
+"end": 76.296,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 2: why do",
+"at": 76.296,
+"end": 76.456,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 2: why do we",
+"at": 76.456,
+"end": 76.616,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 2: why do we fall?",
+"at": 76.616,
+"end": 79.666,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "bruce",
+"at": 82.218,
+"end": 82.718,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "bruce wayne",
+"at": 82.718,
+"end": 83.038,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "bruce wayne has",
+"at": 83.038,
+"end": 83.238,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "bruce wayne has lost",
+"at": 83.238,
+"end": 83.558,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "bruce wayne has lost almost",
+"at": 83.558,
+"end": 83.938,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "bruce wayne has lost almost everything",
+"at": 83.938,
+"end": 85.324,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "his",
+"at": 85.474,
+"end": 86.074,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "his home",
+"at": 86.074,
+"end": 86.314,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "his home is",
+"at": 86.314,
+"end": 86.534,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "his home is burning",
+"at": 86.534,
+"end": 87.74,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "so",
+"at": 115.404,
+"end": 115.984,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that",
+"at": 115.984,
+"end": 116.124,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we",
+"at": 116.124,
+"end": 116.264,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can",
+"at": 116.264,
+"end": 116.424,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn",
+"at": 116.424,
+"end": 116.624,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to",
+"at": 116.624,
+"end": 116.824,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick",
+"at": 116.824,
+"end": 116.964,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick ourselves",
+"at": 116.964,
+"end": 117.324,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick ourselves up",
+"at": 117.324,
+"end": 118.538,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "the",
+"at": 137.784,
+"end": 138.284,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "the same",
+"at": 138.284,
+"end": 138.544,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "the same words",
+"at": 138.544,
+"end": 139.906,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "a",
+"at": 140.056,
+"end": 140.556,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "a different",
+"at": 140.556,
+"end": 140.816,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "a different kind",
+"at": 140.816,
+"end": 141.056,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "a different kind of",
+"at": 141.056,
+"end": 141.236,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "a different kind of well",
+"at": 141.236,
+"end": 142.322,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 145.602,
+"end": 145.762,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the first",
+"at": 145.762,
+"end": 146.122,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the first ones",
+"at": 146.122,
+"end": 146.462,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the first ones are",
+"at": 146.462,
+"end": 146.682,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the first ones are small",
+"at": 146.682,
+"end": 147.892,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "a",
+"at": 148.042,
+"end": 148.282,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "a scraped",
+"at": 148.282,
+"end": 148.902,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "a scraped knee",
+"at": 148.902,
+"end": 149.996,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "a",
+"at": 150.146,
+"end": 150.526,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "a failed",
+"at": 150.526,
+"end": 150.866,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "a failed test",
+"at": 150.866,
+"end": 152.172,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "a",
+"at": 152.322,
+"end": 152.902,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "a rejection",
+"at": 152.902,
+"end": 154.42,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "it's",
+"at": 165.108,
+"end": 165.748,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it's a",
+"at": 165.748,
+"end": 165.868,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it's a simple",
+"at": 165.868,
+"end": 166.108,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it's a simple answer",
+"at": 166.108,
+"end": 167.278,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "but",
+"at": 167.428,
+"end": 167.948,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but notice",
+"at": 167.948,
+"end": 168.228,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but notice what",
+"at": 168.228,
+"end": 168.468,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but notice what it",
+"at": 168.468,
+"end": 168.628,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but notice what it does",
+"at": 168.628,
+"end": 169.766,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 173.484,
+"end": 173.984,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the fall",
+"at": 173.984,
+"end": 174.384,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the fall isn't",
+"at": 174.384,
+"end": 174.904,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the fall isn't the",
+"at": 174.904,
+"end": 175.004,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the fall isn't the point",
+"at": 174.984,
+"end": 176.014,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 176.164,
+"end": 176.364,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the getting",
+"at": 176.364,
+"end": 176.604,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the getting up",
+"at": 176.604,
+"end": 176.904,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the getting up is",
+"at": 176.904,
+"end": 177.184,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the getting up is the",
+"at": 177.184,
+"end": 177.364,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "the getting up is the point",
+"at": 177.364,
+"end": 178.406,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "PART",
+"at": 183.468,
+"end": 183.628,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 3:",
+"at": 183.628,
+"end": 183.788,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 3: fire",
+"at": 183.788,
+"end": 183.948,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 3: fire tests",
+"at": 183.948,
+"end": 184.108,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 3: fire tests gold.",
+"at": 184.108,
+"end": 187.318,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "fire",
+"at": 198.068,
+"end": 198.288,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "fire tests",
+"at": 198.288,
+"end": 198.508,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "fire tests gold",
+"at": 198.508,
+"end": 201.826,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "it",
+"at": 231.18,
+"end": 231.66,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it doesn't",
+"at": 231.66,
+"end": 231.96,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it doesn't run",
+"at": 231.96,
+"end": 232.18,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it doesn't run from",
+"at": 232.18,
+"end": 232.46,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it doesn't run from the",
+"at": 232.46,
+"end": 232.62,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it doesn't run from the storm",
+"at": 232.62,
+"end": 233.806,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "it",
+"at": 233.956,
+"end": 234.736,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it stands",
+"at": 234.736,
+"end": 235.036,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it stands in",
+"at": 235.036,
+"end": 235.216,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "it stands in it",
+"at": 235.216,
+"end": 236.126,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "they",
+"at": 239.508,
+"end": 240.288,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "they shape",
+"at": 240.288,
+"end": 240.608,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "they shape it",
+"at": 240.608,
+"end": 241.582,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "it",
+"at": 246.59,
+"end": 247.39,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it doesn't",
+"at": 247.39,
+"end": 247.73,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it doesn't break",
+"at": 247.73,
+"end": 247.93,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it doesn't break them",
+"at": 247.93,
+"end": 248.952,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it",
+"at": 249.102,
+"end": 249.722,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "it forms",
+"at": 249.722,
+"end": 250.062,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "it forms them",
+"at": 250.062,
+"end": 251.176,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "PART",
+"at": 252.526,
+"end": 252.686,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 4:",
+"at": 252.686,
+"end": 252.846,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 4: face",
+"at": 252.846,
+"end": 253.006,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 4: face it.",
+"at": 253.006,
+"end": 256.376,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "the",
+"at": 280.164,
+"end": 280.884,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the harder",
+"at": 280.884,
+"end": 281.144,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "the harder way",
+"at": 281.144,
+"end": 282.166,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "solved",
+"at": 304.766,
+"end": 305.426,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "solved for",
+"at": 305.426,
+"end": 305.626,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "solved for this",
+"at": 305.626,
+"end": 305.866,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "solved for this lifetime",
+"at": 305.866,
+"end": 307.348,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "PART",
+"at": 325.69,
+"end": 325.85,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 5:",
+"at": 325.85,
+"end": 326.01,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 5: triumph",
+"at": 326.01,
+"end": 326.17,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 5: triumph and",
+"at": 326.17,
+"end": 326.33,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 5: triumph and disaster.",
+"at": 326.33,
+"end": 329.54,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "triumph",
+"at": 361.428,
+"end": 361.868,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "triumph and",
+"at": 361.868,
+"end": 362.248,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "triumph and disaster",
+"at": 362.248,
+"end": 363.79,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "two",
+"at": 365.14,
+"end": 365.46,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "two impostors",
+"at": 365.46,
+"end": 366.978,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "success",
+"at": 372.472,
+"end": 373.092,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "success can",
+"at": 373.092,
+"end": 373.412,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "success can make",
+"at": 373.412,
+"end": 373.632,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "success can make you",
+"at": 373.632,
+"end": 373.812,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "success can make you arrogant",
+"at": 373.812,
+"end": 375.098,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "failure",
+"at": 375.248,
+"end": 375.808,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "failure can",
+"at": 375.808,
+"end": 376.068,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "failure can make",
+"at": 376.068,
+"end": 376.268,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "failure can make you",
+"at": 376.268,
+"end": 376.528,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "failure can make you feel",
+"at": 376.528,
+"end": 376.688,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "failure can make you feel worthless",
+"at": 376.688,
+"end": 378.114,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "both",
+"at": 378.264,
+"end": 379.044,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "both are",
+"at": 379.044,
+"end": 379.244,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "both are lying",
+"at": 379.244,
+"end": 380.386,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "that's",
+"at": 392.586,
+"end": 392.806,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "that's not",
+"at": 392.806,
+"end": 392.926,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "that's not coldness",
+"at": 392.926,
+"end": 394.3,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "it's",
+"at": 394.45,
+"end": 395.17,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "it's strength",
+"at": 395.17,
+"end": 396.5,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "PART",
+"at": 403.914,
+"end": 404.074,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 6:",
+"at": 404.074,
+"end": 404.234,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 6: brick",
+"at": 404.234,
+"end": 404.394,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 6: brick for",
+"at": 404.394,
+"end": 404.554,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 6: brick for brick.",
+"at": 404.554,
+"end": 407.764,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "first",
+"at": 411.286,
+"end": 412.286,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "first let",
+"at": 412.286,
+"end": 412.386,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "first let it",
+"at": 412.386,
+"end": 412.506,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "first let it hurt",
+"at": 412.506,
+"end": 413.552,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "don't",
+"at": 413.702,
+"end": 414.322,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "don't pretend",
+"at": 414.322,
+"end": 414.622,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "don't pretend it",
+"at": 414.622,
+"end": 414.862,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "don't pretend it didn't",
+"at": 414.862,
+"end": 415.142,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "don't pretend it didn't matter",
+"at": 415.142,
+"end": 416.136,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "second",
+"at": 423.464,
+"end": 424.564,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "second look",
+"at": 424.564,
+"end": 424.664,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "second look at",
+"at": 424.664,
+"end": 424.884,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "second look at it",
+"at": 424.884,
+"end": 425.778,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "what",
+"at": 431.032,
+"end": 431.612,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "what did",
+"at": 431.612,
+"end": 431.772,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "what did you",
+"at": 431.772,
+"end": 431.912,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "what did you misjudge?",
+"at": 431.912,
+"end": 433.298,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "what",
+"at": 433.448,
+"end": 433.968,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "what did",
+"at": 433.968,
+"end": 434.128,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "what did you",
+"at": 434.128,
+"end": 434.368,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "what did you avoid?",
+"at": 434.368,
+"end": 435.786,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "what",
+"at": 435.936,
+"end": 436.456,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "what would",
+"at": 436.456,
+"end": 436.636,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "what would you",
+"at": 436.636,
+"end": 436.856,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "what would you do",
+"at": 436.856,
+"end": 437.076,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "what would you do differently?",
+"at": 437.076,
+"end": 438.466,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "write",
+"at": 438.616,
+"end": 439.476,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "write it",
+"at": 439.476,
+"end": 439.636,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "write it down",
+"at": 439.636,
+"end": 440.762,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "third",
+"at": 447.082,
+"end": 447.982,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "third rebuild",
+"at": 447.982,
+"end": 448.182,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "third rebuild small",
+"at": 448.182,
+"end": 449.42,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "brick",
+"at": 454.494,
+"end": 454.834,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "brick for",
+"at": 454.834,
+"end": 455.134,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "brick for brick",
+"at": 455.134,
+"end": 456.668,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "lay",
+"at": 460.25,
+"end": 460.89,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "lay one",
+"at": 460.89,
+"end": 461.19,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "lay one brick",
+"at": 461.19,
+"end": 462.348,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "one",
+"at": 462.498,
+"end": 462.798,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "one workout",
+"at": 462.798,
+"end": 464.068,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "one",
+"at": 464.218,
+"end": 464.778,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "one honest",
+"at": 464.778,
+"end": 465.118,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "one honest conversation",
+"at": 465.118,
+"end": 466.652,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "one",
+"at": 466.802,
+"end": 467.322,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "one day",
+"at": 467.322,
+"end": 467.522,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "one day of",
+"at": 467.522,
+"end": 467.682,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "one day of the",
+"at": 467.682,
+"end": 467.782,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "one day of the new",
+"at": 467.782,
+"end": 467.962,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "one day of the new habit",
+"at": 467.962,
+"end": 469.116,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "then",
+"at": 469.266,
+"end": 470.106,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "then another",
+"at": 470.106,
+"end": 471.244,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "fourth",
+"at": 471.844,
+"end": 472.764,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "fourth let",
+"at": 472.764,
+"end": 472.864,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "fourth let someone",
+"at": 472.844,
+"end": 473.164,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "fourth let someone help",
+"at": 473.164,
+"end": 474.302,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "his",
+"at": 478.188,
+"end": 478.488,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "his father",
+"at": 478.488,
+"end": 478.888,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "his father came",
+"at": 478.888,
+"end": 479.188,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "his father came down",
+"at": 479.188,
+"end": 479.448,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "his father came down for",
+"at": 479.448,
+"end": 479.708,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "his father came down for him",
+"at": 479.708,
+"end": 480.598,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "later",
+"at": 480.748,
+"end": 481.708,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "later alfred",
+"at": 481.708,
+"end": 481.808,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "later alfred stayed",
+"at": 481.808,
+"end": 483.014,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "and",
+"at": 494.902,
+"end": 495.082,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "and fifth",
+"at": 495.082,
+"end": 495.902,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "and fifth keep",
+"at": 495.902,
+"end": 496.002,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "and fifth keep the",
+"at": 496.002,
+"end": 496.222,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "and fifth keep the scar",
+"at": 496.222,
+"end": 497.288,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "the",
+"at": 505.318,
+"end": 505.638,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "the break",
+"at": 505.638,
+"end": 505.978,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "the break isn't",
+"at": 505.978,
+"end": 506.458,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "the break isn't hidden",
+"at": 506.458,
+"end": 507.584,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "deeper",
+"at": 528.848,
+"end": 529.488,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "deeper relationships",
+"at": 529.488,
+"end": 531.282,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "a",
+"at": 531.432,
+"end": 531.632,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "a clearer",
+"at": 531.632,
+"end": 532.032,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "a clearer sense",
+"at": 532.032,
+"end": 532.372,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "a clearer sense of",
+"at": 532.372,
+"end": 532.592,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "a clearer sense of what",
+"at": 532.592,
+"end": 532.752,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "a clearer sense of what matters",
+"at": 532.752,
+"end": 533.962,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "but",
+"at": 540.912,
+"end": 541.092,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but because",
+"at": 541.092,
+"end": 541.412,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but because of",
+"at": 541.412,
+"end": 541.592,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but because of how",
+"at": 541.592,
+"end": 541.872,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but because of how they",
+"at": 541.872,
+"end": 542.092,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "but because of how they rebuilt",
+"at": 542.092,
+"end": 543.418,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "PART",
+"at": 544.768,
+"end": 544.928,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 7:",
+"at": 544.928,
+"end": 545.088,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 7: get",
+"at": 545.088,
+"end": 545.248,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "PART 7: get up.",
+"at": 545.248,
+"end": 548.618,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part"
+},
+{
+"text": "let's",
+"at": 546.018,
+"end": 546.578,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "let's come",
+"at": 546.578,
+"end": 546.738,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "let's come back",
+"at": 546.738,
+"end": 546.958,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "let's come back to",
+"at": 546.958,
+"end": 547.178,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "let's come back to the",
+"at": 547.178,
+"end": 547.298,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "let's come back to the toddler",
+"at": 547.298,
+"end": 548.692,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "seventeen",
+"at": 549.292,
+"end": 549.992,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "seventeen falls",
+"at": 549.992,
+"end": 550.492,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "seventeen falls an",
+"at": 550.492,
+"end": 550.672,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "seventeen falls an hour",
+"at": 550.672,
+"end": 551.75,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption"
+},
+{
+"text": "thousands",
+"at": 551.9,
+"end": 552.68,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "thousands of",
+"at": 552.68,
+"end": 552.88,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "thousands of steps",
+"at": 552.88,
+"end": 553.18,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "thousands of steps a",
+"at": 553.18,
+"end": 553.4,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "thousands of steps a day",
+"at": 553.4,
+"end": 554.358,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption"
+},
+{
+"text": "not",
+"at": 557.86,
+"end": 558.42,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "not one",
+"at": 558.42,
+"end": 558.74,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "not one of",
+"at": 558.74,
+"end": 558.86,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "not one of them",
+"at": 558.86,
+"end": 559.04,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "not one of them ashamed",
+"at": 559.04,
+"end": 560.246,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption"
+},
+{
+"text": "you",
+"at": 566.622,
+"end": 567.182,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "you were",
+"at": 567.182,
+"end": 567.302,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "you were that",
+"at": 567.302,
+"end": 567.462,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "you were that child",
+"at": 567.462,
+"end": 567.762,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "you were that child once",
+"at": 567.762,
+"end": 569.2,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption"
+},
+{
+"text": "why",
+"at": 580.096,
+"end": 580.716,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "why do",
+"at": 580.716,
+"end": 580.856,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "why do we",
+"at": 580.856,
+"end": 580.976,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "why do we fall??",
+"at": 580.976,
+"end": 582.45,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent"
+},
+{
+"text": "so",
+"at": 583.4,
+"end": 583.98,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that",
+"at": 583.98,
+"end": 584.12,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we",
+"at": 584.12,
+"end": 584.26,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can",
+"at": 584.26,
+"end": 584.42,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn",
+"at": 584.42,
+"end": 584.62,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to",
+"at": 584.62,
+"end": 584.82,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick",
+"at": 584.82,
+"end": 584.96,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick ourselves",
+"at": 584.96,
+"end": 585.32,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "so that we can learn to pick ourselves up",
+"at": 585.32,
+"end": 586.534,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "then",
+"at": 587.784,
+"end": 588.564,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "then get",
+"at": 588.564,
+"end": 588.784,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "then get up",
+"at": 588.784,
+"end": 589.838,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card"
+},
+{
+"text": "and",
+"at": 590.588,
+"end": 591.548,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "and rebuild",
+"at": 591.548,
+"end": 591.888,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "and rebuild it",
+"at": 591.888,
+"end": 592.83,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption"
+},
+{
+"text": "brick",
+"at": 592.98,
+"end": 593.94,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "brick for",
+"at": 593.94,
+"end": 594.14,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "brick for brick",
+"at": 594.14,
+"end": 595.174,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption"
+},
+{
+"text": "just",
+"at": 603.318,
+"end": 603.858,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "just one",
+"at": 603.858,
+"end": 604.178,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+},
+{
+"text": "just one line",
+"at": 604.178,
+"end": 605.344,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption"
+}
+],
+"sfx": [
+{
+"name": "whoosh",
+"at": 0.0,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 0.15,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 0.31,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 0.47,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 0.63,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 0.79,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 0.9500000000000001,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 2.4,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 18.134,
+"gain": -12
+},
+{
+"name": "impact-bass-1",
+"at": 30.259999999999998,
+"gain": -9
+},
+{
+"name": "whoosh-short",
+"at": 34.275999999999996,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 49.75,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 66.308,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 75.666,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 75.816,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 75.976,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 76.136,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 76.296,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 76.456,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 76.616,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 83.11800000000001,
+"gain": -12
+},
+{
+"name": "impact-bass-1",
+"at": 115.30399999999999,
+"gain": -9
+},
+{
+"name": "whoosh-short",
+"at": 128.668,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 145.502,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 162.226,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 178.45600000000002,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 183.31799999999998,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 183.468,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 183.628,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 183.78799999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 183.94799999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 184.10799999999998,
+"gain": -8
+},
+{
+"name": "pop",
+"at": 198.06799999999998,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 198.46800000000002,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 215.282,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 231.08,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 249.002,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 252.376,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 252.526,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 252.686,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 252.846,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 253.006,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 269.058,
+"gain": -12
+},
+{
+"name": "impact-bass-1",
+"at": 304.666,
+"gain": -9
+},
+{
+"name": "whoosh-short",
+"at": 307.248,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 321.95,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 325.5400000000001,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 325.69000000000005,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 325.8500000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 326.01000000000005,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 326.1700000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 326.33000000000004,
+"gain": -8
+},
+{
+"name": "impact-bass-1",
+"at": 365.04,
+"gain": -9
+},
+{
+"name": "whoosh-short",
+"at": 377.448,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 391.50399999999996,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 403.7640000000001,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 403.9140000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 404.0740000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 404.2340000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 404.3940000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 404.5540000000001,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 408.62399999999997,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 423.364,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 437.436,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 452.16999999999996,
+"gain": -12
+},
+{
+"name": "pop",
+"at": 454.49400000000014,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 466.702,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 481.548,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 499.638,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 516.012,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 531.332,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 544.6179999999999,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 544.7679999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 544.9279999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 545.088,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 545.2479999999999,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 550.8919999999999,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 564.596,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 579.996,
+"gain": -12
+},
+{
+"name": "pop",
+"at": 580.0959999999997,
+"gain": -10
+},
+{
+"name": "impact-bass-1",
+"at": 583.2999999999996,
+"gain": -9
+},
+{
+"name": "impact-bass-1",
+"at": 587.6839999999996,
+"gain": -9
+},
+{
+"name": "whoosh-short",
+"at": 600.346,
+"gain": -12
+}
+],
+"music": [
+{
+"name": "sincerely",
+"at": 0.0,
+"src": 0.0,
+"dur": 29.66
+},
+{
+"name": "sincerely",
+"at": 32.726,
+"src": 29.66,
+"dur": 65.178
+},
+{
+"name": "sincerely",
+"at": 105.704,
+"src": 94.838,
+"dur": 0.4
+},
+{
+"name": "sincerely",
+"at": 118.538,
+"src": 95.238,
+"dur": 64.78
+},
+{
+"name": "study-and-relax",
+"at": 183.318,
+"src": 0.0,
+"dur": 99.548
+},
+{
+"name": "study-and-relax",
+"at": 307.348,
+"src": 99.548,
+"dur": 18.192
+},
+{
+"name": "chill-wave",
+"at": 325.54,
+"src": 0.0,
+"dur": 15.438
+},
+{
+"name": "chill-wave",
+"at": 361.128,
+"src": 15.438,
+"dur": 3.312
+},
+{
+"name": "chill-wave",
+"at": 366.978,
+"src": 18.75,
+"dur": 177.64
+},
+{
+"name": "too-cool",
+"at": 544.618,
+"src": 0.0,
+"dur": 38.082
+},
+{
+"name": "too-cool",
+"at": 586.534,
+"src": 38.082,
+"dur": 0.55
+},
+{
+"name": "too-cool",
+"at": 589.838,
+"src": 38.632,
+"dur": 25.054
+}
+],
+"trans": [
+{
+"at": 75.666,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 183.31799999999998,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 252.376,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 325.5400000000001,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 403.7640000000001,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 544.6179999999999,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 2.5,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 18.234,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 34.376,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 49.85,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 66.408,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 83.218,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 128.768,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 145.602,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 162.326,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 178.556,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 198.568,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 215.382,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 231.18,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 249.102,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 269.158,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 307.348,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 322.05,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 377.548,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 391.604,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 408.724,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 423.464,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 437.536,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 452.27,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 466.802,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 481.648,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 499.738,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 516.112,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 531.432,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 550.992,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 564.696,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 580.096,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 600.446,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+}
+],
+"uses": {
+"02": [
+0,
+8.17
+],
+"M11670": [
+0,
+9.44
+],
+"37": [
+0,
+10.5
+],
+"M21713": [
+0,
+5.63
+],
+"M11554": [
+0,
+4.33
+],
+"30": [
+0,
+6.47
+],
+"M48171": [
+0,
+7.99
+],
+"M27551": [
+0,
+8.57
+],
+"12": [
+0,
+10.56
+],
+"01": [
+0,
+9.75
+],
+"M7754": [
+0,
+10.24
+],
+"M7763": [
+0,
+7.34
+],
+"M49952": [
+0,
+6.45
+],
+"11": [
+0,
+5.86
+],
+"35": [
+0,
+10.19
+],
+"19": [
+0,
+14.44
+],
+"28": [
+0.12,
+14.62
+],
+"42": [
+0,
+12.95
+],
+"21": [
+0,
+12.2
+],
+"23": [
+0,
+5.86
+],
+"17": [
+0,
+6.63
+],
+"32": [
+0,
+16.13
+],
+"22": [
+0,
+13.63
+],
+"13": [
+0,
+19.65
+],
+"15": [
+0,
+4.73
+],
+"33": [
+0,
+6.58
+],
+"45": [
+1.05,
+12.92
+],
+"25": [
+0,
+25.31
+],
+"04": [
+0,
+18.29
+],
+"05": [
+0,
+18.84
+],
+"43": [
+0,
+8.07
+],
+"03": [
+0,
+15.57
+],
+"27": [
+0,
+10.93
+],
+"06": [
+0.78,
+26.58
+],
+"41": [
+0.18,
+6.18
+],
+"47": [
+0,
+33.22
+],
+"14": [
+0,
+4.41
+],
+"20": [
+0,
+11.25
+],
+"46": [
+0,
+5.45
+],
+"39": [
+0,
+5.6
+],
+"24": [
+0,
+6.17
+],
+"08": [
+0,
+12.42
+],
+"07": [
+0,
+13.2
+],
+"09": [
+0,
+8.83
+],
+"10": [
+0,
+15.39
+],
+"26": [
+0,
+5.92
+],
+"36": [
+0,
+5.61
+],
+"18": [
+0,
+8.78
+],
+"40": [
+0,
+5.48
+],
+"29": [
+0,
+8.34
+],
+"44": [
+0,
+9.65
+],
+"38": [
+0,
+11.5
+]
+}
+}
