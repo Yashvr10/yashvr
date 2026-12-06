@@ -13,13 +13,13 @@ def run(*a):
     r = subprocess.run(["invideo", *a, "--json"], capture_output=True, text=True)
     try: return json.loads(r.stdout)
     except Exception: raise SystemExit("invideo: " + r.stdout[:800] + r.stderr[:800])
-tok = run("edit", "show", E, "--mode", "overview")["state_token"]
+tok = None                                                 # the CLI no longer takes state tokens (2026-12-06)
 def change(ops, tag):
     global tok
     json.dump(ops, open(".render/iv-ops.json", "w"))
-    r = run("edit", "change", E, "--timeline", "T1", "--token", tok, "--operations", "@.render/iv-ops.json")
+    r = run("edit", "change", E, "--timeline", "T1", "--operations", "@.render/iv-ops.json")
     if r.get("status") not in ("applied", "no_change"): raise SystemExit(f"{tag}: " + json.dumps(r)[:1500])
-    tok = r["state_token"]; return r.get("created", [])
+    tok = r.get("state_token"); return r.get("created", [])
 def listing(coll):
     out, off, snap = [], 0, None
     while True:
@@ -39,7 +39,7 @@ def chunks(ops, n=40):
 if "clear" in STEPS:
     change([dict(op="clear_track", track=t) for t in ("V1", "A1", "A2", "A3", "A4", "A5")], "clear"); print("cleared", flush=True)
 # the 2026-12-06 rebuild (each clip once) uploaded its stretches as <clip>-b
-asset = lambda c: ids.get(c + "-b", ids[c])
+asset = lambda c: ids.get(c + "-b") or ids[c]
 # ---------------------------------------------------------------- pictures, red cards, narration, music, sound effects
 if "place" in STEPS:
     shots = P["shots"]; place = []
