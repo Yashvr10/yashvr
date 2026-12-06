@@ -1,0 +1,22 @@
+[
+{
+"word": "Something",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "deeper",
+"start": 0.5,
+"end": 0.86
+},
+{
+"word": "starts",
+"start": 0.86,
+"end": 1.44
+},
+{
+"word": "calling.",
+"start": 1.44,
+"end": 1.86
+}
+]

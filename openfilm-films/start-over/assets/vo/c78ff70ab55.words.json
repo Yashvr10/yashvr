@@ -1,0 +1,87 @@
+[
+{
+"word": "Picture",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "a",
+"start": 0.5,
+"end": 0.8
+},
+{
+"word": "man",
+"start": 0.8,
+"end": 1.1
+},
+{
+"word": "who",
+"start": 1.1,
+"end": 1.42
+},
+{
+"word": "wakes",
+"start": 1.42,
+"end": 1.6
+},
+{
+"word": "up",
+"start": 1.6,
+"end": 1.8
+},
+{
+"word": "at",
+"start": 1.8,
+"end": 1.9
+},
+{
+"word": "three",
+"start": 1.9,
+"end": 2.14
+},
+{
+"word": "in",
+"start": 2.14,
+"end": 2.32
+},
+{
+"word": "the",
+"start": 2.32,
+"end": 2.38
+},
+{
+"word": "morning",
+"start": 2.38,
+"end": 2.74
+},
+{
+"word": "and",
+"start": 2.74,
+"end": 3.36
+},
+{
+"word": "can't",
+"start": 3.36,
+"end": 3.7
+},
+{
+"word": "get",
+"start": 3.7,
+"end": 3.84
+},
+{
+"word": "back",
+"start": 3.84,
+"end": 4.04
+},
+{
+"word": "to",
+"start": 4.04,
+"end": 4.22
+},
+{
+"word": "sleep.",
+"start": 4.22,
+"end": 4.48
+}
+]

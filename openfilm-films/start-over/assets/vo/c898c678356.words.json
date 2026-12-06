@@ -1,0 +1,52 @@
+[
+{
+"word": "Something",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "so",
+"start": 0.5,
+"end": 0.78
+},
+{
+"word": "small",
+"start": 0.78,
+"end": 1.2
+},
+{
+"word": "that",
+"start": 1.2,
+"end": 1.48
+},
+{
+"word": "a",
+"start": 1.48,
+"end": 1.56
+},
+{
+"word": "bad",
+"start": 1.56,
+"end": 1.82
+},
+{
+"word": "day",
+"start": 1.82,
+"end": 2.08
+},
+{
+"word": "can't",
+"start": 2.08,
+"end": 2.5
+},
+{
+"word": "break",
+"start": 2.5,
+"end": 2.66
+},
+{
+"word": "it.",
+"start": 2.66,
+"end": 2.9
+}
+]

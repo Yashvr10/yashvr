@@ -22,9 +22,12 @@ def scene(ch, k):
     if ch == 5: return "reflect"
     if ch == 6: return "habits"
     return "night" if k <= 1 else "dawn"
-POOL = {"night": ["10", "40", "24", "28", "12"], "end": ["14", "38", "08", "03"], "youth": ["35", "42", "19"],
-        "routine": ["04", "20", "17"], "time": ["21", "18", "23", "15", "22", "33", "29"], "monday": ["11", "01", "37", "39"],
-        "slip": ["13", "05", "26", "27", "32", "34"], "reflect": ["36", "16", "06", "31"], "habits": ["30", "09"], "dawn": ["02"]}
+POOL = {"night": ["10", "40", "28", "12"], "end": ["14", "08", "03"], "youth": ["35", "19"],
+        "routine": ["04", "17", "37"], "time": ["15", "22", "33", "29", "41"], "monday": ["11", "01", "39"],
+        "slip": ["13", "05", "26", "27", "32", "34"],
+        "reflect": ["36", "16", "25", "23", "18", "21", "24", "31"],      # lake, shore, sheep valley, 2001, abbey, baroque, bridge at dusk
+        "habits": ["30", "09", "42", "38"],                                # Ghibli journey, sailing, practice, Manchester
+        "dawn": ["02", "20", "06"]}                                        # golden road and fields, train window, summits
 POOL = {k: [c for c in v if c in AV] for k, v in POOL.items()}
 FREE = [c for c in AV if c[0].isdigit() and not any(c in v for v in POOL.values())]   # clips no scene claimed: any scene may use them
 PUNCH = {"Is it too late to start over?", "I wish I'd had the courage to live a life true to myself, not the life others expected of me.",
@@ -93,36 +96,100 @@ cards.append(dict(at=s010["at"] - 2.0, end=s010["at"], color="#000000"))
 left = {}
 for sl in slots:
     if sl: left[sl[2]] = left.get(sl[2], 0) + sl[1] - sl[0]
-unused = {g: list(POOL[g]) for g in POOL}; free = list(FREE)
-def avail(c): return sum(max(0, b - max(a, cursor[c])) for a, b in AV[c][seg[c]:])
-def new_block(g):
-    pool = unused[g] or free
-    if not pool:                               # borrow the clip with the most footage left in any scene
-        cands = [c for v in unused.values() for c in v]
-        if not cands: raise SystemExit("out of footage")
-        c = max(cands, key=avail); [v.remove(c) for v in unused.values() if c in v]; return c, avail(c)
-    if not unused[g]: c = max(pool, key=avail)
-    else: c = pool[0]
-    pool.remove(c)
-    return c, min(avail(c), max(left[g] / max(1, len(unused[g]) + 1), 4.0))
-cur, budget = None, 0
+# ---- picture: one unbroken block per clip (owner, 2026-12-06), planned for the whole film at once.
+# Runs are the picture stretches between breaks (red card, speech clip, chapter); a run splits where its scene changes
+# (a scene change shorter than 4 s rides on its neighbour), and long segments split at line changes into pieces. There are
+# fewer clips than 11 s pieces, so the piece length grows until every piece can have its own clip; long clips carry the
+# long pieces. Pieces are given clips longest first: the shortest clip of their own scene that covers them, else the
+# shortest that covers them from scenes with footage to spare.
+def tot(c): return sum(b - a for a, b in AV[c])
+runs, cur_run = [], []
 for sl in slots:
-    if sl is None or sl[1] - sl[0] <= 0.05: cur = None if sl is None else cur; continue
-    t0, t1, g = sl
-    if cur and cur[1] != g: cur = None
-    while t1 - t0 > 0.05:
-        if cur is None or budget < 0.4: c, budget = new_block(g); cur = (c, g)
-        c = cur[0]
-        while seg[c] < len(AV[c]) and AV[c][seg[c]][1] - max(cursor[c], AV[c][seg[c]][0]) < 0.4:
-            seg[c] += 1
-            if seg[c] < len(AV[c]): cursor[c] = AV[c][seg[c]][0]
-        if seg[c] >= len(AV[c]): budget = 0; continue
-        a, b = AV[c][seg[c]]; room = b - max(cursor[c], a)
-        L = min(t1 - t0, budget, room)
-        if t1 - t0 - L < 0.4 and room >= t1 - t0: L = t1 - t0
-        s0 = take(c, L)
-        shots.append(dict(clip=c, src=round(s0, 3), at=round(t0, 3), dur=round(L, 3), pool=g)); t0 += L; budget -= L; left[g] -= L
+    if sl is None:
+        if cur_run: runs.append(cur_run); cur_run = []
+    elif sl[1] - sl[0] > 0.05: cur_run.append(sl)
+if cur_run: runs.append(cur_run)
+segs = []                                       # [(slots, scene)] per run
+for r in runs:
+    ss = []
+    for sl in r:
+        if ss and ss[-1][1] == sl[2]: ss[-1][0].append(sl)
+        else: ss.append([[sl], sl[2]])
+    changed = True
+    while changed and len(ss) > 1:
+        changed = False
+        for j, (sl_, g_) in enumerate(ss):
+            if sum(x[1] - x[0] for x in sl_) < 4.0:
+                k = j - 1 if j > 0 else j + 1
+                if k < j: ss[k][0].extend(sl_)
+                else: ss[k][0][:0] = sl_
+                del ss[j]; changed = True; break
+    segs.append(ss)
+def cut_pieces(maxlen):
+    out = []
+    for ss in segs:
+        for sl_, g_ in ss:
+            t0, t1 = sl_[0][0], sl_[-1][1]; n = max(1, -(-(t1 - t0) // maxlen)); n = int(n)
+            bounds = [x[0] for x in sl_[1:]]           # line changes
+            cuts = []
+            for m in range(1, n):
+                want = t0 + (t1 - t0) * m / n
+                b = min(bounds, key=lambda x: abs(x - want)) if bounds else want
+                if abs(b - want) > 3.0: b = want
+                cuts.append(b)
+            edges = [t0] + sorted(set(cuts)) + [t1]
+            out += [dict(at=edges[q], end=edges[q + 1], pool=g_) for q in range(len(edges) - 1) if edges[q + 1] - edges[q] > 0.05]
+    return out
+clips = [c for c in AV if c[0].isdigit()]
+home = {c: g for g, v in POOL.items() for c in v}
+def assign(pieces):
+    need = {}
+    for p_ in pieces: need[p_["pool"]] = need.get(p_["pool"], 0) + p_["end"] - p_["at"]
+    have = {g: sum(tot(c) for c in POOL[g]) for g in POOL}
+    free_, got = set(clips), {}
+    for p_ in sorted(pieces, key=lambda x: x["at"] - x["end"]):
+        LL = p_["end"] - p_["at"] + 0.05; g_ = p_["pool"]
+        own = [c for c in free_ if home.get(c) == g_ and tot(c) >= LL]
+        spare = [c for c in free_ if home.get(c) != g_ and tot(c) >= LL and have.get(home.get(c), 0) - tot(c) >= need.get(home.get(c), 0)]
+        anyc = [c for c in free_ if tot(c) >= LL]
+        cands = own or spare or anyc
+        if not cands: return None
+        c = min(cands, key=tot); free_.discard(c); got[id(p_)] = c
+        if home.get(c) != g_: have[home.get(c)] = have.get(home.get(c), 0) - tot(c)
+    for p_ in pieces: p_["clip"] = got[id(p_)]
+    return pieces
+for maxlen in [x / 2 for x in range(20, 80)]:
+    pieces = cut_pieces(maxlen)
+    if len(pieces) <= len(clips) and assign(pieces): break
+else: raise SystemExit("out of footage")
+lines_at = sorted(it["at"] for it in items if it["kind"] == "line")
+tried = set()
+while len(pieces) < len(clips):                 # spend the clips left over: split the longest piece at a line change
+    q = max((p_ for p_ in pieces if id(p_) not in tried), key=lambda x: x["end"] - x["at"], default=None)
+    if q is None or q["end"] - q["at"] < 9.0: break
+    mid = (q["at"] + q["end"]) / 2; bs = [x for x in lines_at if q["at"] + 3.5 < x < q["end"] - 3.5]
+    if not bs: tried.add(id(q)); continue
+    b = min(bs, key=lambda x: abs(x - mid))
+    trial = [dict(x) for x in pieces if x is not q] + [dict(q, end=b), dict(q, at=b)]
+    trial.sort(key=lambda x: x["at"])
+    if assign(trial): pieces = trial
+    else: tried.add(id(q))
+print("pieces", len(pieces), "max", maxlen, "s; unused clips", sorted(set(clips) - {p_["clip"] for p_ in pieces}))
+for p_ in pieces:
+    c = p_["clip"]; t0 = p_["at"]
+    s0 = max(AV[c][0][0], (tot(c) - (p_["end"] - p_["at"])) * 0.25 + AV[c][0][0]) if len(AV[c]) == 1 else AV[c][0][0]
+    cursor[c] = s0
+    for a, b in AV[c]:                          # walk the clip's usable spans (black spans were removed by the scan)
+        if t0 >= p_["end"] - 0.05: break
+        if b <= cursor[c] + 0.4: continue
+        s_ = max(a, cursor[c]); LL = min(b - s_, p_["end"] - t0)
+        shots.append(dict(clip=c, src=round(s_, 3), at=round(t0, 3), dur=round(LL, 3), pool=p_["pool"])); t0 += LL; cursor[c] = s_ + LL
+    if p_["end"] - t0 > 0.05: raise SystemExit(f"clip {c} short for piece at {p_['at']:.1f}")
 shots.sort(key=lambda s: s["at"])
+uses = {}                                       # the stretch of each clip the film shows (+0.2 s handles), for clips.py export
+for s in shots:
+    a, b = uses.get(s["clip"], (s["src"], s["src"] + s["dur"])); uses[s["clip"]] = (min(a, s["src"]), max(b, s["src"] + s["dur"]))
+uses = {k: (round(max(0, a - 0.2), 2), round(b + 0.2, 2)) for k, (a, b) in uses.items()}
 # punch-in: cut the shot at a key line and hold it at 115% for the line (a hard scale-up says "listen")
 out = []
 for s in shots:
@@ -242,7 +309,7 @@ for j, s in enumerate(shots[1:], 1):
     nb += 1
     if nb % 3 == 0: trans.append(dict(at=s["at"], type="slide_blur", in_f=4, out_f=4)); sfx.append(dict(name="whoosh-short", at=s["at"] - 0.1, gain=-13))
 json.dump(dict(fps=FPS, end=END, items=items, shots=shots, cards=cards, texts=texts, gfx=gfx, sfx=sorted(sfx, key=lambda z: z["at"]),
-               music=music, trans=trans, uses={k: (round(max(0, a - 0.2), 2), round(b + 0.2, 2)) for k, (a, b) in used_span.items()}),
+               music=music, trans=trans, uses=uses),
           open("src/plan.json", "w"), indent=0)
 blocks = [s["clip"] for j, s in enumerate(shots) if j == 0 or s["clip"] != shots[j - 1]["clip"]]
 import collections
