@@ -10,6 +10,15 @@ Every man has two lives, and the second starts when he realises he has just one.
 
 Picture a man awake at 3 a.m., twenty-nine, living a life he never really chose, wondering if it's too late to start again. The most common regret of the dying, a palliative nurse found, is not having lived a life true to yourself. Seneca said life isn't short; we waste it. This video follows one man through the fall that convinces most people to quit, and the turn that starts his second life.
 
+In this video:
+0:00 3 a.m.
+0:54 The life nobody chose
+2:28 Where the years went
+3:55 The first fall
+5:42 The second life
+7:40 How he starts again
+9:26 It's not too late
+
 Referenced: Bronnie Ware, The Top Five Regrets of the Dying (2011); Seneca, On the Shortness of Life; Dai, Milkman & Riis, "The fresh start effect" (2014); Polivy & Herman, the "what-the-hell effect"; C. G. Jung, "The Stages of Life" (1930).
 Speech clips: Bryan Cranston (interview); Brian Tracy (seminar); podcast clip ("Every man has two lives").
 
@@ -17,8 +26,21 @@ Write your age and one thing your second life starts with in the comments.
 
 #ItsNotTooLate #StartOver #SelfImprovement
 
+Music:
+"Lightless Dawn" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Hiding Your Reality" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Dark Fog" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Ossuary 6 - Air" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Inspired" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Clean Soul" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+Sound effects: Pixabay.
+Film and animation excerpts: Tenet, Peaky Blinders, Napoleon, Dr. Strangelove, 2001: A Space Odyssey, Pirates of the Caribbean, Manchester by the Sea, Princess Mononoke (Studio Ghibli), Naruto (Masashi Kishimoto, Studio Pierrot), Monster (Naoki Urasawa, Madhouse), Hunter x Hunter, Cowboy Bebop, Young Justice.
+
+Narration: the creator's own voice, generated with a voice model.
+
 ## Tags
 is it too late to start over, its never too late, start over, starting over in life, every man has two lives, you have two lives, second life, wasted years, how to start over, how to change your life, regrets of the dying, bronnie ware, seneca, on the shortness of life, fresh start effect, carl jung, stages of life, stoicism, self improvement, motivation
 
 ## Status
 - Script approved by the owner 2026-12-06; sent to OpenFilm the same day with EDITING-STYLE.md. Upload when done + owner thumbnail.
+- DELIVERED by OpenFilm 2026-12-06 (10:17). 720p: https://github.com/yashvr10/yashvr/raw/claude/openfilm-skills-package-sqanbv/openfilm-films/start-over/video/is-it-too-late-to-start-over-720p.mp4 . Waiting for the owner's thumbnail, then upload.
