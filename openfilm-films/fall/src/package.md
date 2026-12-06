@@ -20,7 +20,7 @@ In this video:
 9:04 Get up
 
 Referenced: Adolph et al., Psychological Science (2012); Seneca, On Providence; Marcus Aurelius, Meditations 4.49; Rudyard Kipling, "If—" (1910); Tedeschi & Calhoun on post-traumatic growth (1996).
-Clips: Batman Begins (2005), Warner Bros.; Shi Heng Yi; a reading of Kipling's "If—". Baby footage: Mixkit (free stock licence).
+Clips: Batman Begins (2005), Warner Bros.; Shi Heng Yi; a reading of Kipling's "If—". Naruto (Masashi Kishimoto, Studio Pierrot).
 
 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/):
 "Sincerely", "Study and Relax", "Chill Wave", "Too Cool".
