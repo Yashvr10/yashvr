@@ -233,10 +233,10 @@ def over(it, pad=0.4): return it["at"] - 0.1, it["at"] + it["dur"] + pad
 a, b = over(line(1, 0), 1.2); graphic(a + 1.5, b, "3:00 AM", None, "#FFFFFF", None, 0, -60, "clock")
 a, b = over(line(1, 4)); graphic(a, b, "29", "years old", "#FFFFFF", None, 520, -40, "clock")
 a, b = over(line(2, 2), 0.8); graphic(a + 0.8, b, "BRONNIE WARE", "palliative care nurse · Australia", "#FFFFFF", GOLD)
-a, b = over(line(2, 4)); graphic(a, b, "the #1 regret of the dying", None, "#FFFFFF", None, 0, 330, "sub")
+a, b = over(line(2, 4)); graphic(a, b, "the #1 regret of the dying", None, "#FFFFFF", None, 0, 300, "gfx")
 a, b = over(line(2, 6), 0.8); graphic(a, b, "\"the courage to live a life true to myself\"", "Bronnie Ware, The Top Five Regrets of the Dying", GOLD, GOLD, 0, 0, "quote")
 a, b = over(line(3, 2)); graphic(a, b, "SENECA", "On the Shortness of Life · c. 49 AD", "#FFFFFF", GOLD)
-a, b = over(line(3, 3), 0.8); graphic(a, b, "\"we waste a lot of it\"", None, RED_, RED_, 0, 0, "quote")
+a, b = over(line(3, 3), 0.8); graphic(a, b, "\"we waste a lot of it\"", None, "#FFFFFF", RED_, 0, 0, "quote")
 a, b = over(line(4, 9), 0.4); graphic(a, line(4, 12)["at"] + line(4, 12)["dur"] + 0.4, "THE FRESH START EFFECT", "Dai, Milkman & Riis · 2014", "#FFFFFF", GOLD)
 it = line(4, 13)                                  # the days tick by: DAY 1 ... DAY 9, a shutter click each
 for d in range(1, 10):
@@ -256,7 +256,7 @@ sfx.append(dict(name="whoosh", at=it["at"] - 0.3, gain=-12)); sfx.append(dict(na
 for n, (kk, name) in enumerate([(1, "START SMALL"), (8, "NEVER MISS TWICE"), (13, "GUARD YOUR HOURS"), (17, "WANT ONE THING"), (23, "ASK THE QUESTION")], 1):
     it = line(6, kk); nx = [6, 12, 16, 22, 26][n - 1]; e = line(6, nx)["at"] + line(6, nx)["dur"] + 0.3
     graphic(it["at"] - 0.1, e, f"{n} · {name}", None, GOLD if n == 2 else "#FFFFFF", GOLD, -560, 380, "step")
-a, b = over(line(7, 10), 0.6); graphic(a, line(7, 11)["at"] + line(7, 11)["dur"] + 0.6, "your age + one thing", "in the comments", "#FFFFFF", GOLD, 0, 300, "sub")
+a, b = over(line(7, 10), 0.6); graphic(a, line(7, 11)["at"] + line(7, 11)["dur"] + 0.6, "your age + one thing", "in the comments", "#FFFFFF", GOLD, 0, 280, "gfx")
 GFX_SPANS = [(g["at"], g["end"]) for g in gfx]
 def free_of_gfx(a, b): return all(b <= g0 or a >= g1 for g0, g1 in GFX_SPANS)
 # ---- red cards, captions (3 words at most, key phrases only), accents

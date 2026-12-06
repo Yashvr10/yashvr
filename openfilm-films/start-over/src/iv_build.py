@@ -70,7 +70,7 @@ if "place" in STEPS:
         f0, f1 = F(s["at"]), F(s["at"] + s["dur"])
         if f1 <= f0: continue
         a = s["src"] - USES[s["clip"]][0]
-        place.append(dict(op="place_media", asset=ids[s["clip"] + "-b"], track=V1, at_f=f0, source_start_seconds=round(a, 4),
+        place.append(dict(op="place_media", asset=ids.get(s["clip"] + "-b2") or ids[s["clip"] + "-b"], track=V1, at_f=f0, source_start_seconds=round(a, 4),
                           source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech")),
                           **({"audio_track": TR["Speech"]} if s.get("speech") else {})))
     made = batch(place, "place"); print("placed", len(made), flush=True)
@@ -159,7 +159,7 @@ if "gfx" in STEPS:
         size = g.get("size", "gfx"); x, y = g["x"], g["y"]
         ops = []
         if size in ("gfx", "quote", "clock") and not g.get("still"):   # darken the picture around the graphic (guide the eye)
-            ops.append(dict(op="add_shape", track="V3", preset="rectangle", at_f=f0, duration_f=f1 - f0, width=1920, height=1080, x=0, y=0, fill="#00000066"))
+            ops.append(dict(op="add_shape", track="V3", preset="rectangle", at_f=f0, duration_f=f1 - f0, width=1920, height=1080, x=0, y=0, fill="#00000099" if size == "quote" else "#00000066"))
         ops.append(dict(op="add_text", track="V3", start_f=f0, end_f=f1, text=g["title"], style=style(size, g["color"])))
         if g.get("sub"): ops.append(dict(op="add_text", track="V3", start_f=f0, end_f=f1, text=g["sub"], style=style("sub", "#E8E8E8")))
         tw = width(size, g["title"]); fs = FONTS[size][2]

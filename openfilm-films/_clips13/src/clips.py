@@ -14,6 +14,7 @@ OVER = {
  "16": (None, [(3.0, None)]),                          # "LOST" title at the start
  "34": (None, [(0, 48)]),                              # end card
  "37": (None, [(0, 74)]),                              # end card
+ "15": (None, [(0, 2.4), (3.4, None)]),                # "VISIONIST" watermark on the cavalry shot
 }                    # clip -> (crop "w:h:x:y" or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 SPEECH = {"S010": "pad", "S014": "pad", "S015": "pad"}   # shown whole with their own sound and captions
 def crop16(k):
