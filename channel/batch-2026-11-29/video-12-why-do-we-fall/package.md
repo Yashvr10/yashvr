@@ -29,3 +29,5 @@ Write one fall that made you stronger in the comments.
 
 ## Tags
 why do we fall, why do we fall so we can learn to pick ourselves up, batman begins, resilience, how to get back up, failure, bounce back, stoicism, seneca, marcus aurelius, kipling if, shi heng yi, kintsugi, post traumatic growth, mental toughness, discipline, self improvement, the man you are becoming, never give up, rebuild your life
+
+- Scheduled via Metricool for 2026-12-06 19:25 IST (post id 456387308). Video: OpenFilm v2 (Naruto clips, commit 3b7587d). Thumbnail: Fight Club split, "fall 17 times, get up 18 times." (old Spider-Man one kept as thumbnail-spiderman.jpg). Credits: Mixkit removed, Naruto added.
