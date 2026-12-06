@@ -1,0 +1,57 @@
+[
+{
+"word": "Carl",
+"start": 0.0,
+"end": 0.28
+},
+{
+"word": "Jung",
+"start": 0.28,
+"end": 0.64
+},
+{
+"word": "said",
+"start": 0.64,
+"end": 1.18
+},
+{
+"word": "something",
+"start": 1.18,
+"end": 1.6
+},
+{
+"word": "similar",
+"start": 1.6,
+"end": 2.18
+},
+{
+"word": "about",
+"start": 2.18,
+"end": 2.5
+},
+{
+"word": "the",
+"start": 2.5,
+"end": 2.7
+},
+{
+"word": "shape",
+"start": 2.7,
+"end": 2.9
+},
+{
+"word": "of",
+"start": 2.9,
+"end": 3.08
+},
+{
+"word": "a",
+"start": 3.08,
+"end": 3.16
+},
+{
+"word": "life.",
+"start": 3.16,
+"end": 3.56
+}
+]

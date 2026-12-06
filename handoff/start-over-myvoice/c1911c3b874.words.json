@@ -1,0 +1,52 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "second",
+"start": 0.1,
+"end": 0.42
+},
+{
+"word": "starts",
+"start": 0.42,
+"end": 0.8
+},
+{
+"word": "when",
+"start": 0.8,
+"end": 1.02
+},
+{
+"word": "he",
+"start": 1.02,
+"end": 1.14
+},
+{
+"word": "realises",
+"start": 1.14,
+"end": 1.6
+},
+{
+"word": "he",
+"start": 1.6,
+"end": 2.06
+},
+{
+"word": "has",
+"start": 2.06,
+"end": 2.36
+},
+{
+"word": "just",
+"start": 2.36,
+"end": 2.62
+},
+{
+"word": "one.",
+"start": 2.62,
+"end": 2.94
+}
+]

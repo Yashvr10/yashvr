@@ -1,0 +1,62 @@
+[
+{
+"word": "What",
+"start": 0.37,
+"end": 0.91
+},
+{
+"word": "are",
+"start": 0.91,
+"end": 0.99
+},
+{
+"word": "you",
+"start": 0.99,
+"end": 1.11
+},
+{
+"word": "going",
+"start": 1.11,
+"end": 1.29
+},
+{
+"word": "to",
+"start": 1.29,
+"end": 1.47
+},
+{
+"word": "do",
+"start": 1.47,
+"end": 1.67
+},
+{
+"word": "for",
+"start": 1.67,
+"end": 1.91
+},
+{
+"word": "the",
+"start": 1.91,
+"end": 1.99
+},
+{
+"word": "rest",
+"start": 1.99,
+"end": 2.19
+},
+{
+"word": "of",
+"start": 2.19,
+"end": 2.37
+},
+{
+"word": "your",
+"start": 2.37,
+"end": 2.47
+},
+{
+"word": "life?",
+"start": 2.47,
+"end": 2.77
+}
+]

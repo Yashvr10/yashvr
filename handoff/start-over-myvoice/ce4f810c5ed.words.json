@@ -1,0 +1,32 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "sick",
+"start": 0.12,
+"end": 0.34
+},
+{
+"word": "person",
+"start": 0.34,
+"end": 0.74
+},
+{
+"word": "wants",
+"start": 0.74,
+"end": 1.06
+},
+{
+"word": "just",
+"start": 1.06,
+"end": 1.32
+},
+{
+"word": "one.",
+"start": 1.32,
+"end": 1.66
+}
+]

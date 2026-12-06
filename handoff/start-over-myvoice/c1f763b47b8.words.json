@@ -1,0 +1,67 @@
+[
+{
+"word": "Two",
+"start": 0.0,
+"end": 0.21
+},
+{
+"word": "thousand",
+"start": 0.21,
+"end": 0.42
+},
+{
+"word": "years",
+"start": 0.42,
+"end": 0.82
+},
+{
+"word": "ago,",
+"start": 0.82,
+"end": 1.24
+},
+{
+"word": "Seneca",
+"start": 1.24,
+"end": 2.06
+},
+{
+"word": "wrote",
+"start": 2.06,
+"end": 2.24
+},
+{
+"word": "a",
+"start": 2.24,
+"end": 2.44
+},
+{
+"word": "short",
+"start": 2.44,
+"end": 2.64
+},
+{
+"word": "essay",
+"start": 2.64,
+"end": 3.02
+},
+{
+"word": "about",
+"start": 3.02,
+"end": 3.34
+},
+{
+"word": "exactly",
+"start": 3.34,
+"end": 4.02
+},
+{
+"word": "this",
+"start": 4.02,
+"end": 4.24
+},
+{
+"word": "feeling.",
+"start": 4.24,
+"end": 4.58
+}
+]

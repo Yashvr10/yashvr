@@ -1,0 +1,82 @@
+[
+{
+"word": "Quit",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "the",
+"start": 0.2,
+"end": 0.36
+},
+{
+"word": "junk",
+"start": 0.36,
+"end": 0.58
+},
+{
+"word": "food,",
+"start": 0.58,
+"end": 0.94
+},
+{
+"word": "quit",
+"start": 1.26,
+"end": 1.38
+},
+{
+"word": "the",
+"start": 1.38,
+"end": 1.56
+},
+{
+"word": "phone,",
+"start": 1.56,
+"end": 1.88
+},
+{
+"word": "read",
+"start": 2.32,
+"end": 2.5
+},
+{
+"word": "every",
+"start": 2.5,
+"end": 2.78
+},
+{
+"word": "night,",
+"start": 2.78,
+"end": 3.1
+},
+{
+"word": "start",
+"start": 3.38,
+"end": 3.62
+},
+{
+"word": "the",
+"start": 3.62,
+"end": 3.82
+},
+{
+"word": "business,",
+"start": 3.82,
+"end": 4.22
+},
+{
+"word": "learn",
+"start": 4.68,
+"end": 4.78
+},
+{
+"word": "the",
+"start": 4.78,
+"end": 4.98
+},
+{
+"word": "skill.",
+"start": 4.98,
+"end": 5.24
+}
+]

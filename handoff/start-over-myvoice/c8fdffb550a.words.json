@@ -1,0 +1,52 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "happy",
+"start": 0.14,
+"end": 0.4
+},
+{
+"word": "person,",
+"start": 0.4,
+"end": 0.82
+},
+{
+"word": "the",
+"start": 0.82,
+"end": 1.02
+},
+{
+"word": "saying",
+"start": 1.02,
+"end": 1.26
+},
+{
+"word": "goes,",
+"start": 1.26,
+"end": 1.58
+},
+{
+"word": "wants",
+"start": 1.58,
+"end": 2.04
+},
+{
+"word": "ten",
+"start": 2.04,
+"end": 2.5
+},
+{
+"word": "thousand",
+"start": 2.5,
+"end": 2.96
+},
+{
+"word": "things.",
+"start": 2.96,
+"end": 3.18
+}
+]

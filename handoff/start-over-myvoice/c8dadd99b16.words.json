@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.18
+},
+{
+"word": "second",
+"start": 0.18,
+"end": 0.48
+},
+{
+"word": "life",
+"start": 0.48,
+"end": 0.72
+},
+{
+"word": "starts",
+"start": 0.72,
+"end": 1.1
+},
+{
+"word": "the",
+"start": 1.1,
+"end": 1.36
+},
+{
+"word": "day",
+"start": 1.36,
+"end": 1.6
+},
+{
+"word": "you",
+"start": 1.6,
+"end": 1.88
+},
+{
+"word": "really",
+"start": 1.88,
+"end": 2.3
+},
+{
+"word": "feel",
+"start": 2.3,
+"end": 2.66
+},
+{
+"word": "that",
+"start": 2.66,
+"end": 2.9
+},
+{
+"word": "it",
+"start": 2.9,
+"end": 3.0
+},
+{
+"word": "isn't.",
+"start": 3.0,
+"end": 3.34
+}
+]

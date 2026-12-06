@@ -1,0 +1,42 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "slip",
+"start": 0.12,
+"end": 0.4
+},
+{
+"word": "is",
+"start": 0.4,
+"end": 0.58
+},
+{
+"word": "one",
+"start": 0.58,
+"end": 0.78
+},
+{
+"word": "day,",
+"start": 0.78,
+"end": 0.98
+},
+{
+"word": "not",
+"start": 0.98,
+"end": 1.22
+},
+{
+"word": "a",
+"start": 1.22,
+"end": 1.32
+},
+{
+"word": "verdict.",
+"start": 1.32,
+"end": 1.62
+}
+]
