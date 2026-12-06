@@ -1,0 +1,1805 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "chapter",
+   "num": "I",
+   "title": "3 a.m.",
+   "len": 4.2
+  },
+  {
+   "id": "c78ff70ab55",
+   "text": "Picture a man who wakes up at three in the morning and can't get back to sleep.",
+   "th": [
+    "night",
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c4501ec068e",
+   "text": "Nothing happened.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cbd8462b468",
+   "text": "No accident, no breakup, no bad news.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c73af23376b",
+   "text": "He's just lying there in the dark, and a thought arrives that he can't push away.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "cb98e7807ff",
+   "text": "He's twenty-nine.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c5820cc64e6",
+   "text": "He has a job he never really chose.",
+   "th": [
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c0581bc1973",
+   "text": "A routine he never really designed.",
+   "th": [
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd625473925",
+   "text": "Friends he sees out of habit.",
+   "th": [
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cd477563c56",
+   "text": "And when he tries to remember the last time he did something because he truly wanted to, not because it was expected, he can't.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c8d81b72189",
+   "text": "Somewhere along the way, he stopped living his life and started just attending it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c92b8b2ce5e",
+   "text": "And the question that keeps him awake is the one this video is about.",
+   "th": [
+    "night",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c7bfee59673",
+   "text": "Is it too late to start over?",
+   "th": [
+    "quiet"
+   ],
+   "big": "too late?",
+   "red": false,
+   "chap": 1,
+   "gap": 1.0
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "The life nobody chose",
+   "len": 4.2
+  },
+  {
+   "id": "c35b19d8747",
+   "text": "He's not alone in that question.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e3080defb",
+   "text": "Not even close.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c3be3fd3913",
+   "text": "A palliative care nurse in Australia, Bronnie Ware, spent years sitting with people in the last weeks of their lives.",
+   "th": [
+    "end",
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cf5843e46d5",
+   "text": "She wrote down what they regretted most.",
+   "th": [
+    "end"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c119aa922cc",
+   "text": "And the most common regret wasn't money, or success, or even love.",
+   "th": [
+    "end"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c77606e026f",
+   "text": "It was this.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c5a34ab2777",
+   "text": "I wish I'd had the courage to live a life true to myself, not the life others expected of me.",
+   "th": [
+    "quiet"
+   ],
+   "big": "true to myself",
+   "red": false,
+   "chap": 2,
+   "gap": 1.0
+  },
+  {
+   "id": "cb3f355bb15",
+   "text": "Think about how that life gets built.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cdfc4e30d7f",
+   "text": "Nobody wakes up one morning and decides to live someone else's script.",
+   "th": [
+    "routine",
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd7d6f43067",
+   "text": "It happens slowly.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cf84f73a883",
+   "text": "It starts early.",
+   "th": [
+    "youth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "spS015-20.86",
+   "speech": "S015",
+   "a": 20.86,
+   "b": 36.6,
+   "chap": 2
+  },
+  {
+   "id": "c6202d74fe6",
+   "text": "What are you going to do for the rest of your life?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "cd18a3cfe4c",
+   "text": "We ask that of people who are barely more than children.",
+   "th": [
+    "youth"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c08460b6443",
+   "text": "And most of them answer the only way they can.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c0138f59052",
+   "text": "With whatever sounds acceptable.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "c01dc5bf407",
+   "text": "Then they spend the next ten years living inside that answer.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "c9712e27947",
+   "text": "That's what happened to our man.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "ccce3458aa1",
+   "text": "He picked a path at seventeen to stop people asking.",
+   "th": [
+    "youth",
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.4
+  },
+  {
+   "id": "caa9b7c7d66",
+   "text": "And he's been walking it ever since, without once stopping to ask if it was his.",
+   "th": [
+    "routine",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 2,
+   "gap": 0.85
+  },
+  {
+   "id": "ch3",
+   "card": "chapter",
+   "num": "III",
+   "title": "Where the years went",
+   "len": 4.2
+  },
+  {
+   "id": "c3a7d44fe23",
+   "text": "But it isn't only the path.",
+   "th": [
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cb6ddd47b97",
+   "text": "It's the hours.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c1f763b47b8",
+   "text": "Two thousand years ago, Seneca wrote a short essay about exactly this feeling.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c2cfdd2862e",
+   "text": "He said it is not that we have a short time to live, but that we waste a lot of it.",
+   "th": [
+    "time"
+   ],
+   "big": "we waste it",
+   "red": false,
+   "chap": 3,
+   "gap": 1.0
+  },
+  {
+   "id": "c75b1131083",
+   "text": "Life is long enough, he wrote, if you know how to use it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c9b23cdfe9f",
+   "text": "So where did our man's years go?",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ca83a661656",
+   "text": "Into a thousand small things.",
+   "th": [
+    "time",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c2f1a796bf5",
+   "text": "The scrolling.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1794b8949f",
+   "text": "The evenings that disappeared.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1e19c39642",
+   "text": "And the people.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cb37e4be2df",
+   "text": "The ones who never asked anything of him, and never expected anything either.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c1129d255d9",
+   "text": "Brian Tracy, who spent his life studying high achievers, warned about this.",
+   "th": [
+    "end"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "spS014-0.00",
+   "speech": "S014",
+   "a": 0.0,
+   "b": 13.3,
+   "chap": 3
+  },
+  {
+   "id": "c54b7296761",
+   "text": "That's the villain in this story.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "ccd47f33b0e",
+   "text": "Not one bad decision.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c3ddc4afea5",
+   "text": "A slow leak.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c3614698bce",
+   "text": "Days spent as if they were worthless, often in the company of people who treat their own days the same way.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c98e791f845",
+   "text": "And the longer it goes on, the louder that voice gets at three in the morning.",
+   "th": [
+    "night",
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c48d8c1ce64",
+   "text": "You've already wasted too much.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c845a800981",
+   "text": "It's too late now.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "ch4",
+   "card": "chapter",
+   "num": "IV",
+   "title": "The first fall",
+   "len": 4.2
+  },
+  {
+   "id": "c72d78c0c04",
+   "text": "So one Monday, he decides.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c45fd4bdf60",
+   "text": "Enough.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c1e0c3b8f23",
+   "text": "He's going to change everything.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ccf09256240",
+   "text": "He'll wake up at five.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c7af7be1a2e",
+   "text": "Train every day.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c52f7de3124",
+   "text": "Quit the junk food, quit the phone, read every night, start the business, learn the skill.",
+   "th": [
+    "night",
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c379c34cf7a",
+   "text": "All of it.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c0dc34e4ff4",
+   "text": "Starting now.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c3ad8179cd3",
+   "text": "Psychologists have a name for why that Monday felt so powerful.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cb7b9bf91d9",
+   "text": "Katherine Milkman and her colleagues called it the fresh start effect.",
+   "th": [
+    "monday"
+   ],
+   "big": "fresh start",
+   "red": false,
+   "chap": 4,
+   "gap": 1.0
+  },
+  {
+   "id": "c90f54707ee",
+   "text": "People are far more likely to begin a new goal at a turning point.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ca436b76764",
+   "text": "A new week, a birthday, a new year.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3b6800ff0e",
+   "text": "It feels like a clean page, like the old self belongs to the past.",
+   "th": [
+    "monday",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cb2c1a00b78",
+   "text": "And for nine days, it works.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c98afffc903",
+   "text": "Then on day ten, he oversleeps.",
+   "th": [
+    "night",
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c46ffeabb7a",
+   "text": "He misses the workout.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4e49a4adeb",
+   "text": "He eats the junk food.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c915e979e28",
+   "text": "And a voice in his head says, well, the day's ruined anyway.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "cdfb4c70563",
+   "text": "Researchers who studied dieting found the same pattern and gave it a blunt name.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c058513870d",
+   "text": "The what-the-hell effect.",
+   "th": [
+    "quiet"
+   ],
+   "big": "what the hell",
+   "red": false,
+   "chap": 4,
+   "gap": 1.0
+  },
+  {
+   "id": "c5500015643",
+   "text": "One slip, and people abandon the whole plan, because they feel they've already failed.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "c2b5ff58d6b",
+   "text": "By the end of the month, he's back where he started.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c3e9417eb52",
+   "text": "Same routine.",
+   "th": [
+    "routine"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ccfbc1866d4",
+   "text": "Same three a.m. thoughts.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "ced47fffe55",
+   "text": "Only now there's a new one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cd6395e8a52",
+   "text": "See?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c5b9a8bb97a",
+   "text": "You can't change.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c22a53221ef",
+   "text": "It really is too late.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ce0453a9b72",
+   "text": "This is where most people stop.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c4284a4808b",
+   "text": "Not because the dream was wrong.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "c22a16cb697",
+   "text": "Because the first fall convinced them it was.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.85
+  },
+  {
+   "id": "ch5",
+   "card": "chapter",
+   "num": "V",
+   "title": "The second life",
+   "len": 4.2
+  },
+  {
+   "id": "ce97b79fd81",
+   "text": "But here's what he didn't understand yet.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "cf751c997b5",
+   "text": "His problem was never Monday, or the plan, or his discipline.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cc286ae2b88",
+   "text": "His problem was that he still believed he had unlimited time.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ca25b3517e7",
+   "text": "That there would always be another Monday.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ce7aeeafd77",
+   "text": "Another new year.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c0a34cace4f",
+   "text": "Another fresh start.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c2ea77c9be4",
+   "text": "There's an old line about this.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cf952ca97a0",
+   "text": "Nobody is quite sure who said it first, and you'll hear it credited to all sorts of people.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c9fbe9bfc02",
+   "text": "But listen to it.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "spS010-0.00",
+   "speech": "S010",
+   "a": 0.0,
+   "b": 4.2,
+   "chap": 5
+  },
+  {
+   "id": "c1911c3b874",
+   "text": "The second starts when he realises he has just one.",
+   "th": [
+    "reflect"
+   ],
+   "big": "just one",
+   "red": false,
+   "chap": 5,
+   "gap": 1.0
+  },
+  {
+   "id": "cbbbda1e1b3",
+   "text": "That's the turn.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c68397e34d0",
+   "text": "Not a new plan.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c411716b91b",
+   "text": "A new understanding.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ce0e3697363",
+   "text": "The first life is the one you live on autopilot, as if time were endless.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c8dadd99b16",
+   "text": "The second life starts the day you really feel that it isn't.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c3da7eec156",
+   "text": "That this life, this one, is the only one you'll get.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c41a2dde14d",
+   "text": "And notice what that line does not say.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c27e13eed10",
+   "text": "It doesn't say the second life starts at twenty.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c04354a6774",
+   "text": "Or before thirty.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c31e8b94043",
+   "text": "It starts when you realise.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c5e7dece87c",
+   "text": "Whenever that is.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c36797554da",
+   "text": "Carl Jung said something similar about the shape of a life.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "ca38907a11d",
+   "text": "He described it like the path of the sun.",
+   "th": [
+    "routine",
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cc9c328b6e3",
+   "text": "A morning, and an afternoon.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cbb6273508b",
+   "text": "And he warned that you cannot live the afternoon of life by the programme of life's morning.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cb1731445b3",
+   "text": "The things that mattered at the start stop mattering.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c135bad36ca",
+   "text": "Something deeper starts calling.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "c92a1195f9a",
+   "text": "So is it too late?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c6fded8a1ba",
+   "text": "Only if you think you're starting from zero.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c88167df763",
+   "text": "You're not.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "cc0cddc7131",
+   "text": "You're starting from everything the first life taught you.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.85
+  },
+  {
+   "id": "ch6",
+   "card": "chapter",
+   "num": "VI",
+   "title": "How he starts again",
+   "len": 4.2
+  },
+  {
+   "id": "cb6f252f063",
+   "text": "So this time, he starts differently.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cec6b31eca3",
+   "text": "First, he starts small.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce7c48ffbbe",
+   "text": "Not everything on Monday.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cc1ae2b4ac4",
+   "text": "One thing, every day.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c6e1299a027",
+   "text": "Twenty minutes of the work that matters.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c3f69041594",
+   "text": "One walk.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8ab8ac311a",
+   "text": "One page.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c898c678356",
+   "text": "Something so small that a bad day can't break it.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c9934dee183",
+   "text": "Second, he expects to fall.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c00259fa112",
+   "text": "When he misses a day, there's no what-the-hell.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c2c2831e10b",
+   "text": "Just the rule.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c2f4148b1a8",
+   "text": "Never miss twice.",
+   "th": [
+    "quiet"
+   ],
+   "big": "never miss twice",
+   "red": false,
+   "chap": 6,
+   "gap": 1.0
+  },
+  {
+   "id": "cc4410f1a7d",
+   "text": "A slip is one day, not a verdict.",
+   "th": [
+    "slip"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c9f3ec67e2e",
+   "text": "Third, he guards his hours.",
+   "th": [
+    "time",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c134fb9e73a",
+   "text": "He notices who and what treats his time as worthless, and he quietly stops giving it to them.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce13bcf3f34",
+   "text": "Not with drama.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c01a8c1288c",
+   "text": "Just with fewer yeses.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ce372e5f89e",
+   "text": "Fourth, he stops chasing ten thousand things.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8fdffb550a",
+   "text": "A happy person, the saying goes, wants ten thousand things.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ce4f810c5ed",
+   "text": "A sick person wants just one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb2ffb9ff68",
+   "text": "Our man has had his three a.m. scare, and it has made him a little like the sick man.",
+   "th": [
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c380c6af75f",
+   "text": "It's cleared his head.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c4c9f22f3b4",
+   "text": "He picks the few things that really matter to him, and lets the rest go.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c1e2edcab25",
+   "text": "And fifth, he asks the dying nurse's question while he's still alive.",
+   "th": [
+    "end",
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ccb950bffef",
+   "text": "Every week, one question.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c350aed36b2",
+   "text": "Is this a life true to myself, or the one others expected of me?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "ceacc5497a6",
+   "text": "And he changes one thing based on the answer.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cb3b253ec7b",
+   "text": "None of it is dramatic.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c20a0a40413",
+   "text": "Nobody around him even notices at first.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cb656a6fe67",
+   "text": "But a year later, he's a different man.",
+   "th": [
+    "habits"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c77697889a8",
+   "text": "Not because he found the perfect Monday.",
+   "th": [
+    "monday"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c1befaa0cf0",
+   "text": "Because he stopped waiting for one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "ch7",
+   "card": "chapter",
+   "num": "VII",
+   "title": "It's not too late",
+   "len": 4.2
+  },
+  {
+   "id": "c294bd33285",
+   "text": "So let's go back to that man, awake at three in the morning, asking if it's too late.",
+   "th": [
+    "night",
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c20d236196a",
+   "text": "Here's the honest answer.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c526f9d6391",
+   "text": "It's too late to get those years back.",
+   "th": [
+    "time"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c36046e871d",
+   "text": "They're gone.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cb414f9cf44",
+   "text": "But it's not too late for the thing that actually matters.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c4690b4f477",
+   "text": "It's not too late for the second life to begin.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c1a9e6a6b8a",
+   "text": "Because it doesn't begin at a certain age.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c8bcff4f2ed",
+   "text": "It begins at a certain moment.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c744b291566",
+   "text": "The moment you finally understand that you only have one.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c10ffd4a9d8",
+   "text": "Maybe that moment is right now.",
+   "th": [
+    "quiet"
+   ],
+   "big": "right now",
+   "red": false,
+   "chap": 7,
+   "gap": 1.0
+  },
+  {
+   "id": "cf157368fb2",
+   "text": "Write in the comments the age you are right now, and one thing your second life starts with.",
+   "th": [
+    "reflect"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c0c3e9842d0",
+   "text": "Someone older than you will read it and start too.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.85
+  }
+ ]
+}
