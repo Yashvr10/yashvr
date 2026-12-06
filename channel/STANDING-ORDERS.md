@@ -26,3 +26,7 @@
   to open film for editing". Every video from #13 on follows channel/EDITING-STYLE.md (four pillars: viewer experience,
   visual variety, visual continuity, immersive audio; SFX: whoosh, highlight, shutter/pop, riser, hit, drone; music per
   chapter, hard stop before the big moment, fade-out at chapter ends). Attach it to every OpenFilm brief.
+- Script storytelling (owner, 6 Dec 2026): "Use the style of storytelling in writing the script in your videos from now on".
+  Every script from #13 on follows channel/SCRIPT-STYLE.md: Hook (conflict/goal as a question) -> Confirmation (real
+  stakes, struggle) -> Failure (setback at the halfway point) -> Climax (answers the hook) -> Resolution (earned line + CTA),
+  told through one protagonist.
