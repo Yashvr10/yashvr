@@ -2,7 +2,7 @@
 # Each entry: crop w:h:x:y in source pixels (16:9, chosen on contact sheets, cropdetect and a Tesseract text scan to cut
 # away bars, subtitles, watermarks and end cards) and the stretches to keep. Writing that is part of the scene stays.
 # Speech clips S006 (Batman Begins), S020 (Shi Heng Yi), S030 (a reading of "If-") stay whole with their own sound.
-#   python3 src/clips.py scan RAW_DIR            -> src/avail.json  (usable stretches per clip, black spans removed)
+#   python3 src/clips.py scan RAW_DIR [clip ...]  -> src/avail.json  (usable stretches per clip, black spans removed)
 #   python3 src/clips.py export RAW_DIR USES OUT -> OUT/<name>.mp4  (only the used stretch of each clip, graded, grain)
 import subprocess, sys, os, re, json
 C = {
@@ -37,6 +37,15 @@ C = {
  "44": ("960:540:0:88", None), "45": ("720:405:0:162", None), "46": ("960:540:0:90", None),
  "47": ("1440:810:0:100", None),                        # subtitles at y 0.87+ cropped away
 }
+# baby part (owner, 2026-12-06): six child-Naruto clips B1-B6 replace 01, 02 and the Mixkit stock
+C.update({
+ "B1": ("720:405:0:158", None),                         # square; centre band
+ "B2": ("1440:810:0:100", None),                        # subtitles at the bottom cropped away
+ "B3": ("960:540:0:90", [(0, 8.4), (11.1, None)]),       # subtitles cropped; "@.omxu" watermark scene cut
+ "B4": ("1916:1078:0:0", None),
+ "B5": ("560:315:40:0", None),                          # subtitles and a corner tag at the bottom cropped away
+ "B6": ("1920:1076:0:0", [(6.9, None)]),                 # kinetic yellow words over the first 6.8 s cut
+})
 # not used: 16, 31 and 34 (near-black vertical clips; 34 also carries an "@prithvi021" watermark)
 STOCK = ["M11670", "M11554", "M21713", "M49952", "M7754", "M27551", "M7763", "M48171"]   # Mixkit, 1280x720 / 1920x1080
 for m in STOCK: C[m] = ("iw:ih:0:0", None)
@@ -54,9 +63,10 @@ LOOK = "eq=saturation=0.86:contrast=1.04:gamma=0.98,curves=preset=medium_contras
 VF = lambda crop: f"crop={crop},scale=1920:1080:flags=lanczos,setsar=1,fps=30,{LOOK},format=yuv420p"
 if __name__ == "__main__":
     mode, RAW = sys.argv[1], sys.argv[2]
-    if mode == "scan":
-        av = {}
+    if mode == "scan":                                   # scan RAW [clip ...]: only those, kept with the rest
+        only = sys.argv[3:]; av = json.load(open("src/avail.json")) if only else {}
         for k, (crop, keep) in C.items():
+            if only and k not in only: continue
             src = f"{RAW}/{k}.mp4"
             if not os.path.exists(src): print(k, "missing"); continue
             d = dur(src); bl = blacks(src, crop); segs = []

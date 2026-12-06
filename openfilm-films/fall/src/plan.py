@@ -1,10 +1,10 @@
 # Timeline for "Why Do We Fall?" in the owner's reference style (openfilm-films/_styles/lost/STYLE.md), built in invideo.
 # Reads src/scenes.json, the narration (assets/vo) and its word times, and ../_clips12/src/avail.json; writes src/plan.json:
 #   items    narration lines and speech clips with their times
-#   shots    picture on V1: clip, source in/out, timeline in/out (fast cuts; a flicker burst opening each chapter)
+#   shots    picture on V1: clip, source in/out, timeline in/out (each clip once, one unbroken block)
 #   texts    captions (sparse, words pop on as spoken), PART labels (typed), red-card words, accents
 #   cards    red full-screen cards (start, end)
-#   sfx      key clicks (PART labels), pops and hits (red cards, accents), whooshes (bursts)
+#   sfx      key clicks (PART labels), pops and hits (red cards, accents), whooshes (chapter starts, whip cuts)
 #   music    music pieces on A2 with the drop-outs before red cards
 #   trans    transitions at chapter cuts (flash) and some whip cuts (slide_blur)
 # The owner's scenes (2026-12-04): babies (ch1 opening, ch7 opening), Batman (ch2 up to "A different kind of well"),
@@ -17,14 +17,15 @@ S = json.load(open("src/scenes.json"))["scenes"]
 AV = json.load(open("../_clips12/src/avail.json"))
 def dur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
 STOCK = ["M11670", "M11554", "M21713", "M49952", "M7754", "M27551", "M7763", "M48171"]
-SCENE = {"baby": ["02", "M11670", "01", "M21713", "M11554", "M7754", "M48171", "M27551", "M7763", "M49952"],
-         "batman": ["03", "04", "05", "06"], "stoic": ["08", "07", "06"], "waves": ["09", "10"]}
+BANNED = set(STOCK) | {"01", "02"}                      # the earlier baby footage, replaced by B1-B6 (owner, 2026-12-06)
+SCENE = {"baby": ["B1", "B2", "B3", "B4", "B6", "B5"],
+         "batman": ["03", "04", "05", "06"], "stoic": ["08", "07"], "waves": ["09", "10"]}
 THEME = {"fall": ["19", "28", "32", "22", "13", "45", "25", "47"], "rise": ["15", "33", "46", "39", "25"],
          "face": ["12", "26", "36", "45", "18", "13"], "triumph": ["29", "40", "27", "20", "18"],
          "rebuild": ["22", "21", "35", "37", "42"], "help": ["24", "43", "47", "38", "40"], "scar": ["44", "38", "47"],
          "quiet": ["11", "35", "37", "42", "21", "30", "23", "17", "12", "41", "14", "43", "20", "25", "27", "24", "47"], "well": ["03", "04", "05"],
-         "child": ["M7763", "M7754"], "fire": ["32", "08"], "storm": ["13", "10"], "triumph2": ["29"]}
-THEME = {k: [c for c in v if c in AV] for k, v in THEME.items()}
+         "fire": ["32", "08"], "storm": ["13", "10"], "triumph2": ["29"]}
+THEME = {k: [c for c in v if c in AV and c not in BANNED] for k, v in THEME.items()}
 cursor = {k: AV[k][0][0] for k in AV}
 ANY = [k for k in AV if k[0].isdigit() and not any(k in v for v in SCENE.values())]; seg = {k: 0 for k in AV}; used_span = {}
 def take(clip, L):
@@ -63,7 +64,7 @@ PARTS = ["seventeen falls an hour.", "why do we fall?", "fire tests gold.", "fac
          "brick for brick.", "get up."]
 # ---- timing
 items, t, ch, k = [], 0.0, 0, 0
-LEAD = 1.4                                     # a chapter opens on its PART label and a flicker burst
+LEAD = 1.4                                     # a chapter opens on its PART label and a whoosh
 for x in S:
     if x.get("card"):
         if ch: t += 0.6
@@ -82,50 +83,73 @@ END = t + 2.5
 # the call to action has no PART label; its lines belong to chapter 7's tail
 # ---- shots
 shots, cards, texts, sfx, trans = [], [], [], [], []
-PATTERN = [1.6, 1.1, 2.2, 0.9, 1.4, 1.9, 1.2, 2.4, 1.0, 1.7]
-pi = 0
-def fill(t0, t1, pool_key, pool):
-    global pi
-    t = t0
-    while t1 - t > 0.05:
-        L = PATTERN[pi % len(PATTERN)]; pi += 1
-        if t1 - t - L < 0.6: L = t1 - t
-        c, s = pick(pool, L, pool_key)
-        if c is None:                                    # pool ran out: say so, borrow from quiet
-            if pool_key in SCENE: print("SHORT", pool_key, round(t1 - t, 1), "s at", round(t, 1))
-            c, s = pick(THEME["quiet"], L, "quiet")
-            if c is None: c, s = pick(ANY, L, "any")
-        shots.append(dict(clip=c, src=round(s, 3), at=round(t, 3), dur=round(L, 3), pool=pool_key)); t += L
-def pool_of(key): return SCENE.get(key) or THEME.get(key) or THEME["quiet"]
-# spans of picture: from each item's start to the next item's start
+# Each clip appears once (owner, 2026-12-06): one unbroken block per clip, never shown again. A block runs through the
+# clip's usable footage (cutting only where black spans were removed) and may carry over several narration lines.
+# picture slots (t0, t1, key); a hole (speech clip, red card) or a chapter start ends the running block
+slots = []
 for i, it in enumerate(items):
     nxt = items[i + 1]["at"] if i + 1 < len(items) else END
     if it["kind"] == "speech":
+        e = it["at"] + it["b"] - it["a"]
         shots.append(dict(clip=it["clip"], src=it["a"], at=it["at"], dur=round(it["b"] - it["a"], 3), pool="speech", speech=True))
-        if nxt - (it["at"] + it["b"] - it["a"]) > 0.05: fill(it["at"] + it["b"] - it["a"], nxt, "quiet", THEME["quiet"])
+        slots.append(None)
+        if nxt - e > 0.05: slots.append((e, nxt, "quiet"))
         continue
-    if it["kind"] == "chapter":                          # flicker burst: 9 shots of 3 frames from the chapter's first scene
+    if it["kind"] == "chapter":
         first = next(x for x in items[i + 1:] if x["kind"] == "line")
-        p = pool_of(first["where"]); tt = it["at"]
-        for j in range(9):
-            c, s = pick(THEME["quiet"] if j % 3 == 2 else p, 0.1, "burst")
-            if c is None: c, s = pick(THEME["quiet"], 0.1, "quiet")
-            shots.append(dict(clip=c, src=round(s, 3), at=round(tt, 3), dur=0.1, pool="burst")); tt += 0.1
-        sfx.append(dict(name="whoosh", at=it["at"], gain=-6))
-        fill(tt, nxt, first["where"], p); continue
-    if it["red"]:                                        # red card: no picture under it
-        cards.append(dict(at=it["at"] - 0.1, end=it["at"] + it["dur"] + 0.35))
-        fill(it["at"] + it["dur"] + 0.35, nxt, it["where"], pool_of(it["where"]))
-        sfx.append(dict(name="impact-bass-1", at=it["at"] - 0.1, gain=-9)); continue
-    fill(it["at"], nxt, it["where"], pool_of(it["where"]))
-# cards cut holes in the picture: drop shots that start inside a card, end the one before at the card
-for cd in cards:
-    keep = []
-    for s in shots:
-        a, b = s["at"], s["at"] + s["dur"]
-        if b <= cd["at"] + 1e-3 or a >= cd["end"] - 1e-3: keep.append(s)
-        elif a < cd["at"]: s["dur"] = round(cd["at"] - a, 3); keep.append(s)
-    shots = keep
+        sfx.append(dict(name="whoosh", at=it["at"], gain=-6)); slots += [None, (it["at"], nxt, first["where"])]; continue
+    if it["red"]:
+        cards.append(dict(at=it["at"] - 0.1, end=it["at"] + it["dur"] + 0.35)); slots.append(None)
+        sfx.append(dict(name="impact-bass-1", at=it["at"] - 0.1, gain=-9))
+        slots.append((it["at"] + it["dur"] + 0.35, nxt, it["where"])); continue
+    slots.append((it["at"], nxt, it["where"]))
+def group(key): return key if key in SCENE else "free"
+left = {}                                                # picture time still to fill per group
+for sl in slots:
+    if sl: left[group(sl[2])] = left.get(group(sl[2]), 0) + sl[1] - sl[0]
+FREE = [k for k in AV if not any(k in v for v in SCENE.values()) and k not in BANNED]
+unused = {g: [c for c in (SCENE[g] if g in SCENE else FREE) if c in AV] for g in left}
+print("picture to fill:", {g: round(v, 1) for g, v in left.items()}, "footage:", {g: round(sum(b - a for c in unused[g] for a, b in AV[c]), 1) for g in left})
+def avail(c): return sum(max(0, b - max(a, cursor[c])) for a, b in AV[c][seg[c]:])
+def new_block(g, key):
+    pool = unused[g]
+    if not pool: return None, 0
+    if g == "free":                                       # prefer a clip of the line's theme
+        pref = [c for c in THEME.get(key, []) if c in pool]
+        c = (pref or pool)[0]
+    else: c = pool[0]
+    pool.remove(c)
+    target = left[g] / (max(1, len(pool) - 2) if g == "free" else len(pool) + 1)
+    return c, min(avail(c), max(target, 3.0) if g == "free" else target + 0.01)
+cur, budget, short = None, 0, {}
+for sl in slots:
+    if sl is None: cur = None; continue
+    t, t1, key = sl; g = group(key)
+    if cur and cur[1] != g: cur = None
+    while t1 - t > 0.05:
+        if cur is None or budget < 0.3:
+            c, budget = new_block(g, key)
+            if c is None:                                 # the scene's clips have run out: note it, borrow free footage
+                short[g] = short.get(g, 0) + t1 - t
+                c, budget = new_block("free", key); g2 = "free"
+                if c is None: raise SystemExit(f"out of footage at {t:.1f}")
+            else: g2 = g
+            cur = (c, g)
+        c = cur[0]
+        while seg[c] < len(AV[c]) and AV[c][seg[c]][1] - max(cursor[c], AV[c][seg[c]][0]) < 0.3:
+            seg[c] += 1                                   # this stretch is used up: on to the clip's next one
+            if seg[c] < len(AV[c]): cursor[c] = AV[c][seg[c]][0]
+        if seg[c] >= len(AV[c]): budget = 0; continue
+        a, b = AV[c][seg[c]]
+        L = min(t1 - t, budget, b - max(cursor[c], a))
+        if t1 - t - L < 0.3 and b - max(cursor[c], a) >= t1 - t: L = t1 - t   # no sliver left over in the slot
+        s0 = take(c, L)
+        shots.append(dict(clip=c, src=round(s0, 3), at=round(t, 3), dur=round(L, 3), pool=key)); t += L; budget -= L
+        left[g] -= L
+for g, v in short.items(): print("SHORT", g, round(v, 1), "s")
+for cd in cards:                                          # a red card covers the tail of the shot before it
+    for x in shots:
+        if x["at"] < cd["at"] < x["at"] + x["dur"]: x["dur"] = round(cd["at"] - x["at"], 3)
 shots.sort(key=lambda s: s["at"])
 # ---- text
 POS = [(-470, 170), (470, -120), (-430, -250), (430, 250), (0, 360), (-520, 40), (520, 120)]
@@ -179,16 +203,19 @@ for name, c0, c1 in TRACKS:
     for p0, p1 in pieces:
         if src + (p1 - p0) > L - 1: src = 8.0          # loop past the intro if a piece runs out
         music.append(dict(name=name, at=round(p0, 3), src=round(src, 3), dur=round(p1 - p0, 3))); src += p1 - p0
-# ---- transitions: a flash into each chapter's burst, a whip every so often on a long cut
+# ---- transitions: a flash into each chapter, a whip every so often on a long cut
 for it in items:
     if it["kind"] == "chapter" and it["ch"] > 1: trans.append(dict(at=it["at"], type="flash", in_f=3, out_f=3))
+nb = 0
 for j, s in enumerate(shots[1:], 1):
-    if s["pool"] not in ("burst", "speech") and shots[j - 1]["pool"] not in ("burst", "speech") and j % 11 == 0:
+    if s["clip"] == shots[j - 1]["clip"] or "speech" in (s["pool"], shots[j - 1]["pool"]) or abs(shots[j - 1]["at"] + shots[j - 1]["dur"] - s["at"]) > 0.02: continue
+    nb += 1
+    if nb % 4 == 0:
         trans.append(dict(at=s["at"], type="slide_blur", in_f=4, out_f=4)); sfx.append(dict(name="whoosh-short", at=s["at"] - 0.1, gain=-12))
 json.dump(dict(fps=FPS, end=END, items=items, shots=shots, cards=cards, texts=texts, sfx=sorted(sfx, key=lambda z: z["at"]),
                music=music, trans=trans, uses={k: (round(max(0, a - 0.2), 2), round(b + 0.2, 2)) for k, (a, b) in used_span.items()}),
           open("src/plan.json", "w"), indent=0)
-print(f"end {END/60:.2f} min; {len(shots)} shots ({sum(1 for s in shots if s['pool']=='burst')} burst), {len(texts)} text clips, "
+print(f"end {END/60:.2f} min; {len(shots)} shots ({len(set(s['clip'] for s in shots))} clips), {len(texts)} text clips, "
       f"{len(cards)} red cards, {len(sfx)} sfx, {len(music)} music pieces, {len(trans)} transitions")
 from collections import Counter
 print(Counter(s["pool"] for s in shots))

@@ -1,6 +1,6 @@
 # Builds "Why Do We Fall?" in invideo from src/plan.json (python3 src/plan.py) and the media already in the edit's bin:
 # the clip stretches (<clip>.mp4 from _clips12/src/clips.py export), narration.wav, the music, the sound effects and fonts.
-#   python3 src/iv_build.py <edit-url> [step ...]      steps: place text trans audio (default: all, in that order)
+#   python3 src/iv_build.py <edit-url> [step ...]      steps: clear place text trans audio (default: all but clear, in that order)
 # V1 pictures, red cards (shapes) in their gaps; V2 and up text; A1 narration; A2 music; A3 sound effects; the speech
 # clips keep their own sound (linked audio). Ids of what each step made go to .render/iv-state.json for the next.
 import json, subprocess, sys, os
@@ -35,6 +35,11 @@ for coll in ("asset", "font"):
 print(len(ids), "bin items")
 def chunks(ops, n=40):
     for i in range(0, len(ops), n): yield ops[i:i + n]
+# ---------------------------------------------------------------- clear: empty the picture and sound tracks for a rebuild (text stays)
+if "clear" in STEPS:
+    change([dict(op="clear_track", track=t) for t in ("V1", "A1", "A2", "A3", "A4", "A5")], "clear"); print("cleared", flush=True)
+# the 2026-12-06 rebuild (each clip once) uploaded its stretches as <clip>-b
+asset = lambda c: ids.get(c + "-b", ids[c])
 # ---------------------------------------------------------------- pictures, red cards, narration, music, sound effects
 if "place" in STEPS:
     shots = P["shots"]; place = []
@@ -42,7 +47,7 @@ if "place" in STEPS:
         f0, f1 = F(s["at"]), F(s["at"] + s["dur"])
         if f1 <= f0: continue
         a = s["src"] - USES[s["clip"]][0]
-        place.append(dict(op="place_media", asset=ids[s["clip"]], track="V1", at_f=f0, source_start_seconds=round(a, 4),
+        place.append(dict(op="place_media", asset=asset(s["clip"]), track="V1", at_f=f0, source_start_seconds=round(a, 4),
                           source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech")), **({"audio_track": "A4"} if s.get("speech") else {})))
     made = []
     for c in chunks(place): made += change(c, "place"); print("placed", len(made), flush=True)
