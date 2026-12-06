@@ -21,4 +21,4 @@ Write your age and one thing your second life starts with in the comments.
 is it too late to start over, its never too late, start over, starting over in life, every man has two lives, you have two lives, second life, wasted years, how to start over, how to change your life, regrets of the dying, bronnie ware, seneca, on the shortness of life, fresh start effect, carl jung, stages of life, stoicism, self improvement, motivation
 
 ## Status
-- Script written 2026-12-06; waiting for the owner's approval, then to OpenFilm with EDITING-STYLE.md.
+- Script approved by the owner 2026-12-06; sent to OpenFilm the same day with EDITING-STYLE.md. Upload when done + owner thumbnail.
