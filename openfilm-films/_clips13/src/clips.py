@@ -58,5 +58,5 @@ if __name__ == "__main__":
             else:
                 vf = VF(crop16(k)); au = ["-an"]
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", f"{RAW}/{k}.mp4", "-vf", vf,
-                            *au, "-c:v", "libx264", "-crf", "21", "-preset", "medium", f"{OUT}/{k}-b.mp4"], check=True)
+                            *au, "-c:v", "libx264", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M", "-preset", "medium", f"{OUT}/{k}-b.mp4"], check=True)
             print(k, f"{a:.1f}-{b:.1f}", flush=True)

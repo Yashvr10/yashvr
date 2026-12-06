@@ -48,13 +48,19 @@ def lanes(specs):
            for l, (_, _, _, pts) in zip(made, specs)], "keys")
 # ---------------------------------------------------------------- clear and tracks
 if "clear" in STEPS:
-    for t in listing("track"): change([dict(op="clear_track", track=t["id"])], "clear")
+    for t in listing("track") + listing("audio_track"): change([dict(op="clear_track", track=t["id"])], "clear")
     state = {}; save(); print("cleared")
 if "tracks" in STEPS:
-    have = {t["properties"].get("name"): t["id"] for t in listing("track")}
+    def names():                               # audio tracks are their own collection; the first track with a name wins
+        out = {}
+        for t in sorted(listing("track") + listing("audio_track"), key=lambda t: (t["id"][0], int(t["id"][1:]))):
+            out.setdefault(t["properties"].get("name"), t["id"])
+        return out
+    have = names()
     want = ["Voice", "Music", "Sfx", "Speech", "Sfx 2"]
-    made = change([dict(op="add_track", kind="audio", name=n) for n in want if n not in have], "tracks")
-    have = {t["properties"].get("name"): t["id"] for t in listing("track")}
+    add = [dict(op="add_track", kind="audio", name=n) for n in want if n not in have]
+    if add: change(add, "tracks")
+    have = names()
     state["tracks"] = {n: have[n] for n in want}; state["v1"] = have.get("A-roll") or "V1"; save(); print("tracks", state["tracks"], state["v1"])
 TR = state.get("tracks", {})
 # ---------------------------------------------------------------- pictures, cards, push-ins and punch-ins, sound
