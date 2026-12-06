@@ -22,3 +22,7 @@
 - Length (owner, 2 Dec 2026): "From now on each video should be 8-12 min long". Scripts target about 1,200-1,650
   narrated words (about 145 words a minute), counting any speech clips in the running time. Fewer chapters (6-8), one idea.
   When briefing OpenFilm, copy each clip's reel link from index.json "url" (never retype ids; two mix-ups happened).
+- Editing (owner, 6 Dec 2026): "use the sound effects told in this video from now on and use the principles and give it
+  to open film for editing". Every video from #13 on follows channel/EDITING-STYLE.md (four pillars: viewer experience,
+  visual variety, visual continuity, immersive audio; SFX: whoosh, highlight, shutter/pop, riser, hit, drone; music per
+  chapter, hard stop before the big moment, fade-out at chapter ends). Attach it to every OpenFilm brief.
