@@ -12,7 +12,8 @@ Source: the tutorial "How to edit SO good your viewers get addicted to your vide
 ## Pillar 2: Visual variety (keep the eye moving)
 
 - A change on screen grabs attention. Change what's on screen every few seconds: footage, a film/anime clip, a text card, a motion graphic, a speech clip.
-- But don't cut just to cut: too much becomes "visual mush". A shot may stay 6–10 s if it stays interesting.
+- But don't cut just to cut: too much becomes "visual mush".
+- **Interesting clips can run long (owner, 6 Dec).** If a clip is genuinely interesting (a strong film/anime moment, a speech clip, an emotional beat), let it play as long as it holds attention, well past 6–10 s if needed. Only boring or static shots need cutting every few seconds.
 - **Explain with motion graphics.** Any study, number or idea (e.g. "17 falls an hour", the brain-scan study, Seneca's quote) gets a quick animated graphic, not a still and not just narration over stock.
 - **No still is ever static.** Every still or slow shot gets a slow push-in, a slow pan, or a light perspective (2.5D) move.
 - **Punch-in zoom for key lines.** When the narration says the important sentence, do an abrupt scale-up (about 110–120%) to say "listen up".
@@ -61,7 +62,7 @@ Music:
 
 ## Checklist OpenFilm runs before delivering
 
-- [ ] On-screen change every few seconds; no shot over about 10 s unless it stays interesting
+- [ ] Boring/static shots change every few seconds; interesting clips are allowed to play as long as they hold attention
 - [ ] Every study, number or abstract idea has a motion graphic
 - [ ] Every still has movement; key lines have a punch-in
 - [ ] Captions only on key phrases, 3 words max
