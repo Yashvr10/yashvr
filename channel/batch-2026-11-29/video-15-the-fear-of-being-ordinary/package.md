@@ -21,4 +21,4 @@ Write the one ordinary thing you'll do well every day in the comments.
 fear of being ordinary, fear of being average, what if im just ordinary, being ordinary, fear of being forgotten, fear of insignificance, how to be extraordinary, the denial of death, ernest becker, marcus aurelius, stoicism, meditations, anthony bourdain, comparison, social comparison, better than average effect, self improvement, motivation, discipline, consistency
 
 ## Status
-- Script written 2026-12-07; waiting for the owner's approval, then to OpenFilm (previous style + continuous BGM).
+- Approved by the owner 7 Dec; sent to OpenFilm (previous style + continuous BGM). Upload when done + owner thumbnail.
