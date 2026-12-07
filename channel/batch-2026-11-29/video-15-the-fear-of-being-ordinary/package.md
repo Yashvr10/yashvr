@@ -21,4 +21,4 @@ Write the dream you're chasing in the comments.
 fear of being ordinary, fear of being average, what if im just ordinary, being ordinary, fear of being forgotten, fear of insignificance, how to be extraordinary, the denial of death, ernest becker, marcus aurelius, stoicism, meditations, anthony bourdain, comparison, social comparison, better than average effect, self improvement, motivation, discipline, consistency
 
 ## Status
-- v1 approved 7 Dec and sent; then the owner asked to open on the S012 speech and rebuild around it. OpenFilm paused. v2 (S012 cold open) waiting for approval. v1 kept as script-v1-wedding-hook.md.
+- v2 (S012 cold open) APPROVED by the owner 7 Dec and sent to OpenFilm (previous style + continuous BGM). v1 kept as script-v1-wedding-hook.md. Upload when done + owner thumbnail.
