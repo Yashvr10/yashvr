@@ -20,7 +20,7 @@ In this video:
 9:26 It's not too late
 
 Referenced: Bronnie Ware, The Top Five Regrets of the Dying (2011); Seneca, On the Shortness of Life; Dai, Milkman & Riis, "The Fresh Start Effect", Management Science (2014); Polivy & Herman on the "what-the-hell effect"; C. G. Jung, "The Stages of Life" (1930).
-Speech clips: Bryan Cranston; Brian Tracy; a podcast clip.
+Speech clips: Brian Tracy; a podcast clip. (Bryan Cranston quoted in the narration.)
 
 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/):
 "Lightless Dawn", "Hiding Your Reality", "Dark Fog", "Ossuary 6 - Air", "Inspired", "Clean Soul".
