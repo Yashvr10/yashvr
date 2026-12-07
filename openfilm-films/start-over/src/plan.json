@@ -6431,75 +6431,83 @@
 "music": [
 {
 "name": "sincerely",
+"bed": 0,
 "at": 0.0,
 "src": 0.0,
-"dur": 49.352,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
-},
-{
-"name": "sincerely",
-"at": 52.586,
-"src": 49.352,
-"dur": 95.028,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"dur": 148.614,
+"low": false,
+"fade_in": 0.5,
+"fade_out": 2.0
 },
 {
 "name": "study-and-relax",
-"at": 147.614,
+"bed": 1,
+"at": 146.614,
 "src": 0.0,
-"dur": 47.028,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"dur": 47.928,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 0.15
 },
 {
 "name": "study-and-relax",
-"at": 208.342,
-"src": 47.028,
-"dur": 118.492,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"bed": 1,
+"at": 194.542,
+"src": 47.928,
+"dur": 13.9,
+"low": true,
+"fade_in": 0.15,
+"fade_out": 0.15
 },
 {
 "name": "study-and-relax",
-"at": 329.924,
-"src": 165.52,
-"dur": 10.898,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"bed": 1,
+"at": 208.442,
+"src": 61.828,
+"dur": 133.38,
+"low": false,
+"fade_in": 0.15,
+"fade_out": 2.0
 },
 {
 "name": "chill-wave",
-"at": 340.822,
+"bed": 0,
+"at": 339.822,
 "src": 0.0,
-"dur": 34.074,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"dur": 34.974,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 0.15
 },
 {
 "name": "chill-wave",
-"at": 379.496,
-"src": 34.074,
-"dur": 182.948,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"bed": 0,
+"at": 374.796,
+"src": 34.974,
+"dur": 4.8,
+"low": true,
+"fade_in": 0.15,
+"fade_out": 0.15
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 379.596,
+"src": 39.774,
+"dur": 183.848,
+"low": false,
+"fade_in": 0.15,
+"fade_out": 2.0
 },
 {
 "name": "too-cool",
-"at": 562.444,
+"bed": 1,
+"at": 561.444,
 "src": 0.0,
-"dur": 33.75,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
-},
-{
-"name": "too-cool",
-"at": 599.452,
-"src": 33.75,
-"dur": 14.036,
-"fade_in": 0.26666666666666666,
-"fade_out": 0.3333333333333333
+"dur": 52.044,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 2.5
 }
 ],
 "trans": [

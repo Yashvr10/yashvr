@@ -57,7 +57,7 @@ if "tracks" in STEPS:
             out.setdefault(t["properties"].get("name"), t["id"])
         return out
     have = names()
-    want = ["Voice", "Music", "Sfx", "Speech", "Sfx 2"]
+    want = ["Voice", "Music", "Sfx", "Speech", "Sfx 2", "Bed A", "Bed B"]
     add = [dict(op="add_track", kind="audio", name=n) for n in want if n not in have]
     if add: change(add, "tracks")
     have = names()
@@ -85,7 +85,7 @@ if "place" in STEPS:
     state["cards"] = clips_only(batch(cards, "cards"))
     snd = [dict(op="place_media", asset=ids.get("narration-v3") or ids.get("narration-v2") or ids["narration"], track=TR["Voice"], at_f=0, source_start_seconds=0,
                 source_end_seconds=round(P["end"], 3), mode="overwrite", linked_audio=False)]
-    snd += [dict(op="place_media", asset=ids[m["name"]], track=TR["Music"], at_f=F(m["at"]), source_start_seconds=m["src"],
+    snd += [dict(op="place_media", asset=ids[m["name"]], track=TR["Bed A" if m.get("bed", 0) == 0 else "Bed B"], at_f=F(m["at"]), source_start_seconds=m["src"],
                  source_end_seconds=round(m["src"] + m["dur"], 3), mode="overwrite", linked_audio=False) for m in P["music"]]
     SFXLEN = {n: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"assets/sfx/{n}.mp3"]))
               for n in set(x["name"] for x in P["sfx"])}
@@ -189,13 +189,11 @@ if "audio" in STEPS:
     G = json.load(open(".render/levels.json"))
     ops = [dict(op="set_audio_gain", target=state["narration"], gain_db=G["narration_gain"])]
     for a, m in zip(state["music"], P["music"]):
-        ops += [dict(op="set_audio_gain", target=a, gain_db=G["music"][m["name"]]),
+        ops += [dict(op="set_audio_gain", target=a, gain_db=round(G["music"][m["name"]] - (6 if m.get("low") else 0), 1)),
                 dict(op="set_audio_fades", clip=a, fade_in_f=F(m["fade_in"]), fade_out_f=F(m["fade_out"]))]
     for a, x in zip(state["sfx"], P["sfx"]): ops.append(dict(op="set_audio_gain", target=a, gain_db=x["gain"]))
     sp = [it["clip"] for it in P["items"] if it["kind"] == "speech" and not it.get("mute")]
     for a, c in zip(state["speech_audio"], sp): ops.append(dict(op="set_audio_gain", target=a, gain_db=G["speech"][c]))
     batch(ops, "audio", 60)
-    change([dict(op="set_sidechain_source", timeline="T1", track=TR["Voice"]),
-            dict(op="add_audio_effect", target=TR["Music"], target_kind="track", effect="ducker")], "ducker")
-    print("levels:", len(ops), "ops; music ducks under the voice")
+    print("levels:", len(ops), "ops; continuous bed on Bed A/B, no ducker (owner, 2026-12-07)")
 save(); print("done", STEPS)

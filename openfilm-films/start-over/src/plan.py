@@ -230,21 +230,24 @@ for it in items:
     if len(ws) <= 6:
         x, y = POS[pos_i % len(POS)]; pos_i += 1
         phrase_states([(w.lower().strip(".,"), a, b) for w, a, b in ws], end, "serif" if pos_i % 6 == 0 else "plain", x, y, "caption")
-# ---- music: the video-12 lo-fi MacLeod bed, two chapters a piece, dropping out before each red card and during the
-#      speech clips that keep their own sound (S015 is muted: the bed plays under its narrated words)
+# ---- music (owner, 2026-12-07, standing rule): the bed plays CONTINUOUSLY from start to finish, as in videos 5-11. The
+#      video-12 lo-fi MacLeod tracks, two chapters a piece, crossfading (2 s) at the chapter changes on two alternating bed
+#      tracks; about 19 dB under the voice, 6 dB lower still under the speech clips that keep their own sound. No drop-outs.
 TRACKS = [("sincerely", 1, 2), ("study-and-relax", 3, 4), ("chill-wave", 5, 6), ("too-cool", 7, 7)]
+XF = 2.0
 chap_at = {it["ch"]: it["at"] for it in items if it["kind"] == "chapter"}
-holes = sorted([(c["at"] - 0.6, c["end"]) for c in cards] +
-               [(it["at"] - 0.2, it["at"] + it["dur"] + 0.2) for it in items if it["kind"] == "speech" and not it.get("mute")])
+under = sorted((it["at"] - 0.3, it["at"] + it["dur"] + 0.3) for it in items if it["kind"] == "speech" and not it.get("mute"))
 music = []
-for name, c0, c1 in TRACKS:
-    a = chap_at[c0]; b = chap_at.get(c1 + 1, END); Lm = dur(f"assets/music/{name}.mp3"); src = 0.0
-    pieces = [(a, b)]
-    for h0, h1 in holes:
-        pieces = [x for p0, p1 in pieces for x in ((p0, min(p1, h0)), (max(p0, h1), p1)) if x[1] - x[0] > 0.3]
-    for p0, p1 in pieces:
+for n, (name, c0, c1) in enumerate(TRACKS):
+    a = max(0.0, chap_at[c0] - (XF / 2 if c0 > 1 else 0)); b = min(END, chap_at.get(c1 + 1, END) + (XF / 2 if c1 < 7 else 0))
+    Lm = dur(f"assets/music/{name}.mp3"); src = 0.0
+    cuts = sorted({a, b} | {x for u in under for x in u if a < x < b})     # pieces: under a speech clip or not
+    for p0, p1 in zip(cuts, cuts[1:]):
         if src + (p1 - p0) > Lm - 1: src = 8.0
-        music.append(dict(name=name, at=round(p0, 3), src=round(src, 3), dur=round(p1 - p0, 3), fade_in=8 / FPS, fade_out=10 / FPS)); src += p1 - p0
+        low = any(u0 <= p0 + 0.01 and p1 <= u1 + 0.01 for u0, u1 in under)
+        music.append(dict(name=name, bed=n % 2, at=round(p0, 3), src=round(src, 3), dur=round(p1 - p0, 3), low=low,
+                          fade_in=(XF if c0 > 1 else 0.5) if p0 == a else 0.15, fade_out=(XF if c1 < 7 else 2.5) if p1 == b else 0.15))
+        src += p1 - p0
 # ---- transitions: a flash into each chapter, a whip (slide_blur + whoosh) on every 4th block change
 for it in items:
     if it["kind"] == "chapter" and it["ch"] > 1: trans.append(dict(at=it["at"], type="flash", in_f=3, out_f=3))
