@@ -1,4 +1,8 @@
 # Timeline for video 13 "Is It Too Late to Start Over?", built in invideo (src/iv_build.py).
+# STYLE (owner, 2026-12-07): back to the video-12 style (openfilm-films/fall/src/plan.py, _styles/lost/STYLE.md): captions pop
+#   on word by word on short lines, bold-italic accents, red cards, typed PART labels with key clicks, a lo-fi MacLeod bed that
+#   drops out before red cards and speech clips, a flash into each chapter and a whip every 4th cut; no motion graphics, no
+#   push-ins or punch-ins. The retired 2026-12-06 notes below are kept for history only.
 # Style: openfilm-films/_styles/edit/EDITING-STYLE.md (owner, 2026-12-06) on top of _styles/lost/STYLE.md (video 12):
 #   each clip once as one unbroken block (interesting clips may run long); a slow push-in on every shot and a punch-in
 #   (115%) on the key lines; a motion graphic for every study, number and idea (slides in with a whoosh, a line draws on
@@ -45,15 +49,15 @@ items, t, ch, k = [], 0.0, 0, 0
 LEAD = 1.4                                    # a chapter opens on its PART label over the first shot
 for x in S:
     if x.get("card"):
-        if ch: t += 0.8                       # the music has faded out; a breath between chapters
+        if ch: t += 0.6
         ch += 1; k = 0; items.append(dict(kind="chapter", ch=ch, at=t, title=PARTS[ch - 1])); t += LEAD; continue
     if x.get("speech"):
-        t += 2.0 if x["speech"] == "S010" else 0.5             # S010: music stops, a riser fills the gap
+        t += 0.3
         L = x["b"] - x["a"]; vo = MUTE.get(x["speech"])
         if vo:                                 # muted: the clip plays silent under our own narration of its words
             vd = dur(f"assets/vo/{vo}.mp3"); L = max(L, vd + 0.3)
         items.append(dict(kind="speech", ch=ch, clip=x["speech"], a=x["a"], b=x["a"] + L, at=t, dur=L, **({"vo": vo, "mute": True} if vo else {})))
-        t += L + (1.2 if x["speech"] == "S010" else 0.5); continue                    # a beat of silence after S010
+        t += L + 0.5; continue
     if "text" not in x: continue
     red = x["text"] in RED
     if red: t += 0.5                          # the music drops out for a beat before a red card
@@ -79,24 +83,16 @@ for i, it in enumerate(items):
         shots.append(dict(clip=it["clip"], src=it["a"], at=it["at"], dur=round(it["dur"], 3), pool="speech", speech=True, **({"mute": True} if it.get("mute") else {})))
         slots.append(None)
         if nxt - e > 0.05:
-            if it["clip"] == "S010": cards.append(dict(at=e, end=nxt, color="#000000"))   # held black: the silence after it
-            else: slots.append((e, nxt, items[i - 1]["where"] if items[i - 1]["kind"] == "line" else "night"))
+            slots.append((e, nxt, items[i - 1]["where"] if items[i - 1]["kind"] == "line" else "night"))
         continue
     if it["kind"] == "chapter":
-        first = next(x for x in items[i + 1:] if x["kind"] == "line"); slots += [None, (it["at"], nxt, first["where"])]; continue
+        first = next(x for x in items[i + 1:] if x["kind"] == "line"); slots += [None, (it["at"], nxt, first["where"])]
+        sfx.append(dict(name="whoosh", at=it["at"], gain=-6)); continue
     if it["red"]:
         cards.append(dict(at=it["at"] - 0.1, end=it["at"] + it["dur"] + 0.35, color="#E00000")); slots.append(None)
+        sfx.append(dict(name="impact-bass-1", at=it["at"] - 0.1, gain=-9))
         slots.append((it["at"] + it["dur"] + 0.35, nxt, it["where"])); continue
     if nxt - it["at"] > 0.05: slots.append((it["at"], nxt, it["where"]))
-# the 2 s before S010 is black too: the music stops and the riser plays over black (the one continuity break)
-s010 = next(it for it in items if it.get("clip") == "S010")
-cut, ns = s010["at"] - 2.0, []
-for sl in slots:
-    if sl and sl[0] < cut < sl[1]: ns += [(sl[0], cut, sl[2]), None]
-    elif sl and cut <= sl[0] < s010["at"]: continue
-    else: ns.append(sl)
-slots = ns
-cards.append(dict(at=s010["at"] - 2.0, end=s010["at"], color="#000000"))
 left = {}
 for sl in slots:
     if sl: left[sl[2]] = left.get(sl[2], 0) + sl[1] - sl[0]
@@ -194,22 +190,10 @@ uses = {}                                       # the stretch of each clip the f
 for s in shots:
     a, b = uses.get(s["clip"], (s["src"], s["src"] + s["dur"])); uses[s["clip"]] = (min(a, s["src"]), max(b, s["src"] + s["dur"]))
 uses = {k: (round(max(0, a - 0.2), 2), round(b + 0.2, 2)) for k, (a, b) in uses.items()}
-# punch-in: cut the shot at a key line and hold it at 115% for the line (a hard scale-up says "listen")
-out = []
-for s in shots:
-    pieces = [s]
-    for it in items:
-        if it["kind"] != "line" or not it["punch"] or it["red"]: continue
-        a, b = it["at"], it["at"] + it["dur"] + 0.3
-        nxt = []
-        for p in pieces:
-            p0, p1 = p["at"], p["at"] + p["dur"]
-            if p.get("speech") or p1 <= a or p0 >= b or p.get("zoom"): nxt.append(p); continue
-            for q0, q1, z in ((p0, max(p0, a), None), (max(p0, a), min(p1, b), 1.15), (min(p1, b), p1, None)):
-                if q1 - q0 > 0.05: nxt.append(dict(p, at=round(q0, 3), dur=round(q1 - q0, 3), src=round(p["src"] + q0 - p0, 3), **({"zoom": z} if z else {})))
-        pieces = nxt
-    out += pieces
-shots = sorted(out, key=lambda s: s["at"])
+for cd in cards:                                # a red card covers the tail of the shot before it
+    for x in shots:
+        if x["at"] < cd["at"] < x["at"] + x["dur"]: x["dur"] = round(cd["at"] - x["at"], 3)
+shots.sort(key=lambda s: s["at"])
 # ---- text: PART labels typed with a key click per word (video 12 style)
 def words(it):
     f = f"assets/vo/{it['id']}.words.json"
@@ -226,92 +210,50 @@ for it in items:
     ws = (f"PART {it['ch']}: " + it["title"]).split(); a = it["at"] + 0.15
     phrase_states([(w, a + 0.16 * j, 0) for j, w in enumerate(ws)], it["at"] + LEAD + 2.6, "part", -880, 60, "part")
     for j in range(len(ws)): sfx.append(dict(name="key-press", at=a + 0.16 * j, gain=-8))
-# ---- motion graphics: a title (and a small line under it) that slides up into place with a whoosh, and a line drawn on
-#      under the key word with a ding. Colour: red for the negative, gold for the positive (editing style, pillar 2).
-GOLD, RED_ = "#F2C14E", "#E0403A"
-def graphic(at, end, title, sub=None, color="#FFFFFF", line=None, x=0, y=-300, size="gfx"):
-    gfx.append(dict(at=round(at, 3), end=round(end, 3), title=title, sub=sub, color=color, line=line, x=x, y=y, size=size))
-    sfx.append(dict(name="whoosh-short", at=at - 0.15, gain=-12))
-    if line: sfx.append(dict(name="chime", at=at + 0.45, gain=-14))
-def over(it, pad=0.4): return it["at"] - 0.1, it["at"] + it["dur"] + pad
-a, b = over(line(1, 0), 1.2); graphic(a + 1.5, b, "3:00 AM", None, "#FFFFFF", None, 0, -60, "clock")
-a, b = over(line(1, 4)); graphic(a, b, "29", "years old", "#FFFFFF", None, 520, -40, "clock")
-a, b = over(line(2, 2), 0.8); graphic(a + 0.8, b, "BRONNIE WARE", "palliative care nurse · Australia", "#FFFFFF", GOLD)
-a, b = over(line(2, 4)); graphic(a, b, "the #1 regret of the dying", None, "#FFFFFF", None, 0, 300, "gfx")
-a, b = over(line(2, 6), 0.8); graphic(a, b, "\"the courage to live a life true to myself\"", "Bronnie Ware, The Top Five Regrets of the Dying", GOLD, GOLD, 0, 0, "quote")
-a, b = over(line(3, 2)); graphic(a, b, "SENECA", "On the Shortness of Life · c. 49 AD", "#FFFFFF", GOLD)
-a, b = over(line(3, 3), 0.8); graphic(a, b, "\"we waste a lot of it\"", None, "#FFFFFF", RED_, 0, 0, "quote")
-a, b = over(line(4, 9), 0.4); graphic(a, line(4, 12)["at"] + line(4, 12)["dur"] + 0.4, "THE FRESH START EFFECT", "Dai, Milkman & Riis · 2014", "#FFFFFF", GOLD)
-it = line(4, 13)                                  # the days tick by: DAY 1 ... DAY 9, a shutter click each
-for d in range(1, 10):
-    t0 = it["at"] + (d - 1) * it["dur"] / 9
-    gfx.append(dict(at=round(t0, 3), end=round(t0 + it["dur"] / 9, 3) if d < 9 else round(line(4, 14)["at"], 3), title=f"DAY {d}", sub=None,
-                    color="#FFFFFF", line=None, x=0, y=-40, size="clock", still=True))
-    sfx.append(dict(name="click-soft", at=t0, gain=-10))
-it = line(4, 14); gfx.append(dict(at=round(it["at"], 3), end=round(it["at"] + it["dur"] + 0.5, 3), title="DAY 10", sub=None, color=RED_, line=None, x=0, y=-40, size="clock", still=True))
-sfx.append(dict(name="impact-bass-2", at=it["at"], gain=-10))
-a, b = over(line(4, 19), 1.6); graphic(a, b, "THE WHAT-THE-HELL EFFECT", "Polivy & Herman · dieting research", RED_, RED_)
-a, b = over(line(5, 13), 0.3); graphic(a, b, "LIFE 1", "on autopilot", "#FFFFFF", None, -480, 0, "clock")
-a, b = over(line(5, 14), 1.2); graphic(a, line(5, 15)["at"] + line(5, 15)["dur"] + 0.4, "LIFE 2", "the one you only get once", GOLD, GOLD, 480, 0, "clock")
-a, b = over(line(5, 21)); graphic(a, b, "CARL JUNG", "The Stages of Life · 1930", "#FFFFFF", GOLD)
-it = line(5, 23); gfx.append(dict(at=round(it["at"] - 0.2, 3), end=round(line(5, 24)["at"] + line(5, 24)["dur"] + 0.3, 3), kind="sun",
-                                  title="morning", sub="afternoon", color=GOLD))
-sfx.append(dict(name="whoosh", at=it["at"] - 0.3, gain=-12)); sfx.append(dict(name="sparkle", at=it["at"] + 1.0, gain=-14))
-for n, (kk, name) in enumerate([(1, "START SMALL"), (8, "NEVER MISS TWICE"), (13, "GUARD YOUR HOURS"), (17, "WANT ONE THING"), (23, "ASK THE QUESTION")], 1):
-    it = line(6, kk); nx = [6, 12, 16, 22, 26][n - 1]; e = line(6, nx)["at"] + line(6, nx)["dur"] + 0.3
-    graphic(it["at"] - 0.1, e, f"{n} · {name}", None, GOLD if n == 2 else "#FFFFFF", GOLD, -560, 380, "step")
-a, b = over(line(7, 10), 0.6); graphic(a, line(7, 11)["at"] + line(7, 11)["dur"] + 0.6, "your age + one thing", "in the comments", "#FFFFFF", GOLD, 0, 280, "gfx")
-GFX_SPANS = [(g["at"], g["end"]) for g in gfx]
-def free_of_gfx(a, b): return all(b <= g0 or a >= g1 for g0, g1 in GFX_SPANS)
-# ---- red cards, captions (3 words at most, key phrases only), accents
+# ---- red cards, captions (lines of 6 words or fewer, words pop on as spoken), accents (bold italic, a pop): video 12
+ACCENT = {"too late", "true to myself", "we waste", "fresh start", "what the hell", "just one", "never miss twice", "right now"}
 POS = [(-470, 170), (470, -120), (-430, -250), (430, 250), (0, 360), (-520, 40), (520, 120)]
 pos_i = 0
 for it in items:
     if it["kind"] != "line": continue
-    ws = words(it); end = it["at"] + it["dur"] + 0.25
+    ws = words(it); low = it["text"].lower().strip(".?!,"); end = it["at"] + it["dur"] + 0.25
     if it["red"]:
-        clean = [(w.lower().strip(".,"), a, b) for w, a, b in ws]
-        phrase_states(clean, it["at"] + it["dur"] + 0.35, "card", 0, 0, "card")
-        sfx.append(dict(name="impact-bass-1", at=it["at"] - 0.1, gain=-9)); continue
-    if len(ws) <= 3 and free_of_gfx(it["at"], end):
+        clean = [(w.lower().strip(".,") if not w.endswith("?") else w.lower(), a, b) for w, a, b in ws]
+        phrase_states(clean, it["at"] + it["dur"] + 0.35, "card", 0, 0, "card"); continue
+    acc = next((p for p in sorted(ACCENT, key=len, reverse=True) if p in low), None)
+    if acc and it.get("big"):
+        n = len(acc.split()); m = [j for j in range(len(ws)) if " ".join(v[0].lower().strip(".,?!") for v in ws[j:j + n]) == acc]
+        if m:
+            j = m[0]; sub = [(v[0].lower().strip(".,"), v[1], v[2]) for v in ws[j:j + n]]
+            phrase_states(sub, end + 0.4, "accent", 120, 150, "accent")
+            sfx.append(dict(name="pop", at=sub[0][1], gain=-10)); continue
+    if len(ws) <= 6:
         x, y = POS[pos_i % len(POS)]; pos_i += 1
-        style = "accent" if it.get("big") else ("serif" if pos_i % 5 == 0 else "plain")
-        phrase_states([(w.lower().strip(".,"), a, b) for w, a, b in ws], end, style, x, y, "caption")
-        sfx.append(dict(name="pop", at=ws[0][1], gain=-14))
-# ---- the big moment: a riser over black into S010, a hit on "he has just one" (S010 words at 3.55 s), silence after
-sfx.append(dict(name="riser", at=s010["at"] - 2.0, gain=-8, end=s010["at"]))
-sfx.append(dict(name="impact-bass-1", at=s010["at"] + 3.55, gain=-6))
-it = line(7, 9); sfx.append(dict(name="riser", at=it["at"] - 2.0, gain=-12, end=it["at"]))      # the last big line
-# ---- music: a track per chapter's mood, faded out at the chapter's end; holes before red cards and during speech;
-#      a hard stop 2 s before S010; ch 6 lifts (the problem -> solution turn)
-TRACKS = {1: "lightless-dawn", 2: "hiding-your-reality", 3: "hiding-your-reality", 4: "dark-fog", 5: "ossuary-6-air",
-          6: "inspired", 7: "clean-soul"}
+        phrase_states([(w.lower().strip(".,"), a, b) for w, a, b in ws], end, "serif" if pos_i % 6 == 0 else "plain", x, y, "caption")
+# ---- music: the video-12 lo-fi MacLeod bed, two chapters a piece, dropping out before each red card and during the
+#      speech clips that keep their own sound (S015 is muted: the bed plays under its narrated words)
+TRACKS = [("sincerely", 1, 2), ("study-and-relax", 3, 4), ("chill-wave", 5, 6), ("too-cool", 7, 7)]
 chap_at = {it["ch"]: it["at"] for it in items if it["kind"] == "chapter"}
-holes = [(c["at"] - 0.6, c["end"]) for c in cards if c["color"] != "#000000"] + \
-        [(it["at"] - 0.2, it["at"] + it["dur"] + 0.2) for it in items if it["kind"] == "speech" and not it.get("mute")] + [(s010["at"] - 2.0, s010["at"] + s010["dur"] + 1.2)]
-music, src_at = [], {}
-for c in range(1, 8):
-    name = TRACKS[c]; a = chap_at[c]; b = chap_at.get(c + 1, END) - 0.5; Lm = dur(f"assets/music/{name}.mp3")
-    src = src_at.get(name, 0.0) if c != 3 else src_at.get(name, 0.0)
+holes = sorted([(c["at"] - 0.6, c["end"]) for c in cards] +
+               [(it["at"] - 0.2, it["at"] + it["dur"] + 0.2) for it in items if it["kind"] == "speech" and not it.get("mute")])
+music = []
+for name, c0, c1 in TRACKS:
+    a = chap_at[c0]; b = chap_at.get(c1 + 1, END); Lm = dur(f"assets/music/{name}.mp3"); src = 0.0
     pieces = [(a, b)]
-    for h0, h1 in sorted(holes):
-        pieces = [p for p0, p1 in pieces for p in ((p0, min(p1, h0)), (max(p0, h1), p1)) if p[1] - p[0] > 0.3]
-    for j, (p0, p1) in enumerate(pieces):
+    for h0, h1 in holes:
+        pieces = [x for p0, p1 in pieces for x in ((p0, min(p1, h0)), (max(p0, h1), p1)) if x[1] - x[0] > 0.3]
+    for p0, p1 in pieces:
         if src + (p1 - p0) > Lm - 1: src = 8.0
-        music.append(dict(name=name, at=round(p0, 3), src=round(src, 3), dur=round(p1 - p0, 3), ch=c,
-                          fade_out=1.8 if j == len(pieces) - 1 else 0.3, fade_in=0.8 if j == 0 else 0.3)); src += p1 - p0
-    src_at[name] = src
-# ---- transitions: a soft light leak into each chapter, a blur-swipe with a whoosh on some block changes
+        music.append(dict(name=name, at=round(p0, 3), src=round(src, 3), dur=round(p1 - p0, 3), fade_in=8 / FPS, fade_out=10 / FPS)); src += p1 - p0
+# ---- transitions: a flash into each chapter, a whip (slide_blur + whoosh) on every 4th block change
 for it in items:
-    if it["kind"] == "chapter" and it["ch"] > 1:
-        trans.append(dict(at=it["at"], type="light_leak", in_f=6, out_f=6)); sfx.append(dict(name="whoosh-cinematic", at=it["at"] - 0.3, gain=-12))
+    if it["kind"] == "chapter" and it["ch"] > 1: trans.append(dict(at=it["at"], type="flash", in_f=3, out_f=3))
 nb = 0
 for j, s in enumerate(shots[1:], 1):
     p = shots[j - 1]
-    if s["clip"] == p["clip"] or "speech" in (s["pool"], p["pool"]) or abs(p["at"] + p["dur"] - s["at"]) > 0.02 or s.get("zoom") or p.get("zoom"): continue
-    if any(abs(s["at"] - it["at"]) < 0.05 for it in items if it["kind"] == "chapter"): continue
+    if s["clip"] == p["clip"] or "speech" in (s["pool"], p["pool"]) or abs(p["at"] + p["dur"] - s["at"]) > 0.02: continue
     nb += 1
-    if nb % 3 == 0: trans.append(dict(at=s["at"], type="slide_blur", in_f=4, out_f=4)); sfx.append(dict(name="whoosh-short", at=s["at"] - 0.1, gain=-13))
+    if nb % 4 == 0: trans.append(dict(at=s["at"], type="slide_blur", in_f=4, out_f=4)); sfx.append(dict(name="whoosh-short", at=s["at"] - 0.1, gain=-12))
 json.dump(dict(fps=FPS, end=END, items=items, shots=shots, cards=cards, texts=texts, gfx=gfx, sfx=sorted(sfx, key=lambda z: z["at"]),
                music=music, trans=trans, uses=uses),
           open("src/plan.json", "w"), indent=0)

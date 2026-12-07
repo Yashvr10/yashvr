@@ -79,16 +79,11 @@ if "place" in STEPS:
     state["v1clips"] = [dict(id=i, at_f=F(s["at"])) for i, s in zip(vclips, shots)]; state["speech_audio"] = aclips; save()
     zoom = [dict(op="set_zoom", clip=i, x=s["zoom"], y=s["zoom"]) for i, s in zip(vclips, shots) if s.get("zoom")]
     batch(zoom, "zoom")
-    push = []                                       # a slow push-in over every other shot: 100% -> up to 106%
-    for i, s in zip(vclips, shots):
-        if s.get("zoom") or s.get("speech") or s["dur"] < 0.8: continue
-        z = round(1 + min(0.06, 0.012 * s["dur"]), 4)
-        push += [(i, "zoom_x", 1.0, [(0, 1.0), (s["dur"], z)]), (i, "zoom_y", 1.0, [(0, 1.0), (s["dur"], z)])]
-    lanes(push); print("push-ins", len(push) // 2, "punch-ins", len(zoom), flush=True)
+    print("punch-ins", len(zoom), "(video-12 style: no push-ins)", flush=True)
     cards = [dict(op="add_shape", track=V1, preset="rectangle", at_f=F(c["at"]), duration_f=F(c["end"]) - F(c["at"]),
                   width=1920, height=1080, x=0, y=0, fill=c["color"]) for c in P["cards"] if F(c["end"]) > F(c["at"])]
     state["cards"] = clips_only(batch(cards, "cards"))
-    snd = [dict(op="place_media", asset=ids.get("narration-v2") or ids["narration"], track=TR["Voice"], at_f=0, source_start_seconds=0,
+    snd = [dict(op="place_media", asset=ids.get("narration-v3") or ids.get("narration-v2") or ids["narration"], track=TR["Voice"], at_f=0, source_start_seconds=0,
                 source_end_seconds=round(P["end"], 3), mode="overwrite", linked_audio=False)]
     snd += [dict(op="place_media", asset=ids[m["name"]], track=TR["Music"], at_f=F(m["at"]), source_start_seconds=m["src"],
                  source_end_seconds=round(m["src"] + m["dur"], 3), mode="overwrite", linked_audio=False) for m in P["music"]]

@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 617.4879999999997,
+"end": 613.4879999999998,
 "items": [
 {
 "kind": "chapter",
@@ -167,7 +167,7 @@
 {
 "kind": "chapter",
 "ch": 2,
-"at": 54.336,
+"at": 54.136,
 "title": "the life nobody chose."
 },
 {
@@ -176,7 +176,7 @@
 "k": 0,
 "id": "c35b19d8747",
 "text": "He's not alone in that question.",
-"at": 55.736,
+"at": 55.536,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -189,7 +189,7 @@
 "k": 1,
 "id": "c3e3080defb",
 "text": "Not even close.",
-"at": 58.391999999999996,
+"at": 58.192,
 "dur": 1.92,
 "big": null,
 "red": false,
@@ -202,7 +202,7 @@
 "k": 2,
 "id": "c3be3fd3913",
 "text": "A palliative care nurse in Australia, Bronnie Ware, spent years sitting with people in the last weeks of their lives.",
-"at": 61.162,
+"at": 60.962,
 "dur": 7.416,
 "big": null,
 "red": false,
@@ -215,7 +215,7 @@
 "k": 3,
 "id": "cf5843e46d5",
 "text": "She wrote down what they regretted most.",
-"at": 68.978,
+"at": 68.778,
 "dur": 2.688,
 "big": null,
 "red": false,
@@ -228,7 +228,7 @@
 "k": 4,
 "id": "c119aa922cc",
 "text": "And the most common regret wasn't money, or success, or even love.",
-"at": 72.06599999999999,
+"at": 71.866,
 "dur": 4.392,
 "big": null,
 "red": false,
@@ -241,7 +241,7 @@
 "k": 5,
 "id": "c77606e026f",
 "text": "It was this.",
-"at": 77.30799999999999,
+"at": 77.108,
 "dur": 1.728,
 "big": null,
 "red": false,
@@ -254,7 +254,7 @@
 "k": 6,
 "id": "c5a34ab2777",
 "text": "I wish I'd had the courage to live a life true to myself, not the life others expected of me.",
-"at": 79.43599999999999,
+"at": 79.236,
 "dur": 5.928,
 "big": "true to myself",
 "red": false,
@@ -267,7 +267,7 @@
 "k": 7,
 "id": "cb3f355bb15",
 "text": "Think about how that life gets built.",
-"at": 86.36399999999999,
+"at": 86.164,
 "dur": 2.568,
 "big": null,
 "red": false,
@@ -280,7 +280,7 @@
 "k": 8,
 "id": "cdfc4e30d7f",
 "text": "Nobody wakes up one morning and decides to live someone else's script.",
-"at": 89.332,
+"at": 89.132,
 "dur": 4.44,
 "big": null,
 "red": false,
@@ -293,7 +293,7 @@
 "k": 9,
 "id": "cd7d6f43067",
 "text": "It happens slowly.",
-"at": 94.172,
+"at": 93.97200000000001,
 "dur": 2.016,
 "big": null,
 "red": false,
@@ -306,7 +306,7 @@
 "k": 10,
 "id": "cf84f73a883",
 "text": "It starts early.",
-"at": 96.588,
+"at": 96.388,
 "dur": 1.848,
 "big": null,
 "red": false,
@@ -319,7 +319,7 @@
 "clip": "S015",
 "a": 20.86,
 "b": 36.6,
-"at": 99.78599999999999,
+"at": 99.386,
 "dur": 15.740000000000002,
 "vo": "c6e635cbada",
 "mute": true
@@ -330,7 +330,7 @@
 "k": 11,
 "id": "c6202d74fe6",
 "text": "What are you going to do for the rest of your life?",
-"at": 116.02599999999998,
+"at": 115.626,
 "dur": 3.384,
 "big": null,
 "red": false,
@@ -343,7 +343,7 @@
 "k": 12,
 "id": "cd18a3cfe4c",
 "text": "We ask that of people who are barely more than children.",
-"at": 119.80999999999999,
+"at": 119.41000000000001,
 "dur": 3.816,
 "big": null,
 "red": false,
@@ -356,7 +356,7 @@
 "k": 13,
 "id": "c08460b6443",
 "text": "And most of them answer the only way they can.",
-"at": 124.02599999999998,
+"at": 123.626,
 "dur": 3.024,
 "big": null,
 "red": false,
@@ -369,7 +369,7 @@
 "k": 14,
 "id": "c0138f59052",
 "text": "With whatever sounds acceptable.",
-"at": 127.44999999999999,
+"at": 127.05000000000001,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -382,7 +382,7 @@
 "k": 15,
 "id": "c01dc5bf407",
 "text": "Then they spend the next ten years living inside that answer.",
-"at": 130.106,
+"at": 129.70600000000002,
 "dur": 3.84,
 "big": null,
 "red": false,
@@ -395,7 +395,7 @@
 "k": 16,
 "id": "c9712e27947",
 "text": "That's what happened to our man.",
-"at": 134.796,
+"at": 134.39600000000002,
 "dur": 2.304,
 "big": null,
 "red": false,
@@ -408,7 +408,7 @@
 "k": 17,
 "id": "ccce3458aa1",
 "text": "He picked a path at seventeen to stop people asking.",
-"at": 137.5,
+"at": 137.10000000000002,
 "dur": 3.528,
 "big": null,
 "red": false,
@@ -421,7 +421,7 @@
 "k": 18,
 "id": "caa9b7c7d66",
 "text": "And he's been walking it ever since, without once stopping to ask if it was his.",
-"at": 141.428,
+"at": 141.02800000000002,
 "dur": 5.136,
 "big": null,
 "red": false,
@@ -431,7 +431,7 @@
 {
 "kind": "chapter",
 "ch": 3,
-"at": 148.214,
+"at": 147.614,
 "title": "where the years went."
 },
 {
@@ -440,7 +440,7 @@
 "k": 0,
 "id": "c3a7d44fe23",
 "text": "But it isn't only the path.",
-"at": 149.614,
+"at": 149.014,
 "dur": 2.28,
 "big": null,
 "red": false,
@@ -453,7 +453,7 @@
 "k": 1,
 "id": "cb6ddd47b97",
 "text": "It's the hours.",
-"at": 152.294,
+"at": 151.69400000000002,
 "dur": 1.968,
 "big": null,
 "red": false,
@@ -466,7 +466,7 @@
 "k": 2,
 "id": "c1f763b47b8",
 "text": "Two thousand years ago, Seneca wrote a short essay about exactly this feeling.",
-"at": 155.11200000000002,
+"at": 154.51200000000003,
 "dur": 5.064,
 "big": null,
 "red": false,
@@ -479,7 +479,7 @@
 "k": 3,
 "id": "c2cfdd2862e",
 "text": "He said it is not that we have a short time to live, but that we waste a lot of it.",
-"at": 160.57600000000002,
+"at": 159.97600000000003,
 "dur": 5.136,
 "big": "we waste it",
 "red": false,
@@ -492,7 +492,7 @@
 "k": 4,
 "id": "c75b1131083",
 "text": "Life is long enough, he wrote, if you know how to use it.",
-"at": 166.71200000000002,
+"at": 166.11200000000002,
 "dur": 3.648,
 "big": null,
 "red": false,
@@ -505,7 +505,7 @@
 "k": 5,
 "id": "c9b23cdfe9f",
 "text": "So where did our man's years go?",
-"at": 171.21,
+"at": 170.61,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -518,7 +518,7 @@
 "k": 6,
 "id": "ca83a661656",
 "text": "Into a thousand small things.",
-"at": 173.866,
+"at": 173.26600000000002,
 "dur": 2.16,
 "big": null,
 "red": false,
@@ -531,7 +531,7 @@
 "k": 7,
 "id": "c2f1a796bf5",
 "text": "The scrolling.",
-"at": 176.42600000000002,
+"at": 175.82600000000002,
 "dur": 1.608,
 "big": null,
 "red": false,
@@ -544,7 +544,7 @@
 "k": 8,
 "id": "c1794b8949f",
 "text": "The evenings that disappeared.",
-"at": 178.43400000000003,
+"at": 177.83400000000003,
 "dur": 2.352,
 "big": null,
 "red": false,
@@ -557,7 +557,7 @@
 "k": 9,
 "id": "c1e19c39642",
 "text": "And the people.",
-"at": 181.18600000000004,
+"at": 180.58600000000004,
 "dur": 1.8,
 "big": null,
 "red": false,
@@ -570,7 +570,7 @@
 "k": 10,
 "id": "cb37e4be2df",
 "text": "The ones who never asked anything of him, and never expected anything either.",
-"at": 183.38600000000002,
+"at": 182.78600000000003,
 "dur": 5.088,
 "big": null,
 "red": false,
@@ -583,7 +583,7 @@
 "k": 11,
 "id": "c1129d255d9",
 "text": "Brian Tracy, who spent his life studying high achievers, warned about this.",
-"at": 189.324,
+"at": 188.72400000000002,
 "dur": 4.968,
 "big": null,
 "red": false,
@@ -596,7 +596,7 @@
 "clip": "S014",
 "a": 0.0,
 "b": 13.3,
-"at": 195.64200000000002,
+"at": 194.84200000000004,
 "dur": 13.3
 },
 {
@@ -605,7 +605,7 @@
 "k": 12,
 "id": "c54b7296761",
 "text": "That's the villain in this story.",
-"at": 209.44200000000004,
+"at": 208.64200000000005,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -618,7 +618,7 @@
 "k": 13,
 "id": "ccd47f33b0e",
 "text": "Not one bad decision.",
-"at": 212.09800000000004,
+"at": 211.29800000000006,
 "dur": 2.064,
 "big": null,
 "red": false,
@@ -631,7 +631,7 @@
 "k": 14,
 "id": "c3ddc4afea5",
 "text": "A slow leak.",
-"at": 214.56200000000004,
+"at": 213.76200000000006,
 "dur": 1.8,
 "big": null,
 "red": false,
@@ -644,7 +644,7 @@
 "k": 15,
 "id": "c3614698bce",
 "text": "Days spent as if they were worthless, often in the company of people who treat their own days the same way.",
-"at": 216.76200000000003,
+"at": 215.96200000000005,
 "dur": 6.744,
 "big": null,
 "red": false,
@@ -657,7 +657,7 @@
 "k": 16,
 "id": "c98e791f845",
 "text": "And the longer it goes on, the louder that voice gets at three in the morning.",
-"at": 224.35600000000002,
+"at": 223.55600000000004,
 "dur": 4.992,
 "big": null,
 "red": false,
@@ -670,7 +670,7 @@
 "k": 17,
 "id": "c48d8c1ce64",
 "text": "You've already wasted too much.",
-"at": 229.74800000000002,
+"at": 228.94800000000004,
 "dur": 2.16,
 "big": null,
 "red": false,
@@ -683,7 +683,7 @@
 "k": 18,
 "id": "c845a800981",
 "text": "It's too late now.",
-"at": 232.30800000000002,
+"at": 231.50800000000004,
 "dur": 1.872,
 "big": null,
 "red": false,
@@ -693,7 +693,7 @@
 {
 "kind": "chapter",
 "ch": 4,
-"at": 235.83000000000004,
+"at": 234.83000000000004,
 "title": "the first fall."
 },
 {
@@ -702,7 +702,7 @@
 "k": 0,
 "id": "c72d78c0c04",
 "text": "So one Monday, he decides.",
-"at": 237.23000000000005,
+"at": 236.23000000000005,
 "dur": 2.208,
 "big": null,
 "red": false,
@@ -715,7 +715,7 @@
 "k": 1,
 "id": "c45fd4bdf60",
 "text": "Enough.",
-"at": 239.83800000000005,
+"at": 238.83800000000005,
 "dur": 1.032,
 "big": null,
 "red": false,
@@ -728,7 +728,7 @@
 "k": 2,
 "id": "c1e0c3b8f23",
 "text": "He's going to change everything.",
-"at": 241.72000000000006,
+"at": 240.72000000000006,
 "dur": 2.376,
 "big": null,
 "red": false,
@@ -741,7 +741,7 @@
 "k": 3,
 "id": "ccf09256240",
 "text": "He'll wake up at five.",
-"at": 244.49600000000007,
+"at": 243.49600000000007,
 "dur": 2.04,
 "big": null,
 "red": false,
@@ -754,7 +754,7 @@
 "k": 4,
 "id": "c7af7be1a2e",
 "text": "Train every day.",
-"at": 246.93600000000006,
+"at": 245.93600000000006,
 "dur": 1.896,
 "big": null,
 "red": false,
@@ -767,7 +767,7 @@
 "k": 5,
 "id": "c52f7de3124",
 "text": "Quit the junk food, quit the phone, read every night, start the business, learn the skill.",
-"at": 249.23200000000006,
+"at": 248.23200000000006,
 "dur": 5.736,
 "big": null,
 "red": false,
@@ -780,7 +780,7 @@
 "k": 6,
 "id": "c379c34cf7a",
 "text": "All of it.",
-"at": 255.36800000000005,
+"at": 254.36800000000005,
 "dur": 1.656,
 "big": null,
 "red": false,
@@ -793,7 +793,7 @@
 "k": 7,
 "id": "c0dc34e4ff4",
 "text": "Starting now.",
-"at": 257.42400000000004,
+"at": 256.42400000000004,
 "dur": 1.728,
 "big": null,
 "red": false,
@@ -806,7 +806,7 @@
 "k": 8,
 "id": "c3ad8179cd3",
 "text": "Psychologists have a name for why that Monday felt so powerful.",
-"at": 260.002,
+"at": 259.002,
 "dur": 4.248,
 "big": null,
 "red": false,
@@ -819,7 +819,7 @@
 "k": 9,
 "id": "cb7b9bf91d9",
 "text": "Katherine Milkman and her colleagues called it the fresh start effect.",
-"at": 264.65000000000003,
+"at": 263.65000000000003,
 "dur": 4.152,
 "big": "fresh start",
 "red": false,
@@ -832,7 +832,7 @@
 "k": 10,
 "id": "c90f54707ee",
 "text": "People are far more likely to begin a new goal at a turning point.",
-"at": 269.802,
+"at": 268.802,
 "dur": 4.176,
 "big": null,
 "red": false,
@@ -845,7 +845,7 @@
 "k": 11,
 "id": "ca436b76764",
 "text": "A new week, a birthday, a new year.",
-"at": 274.37800000000004,
+"at": 273.37800000000004,
 "dur": 2.376,
 "big": null,
 "red": false,
@@ -858,7 +858,7 @@
 "k": 12,
 "id": "c3b6800ff0e",
 "text": "It feels like a clean page, like the old self belongs to the past.",
-"at": 277.15400000000005,
+"at": 276.15400000000005,
 "dur": 4.2,
 "big": null,
 "red": false,
@@ -871,7 +871,7 @@
 "k": 13,
 "id": "cb2c1a00b78",
 "text": "And for nine days, it works.",
-"at": 282.20400000000006,
+"at": 281.20400000000006,
 "dur": 2.232,
 "big": null,
 "red": false,
@@ -884,7 +884,7 @@
 "k": 14,
 "id": "c98afffc903",
 "text": "Then on day ten, he oversleeps.",
-"at": 285.28600000000006,
+"at": 284.28600000000006,
 "dur": 2.376,
 "big": null,
 "red": false,
@@ -897,7 +897,7 @@
 "k": 15,
 "id": "c46ffeabb7a",
 "text": "He misses the workout.",
-"at": 288.06200000000007,
+"at": 287.06200000000007,
 "dur": 2.136,
 "big": null,
 "red": false,
@@ -910,7 +910,7 @@
 "k": 16,
 "id": "c4e49a4adeb",
 "text": "He eats the junk food.",
-"at": 290.59800000000007,
+"at": 289.59800000000007,
 "dur": 2.136,
 "big": null,
 "red": false,
@@ -923,7 +923,7 @@
 "k": 17,
 "id": "c915e979e28",
 "text": "And a voice in his head says, well, the day's ruined anyway.",
-"at": 293.13400000000007,
+"at": 292.13400000000007,
 "dur": 3.648,
 "big": null,
 "red": false,
@@ -936,7 +936,7 @@
 "k": 18,
 "id": "cdfb4c70563",
 "text": "Researchers who studied dieting found the same pattern and gave it a blunt name.",
-"at": 297.63200000000006,
+"at": 296.63200000000006,
 "dur": 5.328,
 "big": null,
 "red": false,
@@ -949,7 +949,7 @@
 "k": 19,
 "id": "c058513870d",
 "text": "The what-the-hell effect.",
-"at": 303.36000000000007,
+"at": 302.36000000000007,
 "dur": 2.088,
 "big": "what the hell",
 "red": false,
@@ -962,7 +962,7 @@
 "k": 20,
 "id": "c5500015643",
 "text": "One slip, and people abandon the whole plan, because they feel they've already failed.",
-"at": 306.4480000000001,
+"at": 305.4480000000001,
 "dur": 5.664,
 "big": null,
 "red": false,
@@ -975,7 +975,7 @@
 "k": 21,
 "id": "c2b5ff58d6b",
 "text": "By the end of the month, he's back where he started.",
-"at": 312.9620000000001,
+"at": 311.9620000000001,
 "dur": 3.36,
 "big": null,
 "red": false,
@@ -988,7 +988,7 @@
 "k": 22,
 "id": "c3e9417eb52",
 "text": "Same routine.",
-"at": 316.7220000000001,
+"at": 315.7220000000001,
 "dur": 1.776,
 "big": null,
 "red": false,
@@ -1001,7 +1001,7 @@
 "k": 23,
 "id": "ccfbc1866d4",
 "text": "Same three a.m. thoughts.",
-"at": 318.8980000000001,
+"at": 317.8980000000001,
 "dur": 2.16,
 "big": null,
 "red": false,
@@ -1014,7 +1014,7 @@
 "k": 24,
 "id": "ced47fffe55",
 "text": "Only now there's a new one.",
-"at": 321.4580000000001,
+"at": 320.4580000000001,
 "dur": 2.208,
 "big": null,
 "red": false,
@@ -1027,7 +1027,7 @@
 "k": 25,
 "id": "cd6395e8a52",
 "text": "See?",
-"at": 324.0660000000001,
+"at": 323.0660000000001,
 "dur": 1.272,
 "big": null,
 "red": false,
@@ -1040,7 +1040,7 @@
 "k": 26,
 "id": "c5b9a8bb97a",
 "text": "You can't change.",
-"at": 325.7380000000001,
+"at": 324.7380000000001,
 "dur": 1.896,
 "big": null,
 "red": false,
@@ -1053,7 +1053,7 @@
 "k": 27,
 "id": "c22a53221ef",
 "text": "It really is too late.",
-"at": 328.5340000000001,
+"at": 327.5340000000001,
 "dur": 2.04,
 "big": null,
 "red": true,
@@ -1066,7 +1066,7 @@
 "k": 28,
 "id": "ce0453a9b72",
 "text": "This is where most people stop.",
-"at": 331.7240000000001,
+"at": 330.7240000000001,
 "dur": 2.376,
 "big": null,
 "red": false,
@@ -1079,7 +1079,7 @@
 "k": 29,
 "id": "c4284a4808b",
 "text": "Not because the dream was wrong.",
-"at": 334.5000000000001,
+"at": 333.5000000000001,
 "dur": 2.424,
 "big": null,
 "red": false,
@@ -1092,7 +1092,7 @@
 "k": 30,
 "id": "c22a16cb697",
 "text": "Because the first fall convinced them it was.",
-"at": 337.3240000000001,
+"at": 336.3240000000001,
 "dur": 3.048,
 "big": null,
 "red": false,
@@ -1102,7 +1102,7 @@
 {
 "kind": "chapter",
 "ch": 5,
-"at": 342.02200000000016,
+"at": 340.8220000000002,
 "title": "the second life."
 },
 {
@@ -1111,7 +1111,7 @@
 "k": 0,
 "id": "ce97b79fd81",
 "text": "But here's what he didn't understand yet.",
-"at": 343.42200000000014,
+"at": 342.22200000000015,
 "dur": 2.736,
 "big": null,
 "red": false,
@@ -1124,7 +1124,7 @@
 "k": 1,
 "id": "cf751c997b5",
 "text": "His problem was never Monday, or the plan, or his discipline.",
-"at": 347.00800000000015,
+"at": 345.80800000000016,
 "dur": 4.056,
 "big": null,
 "red": false,
@@ -1137,7 +1137,7 @@
 "k": 2,
 "id": "cc286ae2b88",
 "text": "His problem was that he still believed he had unlimited time.",
-"at": 351.46400000000017,
+"at": 350.2640000000002,
 "dur": 4.128,
 "big": null,
 "red": false,
@@ -1150,7 +1150,7 @@
 "k": 3,
 "id": "ca25b3517e7",
 "text": "That there would always be another Monday.",
-"at": 355.9920000000002,
+"at": 354.7920000000002,
 "dur": 2.952,
 "big": null,
 "red": false,
@@ -1163,7 +1163,7 @@
 "k": 4,
 "id": "ce7aeeafd77",
 "text": "Another new year.",
-"at": 359.34400000000016,
+"at": 358.1440000000002,
 "dur": 1.824,
 "big": null,
 "red": false,
@@ -1176,7 +1176,7 @@
 "k": 5,
 "id": "c0a34cace4f",
 "text": "Another fresh start.",
-"at": 361.56800000000015,
+"at": 360.36800000000017,
 "dur": 2.04,
 "big": null,
 "red": false,
@@ -1189,7 +1189,7 @@
 "k": 6,
 "id": "c2ea77c9be4",
 "text": "There's an old line about this.",
-"at": 364.45800000000014,
+"at": 363.25800000000015,
 "dur": 2.184,
 "big": null,
 "red": false,
@@ -1202,7 +1202,7 @@
 "k": 7,
 "id": "cf952ca97a0",
 "text": "Nobody is quite sure who said it first, and you'll hear it credited to all sorts of people.",
-"at": 367.04200000000014,
+"at": 365.84200000000016,
 "dur": 5.856,
 "big": null,
 "red": false,
@@ -1215,7 +1215,7 @@
 "k": 8,
 "id": "c9fbe9bfc02",
 "text": "But listen to it.",
-"at": 373.2980000000001,
+"at": 372.0980000000002,
 "dur": 1.848,
 "big": null,
 "red": false,
@@ -1228,7 +1228,7 @@
 "clip": "S010",
 "a": 0.0,
 "b": 4.2,
-"at": 377.9960000000001,
+"at": 375.0960000000002,
 "dur": 4.2
 },
 {
@@ -1237,7 +1237,7 @@
 "k": 9,
 "id": "c1911c3b874",
 "text": "The second starts when he realises he has just one.",
-"at": 383.3960000000001,
+"at": 379.79600000000016,
 "dur": 3.456,
 "big": "just one",
 "red": false,
@@ -1250,7 +1250,7 @@
 "k": 10,
 "id": "cbbbda1e1b3",
 "text": "That's the turn.",
-"at": 387.8520000000001,
+"at": 384.2520000000002,
 "dur": 1.92,
 "big": null,
 "red": false,
@@ -1263,7 +1263,7 @@
 "k": 11,
 "id": "c68397e34d0",
 "text": "Not a new plan.",
-"at": 390.1720000000001,
+"at": 386.5720000000002,
 "dur": 1.848,
 "big": null,
 "red": false,
@@ -1276,7 +1276,7 @@
 "k": 12,
 "id": "c411716b91b",
 "text": "A new understanding.",
-"at": 392.4200000000001,
+"at": 388.82000000000016,
 "dur": 2.136,
 "big": null,
 "red": false,
@@ -1289,7 +1289,7 @@
 "k": 13,
 "id": "ce0e3697363",
 "text": "The first life is the one you live on autopilot, as if time were endless.",
-"at": 394.9560000000001,
+"at": 391.35600000000017,
 "dur": 4.68,
 "big": null,
 "red": false,
@@ -1302,7 +1302,7 @@
 "k": 14,
 "id": "c8dadd99b16",
 "text": "The second life starts the day you really feel that it isn't.",
-"at": 400.03600000000006,
+"at": 396.43600000000015,
 "dur": 3.84,
 "big": null,
 "red": false,
@@ -1315,7 +1315,7 @@
 "k": 15,
 "id": "c3da7eec156",
 "text": "That this life, this one, is the only one you'll get.",
-"at": 404.27600000000007,
+"at": 400.67600000000016,
 "dur": 3.48,
 "big": null,
 "red": false,
@@ -1328,7 +1328,7 @@
 "k": 16,
 "id": "c41a2dde14d",
 "text": "And notice what that line does not say.",
-"at": 408.60600000000005,
+"at": 405.00600000000014,
 "dur": 2.64,
 "big": null,
 "red": false,
@@ -1341,7 +1341,7 @@
 "k": 17,
 "id": "c27e13eed10",
 "text": "It doesn't say the second life starts at twenty.",
-"at": 411.6460000000001,
+"at": 408.04600000000016,
 "dur": 3.168,
 "big": null,
 "red": false,
@@ -1354,7 +1354,7 @@
 "k": 18,
 "id": "c04354a6774",
 "text": "Or before thirty.",
-"at": 415.21400000000006,
+"at": 411.61400000000015,
 "dur": 1.752,
 "big": null,
 "red": false,
@@ -1367,7 +1367,7 @@
 "k": 19,
 "id": "c31e8b94043",
 "text": "It starts when you realise.",
-"at": 417.36600000000004,
+"at": 413.76600000000013,
 "dur": 2.208,
 "big": null,
 "red": false,
@@ -1380,7 +1380,7 @@
 "k": 20,
 "id": "c5e7dece87c",
 "text": "Whenever that is.",
-"at": 419.97400000000005,
+"at": 416.37400000000014,
 "dur": 1.968,
 "big": null,
 "red": false,
@@ -1393,7 +1393,7 @@
 "k": 21,
 "id": "c36797554da",
 "text": "Carl Jung said something similar about the shape of a life.",
-"at": 422.79200000000003,
+"at": 419.1920000000001,
 "dur": 4.008,
 "big": null,
 "red": false,
@@ -1406,7 +1406,7 @@
 "k": 22,
 "id": "ca38907a11d",
 "text": "He described it like the path of the sun.",
-"at": 427.20000000000005,
+"at": 423.60000000000014,
 "dur": 2.736,
 "big": null,
 "red": false,
@@ -1419,7 +1419,7 @@
 "k": 23,
 "id": "cc9c328b6e3",
 "text": "A morning, and an afternoon.",
-"at": 430.33600000000007,
+"at": 426.73600000000016,
 "dur": 2.304,
 "big": null,
 "red": false,
@@ -1432,7 +1432,7 @@
 "k": 24,
 "id": "cbb6273508b",
 "text": "And he warned that you cannot live the afternoon of life by the programme of life's morning.",
-"at": 433.0400000000001,
+"at": 429.44000000000017,
 "dur": 6.048,
 "big": null,
 "red": false,
@@ -1445,7 +1445,7 @@
 "k": 25,
 "id": "cb1731445b3",
 "text": "The things that mattered at the start stop mattering.",
-"at": 439.48800000000006,
+"at": 435.88800000000015,
 "dur": 3.672,
 "big": null,
 "red": false,
@@ -1458,7 +1458,7 @@
 "k": 26,
 "id": "c135bad36ca",
 "text": "Something deeper starts calling.",
-"at": 443.56000000000006,
+"at": 439.96000000000015,
 "dur": 2.424,
 "big": null,
 "red": false,
@@ -1471,7 +1471,7 @@
 "k": 27,
 "id": "c92a1195f9a",
 "text": "So is it too late?",
-"at": 446.83400000000006,
+"at": 443.23400000000015,
 "dur": 1.896,
 "big": null,
 "red": false,
@@ -1484,7 +1484,7 @@
 "k": 28,
 "id": "c6fded8a1ba",
 "text": "Only if you think you're starting from zero.",
-"at": 449.13000000000005,
+"at": 445.53000000000014,
 "dur": 2.904,
 "big": null,
 "red": false,
@@ -1497,7 +1497,7 @@
 "k": 29,
 "id": "c88167df763",
 "text": "You're not.",
-"at": 452.434,
+"at": 448.8340000000001,
 "dur": 1.656,
 "big": null,
 "red": false,
@@ -1510,7 +1510,7 @@
 "k": 30,
 "id": "cc0cddc7131",
 "text": "You're starting from everything the first life taught you.",
-"at": 454.49,
+"at": 450.8900000000001,
 "dur": 3.984,
 "big": null,
 "red": false,
@@ -1520,7 +1520,7 @@
 {
 "kind": "chapter",
 "ch": 6,
-"at": 460.124,
+"at": 456.3240000000001,
 "title": "how he starts again."
 },
 {
@@ -1529,7 +1529,7 @@
 "k": 0,
 "id": "cb6f252f063",
 "text": "So this time, he starts differently.",
-"at": 461.524,
+"at": 457.7240000000001,
 "dur": 2.352,
 "big": null,
 "red": false,
@@ -1542,7 +1542,7 @@
 "k": 1,
 "id": "cec6b31eca3",
 "text": "First, he starts small.",
-"at": 464.726,
+"at": 460.9260000000001,
 "dur": 1.92,
 "big": null,
 "red": false,
@@ -1555,7 +1555,7 @@
 "k": 2,
 "id": "ce7c48ffbbe",
 "text": "Not everything on Monday.",
-"at": 467.046,
+"at": 463.2460000000001,
 "dur": 2.184,
 "big": null,
 "red": false,
@@ -1568,7 +1568,7 @@
 "k": 3,
 "id": "cc1ae2b4ac4",
 "text": "One thing, every day.",
-"at": 469.63,
+"at": 465.8300000000001,
 "dur": 1.92,
 "big": null,
 "red": false,
@@ -1581,7 +1581,7 @@
 "k": 4,
 "id": "c6e1299a027",
 "text": "Twenty minutes of the work that matters.",
-"at": 471.95,
+"at": 468.1500000000001,
 "dur": 2.64,
 "big": null,
 "red": false,
@@ -1594,7 +1594,7 @@
 "k": 5,
 "id": "c3f69041594",
 "text": "One walk.",
-"at": 474.99,
+"at": 471.1900000000001,
 "dur": 1.056,
 "big": null,
 "red": false,
@@ -1607,7 +1607,7 @@
 "k": 6,
 "id": "c8ab8ac311a",
 "text": "One page.",
-"at": 476.446,
+"at": 472.64600000000013,
 "dur": 1.512,
 "big": null,
 "red": false,
@@ -1620,7 +1620,7 @@
 "k": 7,
 "id": "c898c678356",
 "text": "Something so small that a bad day can't break it.",
-"at": 478.358,
+"at": 474.5580000000001,
 "dur": 3.384,
 "big": null,
 "red": false,
@@ -1633,7 +1633,7 @@
 "k": 8,
 "id": "c9934dee183",
 "text": "Second, he expects to fall.",
-"at": 482.592,
+"at": 478.7920000000001,
 "dur": 2.16,
 "big": null,
 "red": false,
@@ -1646,7 +1646,7 @@
 "k": 9,
 "id": "c00259fa112",
 "text": "When he misses a day, there's no what-the-hell.",
-"at": 485.152,
+"at": 481.3520000000001,
 "dur": 2.856,
 "big": null,
 "red": false,
@@ -1659,7 +1659,7 @@
 "k": 10,
 "id": "c2c2831e10b",
 "text": "Just the rule.",
-"at": 488.40799999999996,
+"at": 484.60800000000006,
 "dur": 1.92,
 "big": null,
 "red": false,
@@ -1672,7 +1672,7 @@
 "k": 11,
 "id": "c2f4148b1a8",
 "text": "Never miss twice.",
-"at": 490.72799999999995,
+"at": 486.92800000000005,
 "dur": 1.656,
 "big": "never miss twice",
 "red": false,
@@ -1685,7 +1685,7 @@
 "k": 12,
 "id": "cc4410f1a7d",
 "text": "A slip is one day, not a verdict.",
-"at": 493.38399999999996,
+"at": 489.58400000000006,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -1698,7 +1698,7 @@
 "k": 13,
 "id": "c9f3ec67e2e",
 "text": "Third, he guards his hours.",
-"at": 496.48999999999995,
+"at": 492.69000000000005,
 "dur": 2.256,
 "big": null,
 "red": false,
@@ -1711,7 +1711,7 @@
 "k": 14,
 "id": "c134fb9e73a",
 "text": "He notices who and what treats his time as worthless, and he quietly stops giving it to them.",
-"at": 499.14599999999996,
+"at": 495.34600000000006,
 "dur": 6.048,
 "big": null,
 "red": false,
@@ -1724,7 +1724,7 @@
 "k": 15,
 "id": "ce13bcf3f34",
 "text": "Not with drama.",
-"at": 505.59399999999994,
+"at": 501.79400000000004,
 "dur": 1.752,
 "big": null,
 "red": false,
@@ -1737,7 +1737,7 @@
 "k": 16,
 "id": "c01a8c1288c",
 "text": "Just with fewer yeses.",
-"at": 507.7459999999999,
+"at": 503.946,
 "dur": 2.112,
 "big": null,
 "red": false,
@@ -1750,7 +1750,7 @@
 "k": 17,
 "id": "ce372e5f89e",
 "text": "Fourth, he stops chasing ten thousand things.",
-"at": 510.7079999999999,
+"at": 506.908,
 "dur": 3.072,
 "big": null,
 "red": false,
@@ -1763,7 +1763,7 @@
 "k": 18,
 "id": "c8fdffb550a",
 "text": "A happy person, the saying goes, wants ten thousand things.",
-"at": 514.18,
+"at": 510.38,
 "dur": 3.912,
 "big": null,
 "red": false,
@@ -1776,7 +1776,7 @@
 "k": 19,
 "id": "ce4f810c5ed",
 "text": "A sick person wants just one.",
-"at": 518.492,
+"at": 514.692,
 "dur": 2.184,
 "big": null,
 "red": false,
@@ -1789,7 +1789,7 @@
 "k": 20,
 "id": "cb2ffb9ff68",
 "text": "Our man has had his three a.m. scare, and it has made him a little like the sick man.",
-"at": 521.0759999999999,
+"at": 517.276,
 "dur": 5.208,
 "big": null,
 "red": false,
@@ -1802,7 +1802,7 @@
 "k": 21,
 "id": "c380c6af75f",
 "text": "It's cleared his head.",
-"at": 526.6839999999999,
+"at": 522.8839999999999,
 "dur": 2.112,
 "big": null,
 "red": false,
@@ -1815,7 +1815,7 @@
 "k": 22,
 "id": "c4c9f22f3b4",
 "text": "He picks the few things that really matter to him, and lets the rest go.",
-"at": 529.6459999999998,
+"at": 525.8459999999999,
 "dur": 4.728,
 "big": null,
 "red": false,
@@ -1828,7 +1828,7 @@
 "k": 23,
 "id": "c1e2edcab25",
 "text": "And fifth, he asks the dying nurse's question while he's still alive.",
-"at": 535.2239999999998,
+"at": 531.4239999999999,
 "dur": 4.488,
 "big": null,
 "red": false,
@@ -1841,7 +1841,7 @@
 "k": 24,
 "id": "ccb950bffef",
 "text": "Every week, one question.",
-"at": 540.1119999999999,
+"at": 536.3119999999999,
 "dur": 2.136,
 "big": null,
 "red": false,
@@ -1854,7 +1854,7 @@
 "k": 25,
 "id": "c350aed36b2",
 "text": "Is this a life true to myself, or the one others expected of me?",
-"at": 542.6479999999998,
+"at": 538.8479999999998,
 "dur": 4.08,
 "big": null,
 "red": false,
@@ -1867,7 +1867,7 @@
 "k": 26,
 "id": "ceacc5497a6",
 "text": "And he changes one thing based on the answer.",
-"at": 547.1279999999998,
+"at": 543.3279999999999,
 "dur": 2.832,
 "big": null,
 "red": false,
@@ -1880,7 +1880,7 @@
 "k": 27,
 "id": "cb3b253ec7b",
 "text": "None of it is dramatic.",
-"at": 550.8099999999998,
+"at": 547.0099999999999,
 "dur": 1.992,
 "big": null,
 "red": false,
@@ -1893,7 +1893,7 @@
 "k": 28,
 "id": "c20a0a40413",
 "text": "Nobody around him even notices at first.",
-"at": 553.2019999999999,
+"at": 549.4019999999999,
 "dur": 2.76,
 "big": null,
 "red": false,
@@ -1906,7 +1906,7 @@
 "k": 29,
 "id": "cb656a6fe67",
 "text": "But a year later, he's a different man.",
-"at": 556.3619999999999,
+"at": 552.5619999999999,
 "dur": 2.544,
 "big": null,
 "red": false,
@@ -1919,7 +1919,7 @@
 "k": 30,
 "id": "c77697889a8",
 "text": "Not because he found the perfect Monday.",
-"at": 559.3059999999998,
+"at": 555.5059999999999,
 "dur": 2.76,
 "big": null,
 "red": false,
@@ -1932,7 +1932,7 @@
 "k": 31,
 "id": "c1befaa0cf0",
 "text": "Because he stopped waiting for one.",
-"at": 562.4659999999998,
+"at": 558.6659999999998,
 "dur": 2.328,
 "big": null,
 "red": false,
@@ -1942,7 +1942,7 @@
 {
 "kind": "chapter",
 "ch": 7,
-"at": 566.4439999999997,
+"at": 562.4439999999998,
 "title": "it's not too late."
 },
 {
@@ -1951,7 +1951,7 @@
 "k": 0,
 "id": "c294bd33285",
 "text": "So let's go back to that man, awake at three in the morning, asking if it's too late.",
-"at": 567.8439999999997,
+"at": 563.8439999999998,
 "dur": 5.448,
 "big": null,
 "red": false,
@@ -1964,7 +1964,7 @@
 "k": 1,
 "id": "c20d236196a",
 "text": "Here's the honest answer.",
-"at": 574.1419999999997,
+"at": 570.1419999999998,
 "dur": 2.16,
 "big": null,
 "red": false,
@@ -1977,7 +1977,7 @@
 "k": 2,
 "id": "c526f9d6391",
 "text": "It's too late to get those years back.",
-"at": 576.7019999999997,
+"at": 572.7019999999998,
 "dur": 2.544,
 "big": null,
 "red": false,
@@ -1990,7 +1990,7 @@
 "k": 3,
 "id": "c36046e871d",
 "text": "They're gone.",
-"at": 579.6459999999996,
+"at": 575.6459999999997,
 "dur": 1.704,
 "big": null,
 "red": false,
@@ -2003,7 +2003,7 @@
 "k": 4,
 "id": "cb414f9cf44",
 "text": "But it's not too late for the thing that actually matters.",
-"at": 581.7499999999997,
+"at": 577.7499999999998,
 "dur": 3.84,
 "big": null,
 "red": false,
@@ -2016,7 +2016,7 @@
 "k": 5,
 "id": "c4690b4f477",
 "text": "It's not too late for the second life to begin.",
-"at": 585.9899999999997,
+"at": 581.9899999999998,
 "dur": 3.12,
 "big": null,
 "red": false,
@@ -2029,7 +2029,7 @@
 "k": 6,
 "id": "c1a9e6a6b8a",
 "text": "Because it doesn't begin at a certain age.",
-"at": 589.9599999999997,
+"at": 585.9599999999998,
 "dur": 2.568,
 "big": null,
 "red": false,
@@ -2042,7 +2042,7 @@
 "k": 7,
 "id": "c8bcff4f2ed",
 "text": "It begins at a certain moment.",
-"at": 592.9279999999997,
+"at": 588.9279999999998,
 "dur": 2.4,
 "big": null,
 "red": false,
@@ -2055,7 +2055,7 @@
 "k": 8,
 "id": "c744b291566",
 "text": "The moment you finally understand that you only have one.",
-"at": 595.7279999999996,
+"at": 591.7279999999997,
 "dur": 3.816,
 "big": null,
 "red": false,
@@ -2068,7 +2068,7 @@
 "k": 9,
 "id": "c10ffd4a9d8",
 "text": "Maybe that moment is right now.",
-"at": 600.8939999999997,
+"at": 596.8939999999998,
 "dur": 2.208,
 "big": "right now",
 "red": true,
@@ -2081,7 +2081,7 @@
 "k": 10,
 "id": "cf157368fb2",
 "text": "Write in the comments the age you are right now, and one thing your second life starts with.",
-"at": 604.4019999999997,
+"at": 600.4019999999998,
 "dur": 6.0,
 "big": null,
 "red": false,
@@ -2094,7 +2094,7 @@
 "k": 11,
 "id": "c0c3e9842d0",
 "text": "Someone older than you will read it and start too.",
-"at": 610.8019999999997,
+"at": 606.8019999999998,
 "dur": 3.336,
 "big": null,
 "red": false,
@@ -2104,10 +2104,17 @@
 ],
 "shots": [
 {
-"clip": "40",
-"src": 1.456,
+"clip": "08",
+"src": 0.071,
 "at": 0.0,
-"dur": 20.956,
+"dur": 9.826,
+"pool": "night"
+},
+{
+"clip": "18",
+"src": 0.07,
+"at": 9.826,
+"dur": 11.13,
 "pool": "night"
 },
 {
@@ -2121,129 +2128,106 @@
 "clip": "12",
 "src": 0.295,
 "at": 38.102,
-"dur": 11.95,
+"dur": 11.85,
 "pool": "night"
 },
 {
 "clip": "31",
-"src": 1.243,
+"src": 1.292,
 "at": 52.586,
-"dur": 1.75,
+"dur": 1.55,
 "pool": "night"
-},
-{
-"clip": "14",
-"src": 2.315,
-"at": 54.336,
-"dur": 14.642,
-"pool": "end"
-},
-{
-"clip": "03",
-"src": 0.421,
-"at": 68.978,
-"dur": 10.458,
-"pool": "end"
-},
-{
-"clip": "03",
-"src": 10.879,
-"at": 79.436,
-"dur": 6.228,
-"pool": "end",
-"zoom": 1.15
-},
-{
-"clip": "03",
-"src": 17.107,
-"at": 85.664,
-"dur": 0.7,
-"pool": "end"
 },
 {
 "clip": "17",
 "src": 9.85,
-"at": 86.364,
+"at": 54.136,
 "dur": 3.2,
-"pool": "youth"
+"pool": "end"
 },
 {
 "clip": "17",
 "src": 14.05,
-"at": 89.564,
-"dur": 10.222,
+"at": 57.336,
+"dur": 11.442,
+"pool": "end"
+},
+{
+"clip": "14",
+"src": 1.629,
+"at": 68.778,
+"dur": 17.386,
+"pool": "end"
+},
+{
+"clip": "19",
+"src": 5.77,
+"at": 86.164,
+"dur": 13.222,
 "pool": "youth"
 },
 {
 "clip": "S015",
 "src": 20.86,
-"at": 99.78599999999999,
+"at": 99.386,
 "dur": 15.74,
 "pool": "speech",
 "speech": true,
 "mute": true
 },
 {
-"clip": "19",
-"src": 4.257,
-"at": 115.526,
-"dur": 19.27,
+"clip": "42",
+"src": 0.355,
+"at": 115.126,
+"dur": 8.5,
 "pool": "youth"
 },
 {
-"clip": "32",
-"src": 3.585,
-"at": 134.796,
-"dur": 13.418,
+"clip": "20",
+"src": 0.09,
+"at": 123.626,
+"dur": 10.77,
+"pool": "youth"
+},
+{
+"clip": "41",
+"src": 0.203,
+"at": 134.396,
+"dur": 13.218,
 "pool": "routine"
 },
 {
-"clip": "15",
-"src": 0.05,
-"at": 148.214,
-"dur": 2.3,
-"pool": "time"
-},
-{
-"clip": "15",
-"src": 3.45,
-"at": 150.514,
-"dur": 10.062,
+"clip": "22",
+"src": 0.373,
+"at": 147.614,
+"dur": 6.898,
 "pool": "time"
 },
 {
 "clip": "25",
-"src": 0.404,
-"at": 160.576,
-"dur": 5.436,
-"pool": "time",
-"zoom": 1.15
+"src": 0.163,
+"at": 154.512,
+"dur": 11.6,
+"pool": "time"
 },
 {
-"clip": "25",
-"src": 5.84,
-"at": 166.012,
-"dur": 5.198,
+"clip": "11",
+"src": 0.269,
+"at": 166.112,
+"dur": 11.722,
 "pool": "time"
 },
 {
 "clip": "29",
-"src": 2.003,
-"at": 171.21,
-"dur": 12.176,
-"pool": "time"
-},
-{
-"clip": "41",
-"src": 0.443,
-"at": 183.386,
-"dur": 12.256,
+"src": 0.795,
+"at": 177.834,
+"dur": 17.008,
 "pool": "time"
 },
 {
 "clip": "S014",
 "src": 0.0,
-"at": 195.64200000000002,
+"at": 194.84200000000004,
 "dur": 13.3,
 "pool": "speech",
 "speech": true
@@ -2251,324 +2235,218 @@
 {
 "clip": "33",
 "src": 0.439,
-"at": 208.942,
+"at": 208.142,
 "dur": 15.414,
 "pool": "time"
 },
 {
-"clip": "28",
-"src": 0.05,
-"at": 224.356,
-"dur": 3.1,
+"clip": "40",
+"src": 3.876,
+"at": 223.556,
+"dur": 11.274,
 "pool": "night"
 },
 {
-"clip": "28",
-"src": 5.25,
-"at": 227.456,
-"dur": 4.852,
-"pool": "night"
-},
-{
-"clip": "28",
-"src": 10.102,
-"at": 232.308,
-"dur": 2.172,
-"pool": "night",
-"zoom": 1.15
-},
-{
-"clip": "28",
-"src": 12.274,
-"at": 234.48,
-"dur": 1.35,
-"pool": "night"
-},
-{
-"clip": "13",
-"src": 0.251,
-"at": 235.83,
-"dur": 4.008,
-"pool": "monday"
-},
-{
-"clip": "13",
-"src": 4.259,
-"at": 239.838,
-"dur": 1.332,
-"pool": "monday",
-"zoom": 1.15
-},
-{
-"clip": "13",
-"src": 5.591,
-"at": 241.17,
-"dur": 11.145,
+"clip": "39",
+"src": 0.154,
+"at": 234.83,
+"dur": 16.485,
 "pool": "monday"
 },
 {
 "clip": "01",
 "src": 0.05,
-"at": 252.315,
-"dur": 5.109,
+"at": 251.315,
+"dur": 6.9,
 "pool": "monday"
-},
-{
-"clip": "01",
-"src": 5.159,
-"at": 257.424,
-"dur": 1.791,
-"pool": "monday",
-"zoom": 1.15
 },
 {
 "clip": "01",
 "src": 7.85,
-"at": 259.215,
-"dur": 0.237,
-"pool": "monday",
-"zoom": 1.15
-},
-{
-"clip": "01",
-"src": 8.087,
-"at": 259.452,
-"dur": 10.35,
+"at": 258.215,
+"dur": 10.587,
 "pool": "monday"
 },
 {
-"clip": "35",
-"src": 0.879,
-"at": 269.802,
+"clip": "32",
+"src": 3.069,
+"at": 268.802,
 "dur": 15.484,
 "pool": "monday"
 },
 {
-"clip": "26",
-"src": 4.796,
-"at": 285.286,
+"clip": "04",
+"src": 0.091,
+"at": 284.286,
 "dur": 12.346,
 "pool": "slip"
 },
 {
-"clip": "08",
-"src": 0.323,
-"at": 297.632,
-"dur": 8.816,
+"clip": "34",
+"src": 8.192,
+"at": 296.632,
+"dur": 15.33,
 "pool": "slip"
 },
 {
 "clip": "05",
-"src": 0.653,
-"at": 306.448,
-"dur": 22.086,
+"src": 2.282,
+"at": 311.962,
+"dur": 15.472,
 "pool": "slip"
 },
 {
-"clip": "34",
-"src": 9.25,
-"at": 330.924,
-"dur": 11.098,
+"clip": "09",
+"src": 0.488,
+"at": 329.924,
+"dur": 10.898,
 "pool": "slip"
 },
 {
-"clip": "10",
-"src": 0.357,
-"at": 342.022,
+"clip": "36",
+"src": 0.949,
+"at": 340.822,
 "dur": 17.322,
 "pool": "reflect"
 },
 {
-"clip": "39",
-"src": 0.112,
-"at": 359.344,
-"dur": 16.652,
+"clip": "21",
+"src": 0.1,
+"at": 358.144,
+"dur": 16.952,
 "pool": "reflect"
 },
 {
 "clip": "S010",
 "src": 0.0,
-"at": 377.9960000000001,
+"at": 375.0960000000002,
 "dur": 4.2,
 "pool": "speech",
 "speech": true
 },
 {
 "clip": "23",
-"src": 0.583,
-"at": 383.396,
-"dur": 3.756,
-"pool": "reflect",
-"zoom": 1.15
-},
-{
-"clip": "23",
-"src": 4.339,
-"at": 387.152,
-"dur": 17.124,
+"src": 1.518,
+"at": 379.296,
+"dur": 17.14,
 "pool": "reflect"
 },
 {
-"clip": "24",
-"src": 0.083,
-"at": 404.276,
-"dur": 10.938,
+"clip": "27",
+"src": 0.05,
+"at": 396.436,
+"dur": 15.178,
 "pool": "reflect"
 },
 {
-"clip": "22",
-"src": 0.203,
-"at": 415.214,
-"dur": 7.578,
+"clip": "28",
+"src": 0.05,
+"at": 411.614,
+"dur": 3.1,
 "pool": "reflect"
 },
 {
-"clip": "21",
-"src": 0.163,
-"at": 422.792,
-"dur": 16.696,
+"clip": "28",
+"src": 5.25,
+"at": 414.714,
+"dur": 12.022,
 "pool": "reflect"
 },
 {
-"clip": "36",
-"src": 0.121,
-"at": 439.488,
-"dur": 20.636,
+"clip": "15",
+"src": 0.05,
+"at": 426.736,
+"dur": 2.3,
 "pool": "reflect"
 },
 {
-"clip": "11",
-"src": 0.244,
-"at": 460.124,
-"dur": 11.826,
+"clip": "15",
+"src": 3.45,
+"at": 429.036,
+"dur": 10.924,
+"pool": "reflect"
+},
+{
+"clip": "13",
+"src": 0.282,
+"at": 439.96,
+"dur": 16.364,
+"pool": "reflect"
+},
+{
+"clip": "38",
+"src": 9.034,
+"at": 456.324,
+"dur": 18.234,
 "pool": "habits"
 },
 {
-"clip": "18",
-"src": 0.192,
-"at": 471.95,
-"dur": 10.642,
+"clip": "10",
+"src": 0.155,
+"at": 474.558,
+"dur": 18.132,
 "pool": "habits"
 },
 {
-"clip": "20",
-"src": 0.085,
-"at": 482.592,
-"dur": 8.136,
+"clip": "35",
+"src": 0.328,
+"at": 492.69,
+"dur": 17.69,
 "pool": "habits"
 },
 {
-"clip": "20",
-"src": 8.221,
-"at": 490.728,
-"dur": 1.956,
-"pool": "habits",
-"zoom": 1.15
-},
-{
-"clip": "20",
-"src": 10.177,
-"at": 492.684,
-"dur": 0.7,
+"clip": "26",
+"src": 4.016,
+"at": 510.38,
+"dur": 15.466,
 "pool": "habits"
 },
 {
-"clip": "04",
-"src": 0.125,
-"at": 493.384,
-"dur": 12.21,
-"pool": "habits"
-},
-{
-"clip": "42",
-"src": 0.333,
-"at": 505.594,
-"dur": 8.586,
-"pool": "habits"
-},
-{
-"clip": "09",
-"src": 0.087,
-"at": 514.18,
-"dur": 12.504,
+"clip": "03",
+"src": 0.397,
+"at": 525.846,
+"dur": 17.482,
 "pool": "habits"
 },
 {
 "clip": "30",
-"src": 2.569,
-"at": 526.684,
-"dur": 20.444,
-"pool": "habits"
-},
-{
-"clip": "38",
-"src": 8.764,
-"at": 547.128,
-"dur": 15.338,
-"pool": "habits"
-},
-{
-"clip": "38",
-"src": 24.102,
-"at": 562.466,
-"dur": 2.628,
-"pool": "habits",
-"zoom": 1.15
-},
-{
-"clip": "38",
-"src": 26.73,
-"at": 565.094,
-"dur": 1.35,
+"src": 2.901,
+"at": 543.328,
+"dur": 19.116,
 "pool": "habits"
 },
 {
 "clip": "16",
 "src": 3.05,
-"at": 566.444,
+"at": 562.444,
 "dur": 6.03,
 "pool": "night"
 },
 {
 "clip": "16",
 "src": 9.55,
-"at": 572.474,
+"at": 568.474,
 "dur": 4.228,
 "pool": "night"
 },
 {
 "clip": "02",
 "src": 2.815,
-"at": 576.702,
+"at": 572.702,
 "dur": 13.258,
 "pool": "dawn"
 },
 {
-"clip": "27",
-"src": 0.05,
-"at": 589.96,
-"dur": 5.768,
-"pool": "dawn"
-},
-{
-"clip": "27",
-"src": 5.818,
-"at": 595.728,
-"dur": 4.116,
-"pool": "dawn",
-"zoom": 1.15
-},
-{
-"clip": "27",
-"src": 9.934,
-"at": 599.844,
-"dur": 1.05,
+"clip": "24",
+"src": 0.084,
+"at": 585.96,
+"dur": 10.834,
 "pool": "dawn"
 },
 {
 "clip": "06",
 "src": 0.331,
-"at": 603.452,
+"at": 599.452,
 "dur": 14.036,
 "pool": "dawn"
 }
@@ -2580,24 +2458,14 @@
 "color": "#E00000"
 },
 {
-"at": 328.4340000000001,
-"end": 330.92400000000015,
+"at": 327.4340000000001,
+"end": 329.92400000000015,
 "color": "#E00000"
 },
 {
-"at": 382.1960000000001,
-"end": 383.3960000000001,
-"color": "#000000"
-},
-{
-"at": 600.7939999999996,
-"end": 603.4519999999997,
+"at": 596.7939999999998,
+"end": 599.4519999999998,
 "color": "#E00000"
-},
-{
-"at": 375.9960000000001,
-"end": 377.9960000000001,
-"color": "#000000"
 }
 ],
 "texts": [
@@ -2643,8 +2511,8 @@
 },
 {
 "text": "PART",
-"at": 54.486,
-"end": 54.646,
+"at": 54.286,
+"end": 54.446,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2653,8 +2521,8 @@
 },
 {
 "text": "PART 2:",
-"at": 54.646,
-"end": 54.806,
+"at": 54.446,
+"end": 54.606,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2663,8 +2531,8 @@
 },
 {
 "text": "PART 2: the",
-"at": 54.806,
-"end": 54.966,
+"at": 54.606,
+"end": 54.766,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2673,8 +2541,8 @@
 },
 {
 "text": "PART 2: the life",
-"at": 54.966,
-"end": 55.126,
+"at": 54.766,
+"end": 54.926,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2683,8 +2551,8 @@
 },
 {
 "text": "PART 2: the life nobody",
-"at": 55.126,
-"end": 55.286,
+"at": 54.926,
+"end": 55.086,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2693,8 +2561,8 @@
 },
 {
 "text": "PART 2: the life nobody chose.",
-"at": 55.286,
-"end": 58.336,
+"at": 55.086,
+"end": 58.136,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2703,8 +2571,8 @@
 },
 {
 "text": "PART",
-"at": 148.364,
-"end": 148.524,
+"at": 147.764,
+"end": 147.924,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2713,8 +2581,8 @@
 },
 {
 "text": "PART 3:",
-"at": 148.524,
-"end": 148.684,
+"at": 147.924,
+"end": 148.084,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2723,8 +2591,8 @@
 },
 {
 "text": "PART 3: where",
-"at": 148.684,
-"end": 148.844,
+"at": 148.084,
+"end": 148.244,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2733,8 +2601,8 @@
 },
 {
 "text": "PART 3: where the",
-"at": 148.844,
-"end": 149.004,
+"at": 148.244,
+"end": 148.404,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2743,8 +2611,8 @@
 },
 {
 "text": "PART 3: where the years",
-"at": 149.004,
-"end": 149.164,
+"at": 148.404,
+"end": 148.564,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2753,8 +2621,8 @@
 },
 {
 "text": "PART 3: where the years went.",
-"at": 149.164,
-"end": 152.214,
+"at": 148.564,
+"end": 151.614,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2763,8 +2631,8 @@
 },
 {
 "text": "PART",
-"at": 235.98,
-"end": 236.14,
+"at": 234.98,
+"end": 235.14,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2773,8 +2641,8 @@
 },
 {
 "text": "PART 4:",
-"at": 236.14,
-"end": 236.3,
+"at": 235.14,
+"end": 235.3,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2783,8 +2651,8 @@
 },
 {
 "text": "PART 4: the",
-"at": 236.3,
-"end": 236.46,
+"at": 235.3,
+"end": 235.46,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2793,8 +2661,8 @@
 },
 {
 "text": "PART 4: the first",
-"at": 236.46,
-"end": 236.62,
+"at": 235.46,
+"end": 235.62,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2803,8 +2671,8 @@
 },
 {
 "text": "PART 4: the first fall.",
-"at": 236.62,
-"end": 239.83,
+"at": 235.62,
+"end": 238.83,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2813,8 +2681,8 @@
 },
 {
 "text": "PART",
-"at": 342.172,
-"end": 342.332,
+"at": 340.972,
+"end": 341.132,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2823,8 +2691,8 @@
 },
 {
 "text": "PART 5:",
-"at": 342.332,
-"end": 342.492,
+"at": 341.132,
+"end": 341.292,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2833,8 +2701,8 @@
 },
 {
 "text": "PART 5: the",
-"at": 342.492,
-"end": 342.652,
+"at": 341.292,
+"end": 341.452,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2843,8 +2711,8 @@
 },
 {
 "text": "PART 5: the second",
-"at": 342.652,
-"end": 342.812,
+"at": 341.452,
+"end": 341.612,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2853,8 +2721,8 @@
 },
 {
 "text": "PART 5: the second life.",
-"at": 342.812,
-"end": 346.022,
+"at": 341.612,
+"end": 344.822,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2863,8 +2731,8 @@
 },
 {
 "text": "PART",
-"at": 460.274,
-"end": 460.434,
+"at": 456.474,
+"end": 456.634,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2873,8 +2741,8 @@
 },
 {
 "text": "PART 6:",
-"at": 460.434,
-"end": 460.594,
+"at": 456.634,
+"end": 456.794,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2883,8 +2751,8 @@
 },
 {
 "text": "PART 6: how",
-"at": 460.594,
-"end": 460.754,
+"at": 456.794,
+"end": 456.954,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2893,8 +2761,8 @@
 },
 {
 "text": "PART 6: how he",
-"at": 460.754,
-"end": 460.914,
+"at": 456.954,
+"end": 457.114,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2903,8 +2771,8 @@
 },
 {
 "text": "PART 6: how he starts",
-"at": 460.914,
-"end": 461.074,
+"at": 457.114,
+"end": 457.274,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2913,8 +2781,8 @@
 },
 {
 "text": "PART 6: how he starts again.",
-"at": 461.074,
-"end": 464.124,
+"at": 457.274,
+"end": 460.324,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2923,8 +2791,8 @@
 },
 {
 "text": "PART",
-"at": 566.594,
-"end": 566.754,
+"at": 562.594,
+"end": 562.754,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2933,8 +2801,8 @@
 },
 {
 "text": "PART 7:",
-"at": 566.754,
-"end": 566.914,
+"at": 562.754,
+"end": 562.914,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2943,8 +2811,8 @@
 },
 {
 "text": "PART 7: it's",
-"at": 566.914,
-"end": 567.074,
+"at": 562.914,
+"end": 563.074,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2953,8 +2821,8 @@
 },
 {
 "text": "PART 7: it's not",
-"at": 567.074,
-"end": 567.234,
+"at": 563.074,
+"end": 563.234,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2963,8 +2831,8 @@
 },
 {
 "text": "PART 7: it's not too",
-"at": 567.234,
-"end": 567.394,
+"at": 563.234,
+"end": 563.394,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2973,12 +2841,172 @@
 },
 {
 "text": "PART 7: it's not too late.",
-"at": 567.394,
-"end": 570.444,
+"at": 563.394,
+"end": 566.444,
 "style": "part",
 "x": -880,
 "y": 60,
 "kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing",
+"at": 7.362,
+"end": 8.422,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing happened",
+"at": 8.422,
+"end": 9.676,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's",
+"at": 18.684,
+"end": 19.224,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's twenty-nine",
+"at": 19.224,
+"end": 20.806,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 23.732,
+"end": 23.892,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a routine",
+"at": 23.892,
+"end": 24.132,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a routine he",
+"at": 24.132,
+"end": 24.532,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a routine he never",
+"at": 24.532,
+"end": 24.752,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a routine he never really",
+"at": 24.752,
+"end": 25.052,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a routine he never really designed",
+"at": 25.052,
+"end": 26.43,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends",
+"at": 26.58,
+"end": 26.96,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends he",
+"at": 26.96,
+"end": 27.22,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends he sees",
+"at": 27.22,
+"end": 27.42,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends he sees out",
+"at": 27.42,
+"end": 27.74,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends he sees out of",
+"at": 27.74,
+"end": 27.86,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "friends he sees out of habit",
+"at": 27.86,
+"end": 29.038,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
 "color": "#FFFFFF"
 },
 {
@@ -3052,239 +3080,209 @@
 "color": "#FFFFFF"
 },
 {
-"text": "not",
-"at": 58.392,
-"end": 58.952,
+"text": "he's",
+"at": 55.536,
+"end": 55.836,
 "style": "plain",
-"x": -470,
-"y": 170,
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's not",
+"at": 55.836,
+"end": 55.996,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's not alone",
+"at": 55.996,
+"end": 56.256,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's not alone in",
+"at": 56.256,
+"end": 56.556,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's not alone in that",
+"at": 56.556,
+"end": 56.716,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's not alone in that question",
+"at": 56.716,
+"end": 58.042,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 58.192,
+"end": 58.752,
+"style": "serif",
+"x": -520,
+"y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "not even",
-"at": 58.952,
-"end": 59.172,
-"style": "plain",
-"x": -470,
-"y": 170,
+"at": 58.752,
+"end": 58.972,
+"style": "serif",
+"x": -520,
+"y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "not even close",
-"at": 59.172,
-"end": 60.562,
-"style": "plain",
-"x": -470,
-"y": 170,
+"at": 58.972,
+"end": 60.362,
+"style": "serif",
+"x": -520,
+"y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it",
-"at": 77.308,
-"end": 77.868,
+"at": 77.108,
+"end": 77.668,
 "style": "plain",
-"x": 470,
-"y": -120,
+"x": 520,
+"y": 120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it was",
-"at": 77.868,
-"end": 78.028,
+"at": 77.668,
+"end": 77.828,
 "style": "plain",
-"x": 470,
-"y": -120,
+"x": 520,
+"y": 120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it was this",
-"at": 78.028,
-"end": 79.286,
+"at": 77.828,
+"end": 79.086,
 "style": "plain",
-"x": 470,
-"y": -120,
+"x": 520,
+"y": 120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
+"text": "true",
+"at": 81.336,
+"end": 81.696,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "true to",
+"at": 81.696,
+"end": 81.876,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "true to myself",
+"at": 81.876,
+"end": 85.814,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
 "text": "it",
-"at": 94.172,
-"end": 94.852,
+"at": 93.972,
+"end": 94.652,
 "style": "plain",
-"x": -430,
-"y": -250,
+"x": -470,
+"y": 170,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it happens",
-"at": 94.852,
-"end": 95.052,
+"at": 94.652,
+"end": 94.852,
 "style": "plain",
-"x": -430,
-"y": -250,
+"x": -470,
+"y": 170,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it happens slowly",
-"at": 95.052,
-"end": 96.438,
+"at": 94.852,
+"end": 96.238,
 "style": "plain",
-"x": -430,
-"y": -250,
+"x": -470,
+"y": 170,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it",
-"at": 96.588,
-"end": 97.008,
+"at": 96.388,
+"end": 96.808,
 "style": "plain",
-"x": 430,
-"y": 250,
+"x": 470,
+"y": -120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it starts",
-"at": 97.008,
-"end": 97.308,
+"at": 96.808,
+"end": 97.108,
 "style": "plain",
-"x": 430,
-"y": 250,
+"x": 470,
+"y": -120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "it starts early",
-"at": 97.308,
-"end": 98.686,
-"style": "plain",
-"x": 430,
-"y": 250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "it's",
-"at": 152.294,
-"end": 153.014,
-"style": "serif",
-"x": 0,
-"y": 360,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "it's the",
-"at": 153.014,
-"end": 153.114,
-"style": "serif",
-"x": 0,
-"y": 360,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "it's the hours",
-"at": 153.114,
-"end": 154.512,
-"style": "serif",
-"x": 0,
-"y": 360,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "the",
-"at": 176.426,
-"end": 176.846,
-"style": "plain",
-"x": -520,
-"y": 40,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "the scrolling",
-"at": 176.846,
-"end": 178.284,
-"style": "plain",
-"x": -520,
-"y": 40,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "and",
-"at": 181.186,
-"end": 181.866,
-"style": "plain",
-"x": 520,
-"y": 120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "and the",
-"at": 181.866,
-"end": 181.966,
-"style": "plain",
-"x": 520,
-"y": 120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "and the people",
-"at": 181.966,
-"end": 183.236,
-"style": "plain",
-"x": 520,
-"y": 120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "a",
-"at": 214.562,
-"end": 214.682,
-"style": "plain",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "a slow",
-"at": 214.682,
-"end": 215.022,
-"style": "plain",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "a slow leak",
-"at": 215.022,
-"end": 216.612,
-"style": "plain",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "enough",
-"at": 239.838,
-"end": 241.12,
+"at": 97.108,
+"end": 98.486,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3292,229 +3290,9 @@
 "color": "#FFFFFF"
 },
 {
-"text": "train",
-"at": 246.936,
-"end": 247.236,
-"style": "serif",
-"x": -430,
-"y": -250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "train every",
-"at": 247.236,
-"end": 247.856,
-"style": "serif",
-"x": -430,
-"y": -250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "train every day",
-"at": 247.856,
-"end": 249.082,
-"style": "serif",
-"x": -430,
-"y": -250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "all",
-"at": 255.368,
-"end": 256.208,
-"style": "plain",
-"x": 430,
-"y": 250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "all of",
-"at": 256.208,
-"end": 256.368,
-"style": "plain",
-"x": 430,
-"y": 250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "all of it",
-"at": 256.368,
-"end": 257.274,
-"style": "plain",
-"x": 430,
-"y": 250,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "starting",
-"at": 257.424,
-"end": 258.064,
-"style": "plain",
-"x": 0,
-"y": 360,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "starting now",
-"at": 258.064,
-"end": 259.402,
-"style": "plain",
-"x": 0,
-"y": 360,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "same",
-"at": 316.722,
-"end": 317.242,
-"style": "plain",
-"x": -520,
-"y": 40,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "same routine",
-"at": 317.242,
-"end": 318.748,
-"style": "plain",
-"x": -520,
-"y": 40,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "see?",
-"at": 324.066,
-"end": 325.588,
-"style": "plain",
-"x": 520,
-"y": 120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "you",
-"at": 325.738,
-"end": 326.378,
-"style": "serif",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "you can't",
-"at": 326.378,
-"end": 326.638,
-"style": "serif",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "you can't change",
-"at": 326.638,
-"end": 327.884,
-"style": "serif",
-"x": -470,
-"y": 170,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "it",
-"at": 328.534,
-"end": 328.954,
-"style": "card",
-"x": 0,
-"y": 0,
-"kind": "card",
-"color": "#FFFFFF"
-},
-{
-"text": "it really",
-"at": 328.954,
-"end": 329.154,
-"style": "card",
-"x": 0,
-"y": 0,
-"kind": "card",
-"color": "#FFFFFF"
-},
-{
-"text": "it really is",
-"at": 329.154,
-"end": 329.414,
-"style": "card",
-"x": 0,
-"y": 0,
-"kind": "card",
-"color": "#FFFFFF"
-},
-{
-"text": "it really is too",
-"at": 329.414,
-"end": 329.654,
-"style": "card",
-"x": 0,
-"y": 0,
-"kind": "card",
-"color": "#FFFFFF"
-},
-{
-"text": "it really is too late",
-"at": 329.654,
-"end": 330.924,
-"style": "card",
-"x": 0,
-"y": 0,
-"kind": "card",
-"color": "#FFFFFF"
-},
-{
-"text": "another",
-"at": 359.344,
-"end": 360.084,
-"style": "plain",
-"x": 470,
-"y": -120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "another new",
-"at": 360.084,
-"end": 360.324,
-"style": "plain",
-"x": 470,
-"y": -120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "another new year",
-"at": 360.324,
-"end": 361.418,
-"style": "plain",
-"x": 470,
-"y": -120,
-"kind": "caption",
-"color": "#FFFFFF"
-},
-{
-"text": "another",
-"at": 361.568,
-"end": 362.188,
+"text": "with",
+"at": 127.05,
+"end": 127.33,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3522,9 +3300,9 @@
 "color": "#FFFFFF"
 },
 {
-"text": "another fresh",
-"at": 362.188,
-"end": 362.528,
+"text": "with whatever",
+"at": 127.33,
+"end": 127.57,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3532,9 +3310,19 @@
 "color": "#FFFFFF"
 },
 {
-"text": "another fresh start",
-"at": 362.528,
-"end": 363.858,
+"text": "with whatever sounds",
+"at": 127.57,
+"end": 128.01,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "with whatever sounds acceptable",
+"at": 128.01,
+"end": 129.556,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3543,8 +3331,1548 @@
 },
 {
 "text": "that's",
-"at": 387.852,
-"end": 388.572,
+"at": 134.396,
+"end": 135.016,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's what",
+"at": 135.016,
+"end": 135.116,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's what happened",
+"at": 135.116,
+"end": 135.356,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's what happened to",
+"at": 135.356,
+"end": 135.656,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's what happened to our",
+"at": 135.656,
+"end": 135.796,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's what happened to our man",
+"at": 135.796,
+"end": 136.95,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but",
+"at": 149.014,
+"end": 149.374,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but it",
+"at": 149.374,
+"end": 149.474,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but it isn't",
+"at": 149.454,
+"end": 149.774,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but it isn't only",
+"at": 149.774,
+"end": 150.054,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but it isn't only the",
+"at": 150.054,
+"end": 150.234,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but it isn't only the path",
+"at": 150.234,
+"end": 151.544,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's",
+"at": 151.694,
+"end": 152.414,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's the",
+"at": 152.414,
+"end": 152.514,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's the hours",
+"at": 152.514,
+"end": 153.912,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "we",
+"at": 163.496,
+"end": 163.636,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "we waste",
+"at": 163.636,
+"end": 165.762,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "into",
+"at": 173.266,
+"end": 173.466,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "into a",
+"at": 173.466,
+"end": 173.586,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "into a thousand",
+"at": 173.586,
+"end": 173.946,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "into a thousand small",
+"at": 173.946,
+"end": 174.366,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "into a thousand small things",
+"at": 174.366,
+"end": 175.676,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 175.826,
+"end": 176.246,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the scrolling",
+"at": 176.246,
+"end": 177.684,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 177.834,
+"end": 178.514,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the evenings",
+"at": 178.514,
+"end": 178.874,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the evenings that",
+"at": 178.874,
+"end": 179.114,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the evenings that disappeared",
+"at": 179.114,
+"end": 180.436,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 180.586,
+"end": 181.266,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and the",
+"at": 181.266,
+"end": 181.366,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and the people",
+"at": 181.366,
+"end": 182.636,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's",
+"at": 208.642,
+"end": 209.142,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the",
+"at": 209.142,
+"end": 209.242,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the villain",
+"at": 209.222,
+"end": 209.482,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the villain in",
+"at": 209.482,
+"end": 209.762,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the villain in this",
+"at": 209.762,
+"end": 209.922,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the villain in this story",
+"at": 209.922,
+"end": 211.148,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 211.298,
+"end": 211.758,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not one",
+"at": 211.758,
+"end": 212.038,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not one bad",
+"at": 212.038,
+"end": 212.298,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not one bad decision",
+"at": 212.298,
+"end": 213.612,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 213.762,
+"end": 213.882,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a slow",
+"at": 213.882,
+"end": 214.222,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a slow leak",
+"at": 214.222,
+"end": 215.812,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you've",
+"at": 228.948,
+"end": 229.168,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you've already",
+"at": 229.168,
+"end": 229.448,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you've already wasted",
+"at": 229.448,
+"end": 229.868,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you've already wasted too",
+"at": 229.868,
+"end": 230.208,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you've already wasted too much",
+"at": 230.208,
+"end": 231.358,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's",
+"at": 231.508,
+"end": 232.108,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's too",
+"at": 232.108,
+"end": 232.288,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's too late",
+"at": 232.288,
+"end": 232.528,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's too late now",
+"at": 232.528,
+"end": 233.63,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so",
+"at": 236.23,
+"end": 236.59,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so one",
+"at": 236.59,
+"end": 236.77,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so one monday",
+"at": 236.77,
+"end": 237.09,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so one monday he",
+"at": 237.09,
+"end": 237.35,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so one monday he decides",
+"at": 237.35,
+"end": 238.688,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "enough",
+"at": 238.838,
+"end": 240.12,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's",
+"at": 240.72,
+"end": 241.18,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's going",
+"at": 241.18,
+"end": 241.32,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's going to",
+"at": 241.32,
+"end": 241.5,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's going to change",
+"at": 241.5,
+"end": 241.84,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he's going to change everything",
+"at": 241.84,
+"end": 243.346,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he'll",
+"at": 243.496,
+"end": 244.076,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he'll wake",
+"at": 244.076,
+"end": 244.256,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he'll wake up",
+"at": 244.256,
+"end": 244.436,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he'll wake up at",
+"at": 244.436,
+"end": 244.556,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he'll wake up at five",
+"at": 244.556,
+"end": 245.786,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "train",
+"at": 245.936,
+"end": 246.236,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "train every",
+"at": 246.236,
+"end": 246.856,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "train every day",
+"at": 246.856,
+"end": 248.082,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "all",
+"at": 254.368,
+"end": 255.208,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "all of",
+"at": 255.208,
+"end": 255.368,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "all of it",
+"at": 255.368,
+"end": 256.274,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "starting",
+"at": 256.424,
+"end": 257.064,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "starting now",
+"at": 257.064,
+"end": 258.402,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "fresh",
+"at": 266.15,
+"end": 266.37,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "fresh start",
+"at": 266.37,
+"end": 268.452,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 281.204,
+"end": 281.384,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and for",
+"at": 281.384,
+"end": 281.504,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and for nine",
+"at": 281.504,
+"end": 281.744,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and for nine days",
+"at": 281.744,
+"end": 282.064,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and for nine days it",
+"at": 282.064,
+"end": 282.424,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and for nine days it works",
+"at": 282.424,
+"end": 283.686,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then",
+"at": 284.286,
+"end": 284.426,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then on",
+"at": 284.426,
+"end": 284.526,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then on day",
+"at": 284.526,
+"end": 284.746,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then on day ten",
+"at": 284.746,
+"end": 285.126,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then on day ten he",
+"at": 285.126,
+"end": 285.366,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then on day ten he oversleeps",
+"at": 285.366,
+"end": 286.912,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 287.062,
+"end": 287.462,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he misses",
+"at": 287.462,
+"end": 287.742,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he misses the",
+"at": 287.742,
+"end": 288.142,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he misses the workout",
+"at": 288.142,
+"end": 289.448,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 289.598,
+"end": 290.078,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he eats",
+"at": 290.078,
+"end": 290.298,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he eats the",
+"at": 290.298,
+"end": 290.538,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he eats the junk",
+"at": 290.538,
+"end": 290.698,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he eats the junk food",
+"at": 290.698,
+"end": 291.984,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 302.36,
+"end": 302.52,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the what-the-hell",
+"at": 302.52,
+"end": 303.16,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the what-the-hell effect",
+"at": 303.16,
+"end": 304.698,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same",
+"at": 315.722,
+"end": 316.242,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same routine",
+"at": 316.242,
+"end": 317.748,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same",
+"at": 317.898,
+"end": 318.218,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same three",
+"at": 318.218,
+"end": 318.588,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same three a.m",
+"at": 318.588,
+"end": 318.958,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same three a.m thoughts",
+"at": 318.958,
+"end": 320.308,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only",
+"at": 320.458,
+"end": 321.018,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only now",
+"at": 321.018,
+"end": 321.298,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only now there's",
+"at": 321.298,
+"end": 321.638,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only now there's a",
+"at": 321.638,
+"end": 321.738,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only now there's a new",
+"at": 321.718,
+"end": 321.898,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "only now there's a new one",
+"at": 321.898,
+"end": 322.916,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "see?",
+"at": 323.066,
+"end": 324.588,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you",
+"at": 324.738,
+"end": 325.378,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you can't",
+"at": 325.378,
+"end": 325.638,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you can't change",
+"at": 325.638,
+"end": 326.884,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it",
+"at": 327.534,
+"end": 327.954,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "it really",
+"at": 327.954,
+"end": 328.154,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "it really is",
+"at": 328.154,
+"end": 328.414,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "it really is too",
+"at": 328.414,
+"end": 328.654,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "it really is too late",
+"at": 328.654,
+"end": 329.924,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "this",
+"at": 330.724,
+"end": 331.344,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this is",
+"at": 331.344,
+"end": 331.484,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this is where",
+"at": 331.484,
+"end": 331.664,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this is where most",
+"at": 331.664,
+"end": 331.864,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this is where most people",
+"at": 331.864,
+"end": 332.204,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this is where most people stop",
+"at": 332.204,
+"end": 333.35,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 333.5,
+"end": 334.02,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because",
+"at": 334.02,
+"end": 334.3,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because the",
+"at": 334.3,
+"end": 334.52,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because the dream",
+"at": 334.52,
+"end": 334.78,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because the dream was",
+"at": 334.78,
+"end": 334.98,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because the dream was wrong",
+"at": 334.98,
+"end": 336.174,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another",
+"at": 358.144,
+"end": 358.884,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another new",
+"at": 358.884,
+"end": 359.124,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another new year",
+"at": 359.124,
+"end": 360.218,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another",
+"at": 360.368,
+"end": 360.988,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another fresh",
+"at": 360.988,
+"end": 361.328,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "another fresh start",
+"at": 361.328,
+"end": 362.658,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's",
+"at": 363.258,
+"end": 363.698,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's an",
+"at": 363.698,
+"end": 363.798,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's an old",
+"at": 363.758,
+"end": 363.938,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's an old line",
+"at": 363.938,
+"end": 364.278,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's an old line about",
+"at": 364.278,
+"end": 364.558,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's an old line about this",
+"at": 364.558,
+"end": 365.692,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but",
+"at": 372.098,
+"end": 372.718,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but listen",
+"at": 372.718,
+"end": 372.978,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but listen to",
+"at": 372.978,
+"end": 373.258,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but listen to it",
+"at": 373.258,
+"end": 374.196,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just",
+"at": 382.116,
+"end": 382.436,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "just one",
+"at": 382.436,
+"end": 383.902,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "that's",
+"at": 384.252,
+"end": 384.972,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3553,8 +4881,8 @@
 },
 {
 "text": "that's the",
-"at": 388.572,
-"end": 388.672,
+"at": 384.972,
+"end": 385.072,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3563,8 +4891,8 @@
 },
 {
 "text": "that's the turn",
-"at": 388.672,
-"end": 390.022,
+"at": 385.072,
+"end": 386.422,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3572,29 +4900,549 @@
 "color": "#FFFFFF"
 },
 {
-"text": "a",
-"at": 392.42,
-"end": 393.08,
+"text": "not",
+"at": 386.572,
+"end": 387.112,
 "style": "plain",
 "x": 0,
 "y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not a",
+"at": 387.112,
+"end": 387.252,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not a new",
+"at": 387.252,
+"end": 387.412,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not a new plan",
+"at": 387.412,
+"end": 388.67,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 388.82,
+"end": 389.48,
+"style": "serif",
+"x": -520,
+"y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "a new",
-"at": 393.08,
-"end": 393.28,
-"style": "plain",
-"x": 0,
-"y": 360,
+"at": 389.48,
+"end": 389.68,
+"style": "serif",
+"x": -520,
+"y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "a new understanding",
-"at": 393.28,
-"end": 394.806,
+"at": 389.68,
+"end": 391.206,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "or",
+"at": 411.614,
+"end": 412.074,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "or before",
+"at": 412.074,
+"end": 412.274,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "or before thirty",
+"at": 412.274,
+"end": 413.616,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it",
+"at": 413.766,
+"end": 414.146,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it starts",
+"at": 414.146,
+"end": 414.426,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it starts when",
+"at": 414.426,
+"end": 414.706,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it starts when you",
+"at": 414.706,
+"end": 414.826,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it starts when you realise",
+"at": 414.826,
+"end": 416.224,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "whenever",
+"at": 416.374,
+"end": 416.994,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "whenever that",
+"at": 416.994,
+"end": 417.354,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "whenever that is",
+"at": 417.354,
+"end": 418.592,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 426.736,
+"end": 427.076,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a morning",
+"at": 427.076,
+"end": 427.436,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a morning and",
+"at": 427.436,
+"end": 427.776,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a morning and an",
+"at": 427.776,
+"end": 427.876,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a morning and an afternoon",
+"at": 427.876,
+"end": 429.29,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "something",
+"at": 439.96,
+"end": 440.46,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "something deeper",
+"at": 440.46,
+"end": 440.82,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "something deeper starts",
+"at": 440.82,
+"end": 441.4,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "something deeper starts calling",
+"at": 441.4,
+"end": 442.634,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so",
+"at": 443.234,
+"end": 443.534,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so is",
+"at": 443.534,
+"end": 443.774,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so is it",
+"at": 443.774,
+"end": 443.934,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so is it too",
+"at": 443.934,
+"end": 444.134,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so is it too late?",
+"at": 444.134,
+"end": 445.38,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you're",
+"at": 448.834,
+"end": 449.474,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "you're not",
+"at": 449.474,
+"end": 450.74,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so",
+"at": 457.724,
+"end": 457.884,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so this",
+"at": 457.884,
+"end": 458.024,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so this time",
+"at": 458.024,
+"end": 458.644,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so this time he",
+"at": 458.644,
+"end": 458.744,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so this time he starts",
+"at": 458.724,
+"end": 458.944,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "so this time he starts differently",
+"at": 458.944,
+"end": 460.326,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "first",
+"at": 460.926,
+"end": 461.326,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "first he",
+"at": 461.326,
+"end": 461.506,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "first he starts",
+"at": 461.506,
+"end": 461.766,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "first he starts small",
+"at": 461.766,
+"end": 463.096,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 463.246,
+"end": 463.706,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not everything",
+"at": 463.706,
+"end": 464.126,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not everything on",
+"at": 464.126,
+"end": 464.446,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not everything on monday",
+"at": 464.446,
+"end": 465.68,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one",
+"at": 465.83,
+"end": 466.05,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one thing",
+"at": 466.05,
+"end": 466.31,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one thing every",
+"at": 466.31,
+"end": 466.83,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one thing every day",
+"at": 466.83,
+"end": 468.0,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one",
+"at": 471.19,
+"end": 471.39,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one walk",
+"at": 471.39,
+"end": 472.496,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one",
+"at": 472.646,
+"end": 473.126,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3602,39 +5450,69 @@
 "color": "#FFFFFF"
 },
 {
-"text": "or",
-"at": 415.214,
-"end": 415.674,
-"style": "serif",
+"text": "one page",
+"at": 473.126,
+"end": 474.408,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "second",
+"at": 478.792,
+"end": 479.512,
+"style": "plain",
 "x": -520,
 "y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
-"text": "or before",
-"at": 415.674,
-"end": 415.874,
-"style": "serif",
+"text": "second he",
+"at": 479.512,
+"end": 479.612,
+"style": "plain",
 "x": -520,
 "y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
-"text": "or before thirty",
-"at": 415.874,
-"end": 417.216,
-"style": "serif",
+"text": "second he expects",
+"at": 479.592,
+"end": 479.932,
+"style": "plain",
 "x": -520,
 "y": 40,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
-"text": "whenever",
-"at": 419.974,
-"end": 420.594,
+"text": "second he expects to",
+"at": 479.932,
+"end": 480.192,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "second he expects to fall",
+"at": 480.192,
+"end": 481.202,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just",
+"at": 484.608,
+"end": 485.148,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3642,9 +5520,9 @@
 "color": "#FFFFFF"
 },
 {
-"text": "whenever that",
-"at": 420.594,
-"end": 420.954,
+"text": "just the",
+"at": 485.148,
+"end": 485.528,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3652,9 +5530,9 @@
 "color": "#FFFFFF"
 },
 {
-"text": "whenever that is",
-"at": 420.954,
-"end": 422.192,
+"text": "just the rule",
+"at": 485.528,
+"end": 486.778,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3662,9 +5540,39 @@
 "color": "#FFFFFF"
 },
 {
-"text": "you're",
-"at": 452.434,
-"end": 453.074,
+"text": "never",
+"at": 486.928,
+"end": 487.208,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "never miss",
+"at": 487.208,
+"end": 487.408,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "never miss twice",
+"at": 487.408,
+"end": 489.234,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "third",
+"at": 492.69,
+"end": 493.45,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3672,39 +5580,489 @@
 "color": "#FFFFFF"
 },
 {
-"text": "you're not",
-"at": 453.074,
-"end": 454.34,
+"text": "third he",
+"at": 493.45,
+"end": 493.55,
 "style": "plain",
 "x": -470,
 "y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "third he guards",
+"at": 493.51,
+"end": 493.75,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "third he guards his",
+"at": 493.75,
+"end": 493.97,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "third he guards his hours",
+"at": 493.97,
+"end": 495.196,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 501.794,
+"end": 502.314,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not with",
+"at": 502.314,
+"end": 502.474,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not with drama",
+"at": 502.474,
+"end": 503.796,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just",
+"at": 503.946,
+"end": 504.286,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just with",
+"at": 504.286,
+"end": 504.526,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just with fewer",
+"at": 504.526,
+"end": 504.826,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "just with fewer yeses",
+"at": 504.826,
+"end": 506.308,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 514.692,
+"end": 514.792,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a sick",
+"at": 514.772,
+"end": 514.972,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a sick person",
+"at": 514.972,
+"end": 515.392,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a sick person wants",
+"at": 515.392,
+"end": 515.692,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a sick person wants just",
+"at": 515.692,
+"end": 516.012,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a sick person wants just one",
+"at": 516.012,
+"end": 517.126,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's",
+"at": 522.884,
+"end": 523.424,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's cleared",
+"at": 523.424,
+"end": 523.744,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's cleared his",
+"at": 523.744,
+"end": 524.124,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it's cleared his head",
+"at": 524.124,
+"end": 525.246,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every",
+"at": 536.312,
+"end": 536.612,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every week",
+"at": 536.612,
+"end": 537.232,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every week one",
+"at": 537.232,
+"end": 537.412,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every week one question",
+"at": 537.412,
+"end": 538.698,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "none",
+"at": 547.01,
+"end": 547.37,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "none of",
+"at": 547.37,
+"end": 547.53,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "none of it",
+"at": 547.53,
+"end": 547.65,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "none of it is",
+"at": 547.65,
+"end": 547.87,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "none of it is dramatic",
+"at": 547.87,
+"end": 549.252,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because",
+"at": 558.666,
+"end": 559.106,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because he",
+"at": 559.106,
+"end": 559.306,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because he stopped",
+"at": 559.306,
+"end": 559.566,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because he stopped waiting",
+"at": 559.566,
+"end": 559.926,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because he stopped waiting for",
+"at": 559.926,
+"end": 560.206,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "because he stopped waiting for one",
+"at": 560.206,
+"end": 561.244,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "here's",
+"at": 570.142,
+"end": 571.102,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "here's the",
+"at": 571.102,
+"end": 571.202,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "here's the honest",
+"at": 571.202,
+"end": 571.302,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "here's the honest answer",
+"at": 571.302,
+"end": 572.552,
+"style": "serif",
+"x": 470,
+"y": -120,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "they're",
-"at": 579.646,
-"end": 580.346,
+"at": 575.646,
+"end": 576.346,
 "style": "plain",
-"x": 470,
-"y": -120,
+"x": -430,
+"y": -250,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "they're gone",
-"at": 580.346,
-"end": 581.6,
+"at": 576.346,
+"end": 577.6,
 "style": "plain",
-"x": 470,
-"y": -120,
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it",
+"at": 588.928,
+"end": 589.248,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it begins",
+"at": 589.248,
+"end": 589.528,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it begins at",
+"at": 589.528,
+"end": 589.848,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it begins at a",
+"at": 589.848,
+"end": 589.948,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it begins at a certain",
+"at": 589.928,
+"end": 590.188,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it begins at a certain moment",
+"at": 590.188,
+"end": 591.578,
+"style": "plain",
+"x": 430,
+"y": 250,
 "kind": "caption",
 "color": "#FFFFFF"
 },
 {
 "text": "maybe",
-"at": 600.894,
-"end": 601.374,
+"at": 596.894,
+"end": 597.374,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3713,8 +6071,8 @@
 },
 {
 "text": "maybe that",
-"at": 601.374,
-"end": 601.554,
+"at": 597.374,
+"end": 597.554,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3723,8 +6081,8 @@
 },
 {
 "text": "maybe that moment",
-"at": 601.554,
-"end": 601.834,
+"at": 597.554,
+"end": 597.834,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3733,8 +6091,8 @@
 },
 {
 "text": "maybe that moment is",
-"at": 601.834,
-"end": 602.074,
+"at": 597.834,
+"end": 598.074,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3743,8 +6101,8 @@
 },
 {
 "text": "maybe that moment is right",
-"at": 602.074,
-"end": 602.234,
+"at": 598.074,
+"end": 598.234,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3753,8 +6111,8 @@
 },
 {
 "text": "maybe that moment is right now",
-"at": 602.234,
-"end": 603.452,
+"at": 598.234,
+"end": 599.452,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3762,335 +6120,13 @@
 "color": "#FFFFFF"
 }
 ],
-"gfx": [
-{
-"at": 2.8,
-"end": 7.712,
-"title": "3:00 AM",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -60,
-"size": "clock"
-},
-{
-"at": 18.584,
-"end": 20.956,
-"title": "29",
-"sub": "years old",
-"color": "#FFFFFF",
-"line": null,
-"x": 520,
-"y": -40,
-"size": "clock"
-},
-{
-"at": 61.862,
-"end": 69.378,
-"title": "BRONNIE WARE",
-"sub": "palliative care nurse \u00b7 Australia",
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": 0,
-"y": -300,
-"size": "gfx"
-},
-{
-"at": 71.966,
-"end": 76.858,
-"title": "the #1 regret of the dying",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": 300,
-"size": "gfx"
-},
-{
-"at": 79.336,
-"end": 86.164,
-"title": "\"the courage to live a life true to myself\"",
-"sub": "Bronnie Ware, The Top Five Regrets of the Dying",
-"color": "#F2C14E",
-"line": "#F2C14E",
-"x": 0,
-"y": 0,
-"size": "quote"
-},
-{
-"at": 155.012,
-"end": 160.576,
-"title": "SENECA",
-"sub": "On the Shortness of Life \u00b7 c. 49 AD",
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": 0,
-"y": -300,
-"size": "gfx"
-},
-{
-"at": 160.476,
-"end": 166.512,
-"title": "\"we waste a lot of it\"",
-"sub": null,
-"color": "#FFFFFF",
-"line": "#E0403A",
-"x": 0,
-"y": 0,
-"size": "quote"
-},
-{
-"at": 264.55,
-"end": 281.754,
-"title": "THE FRESH START EFFECT",
-"sub": "Dai, Milkman & Riis \u00b7 2014",
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": 0,
-"y": -300,
-"size": "gfx"
-},
-{
-"at": 282.204,
-"end": 282.452,
-"title": "DAY 1",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 282.452,
-"end": 282.7,
-"title": "DAY 2",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 282.7,
-"end": 282.948,
-"title": "DAY 3",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 282.948,
-"end": 283.196,
-"title": "DAY 4",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 283.196,
-"end": 283.444,
-"title": "DAY 5",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 283.444,
-"end": 283.692,
-"title": "DAY 6",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 283.692,
-"end": 283.94,
-"title": "DAY 7",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 283.94,
-"end": 284.188,
-"title": "DAY 8",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 284.188,
-"end": 285.286,
-"title": "DAY 9",
-"sub": null,
-"color": "#FFFFFF",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 285.286,
-"end": 288.162,
-"title": "DAY 10",
-"sub": null,
-"color": "#E0403A",
-"line": null,
-"x": 0,
-"y": -40,
-"size": "clock",
-"still": true
-},
-{
-"at": 303.26,
-"end": 307.048,
-"title": "THE WHAT-THE-HELL EFFECT",
-"sub": "Polivy & Herman \u00b7 dieting research",
-"color": "#E0403A",
-"line": "#E0403A",
-"x": 0,
-"y": -300,
-"size": "gfx"
-},
-{
-"at": 394.856,
-"end": 399.936,
-"title": "LIFE 1",
-"sub": "on autopilot",
-"color": "#FFFFFF",
-"line": null,
-"x": -480,
-"y": 0,
-"size": "clock"
-},
-{
-"at": 399.936,
-"end": 408.156,
-"title": "LIFE 2",
-"sub": "the one you only get once",
-"color": "#F2C14E",
-"line": "#F2C14E",
-"x": 480,
-"y": 0,
-"size": "clock"
-},
-{
-"at": 422.692,
-"end": 427.2,
-"title": "CARL JUNG",
-"sub": "The Stages of Life \u00b7 1930",
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": 0,
-"y": -300,
-"size": "gfx"
-},
-{
-"at": 430.136,
-"end": 439.388,
-"kind": "sun",
-"title": "morning",
-"sub": "afternoon",
-"color": "#F2C14E"
-},
-{
-"at": 464.626,
-"end": 478.258,
-"title": "1 \u00b7 START SMALL",
-"sub": null,
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": -560,
-"y": 380,
-"size": "step"
-},
-{
-"at": 482.492,
-"end": 495.94,
-"title": "2 \u00b7 NEVER MISS TWICE",
-"sub": null,
-"color": "#F2C14E",
-"line": "#F2C14E",
-"x": -560,
-"y": 380,
-"size": "step"
-},
-{
-"at": 496.39,
-"end": 510.158,
-"title": "3 \u00b7 GUARD YOUR HOURS",
-"sub": null,
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": -560,
-"y": 380,
-"size": "step"
-},
-{
-"at": 510.608,
-"end": 534.674,
-"title": "4 \u00b7 WANT ONE THING",
-"sub": null,
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": -560,
-"y": 380,
-"size": "step"
-},
-{
-"at": 535.124,
-"end": 550.26,
-"title": "5 \u00b7 ASK THE QUESTION",
-"sub": null,
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": -560,
-"y": 380,
-"size": "step"
-},
-{
-"at": 604.302,
-"end": 614.738,
-"title": "your age + one thing",
-"sub": "in the comments",
-"color": "#FFFFFF",
-"line": "#F2C14E",
-"x": 0,
-"y": 280,
-"size": "gfx"
-}
-],
+"gfx": [],
 "sfx": [
+{
+"name": "whoosh",
+"at": 0.0,
+"gain": -6
+},
 {
 "name": "key-press",
 "at": 0.15,
@@ -4112,824 +6148,454 @@
 "gain": -8
 },
 {
-"name": "whoosh-short",
-"at": 2.65,
-"gain": -12
-},
-{
-"name": "whoosh-short",
-"at": 18.434,
-"gain": -12
-},
-{
 "name": "impact-bass-1",
 "at": 49.952,
 "gain": -9
 },
 {
-"name": "whoosh-cinematic",
+"name": "whoosh-short",
 "at": 54.036,
 "gain": -12
 },
 {
-"name": "key-press",
-"at": 54.486,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 54.645999999999994,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 54.806,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 54.965999999999994,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 55.126,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 55.285999999999994,
-"gain": -8
-},
-{
-"name": "pop",
-"at": 58.391999999999996,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 61.711999999999996,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 62.312,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 68.878,
-"gain": -13
-},
-{
-"name": "whoosh-short",
-"at": 71.81599999999999,
-"gain": -12
-},
-{
-"name": "pop",
-"at": 77.30799999999999,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 79.18599999999999,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 79.786,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 94.172,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 96.588,
-"gain": -14
-},
-{
-"name": "whoosh-cinematic",
-"at": 147.914,
-"gain": -12
-},
-{
-"name": "key-press",
-"at": 148.364,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 148.524,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 148.684,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 148.844,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 149.004,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 149.16400000000002,
-"gain": -8
-},
-{
-"name": "pop",
-"at": 152.294,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 154.86200000000002,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 155.46200000000002,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 160.32600000000002,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 160.92600000000002,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 171.11,
-"gain": -13
-},
-{
-"name": "pop",
-"at": 176.42600000000002,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 181.18600000000004,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 214.56200000000004,
-"gain": -14
-},
-{
-"name": "whoosh-cinematic",
-"at": 235.53000000000003,
-"gain": -12
-},
-{
-"name": "key-press",
-"at": 235.98000000000005,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 236.14000000000004,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 236.30000000000004,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 236.46000000000004,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 236.62000000000003,
-"gain": -8
-},
-{
-"name": "pop",
-"at": 239.83800000000005,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 246.93600000000006,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 252.215,
-"gain": -13
-},
-{
-"name": "pop",
-"at": 255.36800000000005,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 257.42400000000004,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 264.40000000000003,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 265.0,
-"gain": -14
-},
-{
-"name": "click-soft",
-"at": 282.20400000000006,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 282.45200000000006,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 282.70000000000005,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 282.9480000000001,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 283.1960000000001,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 283.4440000000001,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 283.69200000000006,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 283.94000000000005,
-"gain": -10
-},
-{
-"name": "click-soft",
-"at": 284.18800000000005,
-"gain": -10
-},
-{
-"name": "impact-bass-2",
-"at": 285.28600000000006,
-"gain": -10
-},
-{
-"name": "whoosh-short",
-"at": 297.532,
-"gain": -13
-},
-{
-"name": "whoosh-short",
-"at": 303.11000000000007,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 303.71000000000004,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 316.7220000000001,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 324.0660000000001,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 325.7380000000001,
-"gain": -14
-},
-{
-"name": "impact-bass-1",
-"at": 328.4340000000001,
-"gain": -9
-},
-{
-"name": "whoosh-cinematic",
-"at": 341.72200000000015,
-"gain": -12
-},
-{
-"name": "key-press",
-"at": 342.17200000000014,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 342.33200000000016,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 342.49200000000013,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 342.65200000000016,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 342.8120000000001,
-"gain": -8
-},
-{
-"name": "pop",
-"at": 359.34400000000016,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 361.56800000000015,
-"gain": -14
-},
-{
-"name": "riser",
-"at": 375.9960000000001,
-"gain": -8,
-"end": 377.9960000000001
-},
-{
-"name": "impact-bass-1",
-"at": 381.5460000000001,
+"name": "whoosh",
+"at": 54.136,
 "gain": -6
 },
 {
-"name": "pop",
-"at": 387.8520000000001,
-"gain": -14
+"name": "key-press",
+"at": 54.286,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 54.446,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 54.606,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 54.766,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 54.926,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 55.086,
+"gain": -8
 },
 {
 "name": "pop",
-"at": 392.4200000000001,
-"gain": -14
+"at": 81.336,
+"gain": -10
 },
 {
 "name": "whoosh-short",
-"at": 394.7060000000001,
+"at": 134.296,
 "gain": -12
-},
-{
-"name": "whoosh-short",
-"at": 399.78600000000006,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 400.386,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 404.176,
-"gain": -13
-},
-{
-"name": "pop",
-"at": 415.21400000000006,
-"gain": -14
-},
-{
-"name": "pop",
-"at": 419.97400000000005,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 422.54200000000003,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 423.142,
-"gain": -14
 },
 {
 "name": "whoosh",
-"at": 430.03600000000006,
-"gain": -12
-},
-{
-"name": "sparkle",
-"at": 431.33600000000007,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 439.388,
-"gain": -13
-},
-{
-"name": "pop",
-"at": 452.434,
-"gain": -14
-},
-{
-"name": "whoosh-cinematic",
-"at": 459.824,
-"gain": -12
+"at": 147.614,
+"gain": -6
 },
 {
 "name": "key-press",
-"at": 460.274,
+"at": 147.764,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.434,
+"at": 147.924,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.594,
+"at": 148.084,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.754,
+"at": 148.244,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.914,
+"at": 148.404,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.074,
-"gain": -8
-},
-{
-"name": "whoosh-short",
-"at": 464.476,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 465.07599999999996,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 482.342,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 482.94199999999995,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 493.284,
-"gain": -13
-},
-{
-"name": "whoosh-short",
-"at": 496.23999999999995,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 496.8399999999999,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 510.4579999999999,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 511.0579999999999,
-"gain": -14
-},
-{
-"name": "whoosh-short",
-"at": 526.584,
-"gain": -13
-},
-{
-"name": "whoosh-short",
-"at": 534.9739999999998,
-"gain": -12
-},
-{
-"name": "chime",
-"at": 535.5739999999998,
-"gain": -14
-},
-{
-"name": "whoosh-cinematic",
-"at": 566.1439999999998,
-"gain": -12
-},
-{
-"name": "key-press",
-"at": 566.5939999999997,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 566.7539999999997,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 566.9139999999998,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 567.0739999999997,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 567.2339999999997,
-"gain": -8
-},
-{
-"name": "key-press",
-"at": 567.3939999999997,
+"at": 148.56400000000002,
 "gain": -8
 },
 {
 "name": "pop",
-"at": 579.6459999999996,
-"gain": -14
+"at": 163.49600000000004,
+"gain": -10
 },
 {
 "name": "whoosh-short",
-"at": 589.86,
-"gain": -13
+"at": 177.734,
+"gain": -12
 },
 {
-"name": "riser",
-"at": 598.8939999999997,
-"gain": -12,
-"end": 600.8939999999997
+"name": "whoosh",
+"at": 234.83000000000004,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 234.98000000000005,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 235.14000000000004,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 235.30000000000004,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 235.46000000000004,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 235.62000000000003,
+"gain": -8
+},
+{
+"name": "pop",
+"at": 266.15000000000003,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 268.702,
+"gain": -12
 },
 {
 "name": "impact-bass-1",
-"at": 600.7939999999996,
+"at": 327.4340000000001,
 "gain": -9
 },
 {
 "name": "whoosh-short",
-"at": 604.1519999999997,
+"at": 340.722,
 "gain": -12
 },
 {
-"name": "chime",
-"at": 604.7519999999997,
-"gain": -14
+"name": "whoosh",
+"at": 340.8220000000002,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 340.97200000000015,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 341.1320000000002,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 341.29200000000014,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 341.45200000000017,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 341.61200000000014,
+"gain": -8
+},
+{
+"name": "pop",
+"at": 382.11600000000016,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 426.63599999999997,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 456.3240000000001,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 456.4740000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 456.6340000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 456.7940000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 456.9540000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 457.1140000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 457.2740000000001,
+"gain": -8
+},
+{
+"name": "pop",
+"at": 486.92800000000005,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 492.59,
+"gain": -12
+},
+{
+"name": "whoosh-short",
+"at": 562.3439999999999,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 562.4439999999998,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 562.5939999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 562.7539999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 562.9139999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 563.0739999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 563.2339999999998,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 563.3939999999998,
+"gain": -8
+},
+{
+"name": "impact-bass-1",
+"at": 596.7939999999998,
+"gain": -9
 }
 ],
 "music": [
 {
-"name": "lightless-dawn",
+"name": "sincerely",
 "at": 0.0,
 "src": 0.0,
 "dur": 49.352,
-"ch": 1,
-"fade_out": 0.3,
-"fade_in": 0.8
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "lightless-dawn",
+"name": "sincerely",
 "at": 52.586,
 "src": 49.352,
-"dur": 1.25,
-"ch": 1,
-"fade_out": 1.8,
-"fade_in": 0.3
+"dur": 95.028,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "hiding-your-reality",
-"at": 54.336,
+"name": "study-and-relax",
+"at": 147.614,
 "src": 0.0,
-"dur": 93.378,
-"ch": 2,
-"fade_out": 1.8,
-"fade_in": 0.8
+"dur": 47.028,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "hiding-your-reality",
-"at": 148.214,
-"src": 93.378,
-"dur": 47.228,
-"ch": 3,
-"fade_out": 0.3,
-"fade_in": 0.8
+"name": "study-and-relax",
+"at": 208.342,
+"src": 47.028,
+"dur": 118.492,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "hiding-your-reality",
-"at": 209.142,
-"src": 140.606,
-"dur": 26.188,
-"ch": 3,
-"fade_out": 1.8,
-"fade_in": 0.3
+"name": "study-and-relax",
+"at": 329.924,
+"src": 165.52,
+"dur": 10.898,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "dark-fog",
-"at": 235.83,
+"name": "chill-wave",
+"at": 340.822,
 "src": 0.0,
-"dur": 92.004,
-"ch": 4,
-"fade_out": 0.3,
-"fade_in": 0.8
+"dur": 34.074,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "dark-fog",
-"at": 330.924,
-"src": 92.004,
-"dur": 10.598,
-"ch": 4,
-"fade_out": 1.8,
-"fade_in": 0.3
+"name": "chill-wave",
+"at": 379.496,
+"src": 34.074,
+"dur": 182.948,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "ossuary-6-air",
-"at": 342.022,
-"src": 0.0,
-"dur": 33.974,
-"ch": 5,
-"fade_out": 0.3,
-"fade_in": 0.8
-},
-{
-"name": "ossuary-6-air",
-"at": 383.396,
-"src": 33.974,
-"dur": 76.228,
-"ch": 5,
-"fade_out": 1.8,
-"fade_in": 0.3
-},
-{
-"name": "inspired",
-"at": 460.124,
-"src": 0.0,
-"dur": 105.82,
-"ch": 6,
-"fade_out": 1.8,
-"fade_in": 0.8
-},
-{
-"name": "clean-soul",
-"at": 566.444,
+"name": "too-cool",
+"at": 562.444,
 "src": 0.0,
 "dur": 33.75,
-"ch": 7,
-"fade_out": 0.3,
-"fade_in": 0.8
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 },
 {
-"name": "clean-soul",
-"at": 603.452,
+"name": "too-cool",
+"at": 599.452,
 "src": 33.75,
-"dur": 13.536,
-"ch": 7,
-"fade_out": 1.8,
-"fade_in": 0.3
+"dur": 14.036,
+"fade_in": 0.26666666666666666,
+"fade_out": 0.3333333333333333
 }
 ],
 "trans": [
 {
-"at": 54.336,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 54.136,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 148.214,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 147.614,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 235.83000000000004,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 234.83000000000004,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 342.02200000000016,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 340.8220000000002,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 460.124,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 456.3240000000001,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 566.4439999999997,
-"type": "light_leak",
-"in_f": 6,
-"out_f": 6
+"at": 562.4439999999998,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
 },
 {
-"at": 68.978,
+"at": 54.136,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 171.21,
+"at": 134.396,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 252.315,
+"at": 177.834,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 297.632,
+"at": 268.802,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 404.276,
+"at": 340.822,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 439.488,
+"at": 426.736,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 493.384,
+"at": 492.69,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 526.684,
-"type": "slide_blur",
-"in_f": 4,
-"out_f": 4
-},
-{
-"at": 589.96,
+"at": 562.444,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 }
 ],
 "uses": {
-"40": [
-1.26,
-22.61
+"08": [
+0,
+10.1
+],
+"18": [
+0,
+11.4
 ],
 "37": [
 14.04,
@@ -4940,48 +6606,52 @@
 12.44
 ],
 "31": [
-1.04,
-3.19
-],
-"14": [
-2.11,
-17.16
-],
-"03": [
-0.22,
-18.01
+1.09,
+3.04
 ],
 "17": [
 9.65,
-24.47
+25.69
+],
+"14": [
+1.43,
+19.21
+],
+"19": [
+5.57,
+19.19
 ],
 "S015": [
 20.66,
 36.8
 ],
-"19": [
-4.06,
-23.73
+"42": [
+0.15,
+9.05
 ],
-"32": [
-3.38,
-17.2
-],
-"15": [
+"20": [
 0,
-13.71
-],
-"25": [
-0.2,
-11.24
-],
-"29": [
-1.8,
-14.38
+11.06
 ],
 "41": [
-0.24,
-12.9
+0.0,
+13.62
+],
+"22": [
+0.17,
+7.47
+],
+"25": [
+0,
+11.96
+],
+"11": [
+0.07,
+12.19
+],
+"29": [
+0.59,
+18.0
 ],
 "S014": [
 0,
@@ -4991,101 +6661,93 @@
 0.24,
 16.05
 ],
-"28": [
-0,
-13.82
+"40": [
+3.68,
+15.35
 ],
-"13": [
-0.05,
-16.94
+"39": [
+0,
+16.84
 ],
 "01": [
 0,
 18.64
 ],
-"35": [
-0.68,
-16.56
+"32": [
+2.87,
+18.75
 ],
-"26": [
-4.6,
-17.34
-],
-"08": [
-0.12,
-9.34
-],
-"05": [
-0.45,
-22.94
+"04": [
+0,
+12.64
 ],
 "34": [
-9.05,
-20.55
+7.99,
+23.72
 ],
-"10": [
-0.16,
-17.88
+"05": [
+2.08,
+18.05
 ],
-"39": [
+"09": [
+0.29,
+11.59
+],
+"36": [
+0.75,
+18.47
+],
+"21": [
 0,
-16.96
+17.25
 ],
 "S010": [
 0,
 4.4
 ],
 "23": [
-0.38,
-21.66
+1.32,
+18.86
 ],
-"24": [
+"27": [
 0,
-11.22
+15.43
 ],
-"22": [
-0.0,
-7.98
-],
-"21": [
+"28": [
 0,
-17.06
+17.47
 ],
-"36": [
+"15": [
 0,
-20.96
+14.57
 ],
-"11": [
-0.04,
-12.27
-],
-"18": [
-0,
-11.03
-],
-"20": [
-0,
-11.08
-],
-"04": [
-0,
-12.54
-],
-"42": [
-0.13,
-9.12
-],
-"09": [
-0,
-12.79
-],
-"30": [
-2.37,
-23.21
+"13": [
+0.08,
+16.85
 ],
 "38": [
-8.56,
-28.28
+8.83,
+27.47
+],
+"10": [
+0,
+18.49
+],
+"35": [
+0.13,
+18.22
+],
+"26": [
+3.82,
+19.68
+],
+"03": [
+0.2,
+18.08
+],
+"30": [
+2.7,
+22.22
 ],
 "16": [
 2.85,
@@ -5095,9 +6757,9 @@
 2.61,
 16.27
 ],
-"27": [
+"24": [
 0,
-11.18
+11.22
 ],
 "06": [
 0.13,
