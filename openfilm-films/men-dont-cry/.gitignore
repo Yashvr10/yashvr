@@ -1,8 +1,0 @@
-assets/clips/
-.render/
-*.mp4
-!video/*.mp4
-assets/photos/
-assets/photos169/
-*.log
-*.log
