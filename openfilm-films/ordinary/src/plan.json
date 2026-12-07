@@ -1,17 +1,11 @@
 {
 "fps": 30,
-"end": 657.05,
+"end": 640.9140000000002,
 "slow": {
-"10": 0.929,
-"07": 0.905,
-"04": 0.962,
-"21": 0.989,
-"17": 0.946,
-"14": 0.944,
-"25": 0.946,
-"06": 0.944,
-"28": 0.944,
-"31": 0.978
+"05": 0.944,
+"17": 0.921,
+"25": 0.979,
+"28": 0.973
 },
 "items": [
 {
@@ -36,7 +30,7 @@
 "id": "cd90a4e32d1",
 "text": "What do you plan to do if this whole dream of yours doesn't work out?",
 "at": 16.8,
-"dur": 6.0,
+"dur": 4.776,
 "big": null,
 "red": false,
 "where": 1
@@ -47,8 +41,8 @@
 "k": 1,
 "id": "ccb82377032",
 "text": "He didn't even pause.",
-"at": 23.65,
-"dur": 1.6,
+"at": 22.426000000000002,
+"dur": 2.064,
 "big": null,
 "red": false,
 "where": 1
@@ -59,8 +53,8 @@
 "k": 2,
 "id": "cfc2438df15",
 "text": "That doesn't even enter my consciousness.",
-"at": 25.65,
-"dur": 2.4,
+"at": 24.89,
+"dur": 2.856,
 "big": null,
 "red": false,
 "where": 1
@@ -71,8 +65,8 @@
 "k": 3,
 "id": "ca8a1b32c84",
 "text": "Most of us couldn't answer like that.",
-"at": 28.9,
-"dur": 2.8,
+"at": 28.596,
+"dur": 2.016,
 "big": null,
 "red": false,
 "where": 1
@@ -83,8 +77,8 @@
 "k": 4,
 "id": "cf00e4f885e",
 "text": "For most of us, that question is the one we spend our lives avoiding.",
-"at": 32.1,
-"dur": 5.6,
+"at": 31.012,
+"dur": 4.44,
 "big": null,
 "red": false,
 "where": 2
@@ -95,8 +89,8 @@
 "k": 5,
 "id": "cabb0b3acd1",
 "text": "Because underneath it is a fear almost nobody says out loud.",
-"at": 38.1,
-"dur": 4.4,
+"at": 35.852000000000004,
+"dur": 3.984,
 "big": null,
 "red": false,
 "where": 2
@@ -107,8 +101,8 @@
 "k": 6,
 "id": "c580d89633b",
 "text": "What if it doesn't work out, and I end up ordinary?",
-"at": 42.900000000000006,
-"dur": 4.4,
+"at": 40.236000000000004,
+"dur": 3.192,
 "big": null,
 "red": false,
 "where": 2
@@ -119,8 +113,8 @@
 "k": 7,
 "id": "c8767cbb6bd",
 "text": "What if I live, and die, and nobody ever remembers I was here?",
-"at": 47.7,
-"dur": 5.2,
+"at": 43.828,
+"dur": 3.984,
 "big": null,
 "red": false,
 "where": 2
@@ -131,8 +125,8 @@
 "k": 8,
 "id": "c29a9702764",
 "text": "So this video is built around one question.",
-"at": 53.75,
-"dur": 3.2,
+"at": 48.662000000000006,
+"dur": 2.88,
 "big": null,
 "red": false,
 "where": 2
@@ -143,8 +137,8 @@
 "k": 9,
 "id": "ca7515dab49",
 "text": "How does a man get to the point where failure doesn't even enter his mind?",
-"at": 57.35,
-"dur": 6.0,
+"at": 51.94200000000001,
+"dur": 4.872,
 "big": null,
 "red": false,
 "where": 2
@@ -155,8 +149,8 @@
 "k": 10,
 "id": "c36878fc9f3",
 "text": "And what is he afraid of, before he gets there?",
-"at": 63.75,
-"dur": 4.0,
+"at": 57.214000000000006,
+"dur": 3.096,
 "big": null,
 "red": false,
 "where": 2
@@ -164,7 +158,7 @@
 {
 "kind": "chapter",
 "ch": 2,
-"at": 69.19999999999999,
+"at": 61.760000000000005,
 "title": "nothing to report."
 },
 {
@@ -173,8 +167,8 @@
 "k": 0,
 "id": "cd714f13a97",
 "text": "Around a hundred billion people have lived on this planet.",
-"at": 70.6,
-"dur": 4.0,
+"at": 63.160000000000004,
+"dur": 3.912,
 "big": null,
 "red": false,
 "where": 3
@@ -185,8 +179,8 @@
 "k": 1,
 "id": "c4a501898ad",
 "text": "Most of them left no name behind.",
-"at": 75.0,
-"dur": 2.8,
+"at": 67.47200000000001,
+"dur": 2.4,
 "big": null,
 "red": false,
 "where": 3
@@ -197,8 +191,8 @@
 "k": 2,
 "id": "c8c9fcbb8ae",
 "text": "No grave anyone visits.",
-"at": 78.2,
-"dur": 1.6,
+"at": 70.272,
+"dur": 2.04,
 "big": null,
 "red": false,
 "where": 3
@@ -209,8 +203,8 @@
 "k": 3,
 "id": "c2e48ea4792",
 "text": "No story anyone tells.",
-"at": 80.2,
-"dur": 1.6,
+"at": 72.712,
+"dur": 1.992,
 "big": null,
 "red": false,
 "where": 3
@@ -221,8 +215,8 @@
 "k": 4,
 "id": "c346bed5ed7",
 "text": "Now think about a man at his cousin's wedding.",
-"at": 82.65,
-"dur": 3.6,
+"at": 75.554,
+"dur": 3.12,
 "big": null,
 "red": false,
 "where": 4
@@ -233,8 +227,8 @@
 "k": 5,
 "id": "cb6b64d371e",
 "text": "An old uncle he barely knows asks him a softer version of that interviewer's question.",
-"at": 87.10000000000001,
-"dur": 6.0,
+"at": 79.524,
+"dur": 5.712,
 "big": null,
 "red": false,
 "where": 4
@@ -245,8 +239,8 @@
 "k": 6,
 "id": "c6b0beda007",
 "text": "So, what are you doing these days?",
-"at": 93.50000000000001,
-"dur": 2.8,
+"at": 85.636,
+"dur": 2.472,
 "big": null,
 "red": false,
 "where": 4
@@ -257,8 +251,8 @@
 "k": 7,
 "id": "cd5f0077a3d",
 "text": "And he hears himself answer.",
-"at": 96.70000000000002,
-"dur": 2.0,
+"at": 88.508,
+"dur": 2.232,
 "big": null,
 "red": false,
 "where": 4
@@ -269,8 +263,8 @@
 "k": 8,
 "id": "c9ee78a704d",
 "text": "The job.",
-"at": 99.10000000000002,
-"dur": 0.8,
+"at": 91.14,
+"dur": 1.248,
 "big": null,
 "red": false,
 "where": 4
@@ -281,8 +275,8 @@
 "k": 9,
 "id": "ca550bf98fd",
 "text": "The city.",
-"at": 100.30000000000003,
-"dur": 0.8,
+"at": 92.788,
+"dur": 1.584,
 "big": null,
 "red": false,
 "where": 4
@@ -293,8 +287,8 @@
 "k": 10,
 "id": "c3da8975c1e",
 "text": "Nothing to report.",
-"at": 101.50000000000003,
-"dur": 1.2,
+"at": 94.77199999999999,
+"dur": 1.944,
 "big": null,
 "red": false,
 "where": 4
@@ -305,8 +299,8 @@
 "k": 11,
 "id": "cd41886c89b",
 "text": "The uncle nods politely, and his eyes are already drifting to someone more interesting across the room.",
-"at": 103.10000000000002,
-"dur": 6.8,
+"at": 97.11599999999999,
+"dur": 6.648,
 "big": null,
 "red": false,
 "where": 4
@@ -317,8 +311,8 @@
 "k": 12,
 "id": "ca4de361166",
 "text": "It lasts three seconds.",
-"at": 110.75000000000003,
-"dur": 1.6,
+"at": 104.61399999999999,
+"dur": 2.16,
 "big": null,
 "red": false,
 "where": 4
@@ -329,8 +323,8 @@
 "k": 13,
 "id": "c027addaee4",
 "text": "But on the drive home, the fear finally says itself.",
-"at": 112.75000000000003,
-"dur": 4.0,
+"at": 107.17399999999999,
+"dur": 3.36,
 "big": null,
 "red": false,
 "where": 5
@@ -341,8 +335,8 @@
 "k": 14,
 "id": "ceaac9905b8",
 "text": "What if this is it?",
-"at": 117.65000000000003,
-"dur": 2.0,
+"at": 111.434,
+"dur": 1.92,
 "big": null,
 "red": true,
 "where": 5
@@ -353,8 +347,8 @@
 "k": 15,
 "id": "c8e90a44cee",
 "text": "What if I'm just ordinary?",
-"at": 120.35000000000004,
-"dur": 2.0,
+"at": 114.054,
+"dur": 2.208,
 "big": "just ordinary",
 "red": false,
 "where": 5
@@ -365,8 +359,8 @@
 "k": 16,
 "id": "c24c4cf7df4",
 "text": "The strange thing is, almost everyone secretly believes they're not.",
-"at": 123.35000000000004,
-"dur": 4.0,
+"at": 117.262,
+"dur": 4.584,
 "big": null,
 "red": false,
 "where": 6
@@ -377,8 +371,8 @@
 "k": 17,
 "id": "c69fc651963",
 "text": "In nineteen eighty-one, the psychologist Ola Svenson asked students to rate their own driving skill.",
-"at": 127.75000000000004,
-"dur": 6.0,
+"at": 122.246,
+"dur": 6.624,
 "big": null,
 "red": false,
 "where": 6
@@ -389,8 +383,8 @@
 "k": 18,
 "id": "c101ed80faf",
 "text": "Among the American students, about ninety-three percent put themselves in the top half.",
-"at": 134.15000000000003,
-"dur": 5.2,
+"at": 129.26999999999998,
+"dur": 5.88,
 "big": null,
 "red": false,
 "where": 6
@@ -401,8 +395,8 @@
 "k": 19,
 "id": "c3df6a1ec0e",
 "text": "That's impossible.",
-"at": 139.75000000000003,
-"dur": 0.8,
+"at": 135.54999999999998,
+"dur": 1.896,
 "big": null,
 "red": false,
 "where": 6
@@ -413,8 +407,8 @@
 "k": 20,
 "id": "c73c134ac68",
 "text": "Half of any group has to be below the middle.",
-"at": 140.95000000000002,
-"dur": 4.0,
+"at": 137.84599999999998,
+"dur": 2.928,
 "big": null,
 "red": false,
 "where": 6
@@ -425,8 +419,8 @@
 "k": 21,
 "id": "c7e09d0ed86",
 "text": "But deep down, each of us expects to be the exception.",
-"at": 145.35000000000002,
-"dur": 4.4,
+"at": 141.17399999999998,
+"dur": 3.504,
 "big": null,
 "red": false,
 "where": 6
@@ -437,8 +431,8 @@
 "k": 22,
 "id": "c03edd200da",
 "text": "And then, as Leon Festinger described back in the nineteen fifties, we judge ourselves by comparing with others.",
-"at": 150.60000000000002,
-"dur": 7.2,
+"at": 145.528,
+"dur": 7.488,
 "big": null,
 "red": false,
 "where": 7
@@ -449,8 +443,8 @@
 "k": 23,
 "id": "ce05021e6e8",
 "text": "Only now, the others are the best moments of millions of strangers, every night, on a screen in your hand.",
-"at": 158.20000000000002,
-"dur": 8.0,
+"at": 153.416,
+"dur": 6.888,
 "big": null,
 "red": false,
 "where": 7
@@ -461,8 +455,8 @@
 "k": 24,
 "id": "c38b4f58ee9",
 "text": "Next to that, any normal life looks like failure.",
-"at": 166.60000000000002,
-"dur": 3.6,
+"at": 160.704,
+"dur": 3.336,
 "big": null,
 "red": false,
 "where": 7
@@ -470,7 +464,7 @@
 {
 "kind": "chapter",
 "ch": 3,
-"at": 171.65,
+"at": 165.49,
 "title": "running from ordinary."
 },
 {
@@ -479,8 +473,8 @@
 "k": 0,
 "id": "cf24135ebea",
 "text": "So our man decides he wants what the man in that interview has.",
-"at": 173.05,
-"dur": 5.2,
+"at": 166.89000000000001,
+"dur": 4.08,
 "big": null,
 "red": false,
 "where": 8
@@ -491,8 +485,8 @@
 "k": 1,
 "id": "c92a6dbce5d",
 "text": "Greatness.",
-"at": 178.65,
-"dur": 0.4,
+"at": 171.37,
+"dur": 1.704,
 "big": null,
 "red": false,
 "where": 8
@@ -503,8 +497,8 @@
 "k": 2,
 "id": "c8052351df4",
 "text": "But there's a difference between them that he can't see yet.",
-"at": 179.9,
-"dur": 4.4,
+"at": 173.924,
+"dur": 3.744,
 "big": null,
 "red": false,
 "where": 8
@@ -515,8 +509,8 @@
 "k": 3,
 "id": "c85ea43eda3",
 "text": "The anthropologist Ernest Becker won a Pulitzer Prize for a book called The Denial of Death.",
-"at": 185.15,
-"dur": 6.4,
+"at": 178.518,
+"dur": 6.168,
 "big": null,
 "red": false,
 "where": 8
@@ -527,8 +521,8 @@
 "k": 4,
 "id": "c5036fd8eba",
 "text": "His argument was that humans are the only animals who know they're going to die, and we can't bear it.",
-"at": 191.95000000000002,
-"dur": 8.0,
+"at": 185.086,
+"dur": 6.576,
 "big": null,
 "red": false,
 "where": 8
@@ -539,8 +533,8 @@
 "k": 5,
 "id": "c8405ebc9a8",
 "text": "So we build what he called immortality projects.",
-"at": 200.35000000000002,
-"dur": 3.2,
+"at": 192.062,
+"dur": 3.336,
 "big": null,
 "red": false,
 "where": 8
@@ -551,8 +545,8 @@
 "k": 6,
 "id": "cd1a9c48fc6",
 "text": "Ways to matter.",
-"at": 203.95000000000002,
-"dur": 1.2,
+"at": 195.798,
+"dur": 1.656,
 "big": null,
 "red": false,
 "where": 8
@@ -563,8 +557,8 @@
 "k": 7,
 "id": "ccc9f748a17",
 "text": "Ways to leave a mark that outlasts us.",
-"at": 205.55,
-"dur": 3.2,
+"at": 197.854,
+"dur": 2.664,
 "big": null,
 "red": false,
 "where": 8
@@ -575,8 +569,8 @@
 "k": 8,
 "id": "c64225a0d59",
 "text": "Seen that way, a lot of ambition isn't really about greatness at all.",
-"at": 209.60000000000002,
-"dur": 5.2,
+"at": 201.36800000000002,
+"dur": 4.296,
 "big": null,
 "red": false,
 "where": 8
@@ -587,8 +581,8 @@
 "k": 9,
 "id": "cb1b268d150",
 "text": "It's about escape.",
-"at": 215.20000000000002,
-"dur": 1.2,
+"at": 206.06400000000002,
+"dur": 1.56,
 "big": "escape",
 "red": false,
 "where": 8
@@ -599,8 +593,8 @@
 "k": 10,
 "id": "ca3bbd1f0e9",
 "text": "Escape from being forgettable.",
-"at": 217.4,
-"dur": 1.6,
+"at": 208.62400000000002,
+"dur": 2.28,
 "big": null,
 "red": false,
 "where": 8
@@ -611,8 +605,8 @@
 "k": 11,
 "id": "c4b26e4c11a",
 "text": "The man in the interview is running toward something he loves.",
-"at": 219.85,
-"dur": 4.4,
+"at": 211.75400000000002,
+"dur": 4.128,
 "big": null,
 "red": false,
 "where": 9
@@ -623,8 +617,8 @@
 "k": 12,
 "id": "c7ecc689672",
 "text": "Our man is running away from something he fears.",
-"at": 224.65,
-"dur": 3.6,
+"at": 216.282,
+"dur": 3.192,
 "big": "running away",
 "red": false,
 "where": 9
@@ -635,8 +629,8 @@
 "k": 13,
 "id": "c7509fde34a",
 "text": "From the outside, they look exactly the same.",
-"at": 229.25,
-"dur": 3.2,
+"at": 220.47400000000002,
+"dur": 3.096,
 "big": null,
 "red": false,
 "where": 9
@@ -647,8 +641,8 @@
 "k": 14,
 "id": "c0a0c0bd1ad",
 "text": "Same hunger.",
-"at": 232.85,
-"dur": 0.8,
+"at": 223.97000000000003,
+"dur": 1.776,
 "big": null,
 "red": false,
 "where": 9
@@ -659,8 +653,8 @@
 "k": 15,
 "id": "cae3fc6aebf",
 "text": "Same big words.",
-"at": 234.04999999999998,
-"dur": 1.2,
+"at": 226.14600000000002,
+"dur": 1.848,
 "big": null,
 "red": false,
 "where": 9
@@ -671,8 +665,8 @@
 "k": 16,
 "id": "cf772f03c54",
 "text": "But a man who's running away will always hear that question.",
-"at": 236.1,
-"dur": 4.4,
+"at": 228.84400000000002,
+"dur": 4.032,
 "big": null,
 "red": false,
 "where": 9
@@ -683,8 +677,8 @@
 "k": 17,
 "id": "c1956452127",
 "text": "What if it doesn't work out?",
-"at": 240.9,
-"dur": 2.4,
+"at": 233.276,
+"dur": 2.184,
 "big": null,
 "red": false,
 "where": 9
@@ -695,8 +689,8 @@
 "k": 18,
 "id": "c6a18c002b3",
 "text": "Because for him, not working out means being sent back to the thing he's running from.",
-"at": 243.70000000000002,
-"dur": 6.4,
+"at": 235.86,
+"dur": 5.568,
 "big": null,
 "red": false,
 "where": 9
@@ -704,7 +698,7 @@
 {
 "kind": "chapter",
 "ch": 4,
-"at": 251.55,
+"at": 242.87800000000001,
 "title": "the chase."
 },
 {
@@ -713,8 +707,8 @@
 "k": 0,
 "id": "c0e39e004d5",
 "text": "So he decides he won't be ordinary.",
-"at": 252.95000000000002,
-"dur": 2.8,
+"at": 244.27800000000002,
+"dur": 2.208,
 "big": null,
 "red": false,
 "where": 10
@@ -725,8 +719,8 @@
 "k": 1,
 "id": "c40c0319e1d",
 "text": "He quits the job.",
-"at": 256.6,
-"dur": 1.6,
+"at": 247.336,
+"dur": 1.728,
 "big": null,
 "red": false,
 "where": 10
@@ -737,8 +731,8 @@
 "k": 2,
 "id": "c54f74f8fcf",
 "text": "He starts a business.",
-"at": 258.6,
-"dur": 1.6,
+"at": 249.464,
+"dur": 2.04,
 "big": null,
 "red": false,
 "where": 10
@@ -749,8 +743,8 @@
 "k": 3,
 "id": "c9dd166c938",
 "text": "Two months later, it isn't growing fast enough, so he starts a channel instead.",
-"at": 260.6,
-"dur": 5.6,
+"at": 251.904,
+"dur": 4.944,
 "big": null,
 "red": false,
 "where": 10
@@ -761,8 +755,8 @@
 "k": 4,
 "id": "c1410dfdd5f",
 "text": "Then he learns to trade, because someone online made a fortune doing it.",
-"at": 266.6,
-"dur": 5.2,
+"at": 257.248,
+"dur": 4.464,
 "big": null,
 "red": false,
 "where": 10
@@ -773,8 +767,8 @@
 "k": 5,
 "id": "ced34285520",
 "text": "Then a new idea, then another.",
-"at": 272.20000000000005,
-"dur": 2.4,
+"at": 262.11199999999997,
+"dur": 2.304,
 "big": null,
 "red": false,
 "where": 10
@@ -785,8 +779,8 @@
 "k": 6,
 "id": "cedc146cb21",
 "text": "Every project starts with fire.",
-"at": 275.45000000000005,
-"dur": 2.0,
+"at": 265.26599999999996,
+"dur": 2.136,
 "big": null,
 "red": false,
 "where": 10
@@ -797,8 +791,8 @@
 "k": 7,
 "id": "c91bd313747",
 "text": "Every project dies the moment it starts to feel normal.",
-"at": 277.85,
-"dur": 4.0,
+"at": 267.80199999999996,
+"dur": 3.6,
 "big": null,
 "red": false,
 "where": 10
@@ -809,8 +803,8 @@
 "k": 8,
 "id": "c0657f60eea",
 "text": "Because the work of anything real is mostly normal.",
-"at": 282.25,
-"dur": 3.6,
+"at": 271.80199999999996,
+"dur": 3.384,
 "big": null,
 "red": false,
 "where": 10
@@ -821,8 +815,8 @@
 "k": 9,
 "id": "c49259bc90b",
 "text": "Boring emails.",
-"at": 286.25,
-"dur": 0.8,
+"at": 275.58599999999996,
+"dur": 1.848,
 "big": null,
 "red": false,
 "where": 10
@@ -833,8 +827,8 @@
 "k": 10,
 "id": "cccddcf679c",
 "text": "Slow progress.",
-"at": 287.45,
-"dur": 0.8,
+"at": 277.83399999999995,
+"dur": 1.632,
 "big": null,
 "red": false,
 "where": 10
@@ -845,8 +839,8 @@
 "k": 11,
 "id": "c8fea9b7b7d",
 "text": "Days where nothing happens.",
-"at": 288.65,
-"dur": 1.6,
+"at": 279.86599999999993,
+"dur": 1.872,
 "big": null,
 "red": false,
 "where": 10
@@ -857,8 +851,8 @@
 "k": 12,
 "id": "cf4835490b7",
 "text": "And every time it gets slow, the question comes back.",
-"at": 291.09999999999997,
-"dur": 4.0,
+"at": 282.5879999999999,
+"dur": 3.432,
 "big": null,
 "red": false,
 "where": 10
@@ -869,8 +863,8 @@
 "k": 13,
 "id": "c22bd3b4248",
 "text": "What if this doesn't work out?",
-"at": 295.49999999999994,
-"dur": 2.4,
+"at": 286.4199999999999,
+"dur": 2.16,
 "big": null,
 "red": false,
 "where": 10
@@ -881,8 +875,8 @@
 "k": 14,
 "id": "c7be7f77a77",
 "text": "And every time, he answers it the same way.",
-"at": 298.29999999999995,
-"dur": 3.6,
+"at": 288.9799999999999,
+"dur": 2.784,
 "big": null,
 "red": false,
 "where": 10
@@ -893,8 +887,8 @@
 "k": 15,
 "id": "cf0d6456524",
 "text": "He quits before it can fail.",
-"at": 302.79999999999995,
-"dur": 2.4,
+"at": 292.66399999999993,
+"dur": 2.184,
 "big": "quits",
 "red": true,
 "where": 10
@@ -905,8 +899,8 @@
 "k": 16,
 "id": "c68d3fe9b32",
 "text": "A year later, he has five unfinished things and no savings.",
-"at": 306.49999999999994,
-"dur": 4.4,
+"at": 296.1479999999999,
+"dur": 3.72,
 "big": null,
 "red": false,
 "where": 11
@@ -917,8 +911,8 @@
 "k": 17,
 "id": "cfeebc06c61",
 "text": "He avoids old friends, because they ask what he's working on now, and he's tired of a new answer every time.",
-"at": 311.29999999999995,
-"dur": 8.4,
+"at": 300.2679999999999,
+"dur": 6.48,
 "big": null,
 "red": false,
 "where": 11
@@ -929,8 +923,8 @@
 "k": 18,
 "id": "cc3ff27ad52",
 "text": "That's the trap.",
-"at": 320.54999999999995,
-"dur": 1.2,
+"at": 307.5979999999999,
+"dur": 1.872,
 "big": null,
 "red": false,
 "where": 11
@@ -941,8 +935,8 @@
 "k": 19,
 "id": "ca3eb619298",
 "text": "The fear of being ordinary made him unable to do anything long enough to become good at it.",
-"at": 322.15,
-"dur": 7.2,
+"at": 309.8699999999999,
+"dur": 5.832,
 "big": null,
 "red": false,
 "where": 11
@@ -953,8 +947,8 @@
 "k": 20,
 "id": "cb1e431c2a5",
 "text": "Because becoming good at anything means spending a long stretch of time being ordinary at it first.",
-"at": 329.75,
-"dur": 6.8,
+"at": 316.1019999999999,
+"dur": 6.408,
 "big": null,
 "red": false,
 "where": 11
@@ -965,8 +959,8 @@
 "k": 21,
 "id": "c2b6804ef41",
 "text": "And that was the one thing he couldn't stand.",
-"at": 336.95,
-"dur": 3.6,
+"at": 322.9099999999999,
+"dur": 2.664,
 "big": null,
 "red": false,
 "where": 11
@@ -974,7 +968,7 @@
 {
 "kind": "chapter",
 "ch": 5,
-"at": 342.0,
+"at": 327.02399999999994,
 "title": "everyone is forgotten."
 },
 {
@@ -983,8 +977,8 @@
 "k": 0,
 "id": "cf21bc45b3f",
 "text": "The way out came from the most powerful man in the world, two thousand years ago.",
-"at": 343.4,
-"dur": 6.4,
+"at": 328.4239999999999,
+"dur": 5.28,
 "big": null,
 "red": false,
 "where": 12
@@ -995,8 +989,8 @@
 "k": 1,
 "id": "c2ef40d8b90",
 "text": "Marcus Aurelius ruled the Roman Empire.",
-"at": 350.65,
-"dur": 2.4,
+"at": 334.5539999999999,
+"dur": 2.664,
 "big": null,
 "red": false,
 "where": 12
@@ -1007,8 +1001,8 @@
 "k": 2,
 "id": "ca955931463",
 "text": "If anyone had escaped being ordinary, it was him.",
-"at": 353.45,
-"dur": 3.6,
+"at": 337.61799999999994,
+"dur": 3.312,
 "big": null,
 "red": false,
 "where": 12
@@ -1019,8 +1013,8 @@
 "k": 3,
 "id": "c35c7b3735f",
 "text": "And yet in his private journal, he kept reminding himself of something humbling.",
-"at": 357.45,
-"dur": 5.2,
+"at": 341.3299999999999,
+"dur": 5.376,
 "big": null,
 "red": false,
 "where": 12
@@ -1031,8 +1025,8 @@
 "k": 4,
 "id": "c0520f0ec60",
 "text": "Soon you will have forgotten everything, he wrote, and soon everything will have forgotten you.",
-"at": 363.05,
-"dur": 6.0,
+"at": 347.10599999999994,
+"dur": 5.712,
 "big": null,
 "red": false,
 "where": 12
@@ -1043,8 +1037,8 @@
 "k": 5,
 "id": "c09eb4082a4",
 "text": "He listed famous names from a few generations before him, and pointed out that they were already half forgotten.",
-"at": 369.45,
-"dur": 7.6,
+"at": 353.21799999999996,
+"dur": 7.464,
 "big": null,
 "red": false,
 "where": 12
@@ -1055,8 +1049,8 @@
 "k": 6,
 "id": "c257f2a7257",
 "text": "Even emperors are forgotten.",
-"at": 378.4,
-"dur": 1.6,
+"at": 362.032,
+"dur": 2.28,
 "big": "forgotten",
 "red": true,
 "where": 12
@@ -1067,8 +1061,8 @@
 "k": 7,
 "id": "c5ff1a3160c",
 "text": "Being remembered was never the prize.",
-"at": 381.29999999999995,
-"dur": 2.4,
+"at": 365.61199999999997,
+"dur": 2.616,
 "big": null,
 "red": false,
 "where": 12
@@ -1079,8 +1073,8 @@
 "k": 8,
 "id": "cec0b08fda9",
 "text": "Nobody gets to keep it.",
-"at": 384.09999999999997,
-"dur": 2.0,
+"at": 368.628,
+"dur": 2.136,
 "big": null,
 "red": false,
 "where": 12
@@ -1091,8 +1085,8 @@
 "k": 9,
 "id": "cf3b063aef0",
 "text": "And strangely, that's freedom.",
-"at": 386.95,
-"dur": 1.6,
+"at": 371.614,
+"dur": 2.16,
 "big": null,
 "red": false,
 "where": 12
@@ -1103,8 +1097,8 @@
 "k": 10,
 "id": "c9b3c5baf38",
 "text": "If everyone is forgotten in the end, then you don't have to escape anything.",
-"at": 388.95,
-"dur": 5.6,
+"at": 374.174,
+"dur": 5.016,
 "big": null,
 "red": false,
 "where": 12
@@ -1115,8 +1109,8 @@
 "k": 11,
 "id": "c87c3218bbc",
 "text": "The only thing left that matters is how you actually live the days you have.",
-"at": 394.95,
-"dur": 6.0,
+"at": 379.59,
+"dur": 5.088,
 "big": null,
 "red": false,
 "where": 12
@@ -1127,8 +1121,8 @@
 "k": 12,
 "id": "cf46756e05b",
 "text": "Anthony Bourdain understood that.",
-"at": 401.8,
-"dur": 1.6,
+"at": 385.52799999999996,
+"dur": 2.496,
 "big": null,
 "red": false,
 "where": 13
@@ -1139,8 +1133,8 @@
 "k": 13,
 "id": "ce0997110bc",
 "text": "For more than twenty years, he was an ordinary cook in hot, loud kitchens.",
-"at": 403.8,
-"dur": 5.6,
+"at": 388.424,
+"dur": 4.848,
 "big": null,
 "red": false,
 "where": 13
@@ -1151,8 +1145,8 @@
 "k": 14,
 "id": "c83e0339d02",
 "text": "He was forty-three when his book Kitchen Confidential made him famous.",
-"at": 409.8,
-"dur": 4.4,
+"at": 393.67199999999997,
+"dur": 4.68,
 "big": null,
 "red": false,
 "where": 13
@@ -1163,8 +1157,8 @@
 "k": 15,
 "id": "c751f99a70f",
 "text": "And here's the advice he gave.",
-"at": 414.6,
-"dur": 2.4,
+"at": 398.75199999999995,
+"dur": 2.208,
 "big": null,
 "red": false,
 "where": 13
@@ -1175,7 +1169,7 @@
 "clip": "S024",
 "a": 0.0,
 "b": 22.6,
-"at": 418.15000000000003,
+"at": 402.10999999999996,
 "dur": 22.6
 },
 {
@@ -1184,8 +1178,8 @@
 "k": 16,
 "id": "cb26ed388d3",
 "text": "There's no happy ending.",
-"at": 441.25000000000006,
-"dur": 1.6,
+"at": 425.21,
+"dur": 2.112,
 "big": "no happy ending",
 "red": false,
 "where": 13
@@ -1196,8 +1190,8 @@
 "k": 17,
 "id": "c0601ceec28",
 "text": "No finish line where you're finally special enough.",
-"at": 443.8500000000001,
-"dur": 3.2,
+"at": 428.322,
+"dur": 3.432,
 "big": null,
 "red": false,
 "where": 13
@@ -1208,8 +1202,8 @@
 "k": 18,
 "id": "c5598ddd478",
 "text": "There's only the life itself.",
-"at": 447.4500000000001,
-"dur": 2.0,
+"at": 432.154,
+"dur": 2.256,
 "big": null,
 "red": false,
 "where": 13
@@ -1220,8 +1214,8 @@
 "k": 19,
 "id": "cc34d857a95",
 "text": "Bourdain didn't skip the ordinary part to get to the remarkable one.",
-"at": 449.8500000000001,
-"dur": 4.8,
+"at": 434.81,
+"dur": 4.464,
 "big": null,
 "red": false,
 "where": 13
@@ -1232,8 +1226,8 @@
 "k": 20,
 "id": "c5f09b3cff7",
 "text": "The ordinary part was where the remarkable one came from.",
-"at": 455.05000000000007,
-"dur": 4.0,
+"at": 439.674,
+"dur": 3.816,
 "big": null,
 "red": false,
 "where": 13
@@ -1241,7 +1235,7 @@
 {
 "kind": "chapter",
 "ch": 6,
-"at": 460.5000000000001,
+"at": 444.94,
 "title": "why it never enters his mind."
 },
 {
@@ -1250,8 +1244,8 @@
 "k": 0,
 "id": "c621343f918",
 "text": "So now go back to the man in the interview.",
-"at": 461.9000000000001,
-"dur": 4.0,
+"at": 446.34,
+"dur": 2.856,
 "big": null,
 "red": false,
 "where": 14
@@ -1262,8 +1256,8 @@
 "k": 1,
 "id": "c312804b97d",
 "text": "Why doesn't failure enter his consciousness?",
-"at": 466.30000000000007,
-"dur": 2.4,
+"at": 449.59599999999995,
+"dur": 2.976,
 "big": null,
 "red": false,
 "where": 14
@@ -1274,8 +1268,8 @@
 "k": 2,
 "id": "cd9c09a26f6",
 "text": "Not because he's sure he'll win.",
-"at": 469.55000000000007,
-"dur": 2.4,
+"at": 453.42199999999997,
+"dur": 2.352,
 "big": null,
 "red": false,
 "where": 14
@@ -1286,8 +1280,8 @@
 "k": 3,
 "id": "c9729bb0c86",
 "text": "Nobody can be sure of that.",
-"at": 472.3500000000001,
-"dur": 2.4,
+"at": 456.174,
+"dur": 2.208,
 "big": null,
 "red": false,
 "where": 14
@@ -1298,8 +1292,8 @@
 "k": 4,
 "id": "c8dc4e10ff2",
 "text": "It's because he isn't betting on an outcome.",
-"at": 475.1500000000001,
-"dur": 3.2,
+"at": 458.782,
+"dur": 2.976,
 "big": null,
 "red": false,
 "where": 14
@@ -1310,8 +1304,8 @@
 "k": 5,
 "id": "cd40e07fac8",
 "text": "The pursuit itself is who he is.",
-"at": 478.7500000000001,
-"dur": 2.8,
+"at": 462.15799999999996,
+"dur": 2.352,
 "big": null,
 "red": false,
 "where": 14
@@ -1322,8 +1316,8 @@
 "k": 6,
 "id": "c6563a401ba",
 "text": "If one plan doesn't work out, he's still a man in pursuit of greatness the next morning.",
-"at": 481.9500000000001,
-"dur": 6.8,
+"at": 464.90999999999997,
+"dur": 5.616,
 "big": null,
 "red": false,
 "where": 14
@@ -1334,8 +1328,8 @@
 "k": 7,
 "id": "c7402146784",
 "text": "There's no version of failure that sends him back, because he was never running from anything.",
-"at": 489.1500000000001,
-"dur": 6.4,
+"at": 470.926,
+"dur": 6.216,
 "big": null,
 "red": false,
 "where": 14
@@ -1346,8 +1340,8 @@
 "k": 8,
 "id": "c379360003b",
 "text": "Brian Tracy put the same idea into a rule.",
-"at": 496.4000000000001,
-"dur": 3.6,
+"at": 477.99199999999996,
+"dur": 2.712,
 "big": null,
 "red": false,
 "where": 14
@@ -1358,7 +1352,7 @@
 "clip": "S001",
 "a": 0.0,
 "b": 16.2,
-"at": 501.1500000000001,
+"at": 481.854,
 "dur": 16.2
 },
 {
@@ -1367,8 +1361,8 @@
 "k": 9,
 "id": "c399770adac",
 "text": "So this time, our man does something that looks completely ordinary.",
-"at": 517.8500000000001,
-"dur": 4.4,
+"at": 498.554,
+"dur": 4.56,
 "big": null,
 "red": false,
 "where": 15
@@ -1379,8 +1373,8 @@
 "k": 10,
 "id": "c9f11537169",
 "text": "He picks one thing.",
-"at": 522.6500000000001,
-"dur": 1.6,
+"at": 503.51399999999995,
+"dur": 2.016,
 "big": null,
 "red": false,
 "where": 15
@@ -1391,8 +1385,8 @@
 "k": 11,
 "id": "ccd9f40363d",
 "text": "And he stays.",
-"at": 524.6500000000001,
-"dur": 1.2,
+"at": 505.92999999999995,
+"dur": 1.632,
 "big": null,
 "red": false,
 "where": 15
@@ -1403,8 +1397,8 @@
 "k": 12,
 "id": "c845fd7460a",
 "text": "He stops comparing his chapter one with other people's chapter twenty.",
-"at": 526.7,
-"dur": 4.4,
+"at": 508.412,
+"dur": 4.776,
 "big": null,
 "red": false,
 "where": 15
@@ -1415,8 +1409,8 @@
 "k": 13,
 "id": "c504874cf4a",
 "text": "The only fair question is: am I better than I was last month?",
-"at": 531.5,
-"dur": 5.2,
+"at": 513.588,
+"dur": 3.864,
 "big": null,
 "red": false,
 "where": 15
@@ -1427,8 +1421,8 @@
 "k": 14,
 "id": "cfdaafb8d26",
 "text": "He makes peace with boring.",
-"at": 537.55,
-"dur": 2.0,
+"at": 518.302,
+"dur": 2.208,
 "big": null,
 "red": false,
 "where": 15
@@ -1439,8 +1433,8 @@
 "k": 15,
 "id": "cec93030b65",
 "text": "The dull part is the work.",
-"at": 539.9499999999999,
-"dur": 2.4,
+"at": 520.91,
+"dur": 2.064,
 "big": null,
 "red": false,
 "where": 15
@@ -1451,8 +1445,8 @@
 "k": 16,
 "id": "c586b35e8bb",
 "text": "Nobody becomes great at the exciting parts.",
-"at": 542.7499999999999,
-"dur": 2.8,
+"at": 523.374,
+"dur": 3.024,
 "big": null,
 "red": false,
 "where": 15
@@ -1463,8 +1457,8 @@
 "k": 17,
 "id": "cdc35ca90b5",
 "text": "And he stops trying to be remembered, and starts trying to be useful.",
-"at": 546.3999999999999,
-"dur": 5.2,
+"at": 527.248,
+"dur": 4.608,
 "big": null,
 "red": false,
 "where": 15
@@ -1475,8 +1469,8 @@
 "k": 18,
 "id": "c9a870a1eb7",
 "text": "To one customer.",
-"at": 551.9999999999999,
-"dur": 1.2,
+"at": 532.2560000000001,
+"dur": 2.016,
 "big": null,
 "red": false,
 "where": 15
@@ -1487,8 +1481,8 @@
 "k": 19,
 "id": "ce78183a6c0",
 "text": "One reader.",
-"at": 553.5999999999999,
-"dur": 0.8,
+"at": 534.6720000000001,
+"dur": 1.824,
 "big": null,
 "red": false,
 "where": 15
@@ -1499,8 +1493,8 @@
 "k": 20,
 "id": "c746ccd9017",
 "text": "One person.",
-"at": 554.8,
-"dur": 0.8,
+"at": 536.8960000000002,
+"dur": 1.8,
 "big": null,
 "red": false,
 "where": 15
@@ -1511,8 +1505,8 @@
 "k": 21,
 "id": "c7b13884724",
 "text": "For a long time, his life looks more ordinary than ever.",
-"at": 556.4499999999999,
-"dur": 4.4,
+"at": 539.5460000000002,
+"dur": 3.696,
 "big": null,
 "red": false,
 "where": 16
@@ -1523,8 +1517,8 @@
 "k": 22,
 "id": "c4885b6b080",
 "text": "He gets up.",
-"at": 561.2499999999999,
-"dur": 1.2,
+"at": 543.6420000000002,
+"dur": 1.68,
 "big": null,
 "red": false,
 "where": 16
@@ -1535,8 +1529,8 @@
 "k": 23,
 "id": "cf6fdd3ce42",
 "text": "He does the work.",
-"at": 562.8499999999999,
-"dur": 1.6,
+"at": 545.7220000000002,
+"dur": 1.32,
 "big": null,
 "red": false,
 "where": 16
@@ -1547,8 +1541,8 @@
 "k": 24,
 "id": "cf8c68b9d03",
 "text": "He goes to bed.",
-"at": 564.8499999999999,
-"dur": 1.6,
+"at": 547.4420000000002,
+"dur": 1.752,
 "big": null,
 "red": false,
 "where": 16
@@ -1559,8 +1553,8 @@
 "k": 25,
 "id": "c1696d443db",
 "text": "Nobody claps.",
-"at": 566.8499999999999,
-"dur": 0.8,
+"at": 549.5940000000003,
+"dur": 1.8,
 "big": null,
 "red": false,
 "where": 16
@@ -1571,8 +1565,8 @@
 "k": 26,
 "id": "cd6ee08fc11",
 "text": "But something is building underneath.",
-"at": 568.05,
-"dur": 2.0,
+"at": 551.7940000000003,
+"dur": 2.616,
 "big": null,
 "red": false,
 "where": 16
@@ -1583,8 +1577,8 @@
 "k": 27,
 "id": "c14becceb93",
 "text": "After a year, he's better at one thing than almost everyone he knows.",
-"at": 570.4499999999999,
-"dur": 5.2,
+"at": 554.8100000000003,
+"dur": 4.512,
 "big": null,
 "red": false,
 "where": 16
@@ -1595,8 +1589,8 @@
 "k": 28,
 "id": "c0a993a0ff0",
 "text": "He didn't escape ordinary.",
-"at": 576.05,
-"dur": 1.6,
+"at": 559.7220000000003,
+"dur": 2.16,
 "big": null,
 "red": false,
 "where": 16
@@ -1607,8 +1601,8 @@
 "k": 29,
 "id": "c96699ee78c",
 "text": "He went straight through it.",
-"at": 578.05,
-"dur": 2.0,
+"at": 562.2820000000003,
+"dur": 2.256,
 "big": "straight through it",
 "red": false,
 "where": 16
@@ -1616,7 +1610,7 @@
 {
 "kind": "chapter",
 "ch": 7,
-"at": 581.65,
+"at": 566.1380000000003,
 "title": "the answer."
 },
 {
@@ -1625,8 +1619,8 @@
 "k": 0,
 "id": "c4451e1c512",
 "text": "A year later, there's another wedding.",
-"at": 583.05,
-"dur": 2.4,
+"at": 567.5380000000002,
+"dur": 2.664,
 "big": null,
 "red": false,
 "where": 17
@@ -1637,8 +1631,8 @@
 "k": 1,
 "id": "c29272f4e1a",
 "text": "The same old uncle.",
-"at": 585.8499999999999,
-"dur": 1.6,
+"at": 570.6020000000002,
+"dur": 1.992,
 "big": null,
 "red": false,
 "where": 17
@@ -1649,8 +1643,8 @@
 "k": 2,
 "id": "c639cbc258f",
 "text": "The same question.",
-"at": 587.8499999999999,
-"dur": 1.2,
+"at": 572.9940000000003,
+"dur": 1.968,
 "big": null,
 "red": false,
 "where": 17
@@ -1661,8 +1655,8 @@
 "k": 3,
 "id": "c6b0beda007",
 "text": "So, what are you doing these days?",
-"at": 589.4499999999999,
-"dur": 2.8,
+"at": 575.3620000000003,
+"dur": 2.472,
 "big": null,
 "red": false,
 "where": 17
@@ -1673,8 +1667,8 @@
 "k": 4,
 "id": "c49ba8f99ce",
 "text": "This time, he tells him.",
-"at": 593.0999999999999,
-"dur": 2.0,
+"at": 578.6840000000003,
+"dur": 2.208,
 "big": null,
 "red": false,
 "where": 17
@@ -1685,8 +1679,8 @@
 "k": 5,
 "id": "c9091211cf2",
 "text": "Not with big words.",
-"at": 595.4999999999999,
-"dur": 1.6,
+"at": 581.2920000000003,
+"dur": 1.944,
 "big": null,
 "red": false,
 "where": 17
@@ -1697,8 +1691,8 @@
 "k": 6,
 "id": "ced1a23eb28",
 "text": "Just the work, and how much he loves it.",
-"at": 597.4999999999999,
-"dur": 3.6,
+"at": 583.6360000000003,
+"dur": 2.616,
 "big": null,
 "red": false,
 "where": 17
@@ -1709,8 +1703,8 @@
 "k": 7,
 "id": "c97babc12b4",
 "text": "And the uncle, a little curious now, asks the question from the interview.",
-"at": 601.9499999999999,
-"dur": 5.2,
+"at": 587.1020000000003,
+"dur": 4.896,
 "big": null,
 "red": false,
 "where": 17
@@ -1721,8 +1715,8 @@
 "k": 8,
 "id": "c4c87326798",
 "text": "And what if it doesn't work out?",
-"at": 607.55,
-"dur": 2.8,
+"at": 592.3980000000004,
+"dur": 2.256,
 "big": null,
 "red": false,
 "where": 17
@@ -1733,8 +1727,8 @@
 "k": 9,
 "id": "c5d491cab14",
 "text": "He smiles.",
-"at": 611.1999999999999,
-"dur": 0.8,
+"at": 595.5040000000004,
+"dur": 1.632,
 "big": null,
 "red": false,
 "where": 17
@@ -1745,8 +1739,8 @@
 "k": 10,
 "id": "c70823b126f",
 "text": "Because for the first time, he understands the answer.",
-"at": 612.4,
-"dur": 3.6,
+"at": 597.5360000000004,
+"dur": 3.528,
 "big": null,
 "red": false,
 "where": 18
@@ -1757,8 +1751,8 @@
 "k": 11,
 "id": "c2c6680c784",
 "text": "It doesn't even enter his mind.",
-"at": 616.85,
-"dur": 2.4,
+"at": 601.9140000000004,
+"dur": 2.184,
 "big": null,
 "red": false,
 "where": 18
@@ -1769,8 +1763,8 @@
 "k": 12,
 "id": "cef31ed3010",
 "text": "Not because he can't fail.",
-"at": 619.65,
-"dur": 2.0,
+"at": 604.4980000000004,
+"dur": 2.112,
 "big": null,
 "red": false,
 "where": 18
@@ -1781,8 +1775,8 @@
 "k": 13,
 "id": "c816d3c9bc1",
 "text": "Because there's nothing left he's running from.",
-"at": 622.05,
-"dur": 2.8,
+"at": 607.0100000000003,
+"dur": 2.52,
 "big": "nothing left",
 "red": false,
 "where": 18
@@ -1793,8 +1787,8 @@
 "k": 14,
 "id": "c6c86869479",
 "text": "Being ordinary was never the danger.",
-"at": 626.3499999999999,
-"dur": 2.4,
+"at": 611.0300000000003,
+"dur": 2.592,
 "big": null,
 "red": true,
 "where": 18
@@ -1805,8 +1799,8 @@
 "k": 15,
 "id": "cc7b36509e4",
 "text": "Being so afraid of it that you never stayed with anything long enough to become great, that was the danger.",
-"at": 629.4499999999999,
-"dur": 8.0,
+"at": 614.3220000000003,
+"dur": 6.912,
 "big": null,
 "red": false,
 "where": 18
@@ -1817,8 +1811,8 @@
 "k": 16,
 "id": "c30a472c184",
 "text": "Extraordinary isn't something you are.",
-"at": 638.3,
-"dur": 2.0,
+"at": 622.0840000000003,
+"dur": 2.664,
 "big": null,
 "red": false,
 "where": 18
@@ -1829,8 +1823,8 @@
 "k": 17,
 "id": "c8be8f16a67",
 "text": "It's ordinary days, done well, for longer than anyone else is willing to.",
-"at": 640.6999999999999,
-"dur": 5.2,
+"at": 625.1480000000003,
+"dur": 5.016,
 "big": "ordinary days, done well",
 "red": false,
 "where": 18
@@ -1841,8 +1835,8 @@
 "k": 18,
 "id": "c18a3ea2b7d",
 "text": "Write in the comments the dream you're chasing.",
-"at": 646.9,
-"dur": 3.2,
+"at": 631.1640000000002,
+"dur": 3.192,
 "big": null,
 "red": false,
 "where": 18
@@ -1853,8 +1847,8 @@
 "k": 19,
 "id": "c1e7bff6c4e",
 "text": "And under it, write \"doesn't enter my mind\".",
-"at": 650.5,
-"dur": 3.2,
+"at": 634.7560000000002,
+"dur": 2.808,
 "big": null,
 "red": false,
 "where": 18
@@ -1871,285 +1865,285 @@
 },
 {
 "clip": "16",
-"src": 9.733,
+"src": 9.923,
 "at": 15.4,
-"dur": 10.25,
+"dur": 9.49,
 "pool": 1
 },
 {
 "clip": "19",
-"src": 2.265,
-"at": 25.65,
-"dur": 6.45,
+"src": 2.347,
+"at": 24.89,
+"dur": 6.122,
 "pool": 1
 },
 {
 "clip": "22",
-"src": 0.378,
-"at": 32.1,
-"dur": 21.65,
+"src": 0.557,
+"at": 31.012,
+"dur": 20.93,
 "pool": 2
 },
 {
 "clip": "10",
-"src": 0.102,
-"at": 53.75,
-"dur": 15.45,
+"src": 1.228,
+"at": 51.942,
+"dur": 9.818,
 "pool": 2
 },
 {
 "clip": "12",
-"src": 8.895,
-"at": 69.2,
-"dur": 13.45,
+"src": 8.809,
+"at": 61.76,
+"dur": 13.794,
 "pool": 3
 },
 {
-"clip": "07",
-"src": 0.103,
-"at": 82.65,
-"dur": 16.45,
+"clip": "09",
+"src": 0.307,
+"at": 75.554,
+"dur": 21.562,
 "pool": 4
 },
 {
 "clip": "04",
-"src": 0.096,
-"at": 99.1,
-"dur": 13.65,
+"src": 0.86,
+"at": 97.116,
+"dur": 10.058,
 "pool": 4
 },
 {
 "clip": "13",
-"src": 2.125,
-"at": 112.75,
-"dur": 4.8,
+"src": 2.285,
+"at": 107.174,
+"dur": 4.16,
 "pool": 5
 },
 {
 "clip": "08",
-"src": 19.775,
-"at": 120.0,
-"dur": 30.6,
+"src": 19.469,
+"at": 113.704,
+"dur": 31.824,
 "pool": 6
 },
 {
 "clip": "30",
-"src": 0.525,
-"at": 150.6,
-"dur": 16.0,
+"src": 0.731,
+"at": 145.528,
+"dur": 15.176,
 "pool": 7
 },
 {
 "clip": "26",
-"src": 2.83,
-"at": 166.6,
-"dur": 5.05,
+"src": 2.896,
+"at": 160.704,
+"dur": 4.786,
 "pool": 7
 },
 {
 "clip": "11",
 "src": 0.05,
-"at": 171.65,
+"at": 165.49,
 "dur": 10.3,
 "pool": 8
 },
 {
 "clip": "11",
 "src": 10.65,
-"at": 181.95,
-"dur": 10.0,
+"at": 175.79,
+"dur": 9.296,
 "pool": 8
 },
 {
 "clip": "05",
-"src": 6.65,
-"at": 191.95,
-"dur": 1.1,
+"src": 7.044,
+"at": 185.086,
+"dur": 1.166,
 "pool": 8
 },
 {
 "clip": "05",
-"src": 9.35,
-"at": 193.05,
-"dur": 18.779,
+"src": 9.905,
+"at": 186.252,
+"dur": 19.812,
 "pool": 8
 },
 {
 "clip": "21",
-"src": 0.085,
-"at": 211.829,
-"dur": 8.021,
+"src": 0.645,
+"at": 206.064,
+"dur": 5.69,
 "pool": 8
 },
 {
 "clip": "03",
 "src": 0.05,
-"at": 219.85,
+"at": 211.754,
 "dur": 18.8,
 "pool": 9
 },
 {
 "clip": "03",
 "src": 21.05,
-"at": 238.65,
-"dur": 12.9,
+"at": 230.554,
+"dur": 12.324,
 "pool": 9
 },
 {
 "clip": "17",
-"src": 0.102,
-"at": 251.55,
-"dur": 18.726,
+"src": 0.105,
+"at": 242.878,
+"dur": 19.234,
 "pool": 10
 },
 {
 "clip": "14",
-"src": 0.103,
-"at": 270.276,
-"dur": 17.174,
+"src": 0.22,
+"at": 262.112,
+"dur": 15.722,
 "pool": 10
 },
 {
 "clip": "25",
-"src": 0.098,
-"at": 287.45,
-"dur": 15.25,
+"src": 0.095,
+"at": 277.834,
+"dur": 14.73,
 "pool": 10
 },
 {
 "clip": "06",
-"src": 0.104,
-"at": 305.55,
-"dur": 18.759,
+"src": 0.857,
+"at": 295.198,
+"dur": 14.672,
 "pool": 11
 },
 {
 "clip": "28",
-"src": 0.101,
-"at": 324.309,
-"dur": 17.691,
+"src": 0.1,
+"at": 309.87,
+"dur": 17.154,
 "pool": 11
 },
 {
 "clip": "24",
-"src": 11.783,
-"at": 342.0,
-"dur": 36.3,
+"src": 12.13,
+"at": 327.024,
+"dur": 34.908,
 "pool": 12
 },
 {
 "clip": "31",
-"src": 0.051,
-"at": 380.35,
-"dur": 7.873,
+"src": 0.05,
+"at": 364.662,
+"dur": 7.7,
 "pool": 12
 },
 {
 "clip": "31",
-"src": 8.364,
-"at": 388.223,
-"dur": 13.577,
+"src": 8.18,
+"at": 372.362,
+"dur": 13.166,
 "pool": 12
 },
 {
 "clip": "02",
-"src": 0.217,
-"at": 401.8,
-"dur": 16.35,
+"src": 0.16,
+"at": 385.528,
+"dur": 16.582,
 "pool": 13
 },
 {
 "clip": "S024",
 "src": 0.0,
-"at": 418.15000000000003,
+"at": 402.10999999999996,
 "dur": 22.6,
 "pool": "speech",
 "speech": true
 },
 {
 "clip": "20",
-"src": 1.852,
-"at": 440.75,
-"dur": 19.75,
+"src": 1.732,
+"at": 424.71,
+"dur": 20.23,
 "pool": 13
 },
 {
 "clip": "23",
-"src": 0.493,
-"at": 460.5,
-"dur": 40.65,
+"src": 1.427,
+"at": 444.94,
+"dur": 36.914,
 "pool": 14
 },
 {
 "clip": "S001",
 "src": 0.0,
-"at": 501.1500000000001,
+"at": 481.854,
 "dur": 16.2,
 "pool": "speech",
 "speech": true
 },
 {
 "clip": "29",
-"src": 6.128,
-"at": 517.35,
-"dur": 39.1,
+"src": 5.529,
+"at": 498.054,
+"dur": 41.492,
 "pool": 15
 },
 {
 "clip": "27",
-"src": 1.347,
-"at": 556.45,
-"dur": 25.2,
+"src": 0.999,
+"at": 539.546,
+"dur": 26.592,
 "pool": 16
 },
 {
 "clip": "15",
-"src": 0.475,
-"at": 581.65,
-"dur": 25.9,
+"src": 0.385,
+"at": 566.138,
+"dur": 26.26,
 "pool": 17
 },
 {
-"clip": "09",
-"src": 4.485,
-"at": 607.55,
-"dur": 4.85,
+"clip": "07",
+"src": 2.53,
+"at": 592.398,
+"dur": 5.138,
 "pool": 17
 },
 {
 "clip": "01",
-"src": 0.298,
-"at": 612.4,
-"dur": 13.85,
+"src": 0.412,
+"at": 597.536,
+"dur": 13.394,
 "pool": 18
 },
 {
 "clip": "18",
-"src": 1.535,
-"at": 629.1,
-"dur": 27.95,
+"src": 1.787,
+"at": 613.972,
+"dur": 26.942,
 "pool": 18
 }
 ],
 "cards": [
 {
-"at": 117.55000000000004,
-"end": 120.00000000000003,
+"at": 111.334,
+"end": 113.704,
 "color": "#E00000"
 },
 {
-"at": 302.69999999999993,
-"end": 305.54999999999995,
+"at": 292.5639999999999,
+"end": 295.198,
 "color": "#E00000"
 },
 {
-"at": 378.29999999999995,
-"end": 380.35,
+"at": 361.93199999999996,
+"end": 364.662,
 "color": "#E00000"
 },
 {
-"at": 626.2499999999999,
-"end": 629.0999999999999,
+"at": 610.9300000000003,
+"end": 613.9720000000003,
 "color": "#E00000"
 }
 ],
@@ -2196,8 +2190,8 @@
 },
 {
 "text": "PART",
-"at": 69.35,
-"end": 69.51,
+"at": 61.91,
+"end": 62.07,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2206,8 +2200,8 @@
 },
 {
 "text": "PART 2:",
-"at": 69.51,
-"end": 69.67,
+"at": 62.07,
+"end": 62.23,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2216,8 +2210,8 @@
 },
 {
 "text": "PART 2: nothing",
-"at": 69.67,
-"end": 69.83,
+"at": 62.23,
+"end": 62.39,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2226,8 +2220,8 @@
 },
 {
 "text": "PART 2: nothing to",
-"at": 69.83,
-"end": 69.99,
+"at": 62.39,
+"end": 62.55,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2236,8 +2230,8 @@
 },
 {
 "text": "PART 2: nothing to report.",
-"at": 69.99,
-"end": 73.2,
+"at": 62.55,
+"end": 65.76,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2246,8 +2240,8 @@
 },
 {
 "text": "PART",
-"at": 171.8,
-"end": 171.96,
+"at": 165.64,
+"end": 165.8,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2256,8 +2250,8 @@
 },
 {
 "text": "PART 3:",
-"at": 171.96,
-"end": 172.12,
+"at": 165.8,
+"end": 165.96,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2266,8 +2260,8 @@
 },
 {
 "text": "PART 3: running",
-"at": 172.12,
-"end": 172.28,
+"at": 165.96,
+"end": 166.12,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2276,8 +2270,8 @@
 },
 {
 "text": "PART 3: running from",
-"at": 172.28,
-"end": 172.44,
+"at": 166.12,
+"end": 166.28,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2286,8 +2280,8 @@
 },
 {
 "text": "PART 3: running from ordinary.",
-"at": 172.44,
-"end": 175.65,
+"at": 166.28,
+"end": 169.49,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2296,8 +2290,8 @@
 },
 {
 "text": "PART",
-"at": 251.7,
-"end": 251.86,
+"at": 243.028,
+"end": 243.188,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2306,8 +2300,8 @@
 },
 {
 "text": "PART 4:",
-"at": 251.86,
-"end": 252.02,
+"at": 243.188,
+"end": 243.348,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2316,8 +2310,8 @@
 },
 {
 "text": "PART 4: the",
-"at": 252.02,
-"end": 252.18,
+"at": 243.348,
+"end": 243.508,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2326,8 +2320,8 @@
 },
 {
 "text": "PART 4: the chase.",
-"at": 252.18,
-"end": 255.55,
+"at": 243.508,
+"end": 246.878,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2336,8 +2330,8 @@
 },
 {
 "text": "PART",
-"at": 342.15,
-"end": 342.31,
+"at": 327.174,
+"end": 327.334,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2346,8 +2340,8 @@
 },
 {
 "text": "PART 5:",
-"at": 342.31,
-"end": 342.47,
+"at": 327.334,
+"end": 327.494,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2356,8 +2350,8 @@
 },
 {
 "text": "PART 5: everyone",
-"at": 342.47,
-"end": 342.63,
+"at": 327.494,
+"end": 327.654,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2366,8 +2360,8 @@
 },
 {
 "text": "PART 5: everyone is",
-"at": 342.63,
-"end": 342.79,
+"at": 327.654,
+"end": 327.814,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2376,8 +2370,8 @@
 },
 {
 "text": "PART 5: everyone is forgotten.",
-"at": 342.79,
-"end": 346.0,
+"at": 327.814,
+"end": 331.024,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2386,8 +2380,8 @@
 },
 {
 "text": "PART",
-"at": 460.65,
-"end": 460.81,
+"at": 445.09,
+"end": 445.25,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2396,8 +2390,8 @@
 },
 {
 "text": "PART 6:",
-"at": 460.81,
-"end": 460.97,
+"at": 445.25,
+"end": 445.41,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2406,8 +2400,8 @@
 },
 {
 "text": "PART 6: why",
-"at": 460.97,
-"end": 461.13,
+"at": 445.41,
+"end": 445.57,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2416,8 +2410,8 @@
 },
 {
 "text": "PART 6: why it",
-"at": 461.13,
-"end": 461.29,
+"at": 445.57,
+"end": 445.73,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2426,8 +2420,8 @@
 },
 {
 "text": "PART 6: why it never",
-"at": 461.29,
-"end": 461.45,
+"at": 445.73,
+"end": 445.89,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2436,8 +2430,8 @@
 },
 {
 "text": "PART 6: why it never enters",
-"at": 461.45,
-"end": 461.61,
+"at": 445.89,
+"end": 446.05,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2446,8 +2440,8 @@
 },
 {
 "text": "PART 6: why it never enters his",
-"at": 461.61,
-"end": 461.77,
+"at": 446.05,
+"end": 446.21,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2456,8 +2450,8 @@
 },
 {
 "text": "PART 6: why it never enters his mind.",
-"at": 461.77,
-"end": 464.5,
+"at": 446.21,
+"end": 448.94,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2466,8 +2460,8 @@
 },
 {
 "text": "PART",
-"at": 581.8,
-"end": 581.96,
+"at": 566.288,
+"end": 566.448,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2476,8 +2470,8 @@
 },
 {
 "text": "PART 7:",
-"at": 581.96,
-"end": 582.12,
+"at": 566.448,
+"end": 566.608,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2486,8 +2480,8 @@
 },
 {
 "text": "PART 7: the",
-"at": 582.12,
-"end": 582.28,
+"at": 566.608,
+"end": 566.768,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2496,8 +2490,8 @@
 },
 {
 "text": "PART 7: the answer.",
-"at": 582.28,
-"end": 585.65,
+"at": 566.768,
+"end": 570.138,
 "style": "part",
 "x": -880,
 "y": 60,
@@ -2506,8 +2500,8 @@
 },
 {
 "text": "he",
-"at": 23.65,
-"end": 24.05,
+"at": 22.536,
+"end": 23.036,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2516,8 +2510,8 @@
 },
 {
 "text": "he didn't",
-"at": 24.05,
-"end": 24.45,
+"at": 23.036,
+"end": 23.216,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2526,8 +2520,8 @@
 },
 {
 "text": "he didn't even",
-"at": 24.45,
-"end": 24.85,
+"at": 23.216,
+"end": 23.436,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2536,8 +2530,8 @@
 },
 {
 "text": "he didn't even pause",
-"at": 24.85,
-"end": 25.5,
+"at": 23.436,
+"end": 24.74,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2546,8 +2540,8 @@
 },
 {
 "text": "that",
-"at": 25.65,
-"end": 26.05,
+"at": 24.94,
+"end": 25.42,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2556,8 +2550,8 @@
 },
 {
 "text": "that doesn't",
-"at": 26.05,
-"end": 26.45,
+"at": 25.42,
+"end": 25.76,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2566,8 +2560,8 @@
 },
 {
 "text": "that doesn't even",
-"at": 26.45,
-"end": 26.85,
+"at": 25.76,
+"end": 25.94,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2576,8 +2570,8 @@
 },
 {
 "text": "that doesn't even enter",
-"at": 26.85,
-"end": 27.25,
+"at": 25.94,
+"end": 26.26,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2586,8 +2580,8 @@
 },
 {
 "text": "that doesn't even enter my",
-"at": 27.25,
-"end": 27.65,
+"at": 26.26,
+"end": 26.46,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2596,8 +2590,8 @@
 },
 {
 "text": "that doesn't even enter my consciousness",
-"at": 27.65,
-"end": 28.3,
+"at": 26.46,
+"end": 27.996,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2606,8 +2600,8 @@
 },
 {
 "text": "no",
-"at": 78.2,
-"end": 78.6,
+"at": 70.272,
+"end": 70.612,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2616,8 +2610,8 @@
 },
 {
 "text": "no grave",
-"at": 78.6,
-"end": 79.0,
+"at": 70.612,
+"end": 70.852,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2626,8 +2620,8 @@
 },
 {
 "text": "no grave anyone",
-"at": 79.0,
-"end": 79.4,
+"at": 70.852,
+"end": 71.232,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2636,8 +2630,8 @@
 },
 {
 "text": "no grave anyone visits",
-"at": 79.4,
-"end": 80.05,
+"at": 71.232,
+"end": 72.562,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2646,8 +2640,8 @@
 },
 {
 "text": "no",
-"at": 80.2,
-"end": 80.6,
+"at": 72.712,
+"end": 72.912,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -2656,8 +2650,8 @@
 },
 {
 "text": "no story",
-"at": 80.6,
-"end": 81.0,
+"at": 72.912,
+"end": 73.312,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -2666,8 +2660,8 @@
 },
 {
 "text": "no story anyone",
-"at": 81.0,
-"end": 81.4,
+"at": 73.312,
+"end": 73.692,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -2676,8 +2670,8 @@
 },
 {
 "text": "no story anyone tells",
-"at": 81.4,
-"end": 82.05,
+"at": 73.692,
+"end": 74.954,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -2686,8 +2680,8 @@
 },
 {
 "text": "and",
-"at": 96.7,
-"end": 97.1,
+"at": 88.528,
+"end": 89.028,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -2696,8 +2690,8 @@
 },
 {
 "text": "and he",
-"at": 97.1,
-"end": 97.5,
+"at": 89.028,
+"end": 89.148,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -2706,8 +2700,8 @@
 },
 {
 "text": "and he hears",
-"at": 97.5,
-"end": 97.9,
+"at": 89.148,
+"end": 89.408,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -2716,8 +2710,8 @@
 },
 {
 "text": "and he hears himself",
-"at": 97.9,
-"end": 98.3,
+"at": 89.408,
+"end": 89.768,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -2726,8 +2720,8 @@
 },
 {
 "text": "and he hears himself answer",
-"at": 98.3,
-"end": 98.95,
+"at": 89.768,
+"end": 90.99,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -2736,8 +2730,8 @@
 },
 {
 "text": "the",
-"at": 99.1,
-"end": 99.5,
+"at": 91.14,
+"end": 91.38,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -2746,8 +2740,8 @@
 },
 {
 "text": "the job",
-"at": 99.5,
-"end": 100.15,
+"at": 91.38,
+"end": 92.638,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -2756,8 +2750,8 @@
 },
 {
 "text": "the",
-"at": 100.3,
-"end": 100.7,
+"at": 92.898,
+"end": 93.378,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -2766,8 +2760,8 @@
 },
 {
 "text": "the city",
-"at": 100.7,
-"end": 101.35,
+"at": 93.378,
+"end": 94.622,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -2776,8 +2770,8 @@
 },
 {
 "text": "nothing",
-"at": 101.5,
-"end": 101.9,
+"at": 94.772,
+"end": 95.412,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2786,8 +2780,8 @@
 },
 {
 "text": "nothing to",
-"at": 101.9,
-"end": 102.3,
+"at": 95.412,
+"end": 95.632,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2796,8 +2790,8 @@
 },
 {
 "text": "nothing to report",
-"at": 102.3,
-"end": 102.95,
+"at": 95.632,
+"end": 96.966,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -2806,8 +2800,8 @@
 },
 {
 "text": "it",
-"at": 110.75,
-"end": 111.15,
+"at": 104.614,
+"end": 104.934,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2816,8 +2810,8 @@
 },
 {
 "text": "it lasts",
-"at": 111.15,
-"end": 111.55,
+"at": 104.934,
+"end": 105.214,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2826,8 +2820,8 @@
 },
 {
 "text": "it lasts three",
-"at": 111.55,
-"end": 111.95,
+"at": 105.214,
+"end": 105.714,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2836,8 +2830,8 @@
 },
 {
 "text": "it lasts three seconds",
-"at": 111.95,
-"end": 112.6,
+"at": 105.714,
+"end": 107.024,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -2846,8 +2840,8 @@
 },
 {
 "text": "what",
-"at": 117.65,
-"end": 118.05,
+"at": 111.434,
+"end": 111.934,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -2856,8 +2850,8 @@
 },
 {
 "text": "what if",
-"at": 118.05,
-"end": 118.45,
+"at": 111.934,
+"end": 112.094,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -2866,8 +2860,8 @@
 },
 {
 "text": "what if this",
-"at": 118.45,
-"end": 118.85,
+"at": 112.094,
+"end": 112.374,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -2876,8 +2870,8 @@
 },
 {
 "text": "what if this is",
-"at": 118.85,
-"end": 119.25,
+"at": 112.374,
+"end": 112.574,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -2886,8 +2880,8 @@
 },
 {
 "text": "what if this is it?",
-"at": 119.25,
-"end": 120.0,
+"at": 112.574,
+"end": 113.704,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -2896,8 +2890,8 @@
 },
 {
 "text": "just",
-"at": 121.55,
-"end": 121.95,
+"at": 114.674,
+"end": 114.834,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -2906,8 +2900,8 @@
 },
 {
 "text": "just ordinary?",
-"at": 121.95,
-"end": 123.0,
+"at": 114.834,
+"end": 116.912,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -2916,8 +2910,8 @@
 },
 {
 "text": "that's",
-"at": 139.75,
-"end": 140.15,
+"at": 135.69,
+"end": 136.35,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2926,8 +2920,8 @@
 },
 {
 "text": "that's impossible",
-"at": 140.15,
-"end": 140.8,
+"at": 136.35,
+"end": 137.696,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -2936,8 +2930,8 @@
 },
 {
 "text": "greatness",
-"at": 178.65,
-"end": 179.3,
+"at": 171.58,
+"end": 173.324,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -2946,8 +2940,8 @@
 },
 {
 "text": "ways",
-"at": 203.95,
-"end": 204.35,
+"at": 195.798,
+"end": 196.458,
 "style": "serif",
 "x": 0,
 "y": 360,
@@ -2956,8 +2950,8 @@
 },
 {
 "text": "ways to",
-"at": 204.35,
-"end": 204.75,
+"at": 196.458,
+"end": 196.578,
 "style": "serif",
 "x": 0,
 "y": 360,
@@ -2966,8 +2960,8 @@
 },
 {
 "text": "ways to matter",
-"at": 204.75,
-"end": 205.4,
+"at": 196.578,
+"end": 197.704,
 "style": "serif",
 "x": 0,
 "y": 360,
@@ -2976,8 +2970,8 @@
 },
 {
 "text": "escape",
-"at": 216.0,
-"end": 217.05,
+"at": 206.464,
+"end": 208.274,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -2986,8 +2980,8 @@
 },
 {
 "text": "escape",
-"at": 217.4,
-"end": 217.8,
+"at": 208.624,
+"end": 209.164,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -2996,8 +2990,8 @@
 },
 {
 "text": "escape from",
-"at": 217.8,
-"end": 218.2,
+"at": 209.164,
+"end": 209.404,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3006,8 +3000,8 @@
 },
 {
 "text": "escape from being",
-"at": 218.2,
-"end": 218.6,
+"at": 209.404,
+"end": 209.644,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3016,8 +3010,8 @@
 },
 {
 "text": "escape from being forgettable",
-"at": 218.6,
-"end": 219.25,
+"at": 209.644,
+"end": 211.154,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3026,8 +3020,8 @@
 },
 {
 "text": "running",
-"at": 225.85,
-"end": 226.25,
+"at": 217.282,
+"end": 217.502,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -3036,8 +3030,8 @@
 },
 {
 "text": "running away",
-"at": 226.25,
-"end": 228.9,
+"at": 217.502,
+"end": 220.124,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -3046,8 +3040,8 @@
 },
 {
 "text": "same",
-"at": 232.85,
-"end": 233.25,
+"at": 224.31,
+"end": 224.85,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3056,8 +3050,8 @@
 },
 {
 "text": "same hunger",
-"at": 233.25,
-"end": 233.9,
+"at": 224.85,
+"end": 225.996,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3066,8 +3060,8 @@
 },
 {
 "text": "same",
-"at": 234.05,
-"end": 234.45,
+"at": 226.146,
+"end": 226.566,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3076,8 +3070,8 @@
 },
 {
 "text": "same big",
-"at": 234.45,
-"end": 234.85,
+"at": 226.566,
+"end": 226.946,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3086,8 +3080,8 @@
 },
 {
 "text": "same big words",
-"at": 234.85,
-"end": 235.5,
+"at": 226.946,
+"end": 228.244,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3096,8 +3090,8 @@
 },
 {
 "text": "what",
-"at": 240.9,
-"end": 241.3,
+"at": 233.276,
+"end": 233.716,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3106,8 +3100,8 @@
 },
 {
 "text": "what if",
-"at": 241.3,
-"end": 241.7,
+"at": 233.716,
+"end": 233.856,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3116,8 +3110,8 @@
 },
 {
 "text": "what if it",
-"at": 241.7,
-"end": 242.1,
+"at": 233.856,
+"end": 233.976,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3126,8 +3120,8 @@
 },
 {
 "text": "what if it doesn't",
-"at": 242.1,
-"end": 242.5,
+"at": 233.976,
+"end": 234.376,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3136,8 +3130,8 @@
 },
 {
 "text": "what if it doesn't work",
-"at": 242.5,
-"end": 242.9,
+"at": 234.376,
+"end": 234.576,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3146,8 +3140,8 @@
 },
 {
 "text": "what if it doesn't work out?",
-"at": 242.9,
-"end": 243.55,
+"at": 234.576,
+"end": 235.71,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3156,8 +3150,8 @@
 },
 {
 "text": "he",
-"at": 256.6,
-"end": 257.0,
+"at": 247.336,
+"end": 247.716,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3166,8 +3160,8 @@
 },
 {
 "text": "he quits",
-"at": 257.0,
-"end": 257.4,
+"at": 247.716,
+"end": 248.096,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3176,8 +3170,8 @@
 },
 {
 "text": "he quits the",
-"at": 257.4,
-"end": 257.8,
+"at": 248.096,
+"end": 248.236,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3186,8 +3180,8 @@
 },
 {
 "text": "he quits the job",
-"at": 257.8,
-"end": 258.45,
+"at": 248.236,
+"end": 249.314,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3196,8 +3190,8 @@
 },
 {
 "text": "he",
-"at": 258.6,
-"end": 259.0,
+"at": 249.674,
+"end": 250.154,
 "style": "serif",
 "x": 430,
 "y": 250,
@@ -3206,8 +3200,8 @@
 },
 {
 "text": "he starts",
-"at": 259.0,
-"end": 259.4,
+"at": 250.154,
+"end": 250.434,
 "style": "serif",
 "x": 430,
 "y": 250,
@@ -3216,8 +3210,8 @@
 },
 {
 "text": "he starts a",
-"at": 259.4,
-"end": 259.8,
+"at": 250.434,
+"end": 250.574,
 "style": "serif",
 "x": 430,
 "y": 250,
@@ -3226,8 +3220,8 @@
 },
 {
 "text": "he starts a business",
-"at": 259.8,
-"end": 260.45,
+"at": 250.574,
+"end": 251.754,
 "style": "serif",
 "x": 430,
 "y": 250,
@@ -3236,8 +3230,8 @@
 },
 {
 "text": "then",
-"at": 272.2,
-"end": 272.6,
+"at": 262.112,
+"end": 262.352,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3246,8 +3240,8 @@
 },
 {
 "text": "then a",
-"at": 272.6,
-"end": 273.0,
+"at": 262.352,
+"end": 262.472,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3256,8 +3250,8 @@
 },
 {
 "text": "then a new",
-"at": 273.0,
-"end": 273.4,
+"at": 262.472,
+"end": 262.672,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3266,8 +3260,8 @@
 },
 {
 "text": "then a new idea",
-"at": 273.4,
-"end": 273.8,
+"at": 262.672,
+"end": 263.412,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3276,8 +3270,8 @@
 },
 {
 "text": "then a new idea then",
-"at": 273.8,
-"end": 274.2,
+"at": 263.412,
+"end": 263.552,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3286,8 +3280,8 @@
 },
 {
 "text": "then a new idea then another",
-"at": 274.2,
-"end": 274.85,
+"at": 263.552,
+"end": 264.666,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3296,8 +3290,8 @@
 },
 {
 "text": "every",
-"at": 275.45,
-"end": 275.85,
+"at": 265.266,
+"end": 265.526,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3306,8 +3300,8 @@
 },
 {
 "text": "every project",
-"at": 275.85,
-"end": 276.25,
+"at": 265.526,
+"end": 265.866,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3316,8 +3310,8 @@
 },
 {
 "text": "every project starts",
-"at": 276.25,
-"end": 276.65,
+"at": 265.866,
+"end": 266.266,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3326,8 +3320,8 @@
 },
 {
 "text": "every project starts with",
-"at": 276.65,
-"end": 277.05,
+"at": 266.266,
+"end": 266.546,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3336,8 +3330,8 @@
 },
 {
 "text": "every project starts with fire",
-"at": 277.05,
-"end": 277.7,
+"at": 266.546,
+"end": 267.652,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3346,8 +3340,8 @@
 },
 {
 "text": "boring",
-"at": 286.25,
-"end": 286.65,
+"at": 275.586,
+"end": 276.126,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3356,8 +3350,8 @@
 },
 {
 "text": "boring emails",
-"at": 286.65,
-"end": 287.3,
+"at": 276.126,
+"end": 277.684,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3366,8 +3360,8 @@
 },
 {
 "text": "slow",
-"at": 287.45,
-"end": 287.85,
+"at": 277.834,
+"end": 278.254,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3376,8 +3370,8 @@
 },
 {
 "text": "slow progress",
-"at": 287.85,
-"end": 288.5,
+"at": 278.254,
+"end": 279.716,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3386,8 +3380,8 @@
 },
 {
 "text": "days",
-"at": 288.65,
-"end": 289.05,
+"at": 279.866,
+"end": 280.086,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3396,8 +3390,8 @@
 },
 {
 "text": "days where",
-"at": 289.05,
-"end": 289.45,
+"at": 280.086,
+"end": 280.326,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3406,8 +3400,8 @@
 },
 {
 "text": "days where nothing",
-"at": 289.45,
-"end": 289.85,
+"at": 280.326,
+"end": 280.646,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3416,8 +3410,8 @@
 },
 {
 "text": "days where nothing happens",
-"at": 289.85,
-"end": 290.5,
+"at": 280.646,
+"end": 281.988,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -3426,8 +3420,8 @@
 },
 {
 "text": "what",
-"at": 295.5,
-"end": 295.9,
+"at": 286.42,
+"end": 286.68,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3436,8 +3430,8 @@
 },
 {
 "text": "what if",
-"at": 295.9,
-"end": 296.3,
+"at": 286.68,
+"end": 286.84,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3446,8 +3440,8 @@
 },
 {
 "text": "what if this",
-"at": 296.3,
-"end": 296.7,
+"at": 286.84,
+"end": 287.02,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3456,8 +3450,8 @@
 },
 {
 "text": "what if this doesn't",
-"at": 296.7,
-"end": 297.1,
+"at": 287.02,
+"end": 287.46,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3466,8 +3460,8 @@
 },
 {
 "text": "what if this doesn't work",
-"at": 297.1,
-"end": 297.5,
+"at": 287.46,
+"end": 287.72,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3476,8 +3470,8 @@
 },
 {
 "text": "what if this doesn't work out?",
-"at": 297.5,
-"end": 298.15,
+"at": 287.72,
+"end": 288.83,
 "style": "serif",
 "x": -430,
 "y": -250,
@@ -3486,8 +3480,8 @@
 },
 {
 "text": "he",
-"at": 302.8,
-"end": 303.2,
+"at": 292.664,
+"end": 292.884,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3496,8 +3490,8 @@
 },
 {
 "text": "he quits",
-"at": 303.2,
-"end": 303.6,
+"at": 292.884,
+"end": 293.304,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3506,8 +3500,8 @@
 },
 {
 "text": "he quits before",
-"at": 303.6,
-"end": 304.0,
+"at": 293.304,
+"end": 293.684,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3516,8 +3510,8 @@
 },
 {
 "text": "he quits before it",
-"at": 304.0,
-"end": 304.4,
+"at": 293.684,
+"end": 293.864,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3526,8 +3520,8 @@
 },
 {
 "text": "he quits before it can",
-"at": 304.4,
-"end": 304.8,
+"at": 293.864,
+"end": 293.984,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3536,8 +3530,8 @@
 },
 {
 "text": "he quits before it can fail",
-"at": 304.8,
-"end": 305.55,
+"at": 293.984,
+"end": 295.198,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3546,8 +3540,8 @@
 },
 {
 "text": "that's",
-"at": 320.55,
-"end": 320.95,
+"at": 307.898,
+"end": 308.478,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3556,8 +3550,8 @@
 },
 {
 "text": "that's the",
-"at": 320.95,
-"end": 321.35,
+"at": 308.478,
+"end": 308.578,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3566,8 +3560,8 @@
 },
 {
 "text": "that's the trap",
-"at": 321.35,
-"end": 322.0,
+"at": 308.578,
+"end": 309.72,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3576,8 +3570,8 @@
 },
 {
 "text": "marcus",
-"at": 350.65,
-"end": 351.05,
+"at": 334.554,
+"end": 334.874,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3586,8 +3580,8 @@
 },
 {
 "text": "marcus aurelius",
-"at": 351.05,
-"end": 351.45,
+"at": 334.874,
+"end": 335.454,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3596,8 +3590,8 @@
 },
 {
 "text": "marcus aurelius ruled",
-"at": 351.45,
-"end": 351.85,
+"at": 335.454,
+"end": 335.714,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3606,8 +3600,8 @@
 },
 {
 "text": "marcus aurelius ruled the",
-"at": 351.85,
-"end": 352.25,
+"at": 335.714,
+"end": 335.954,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3616,8 +3610,8 @@
 },
 {
 "text": "marcus aurelius ruled the roman",
-"at": 352.25,
-"end": 352.65,
+"at": 335.954,
+"end": 336.194,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3626,8 +3620,8 @@
 },
 {
 "text": "marcus aurelius ruled the roman empire",
-"at": 352.65,
-"end": 353.3,
+"at": 336.194,
+"end": 337.468,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -3636,8 +3630,8 @@
 },
 {
 "text": "even",
-"at": 378.4,
-"end": 378.8,
+"at": 362.112,
+"end": 362.732,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3646,8 +3640,8 @@
 },
 {
 "text": "even emperors",
-"at": 378.8,
-"end": 379.2,
+"at": 362.732,
+"end": 363.232,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3656,8 +3650,8 @@
 },
 {
 "text": "even emperors are",
-"at": 379.2,
-"end": 379.6,
+"at": 363.232,
+"end": 363.352,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3666,8 +3660,8 @@
 },
 {
 "text": "even emperors are forgotten",
-"at": 379.6,
-"end": 380.35,
+"at": 363.352,
+"end": 364.662,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -3676,8 +3670,8 @@
 },
 {
 "text": "being",
-"at": 381.3,
-"end": 381.7,
+"at": 365.612,
+"end": 365.872,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3686,8 +3680,8 @@
 },
 {
 "text": "being remembered",
-"at": 381.7,
-"end": 382.1,
+"at": 365.872,
+"end": 366.392,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3696,8 +3690,8 @@
 },
 {
 "text": "being remembered was",
-"at": 382.1,
-"end": 382.5,
+"at": 366.392,
+"end": 366.672,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3706,8 +3700,8 @@
 },
 {
 "text": "being remembered was never",
-"at": 382.5,
-"end": 382.9,
+"at": 366.672,
+"end": 366.972,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3716,8 +3710,8 @@
 },
 {
 "text": "being remembered was never the",
-"at": 382.9,
-"end": 383.3,
+"at": 366.972,
+"end": 367.172,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3726,8 +3720,8 @@
 },
 {
 "text": "being remembered was never the prize",
-"at": 383.3,
-"end": 383.95,
+"at": 367.172,
+"end": 368.478,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -3736,8 +3730,8 @@
 },
 {
 "text": "nobody",
-"at": 384.1,
-"end": 384.5,
+"at": 368.678,
+"end": 369.358,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3746,8 +3740,8 @@
 },
 {
 "text": "nobody gets",
-"at": 384.5,
-"end": 384.9,
+"at": 369.358,
+"end": 369.578,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3756,8 +3750,8 @@
 },
 {
 "text": "nobody gets to",
-"at": 384.9,
-"end": 385.3,
+"at": 369.578,
+"end": 369.778,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3766,8 +3760,8 @@
 },
 {
 "text": "nobody gets to keep",
-"at": 385.3,
-"end": 385.7,
+"at": 369.778,
+"end": 370.038,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3776,8 +3770,8 @@
 },
 {
 "text": "nobody gets to keep it",
-"at": 385.7,
-"end": 386.35,
+"at": 370.038,
+"end": 371.014,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -3786,8 +3780,8 @@
 },
 {
 "text": "and",
-"at": 386.95,
-"end": 387.35,
+"at": 371.614,
+"end": 371.774,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3796,8 +3790,8 @@
 },
 {
 "text": "and strangely",
-"at": 387.35,
-"end": 387.75,
+"at": 371.774,
+"end": 372.654,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3806,8 +3800,8 @@
 },
 {
 "text": "and strangely that's",
-"at": 387.75,
-"end": 388.15,
+"at": 372.654,
+"end": 372.874,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3816,8 +3810,8 @@
 },
 {
 "text": "and strangely that's freedom",
-"at": 388.15,
-"end": 388.8,
+"at": 372.874,
+"end": 374.024,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -3826,8 +3820,8 @@
 },
 {
 "text": "anthony",
-"at": 401.8,
-"end": 402.2,
+"at": 385.608,
+"end": 386.288,
 "style": "serif",
 "x": 470,
 "y": -120,
@@ -3836,8 +3830,8 @@
 },
 {
 "text": "anthony bourdain",
-"at": 402.2,
-"end": 402.6,
+"at": 386.288,
+"end": 386.728,
 "style": "serif",
 "x": 470,
 "y": -120,
@@ -3846,8 +3840,8 @@
 },
 {
 "text": "anthony bourdain understood",
-"at": 402.6,
-"end": 403.0,
+"at": 386.728,
+"end": 387.248,
 "style": "serif",
 "x": 470,
 "y": -120,
@@ -3856,8 +3850,8 @@
 },
 {
 "text": "anthony bourdain understood that",
-"at": 403.0,
-"end": 403.65,
+"at": 387.248,
+"end": 388.274,
 "style": "serif",
 "x": 470,
 "y": -120,
@@ -3866,8 +3860,8 @@
 },
 {
 "text": "and",
-"at": 414.6,
-"end": 415.0,
+"at": 398.752,
+"end": 399.112,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3876,8 +3870,8 @@
 },
 {
 "text": "and here's",
-"at": 415.0,
-"end": 415.4,
+"at": 399.112,
+"end": 399.352,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3886,8 +3880,8 @@
 },
 {
 "text": "and here's the",
-"at": 415.4,
-"end": 415.8,
+"at": 399.352,
+"end": 399.452,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3896,8 +3890,8 @@
 },
 {
 "text": "and here's the advice",
-"at": 415.8,
-"end": 416.2,
+"at": 399.452,
+"end": 399.832,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3906,8 +3900,8 @@
 },
 {
 "text": "and here's the advice he",
-"at": 416.2,
-"end": 416.6,
+"at": 399.832,
+"end": 400.152,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3916,8 +3910,8 @@
 },
 {
 "text": "and here's the advice he gave",
-"at": 416.6,
-"end": 417.25,
+"at": 400.152,
+"end": 401.21,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -3926,8 +3920,8 @@
 },
 {
 "text": "no",
-"at": 441.65,
-"end": 442.05,
+"at": 425.95,
+"end": 426.09,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -3936,8 +3930,8 @@
 },
 {
 "text": "no happy",
-"at": 442.05,
-"end": 442.45,
+"at": 426.09,
+"end": 426.47,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -3946,8 +3940,8 @@
 },
 {
 "text": "no happy ending",
-"at": 442.45,
-"end": 443.5,
+"at": 426.47,
+"end": 427.972,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -3956,8 +3950,8 @@
 },
 {
 "text": "there's",
-"at": 447.45,
-"end": 447.85,
+"at": 432.154,
+"end": 432.674,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3966,8 +3960,8 @@
 },
 {
 "text": "there's only",
-"at": 447.85,
-"end": 448.25,
+"at": 432.674,
+"end": 432.834,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3976,8 +3970,8 @@
 },
 {
 "text": "there's only the",
-"at": 448.25,
-"end": 448.65,
+"at": 432.834,
+"end": 433.034,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3986,8 +3980,8 @@
 },
 {
 "text": "there's only the life",
-"at": 448.65,
-"end": 449.05,
+"at": 433.034,
+"end": 433.294,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -3996,8 +3990,8 @@
 },
 {
 "text": "there's only the life itself",
-"at": 449.05,
-"end": 449.7,
+"at": 433.294,
+"end": 434.66,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4006,8 +4000,8 @@
 },
 {
 "text": "why",
-"at": 466.3,
-"end": 466.7,
+"at": 449.596,
+"end": 450.036,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4016,8 +4010,8 @@
 },
 {
 "text": "why doesn't",
-"at": 466.7,
-"end": 467.1,
+"at": 450.036,
+"end": 450.456,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4026,8 +4020,8 @@
 },
 {
 "text": "why doesn't failure",
-"at": 467.1,
-"end": 467.5,
+"at": 450.456,
+"end": 450.836,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4036,8 +4030,8 @@
 },
 {
 "text": "why doesn't failure enter",
-"at": 467.5,
-"end": 467.9,
+"at": 450.836,
+"end": 451.156,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4046,8 +4040,8 @@
 },
 {
 "text": "why doesn't failure enter his",
-"at": 467.9,
-"end": 468.3,
+"at": 451.156,
+"end": 451.376,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4056,8 +4050,8 @@
 },
 {
 "text": "why doesn't failure enter his consciousness?",
-"at": 468.3,
-"end": 468.95,
+"at": 451.376,
+"end": 452.822,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4066,8 +4060,8 @@
 },
 {
 "text": "not",
-"at": 469.55,
-"end": 469.95,
+"at": 453.442,
+"end": 453.962,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4076,8 +4070,8 @@
 },
 {
 "text": "not because",
-"at": 469.95,
-"end": 470.35,
+"at": 453.962,
+"end": 454.262,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4086,8 +4080,8 @@
 },
 {
 "text": "not because he's",
-"at": 470.35,
-"end": 470.75,
+"at": 454.262,
+"end": 454.442,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4096,8 +4090,8 @@
 },
 {
 "text": "not because he's sure",
-"at": 470.75,
-"end": 471.15,
+"at": 454.442,
+"end": 454.702,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4106,8 +4100,8 @@
 },
 {
 "text": "not because he's sure he'll",
-"at": 471.15,
-"end": 471.55,
+"at": 454.702,
+"end": 454.942,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4116,8 +4110,8 @@
 },
 {
 "text": "not because he's sure he'll win",
-"at": 471.55,
-"end": 472.2,
+"at": 454.942,
+"end": 456.024,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4126,8 +4120,8 @@
 },
 {
 "text": "nobody",
-"at": 472.35,
-"end": 472.75,
+"at": 456.194,
+"end": 456.854,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4136,8 +4130,8 @@
 },
 {
 "text": "nobody can",
-"at": 472.75,
-"end": 473.15,
+"at": 456.854,
+"end": 457.094,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4146,8 +4140,8 @@
 },
 {
 "text": "nobody can be",
-"at": 473.15,
-"end": 473.55,
+"at": 457.094,
+"end": 457.234,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4156,8 +4150,8 @@
 },
 {
 "text": "nobody can be sure",
-"at": 473.55,
-"end": 473.95,
+"at": 457.234,
+"end": 457.454,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4166,8 +4160,8 @@
 },
 {
 "text": "nobody can be sure of",
-"at": 473.95,
-"end": 474.35,
+"at": 457.454,
+"end": 457.634,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4176,8 +4170,8 @@
 },
 {
 "text": "nobody can be sure of that",
-"at": 474.35,
-"end": 475.0,
+"at": 457.634,
+"end": 458.632,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4186,8 +4180,8 @@
 },
 {
 "text": "he",
-"at": 522.65,
-"end": 523.05,
+"at": 503.514,
+"end": 503.914,
 "style": "serif",
 "x": -470,
 "y": 170,
@@ -4196,8 +4190,8 @@
 },
 {
 "text": "he picks",
-"at": 523.05,
-"end": 523.45,
+"at": 503.914,
+"end": 504.254,
 "style": "serif",
 "x": -470,
 "y": 170,
@@ -4206,8 +4200,8 @@
 },
 {
 "text": "he picks one",
-"at": 523.45,
-"end": 523.85,
+"at": 504.254,
+"end": 504.614,
 "style": "serif",
 "x": -470,
 "y": 170,
@@ -4216,8 +4210,8 @@
 },
 {
 "text": "he picks one thing",
-"at": 523.85,
-"end": 524.5,
+"at": 504.614,
+"end": 505.78,
 "style": "serif",
 "x": -470,
 "y": 170,
@@ -4226,8 +4220,8 @@
 },
 {
 "text": "and",
-"at": 524.65,
-"end": 525.05,
+"at": 505.93,
+"end": 506.41,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4236,8 +4230,8 @@
 },
 {
 "text": "and he",
-"at": 525.05,
-"end": 525.45,
+"at": 506.41,
+"end": 506.51,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4246,8 +4240,8 @@
 },
 {
 "text": "and he stays",
-"at": 525.45,
-"end": 526.1,
+"at": 506.51,
+"end": 507.812,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4256,8 +4250,8 @@
 },
 {
 "text": "he",
-"at": 537.55,
-"end": 537.95,
+"at": 518.322,
+"end": 518.842,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4266,8 +4260,8 @@
 },
 {
 "text": "he makes",
-"at": 537.95,
-"end": 538.35,
+"at": 518.842,
+"end": 519.002,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4276,8 +4270,8 @@
 },
 {
 "text": "he makes peace",
-"at": 538.35,
-"end": 538.75,
+"at": 519.002,
+"end": 519.342,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4286,8 +4280,8 @@
 },
 {
 "text": "he makes peace with",
-"at": 538.75,
-"end": 539.15,
+"at": 519.342,
+"end": 519.622,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4296,8 +4290,8 @@
 },
 {
 "text": "he makes peace with boring",
-"at": 539.15,
-"end": 539.8,
+"at": 519.622,
+"end": 520.76,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4306,8 +4300,8 @@
 },
 {
 "text": "the",
-"at": 539.95,
-"end": 540.35,
+"at": 520.96,
+"end": 521.28,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4316,8 +4310,8 @@
 },
 {
 "text": "the dull",
-"at": 540.35,
-"end": 540.75,
+"at": 521.28,
+"end": 521.52,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4326,8 +4320,8 @@
 },
 {
 "text": "the dull part",
-"at": 540.75,
-"end": 541.15,
+"at": 521.52,
+"end": 521.86,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4336,8 +4330,8 @@
 },
 {
 "text": "the dull part is",
-"at": 541.15,
-"end": 541.55,
+"at": 521.86,
+"end": 522.08,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4346,8 +4340,8 @@
 },
 {
 "text": "the dull part is the",
-"at": 541.55,
-"end": 541.95,
+"at": 522.08,
+"end": 522.2,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4356,8 +4350,8 @@
 },
 {
 "text": "the dull part is the work",
-"at": 541.95,
-"end": 542.6,
+"at": 522.2,
+"end": 523.224,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4366,8 +4360,8 @@
 },
 {
 "text": "to",
-"at": 552.0,
-"end": 552.4,
+"at": 532.256,
+"end": 533.056,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4376,8 +4370,8 @@
 },
 {
 "text": "to one",
-"at": 552.4,
-"end": 552.8,
+"at": 533.056,
+"end": 533.276,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4386,8 +4380,8 @@
 },
 {
 "text": "to one customer",
-"at": 552.8,
-"end": 553.45,
+"at": 533.276,
+"end": 534.522,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4396,8 +4390,8 @@
 },
 {
 "text": "one",
-"at": 553.6,
-"end": 554.0,
+"at": 535.232,
+"end": 535.752,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4406,8 +4400,8 @@
 },
 {
 "text": "one reader",
-"at": 554.0,
-"end": 554.65,
+"at": 535.752,
+"end": 536.746,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4416,8 +4410,8 @@
 },
 {
 "text": "one",
-"at": 554.8,
-"end": 555.2,
+"at": 537.106,
+"end": 537.666,
 "style": "serif",
 "x": 520,
 "y": 120,
@@ -4426,8 +4420,8 @@
 },
 {
 "text": "one person",
-"at": 555.2,
-"end": 555.85,
+"at": 537.666,
+"end": 538.946,
 "style": "serif",
 "x": 520,
 "y": 120,
@@ -4436,8 +4430,8 @@
 },
 {
 "text": "he",
-"at": 561.25,
-"end": 561.65,
+"at": 543.782,
+"end": 544.302,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4446,8 +4440,8 @@
 },
 {
 "text": "he gets",
-"at": 561.65,
-"end": 562.05,
+"at": 544.302,
+"end": 544.522,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4456,8 +4450,8 @@
 },
 {
 "text": "he gets up",
-"at": 562.05,
-"end": 562.7,
+"at": 544.522,
+"end": 545.572,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4466,8 +4460,8 @@
 },
 {
 "text": "he",
-"at": 562.85,
-"end": 563.25,
+"at": 545.722,
+"end": 545.902,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4476,8 +4470,8 @@
 },
 {
 "text": "he does",
-"at": 563.25,
-"end": 563.65,
+"at": 545.902,
+"end": 546.082,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4486,8 +4480,8 @@
 },
 {
 "text": "he does the",
-"at": 563.65,
-"end": 564.05,
+"at": 546.082,
+"end": 546.262,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4496,8 +4490,8 @@
 },
 {
 "text": "he does the work",
-"at": 564.05,
-"end": 564.7,
+"at": 546.262,
+"end": 547.292,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4506,8 +4500,8 @@
 },
 {
 "text": "he",
-"at": 564.85,
-"end": 565.25,
+"at": 547.492,
+"end": 547.992,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4516,8 +4510,8 @@
 },
 {
 "text": "he goes",
-"at": 565.25,
-"end": 565.65,
+"at": 547.992,
+"end": 548.192,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4526,8 +4520,8 @@
 },
 {
 "text": "he goes to",
-"at": 565.65,
-"end": 566.05,
+"at": 548.192,
+"end": 548.332,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4536,8 +4530,8 @@
 },
 {
 "text": "he goes to bed",
-"at": 566.05,
-"end": 566.7,
+"at": 548.332,
+"end": 549.444,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4546,8 +4540,8 @@
 },
 {
 "text": "nobody",
-"at": 566.85,
-"end": 567.25,
+"at": 549.594,
+"end": 550.154,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4556,8 +4550,8 @@
 },
 {
 "text": "nobody claps",
-"at": 567.25,
-"end": 567.9,
+"at": 550.154,
+"end": 551.644,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4566,8 +4560,8 @@
 },
 {
 "text": "but",
-"at": 568.05,
-"end": 568.45,
+"at": 551.844,
+"end": 552.304,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4576,8 +4570,8 @@
 },
 {
 "text": "but something",
-"at": 568.45,
-"end": 568.85,
+"at": 552.304,
+"end": 552.744,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4586,8 +4580,8 @@
 },
 {
 "text": "but something is",
-"at": 568.85,
-"end": 569.25,
+"at": 552.744,
+"end": 552.944,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4596,8 +4590,8 @@
 },
 {
 "text": "but something is building",
-"at": 569.25,
-"end": 569.65,
+"at": 552.944,
+"end": 553.264,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4606,8 +4600,8 @@
 },
 {
 "text": "but something is building underneath",
-"at": 569.65,
-"end": 570.3,
+"at": 553.264,
+"end": 554.66,
 "style": "plain",
 "x": 0,
 "y": 360,
@@ -4616,8 +4610,8 @@
 },
 {
 "text": "he",
-"at": 576.05,
-"end": 576.45,
+"at": 559.722,
+"end": 559.902,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -4626,8 +4620,8 @@
 },
 {
 "text": "he didn't",
-"at": 576.45,
-"end": 576.85,
+"at": 559.902,
+"end": 560.222,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -4636,8 +4630,8 @@
 },
 {
 "text": "he didn't escape",
-"at": 576.85,
-"end": 577.25,
+"at": 560.222,
+"end": 560.662,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -4646,8 +4640,8 @@
 },
 {
 "text": "he didn't escape ordinary",
-"at": 577.25,
-"end": 577.9,
+"at": 560.662,
+"end": 562.132,
 "style": "serif",
 "x": -520,
 "y": 40,
@@ -4656,8 +4650,8 @@
 },
 {
 "text": "straight",
-"at": 578.85,
-"end": 579.25,
+"at": 563.182,
+"end": 563.522,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -4666,8 +4660,8 @@
 },
 {
 "text": "straight through",
-"at": 579.25,
-"end": 579.65,
+"at": 563.522,
+"end": 563.822,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -4676,8 +4670,8 @@
 },
 {
 "text": "straight through it",
-"at": 579.65,
-"end": 580.7,
+"at": 563.822,
+"end": 565.188,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -4686,8 +4680,8 @@
 },
 {
 "text": "a",
-"at": 583.05,
-"end": 583.45,
+"at": 567.618,
+"end": 568.078,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4696,8 +4690,8 @@
 },
 {
 "text": "a year",
-"at": 583.45,
-"end": 583.85,
+"at": 568.078,
+"end": 568.318,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4706,8 +4700,8 @@
 },
 {
 "text": "a year later",
-"at": 583.85,
-"end": 584.25,
+"at": 568.318,
+"end": 568.738,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4716,8 +4710,8 @@
 },
 {
 "text": "a year later there's",
-"at": 584.25,
-"end": 584.65,
+"at": 568.738,
+"end": 568.978,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4726,8 +4720,8 @@
 },
 {
 "text": "a year later there's another",
-"at": 584.65,
-"end": 585.05,
+"at": 568.978,
+"end": 569.218,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4736,8 +4730,8 @@
 },
 {
 "text": "a year later there's another wedding",
-"at": 585.05,
-"end": 585.7,
+"at": 569.218,
+"end": 570.452,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4746,8 +4740,8 @@
 },
 {
 "text": "the",
-"at": 585.85,
-"end": 586.25,
+"at": 570.622,
+"end": 571.082,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4756,8 +4750,8 @@
 },
 {
 "text": "the same",
-"at": 586.25,
-"end": 586.65,
+"at": 571.082,
+"end": 571.382,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4766,8 +4760,8 @@
 },
 {
 "text": "the same old",
-"at": 586.65,
-"end": 587.05,
+"at": 571.382,
+"end": 571.722,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4776,8 +4770,8 @@
 },
 {
 "text": "the same old uncle",
-"at": 587.05,
-"end": 587.7,
+"at": 571.722,
+"end": 572.844,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -4786,8 +4780,8 @@
 },
 {
 "text": "the",
-"at": 587.85,
-"end": 588.25,
+"at": 573.044,
+"end": 573.504,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4796,8 +4790,8 @@
 },
 {
 "text": "the same",
-"at": 588.25,
-"end": 588.65,
+"at": 573.504,
+"end": 573.824,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4806,8 +4800,8 @@
 },
 {
 "text": "the same question",
-"at": 588.65,
-"end": 589.3,
+"at": 573.824,
+"end": 575.212,
 "style": "plain",
 "x": 470,
 "y": -120,
@@ -4816,8 +4810,8 @@
 },
 {
 "text": "this",
-"at": 593.1,
-"end": 593.5,
+"at": 578.684,
+"end": 579.224,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4826,8 +4820,8 @@
 },
 {
 "text": "this time",
-"at": 593.5,
-"end": 593.9,
+"at": 579.224,
+"end": 579.464,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4836,8 +4830,8 @@
 },
 {
 "text": "this time he",
-"at": 593.9,
-"end": 594.3,
+"at": 579.464,
+"end": 579.684,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4846,8 +4840,8 @@
 },
 {
 "text": "this time he tells",
-"at": 594.3,
-"end": 594.7,
+"at": 579.684,
+"end": 579.904,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4856,8 +4850,8 @@
 },
 {
 "text": "this time he tells him",
-"at": 594.7,
-"end": 595.35,
+"at": 579.904,
+"end": 581.142,
 "style": "plain",
 "x": -430,
 "y": -250,
@@ -4866,8 +4860,8 @@
 },
 {
 "text": "not",
-"at": 595.5,
-"end": 595.9,
+"at": 581.372,
+"end": 581.912,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4876,8 +4870,8 @@
 },
 {
 "text": "not with",
-"at": 595.9,
-"end": 596.3,
+"at": 581.912,
+"end": 582.072,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4886,8 +4880,8 @@
 },
 {
 "text": "not with big",
-"at": 596.3,
-"end": 596.7,
+"at": 582.072,
+"end": 582.272,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4896,8 +4890,8 @@
 },
 {
 "text": "not with big words",
-"at": 596.7,
-"end": 597.35,
+"at": 582.272,
+"end": 583.486,
 "style": "plain",
 "x": 430,
 "y": 250,
@@ -4906,8 +4900,8 @@
 },
 {
 "text": "he",
-"at": 611.2,
-"end": 611.6,
+"at": 595.504,
+"end": 595.984,
 "style": "serif",
 "x": 0,
 "y": 360,
@@ -4916,8 +4910,8 @@
 },
 {
 "text": "he smiles",
-"at": 611.6,
-"end": 612.25,
+"at": 595.984,
+"end": 597.386,
 "style": "serif",
 "x": 0,
 "y": 360,
@@ -4926,8 +4920,8 @@
 },
 {
 "text": "it",
-"at": 616.85,
-"end": 617.25,
+"at": 601.914,
+"end": 602.074,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4936,8 +4930,8 @@
 },
 {
 "text": "it doesn't",
-"at": 617.25,
-"end": 617.65,
+"at": 602.074,
+"end": 602.334,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4946,8 +4940,8 @@
 },
 {
 "text": "it doesn't even",
-"at": 617.65,
-"end": 618.05,
+"at": 602.334,
+"end": 602.534,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4956,8 +4950,8 @@
 },
 {
 "text": "it doesn't even enter",
-"at": 618.05,
-"end": 618.45,
+"at": 602.534,
+"end": 602.934,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4966,8 +4960,8 @@
 },
 {
 "text": "it doesn't even enter his",
-"at": 618.45,
-"end": 618.85,
+"at": 602.934,
+"end": 603.174,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4976,8 +4970,8 @@
 },
 {
 "text": "it doesn't even enter his mind",
-"at": 618.85,
-"end": 619.5,
+"at": 603.174,
+"end": 604.348,
 "style": "plain",
 "x": -520,
 "y": 40,
@@ -4986,8 +4980,8 @@
 },
 {
 "text": "not",
-"at": 619.65,
-"end": 620.05,
+"at": 604.498,
+"end": 604.678,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -4996,8 +4990,8 @@
 },
 {
 "text": "not because",
-"at": 620.05,
-"end": 620.45,
+"at": 604.678,
+"end": 604.958,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -5006,8 +5000,8 @@
 },
 {
 "text": "not because he",
-"at": 620.45,
-"end": 620.85,
+"at": 604.958,
+"end": 605.218,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -5016,8 +5010,8 @@
 },
 {
 "text": "not because he can't",
-"at": 620.85,
-"end": 621.25,
+"at": 605.218,
+"end": 605.698,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -5026,8 +5020,8 @@
 },
 {
 "text": "not because he can't fail",
-"at": 621.25,
-"end": 621.9,
+"at": 605.698,
+"end": 606.86,
 "style": "plain",
 "x": 520,
 "y": 120,
@@ -5036,8 +5030,8 @@
 },
 {
 "text": "nothing",
-"at": 622.85,
-"end": 623.25,
+"at": 607.59,
+"end": 607.91,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -5046,8 +5040,8 @@
 },
 {
 "text": "nothing left",
-"at": 623.25,
-"end": 625.5,
+"at": 607.91,
+"end": 610.18,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -5056,8 +5050,8 @@
 },
 {
 "text": "being",
-"at": 626.35,
-"end": 626.75,
+"at": 611.03,
+"end": 611.35,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5066,8 +5060,8 @@
 },
 {
 "text": "being ordinary",
-"at": 626.75,
-"end": 627.15,
+"at": 611.35,
+"end": 611.97,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5076,8 +5070,8 @@
 },
 {
 "text": "being ordinary was",
-"at": 627.15,
-"end": 627.55,
+"at": 611.97,
+"end": 612.21,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5086,8 +5080,8 @@
 },
 {
 "text": "being ordinary was never",
-"at": 627.55,
-"end": 627.95,
+"at": 612.21,
+"end": 612.49,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5096,8 +5090,8 @@
 },
 {
 "text": "being ordinary was never the",
-"at": 627.95,
-"end": 628.35,
+"at": 612.49,
+"end": 612.67,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5106,8 +5100,8 @@
 },
 {
 "text": "being ordinary was never the danger",
-"at": 628.35,
-"end": 629.1,
+"at": 612.67,
+"end": 613.972,
 "style": "card",
 "x": 0,
 "y": 0,
@@ -5116,8 +5110,8 @@
 },
 {
 "text": "extraordinary",
-"at": 638.3,
-"end": 638.7,
+"at": 622.084,
+"end": 623.084,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -5126,8 +5120,8 @@
 },
 {
 "text": "extraordinary isn't",
-"at": 638.7,
-"end": 639.1,
+"at": 623.084,
+"end": 623.484,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -5136,8 +5130,8 @@
 },
 {
 "text": "extraordinary isn't something",
-"at": 639.1,
-"end": 639.5,
+"at": 623.484,
+"end": 623.804,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -5146,8 +5140,8 @@
 },
 {
 "text": "extraordinary isn't something you",
-"at": 639.5,
-"end": 639.9,
+"at": 623.804,
+"end": 624.024,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -5156,8 +5150,8 @@
 },
 {
 "text": "extraordinary isn't something you are",
-"at": 639.9,
-"end": 640.55,
+"at": 624.024,
+"end": 624.998,
 "style": "plain",
 "x": -470,
 "y": 170,
@@ -5166,8 +5160,8 @@
 },
 {
 "text": "ordinary",
-"at": 641.1,
-"end": 641.5,
+"at": 625.348,
+"end": 625.748,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -5176,8 +5170,8 @@
 },
 {
 "text": "ordinary days",
-"at": 641.5,
-"end": 646.55,
+"at": 625.748,
+"end": 630.814,
 "style": "accent",
 "x": 120,
 "y": 150,
@@ -5214,272 +5208,272 @@
 },
 {
 "name": "whoosh-short",
-"at": 69.10000000000001,
+"at": 61.66,
 "gain": -12
 },
 {
 "name": "whoosh",
-"at": 69.19999999999999,
+"at": 61.760000000000005,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 69.35,
+"at": 61.910000000000004,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 69.50999999999999,
+"at": 62.07,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 69.66999999999999,
+"at": 62.230000000000004,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 69.83,
+"at": 62.39,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 69.99,
+"at": 62.550000000000004,
 "gain": -8
 },
 {
 "name": "impact-bass-1",
-"at": 117.55000000000004,
+"at": 111.334,
 "gain": -9
 },
 {
 "name": "pop",
-"at": 121.55000000000004,
+"at": 114.674,
 "gain": -10
 },
 {
 "name": "whoosh-short",
-"at": 150.5,
+"at": 145.428,
 "gain": -12
 },
 {
 "name": "whoosh",
-"at": 171.65,
+"at": 165.49,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 171.8,
+"at": 165.64000000000001,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 171.96,
+"at": 165.8,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 172.12,
+"at": 165.96,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 172.28,
+"at": 166.12,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 172.44,
+"at": 166.28,
 "gain": -8
 },
 {
 "name": "whoosh-short",
-"at": 211.729,
+"at": 205.964,
 "gain": -12
 },
 {
 "name": "pop",
-"at": 216.00000000000003,
+"at": 206.46400000000003,
 "gain": -10
 },
 {
 "name": "pop",
-"at": 225.85,
+"at": 217.282,
 "gain": -10
 },
 {
 "name": "whoosh",
-"at": 251.55,
+"at": 242.87800000000001,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 251.70000000000002,
+"at": 243.02800000000002,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 251.86,
+"at": 243.18800000000002,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 252.02,
+"at": 243.348,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 252.18,
+"at": 243.508,
 "gain": -8
 },
 {
 "name": "whoosh-short",
-"at": 287.34999999999997,
+"at": 277.734,
 "gain": -12
 },
 {
 "name": "impact-bass-1",
-"at": 302.69999999999993,
+"at": 292.5639999999999,
 "gain": -9
 },
 {
 "name": "whoosh",
-"at": 342.0,
+"at": 327.02399999999994,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 342.15,
+"at": 327.1739999999999,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 342.31,
+"at": 327.33399999999995,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 342.46999999999997,
+"at": 327.4939999999999,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 342.63,
+"at": 327.65399999999994,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 342.78999999999996,
+"at": 327.8139999999999,
 "gain": -8
 },
 {
 "name": "impact-bass-1",
-"at": 378.29999999999995,
+"at": 361.93199999999996,
 "gain": -9
 },
 {
 "name": "pop",
-"at": 441.65000000000003,
+"at": 425.95,
 "gain": -10
 },
 {
 "name": "whoosh-short",
-"at": 460.4,
+"at": 444.84,
 "gain": -12
 },
 {
 "name": "whoosh",
-"at": 460.5000000000001,
+"at": 444.94,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 460.6500000000001,
+"at": 445.09,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.8100000000001,
+"at": 445.25,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 460.9700000000001,
+"at": 445.40999999999997,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.1300000000001,
+"at": 445.57,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.2900000000001,
+"at": 445.72999999999996,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.4500000000001,
+"at": 445.89,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.61000000000007,
+"at": 446.04999999999995,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 461.7700000000001,
+"at": 446.21,
 "gain": -8
 },
 {
 "name": "pop",
-"at": 578.8499999999999,
+"at": 563.1820000000002,
 "gain": -10
 },
 {
 "name": "whoosh",
-"at": 581.65,
+"at": 566.1380000000003,
 "gain": -6
 },
 {
 "name": "key-press",
-"at": 581.8,
+"at": 566.2880000000002,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 581.9599999999999,
+"at": 566.4480000000002,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 582.12,
+"at": 566.6080000000003,
 "gain": -8
 },
 {
 "name": "key-press",
-"at": 582.28,
+"at": 566.7680000000003,
 "gain": -8
 },
 {
 "name": "whoosh-short",
-"at": 612.3,
+"at": 597.4359999999999,
 "gain": -12
 },
 {
 "name": "pop",
-"at": 622.8499999999999,
+"at": 607.5900000000004,
 "gain": -10
 },
 {
 "name": "impact-bass-1",
-"at": 626.2499999999999,
+"at": 610.9300000000003,
 "gain": -9
 },
 {
 "name": "pop",
-"at": 641.0999999999999,
+"at": 625.3480000000003,
 "gain": -10
 }
 ],
@@ -5499,7 +5493,7 @@
 "bed": 0,
 "at": 15.7,
 "src": 15.7,
-"dur": 156.95,
+"dur": 150.79,
 "low": false,
 "fade_in": 0.15,
 "fade_out": 2.0
@@ -5507,9 +5501,9 @@
 {
 "name": "study-and-relax",
 "bed": 1,
-"at": 170.65,
+"at": 164.49,
 "src": 0.0,
-"dur": 172.35,
+"dur": 163.534,
 "low": false,
 "fade_in": 2.0,
 "fade_out": 2.0
@@ -5517,9 +5511,9 @@
 {
 "name": "chill-wave",
 "bed": 0,
-"at": 341.0,
+"at": 326.024,
 "src": 0.0,
-"dur": 76.85,
+"dur": 75.786,
 "low": false,
 "fade_in": 2.0,
 "fade_out": 0.15
@@ -5527,8 +5521,8 @@
 {
 "name": "chill-wave",
 "bed": 0,
-"at": 417.85,
-"src": 76.85,
+"at": 401.81,
+"src": 75.786,
 "dur": 23.2,
 "low": true,
 "fade_in": 0.15,
@@ -5537,9 +5531,9 @@
 {
 "name": "chill-wave",
 "bed": 0,
-"at": 441.05,
-"src": 100.05,
-"dur": 59.8,
+"at": 425.01,
+"src": 98.986,
+"dur": 56.544,
 "low": false,
 "fade_in": 0.15,
 "fade_out": 0.15
@@ -5547,8 +5541,8 @@
 {
 "name": "chill-wave",
 "bed": 0,
-"at": 500.85,
-"src": 159.85,
+"at": 481.554,
+"src": 155.53,
 "dur": 16.8,
 "low": true,
 "fade_in": 0.15,
@@ -5557,9 +5551,9 @@
 {
 "name": "chill-wave",
 "bed": 0,
-"at": 517.65,
+"at": 498.354,
 "src": 8.0,
-"dur": 65.0,
+"dur": 68.784,
 "low": false,
 "fade_in": 0.15,
 "fade_out": 2.0
@@ -5567,9 +5561,9 @@
 {
 "name": "too-cool",
 "bed": 1,
-"at": 580.65,
+"at": 565.138,
 "src": 0.0,
-"dur": 76.4,
+"dur": 75.776,
 "low": false,
 "fade_in": 2.0,
 "fade_out": 2.5
@@ -5577,73 +5571,73 @@
 ],
 "trans": [
 {
-"at": 69.19999999999999,
+"at": 61.760000000000005,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 171.65,
+"at": 165.49,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 251.55,
+"at": 242.87800000000001,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 342.0,
+"at": 327.02399999999994,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 460.5000000000001,
+"at": 444.94,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 581.65,
+"at": 566.1380000000003,
 "type": "flash",
 "in_f": 3,
 "out_f": 3
 },
 {
-"at": 69.2,
+"at": 61.76,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 150.6,
+"at": 145.528,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 211.829,
+"at": 206.064,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 287.45,
+"at": 277.834,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 460.5,
+"at": 444.94,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
 },
 {
-"at": 612.4,
+"at": 597.536,
 "type": "slide_blur",
 "in_f": 4,
 "out_f": 4
@@ -5655,136 +5649,136 @@
 15.6
 ],
 "16": [
-9.53,
-20.18
+9.72,
+19.61
 ],
 "19": [
-2.06,
-8.91
+2.15,
+8.67
 ],
 "22": [
-0.18,
-22.23
+0.36,
+21.69
 ],
 "10": [
-0,
-15.75
+1.03,
+11.25
 ],
 "12": [
-8.7,
-22.54
+8.61,
+22.8
 ],
-"07": [
-0,
-16.75
+"09": [
+0.11,
+22.07
 ],
 "04": [
-0,
-13.95
+0.66,
+11.12
 ],
 "13": [
-1.93,
-7.23
+2.08,
+6.75
 ],
 "08": [
-19.57,
-50.58
+19.27,
+51.49
 ],
 "30": [
-0.33,
-16.72
+0.53,
+16.11
 ],
 "26": [
-2.63,
-8.08
+2.7,
+7.88
 ],
 "11": [
 0,
-20.85
+20.15
 ],
 "05": [
-6.45,
-28.33
+6.84,
+29.92
 ],
 "21": [
-0,
-8.31
+0.45,
+6.54
 ],
 "03": [
 0,
-34.15
+33.57
 ],
 "17": [
 0,
-19.03
+19.54
 ],
 "14": [
-0,
-17.48
+0.02,
+16.14
 ],
 "25": [
 0,
-15.65
+15.12
 ],
 "06": [
-0,
-19.06
+0.66,
+15.73
 ],
 "28": [
 0,
-17.99
+17.45
 ],
 "24": [
-11.58,
-48.38
+11.93,
+47.34
 ],
 "31": [
 0,
-22.14
+21.55
 ],
 "02": [
-0.02,
-16.77
+0,
+16.94
 ],
 "S024": [
 0,
 22.8
 ],
 "20": [
-1.65,
-21.8
+1.53,
+22.16
 ],
 "23": [
-0.29,
-41.34
+1.23,
+38.54
 ],
 "S001": [
 0,
 16.4
 ],
 "29": [
-5.93,
-45.43
+5.33,
+47.22
 ],
 "27": [
-1.15,
-26.75
+0.8,
+27.79
 ],
 "15": [
-0.27,
-26.57
+0.18,
+26.85
 ],
-"09": [
-4.29,
-9.54
+"07": [
+2.33,
+7.87
 ],
 "01": [
-0.1,
-14.45
+0.21,
+14.11
 ],
 "18": [
-1.33,
-29.68
+1.59,
+28.93
 ]
 }
 }

@@ -1,0 +1,32 @@
+[
+{
+"word": "Marcus",
+"start": 0.0,
+"end": 0.32
+},
+{
+"word": "Aurelius",
+"start": 0.32,
+"end": 0.9
+},
+{
+"word": "ruled",
+"start": 0.9,
+"end": 1.16
+},
+{
+"word": "the",
+"start": 1.16,
+"end": 1.4
+},
+{
+"word": "Roman",
+"start": 1.4,
+"end": 1.64
+},
+{
+"word": "Empire.",
+"start": 1.64,
+"end": 2.04
+}
+]
