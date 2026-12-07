@@ -18,3 +18,22 @@ Notes
 - #14 is the boldest; it's a new emotional angle for the channel.
 - #17 overlaps a little with "Your Old Self Has to Die", so it's scheduled last.
 - Every script is checked against new clips the owner sends before writing.
+
+## Story plans for #14-#17 (7 Dec 2026, 5-step story style; titles sharpened)
+
+14. The Man Who Never Cried | Carl Jung (S011, S008, S025)
+    Hook: he hasn't cried in 15 years; he's the strong one for everyone. What happens to a man who never lets himself feel?
+    Confirmation: boys taught "stop crying"; S011; the cost shows up as anger, numbness, drinking. Failure: his father dies and still nothing comes, only rage.
+    Climax: Jung's anima, the buried feeling side; S008 Alfred breaking down in The Dark Knight Rises, strength that loves. He finally breaks. Resolution: S025 "a person to be loved"; CTA.
+15. Your Mind Is Lying to You About Who You Are (S027, S016, S004)
+    Hook: since he was 12 he's believed he's "not the smart one". What if that story was never true?
+    Confirmation: Rosenthal & Jacobson's Pygmalion study (1968), labels becoming reality; S027 Bill Nighy on fear. Failure: he tries, fails once, and the voice says "told you".
+    Climax: the story is an old draft; S004 Limitless, the fantasy of a magic pill vs the real rewrite; S016 Shi Heng Yi "better than you are right now". Resolution and CTA.
+16. You Become What You Repeat (S026, S028, S023)
+    Hook: two men, same age, same start; ten years later one is unrecognisable. What happened in between?
+    Confirmation: habits as votes for identity, the "nothing changes" months; S026 Brian Tracy, invest in yourself. Failure: the plateau when nothing seems to change and he nearly quits.
+    Climax: the compounding shows up; S028 Shi Heng Yi on intention; S023 De Niro on staying calm. Resolution and CTA.
+17. Signs You're Becoming a Different Person | Carl Jung (S019, S003, S024)
+    Hook: old friends feel strange, he's lonelier than ever. Is something wrong with him, or is he changing?
+    Confirmation: S019 Naruto on loneliness; Jung's individuation. Failure: he tries to go back to the old life and it no longer fits.
+    Climax: the signs are what growth feels like; S003 Bleach "to change things". Resolution: S024 Bourdain "don't be afraid to wander"; CTA.
