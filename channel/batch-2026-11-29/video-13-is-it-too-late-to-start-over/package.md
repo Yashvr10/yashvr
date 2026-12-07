@@ -48,3 +48,4 @@ is it too late to start over, its never too late, start over, starting over in l
 - 7 Dec 19:44 IST: upload HELD again (draft, id 457814606) one minute before going live: owner wants continuous BGM added first. OpenFilm re-mixing; then upload.
 - BGM remix by OpenFilm (commit 1c63b1d, continuous music). Scheduled via Metricool for 2026-12-07 20:50 IST (post id 457875271).
 - 7 Dec 21:26 IST: post 457875271 stuck in PUBLISHING for 36 min; owner said upload now -> new Metricool post 457978097 for 21:40 IST (watch for a duplicate if the old one completes).
+- 7 Dec 21:53 IST: BOTH Metricool posts (457875271 at 20:50, 457978097 at 21:40) stuck in PUBLISHING; nothing public on the channel. Owner asked to check YouTube Studio and the Metricool YouTube connection.
