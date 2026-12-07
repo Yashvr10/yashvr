@@ -62,9 +62,8 @@ px=(W-p.width)//2; py=Hh-p.height+6
 out=mask.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(1))
 glow=mask.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(18))
 gl=Image.new('L',(W,Hh),0); gl.paste(glow,(px,py))
-canvas=Image.composite(Image.new('RGB',(W,Hh),(0,0,0)),canvas,gl.point(lambda x:int(x*0.75)))
+canvas=Image.composite(Image.new('RGB',(W,Hh),(0,0,0)),canvas,gl.point(lambda x:int(x*0.55)))
 ol=Image.new('L',(W,Hh),0); ol.paste(out,(px,py))
-canvas=Image.composite(paper,canvas,ol)
 canvas.paste(p,(px,py),mask)
 # text
 F='/mnt/skills/examples/canvas-design/canvas-fonts/Outfit-Bold.ttf'
