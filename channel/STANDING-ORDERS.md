@@ -35,3 +35,6 @@
   rules and the clip-length note) is RETIRED: do not attach it to briefs. OpenFilm edits every video in its previous style
   (as used up to video 12). The 5-step story script style (SCRIPT-STYLE.md) is a writing rule and stays unless the owner
   says otherwise. The 1:40 S015 mute + voiceover fix on video 13 stays.
+- Background music (owner, 7 Dec 2026): "Add bgm to every video from now on like you were doing earlier". Every video has
+  continuous background music start to finish under the narration (ducked but clearly audible, no long silent gaps),
+  as in videos 5-11. Include this in every OpenFilm brief.

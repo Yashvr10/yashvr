@@ -45,3 +45,4 @@ is it too late to start over, its never too late, start over, starting over in l
 - STOPPED by the owner before publishing (7 Dec, 09:00 IST): Metricool post set to draft (now id 457144676, uuid 6918144967059390672). Fix requested: mute the clip at ~1:40 (S015 spot) and replace with voiceover; OpenFilm re-rendering. Re-schedule after the fix. Thumbnail: ripped collage, praying man centre, "is it too late?".
 - FIXED by OpenFilm 7 Dec (commit e127806): S015 muted at 1:40-1:55, line narrated in Yash Voice; length 10:17, chapters unchanged. Re-schedule attempt 09:45 IST was blocked at the permission prompt; post still a Metricool draft (id 457144676).
 - RE-EDITED in the previous style by OpenFilm (commit 6f12097, 10:13). Re-scheduled via Metricool for 2026-12-07 19:45 IST (post id 457764293).
+- 7 Dec 19:44 IST: upload HELD again (draft, id 457814606) one minute before going live: owner wants continuous BGM added first. OpenFilm re-mixing; then upload.
