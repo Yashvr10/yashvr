@@ -44,3 +44,4 @@ is it too late to start over, its never too late, start over, starting over in l
 ## Status
 - Script approved by the owner 2026-12-06; sent to OpenFilm the same day with EDITING-STYLE.md. Upload when done + owner thumbnail.
 - DELIVERED by OpenFilm 2026-12-06 (10:17). 720p: https://github.com/yashvr10/yashvr/raw/claude/openfilm-skills-package-sqanbv/openfilm-films/start-over/video/is-it-too-late-to-start-over-720p.mp4 . Waiting for the owner's thumbnail, then upload.
+- Scheduled via Metricool for 2026-12-07 09:20 IST (post id 457137094). Thumbnail: ripped collage, praying man centre, "is it too late?".
