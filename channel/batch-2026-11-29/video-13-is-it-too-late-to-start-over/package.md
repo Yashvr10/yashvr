@@ -13,11 +13,11 @@ Picture a man awake at 3 a.m., twenty-nine, living a life he never really chose,
 In this video:
 0:00 3 a.m.
 0:54 The life nobody chose
-2:28 Where the years went
-3:55 The first fall
-5:42 The second life
-7:40 How he starts again
-9:26 It's not too late
+2:27 Where the years went
+3:54 The first fall
+5:40 The second life
+7:36 How he starts again
+9:22 It's not too late
 
 Referenced: Bronnie Ware, The Top Five Regrets of the Dying (2011); Seneca, On the Shortness of Life; Dai, Milkman & Riis, "The fresh start effect" (2014); Polivy & Herman, the "what-the-hell effect"; C. G. Jung, "The Stages of Life" (1930); Bryan Cranston (quoted).
 Speech clips: Brian Tracy (seminar); podcast clip ("Every man has two lives").
@@ -27,12 +27,10 @@ Write your age and one thing your second life starts with in the comments.
 #ItsNotTooLate #StartOver #SelfImprovement
 
 Music:
-"Lightless Dawn" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
-"Hiding Your Reality" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
-"Dark Fog" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
-"Ossuary 6 - Air" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
-"Inspired" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
-"Clean Soul" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Sincerely" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Study and Relax" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Chill Wave" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+"Too Cool" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
 Sound effects: Pixabay.
 Film and animation excerpts: Tenet, Peaky Blinders, Napoleon, Dr. Strangelove, 2001: A Space Odyssey, Pirates of the Caribbean, Manchester by the Sea, Princess Mononoke (Studio Ghibli), Naruto (Masashi Kishimoto, Studio Pierrot), Monster (Naoki Urasawa, Madhouse), Hunter x Hunter, Cowboy Bebop, Young Justice.
 
@@ -46,3 +44,4 @@ is it too late to start over, its never too late, start over, starting over in l
 - DELIVERED by OpenFilm 2026-12-06 (10:17). 720p: https://github.com/yashvr10/yashvr/raw/claude/openfilm-skills-package-sqanbv/openfilm-films/start-over/video/is-it-too-late-to-start-over-720p.mp4 . Waiting for the owner's thumbnail, then upload.
 - STOPPED by the owner before publishing (7 Dec, 09:00 IST): Metricool post set to draft (now id 457144676, uuid 6918144967059390672). Fix requested: mute the clip at ~1:40 (S015 spot) and replace with voiceover; OpenFilm re-rendering. Re-schedule after the fix. Thumbnail: ripped collage, praying man centre, "is it too late?".
 - FIXED by OpenFilm 7 Dec (commit e127806): S015 muted at 1:40-1:55, line narrated in Yash Voice; length 10:17, chapters unchanged. Re-schedule attempt 09:45 IST was blocked at the permission prompt; post still a Metricool draft (id 457144676).
+- RE-EDITED in the previous style by OpenFilm (commit 6f12097, 10:13). Re-scheduled via Metricool for 2026-12-07 19:45 IST (post id 457764293).
