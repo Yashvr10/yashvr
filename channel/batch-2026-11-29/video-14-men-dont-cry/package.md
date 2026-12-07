@@ -23,4 +23,4 @@ Write the last time you cried in the comments.
 men dont cry, men don't cry, why men dont cry, strong men cry, men's mental health, mens mental health, carl jung, anima, jung anima, emotional suppression, masculinity, real strength, the dark knight rises alfred, alfred speech, achilles, odysseus, how to cry, men and emotions, self improvement, psychology
 
 ## Status
-- Owner said "make ... men don't cry in previous style" (7 Dec): sent to OpenFilm, previous editing style.
+- CANCELLED by the owner 7 Dec: "Don't make the men don't cry video I'll give you the script". OpenFilm told to stop. This script is NOT used; wait for the owner's script.
