@@ -1,5 +1,5 @@
 # Lays the narration lines at their plan times into .render/narration.wav (48 kHz mono) and measures the levels the build
-# sets: narration to -17 LUFS, each music track to -36 LUFS (about 19 dB under the voice; owner, 2026-12-07), each speech clip to -17 LUFS.
+# sets: narration to -17 LUFS, each music track to -34 LUFS (about 18-20 dB under the voice; owner, 2026-12-07), each speech clip to -17 LUFS.
 #   python3 src/mix.py RAW_DIR      (RAW_DIR holds the speech clips S0xx.mp4)
 import json, subprocess, sys, re
 import numpy as np
@@ -19,7 +19,7 @@ for it in P["items"]:
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", ".render/narration.wav"], input=out.tobytes(), check=True)
 nl = lufs(".render/narration.wav")
 G = dict(narration_gain=round(-17 - nl, 1), music={}, speech={})
-for name in sorted(set(m["name"] for m in P["music"])): G["music"][name] = round(-36 - lufs(f"assets/music/{name}.mp3", 20, 140), 1)
+for name in sorted(set(m["name"] for m in P["music"])): G["music"][name] = round(-34 - lufs(f"assets/music/{name}.mp3", 20, 140), 1)
 for it in P["items"]:
     if it["kind"] == "speech" and not it.get("mute"): G["speech"][it["clip"]] = round(-17 - lufs(f"{RAW}/{it['clip']}.mp4", it["a"], it["b"]), 1)
 json.dump(G, open(".render/levels.json", "w"), indent=1); print(round(len(out) / SR, 1), "s narration at", nl, "LUFS;", G)
