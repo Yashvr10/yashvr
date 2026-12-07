@@ -1,3 +1,5 @@
+> **RETIRED (owner, 2026-12-07):** this editing style is no longer used. Videos follow the previous style (video 12, `_styles/lost/STYLE.md` as built in `openfilm-films/fall/src/plan.py`). Kept for reference only.
+
 # Acharne editing style (from 2026-12-06)
 
 The owner's rule: every video from #13 on is edited with these principles and these sound effects.
