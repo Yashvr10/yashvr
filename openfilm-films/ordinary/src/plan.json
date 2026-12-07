@@ -1,0 +1,5790 @@
+{
+"fps": 30,
+"end": 657.05,
+"slow": {
+"10": 0.929,
+"07": 0.905,
+"04": 0.962,
+"21": 0.989,
+"17": 0.946,
+"14": 0.944,
+"25": 0.946,
+"06": 0.944,
+"28": 0.944,
+"31": 0.978
+},
+"items": [
+{
+"kind": "speech",
+"ch": 0,
+"clip": "S012",
+"a": 0.0,
+"b": 15.4,
+"at": 0.0,
+"dur": 15.4
+},
+{
+"kind": "chapter",
+"ch": 1,
+"at": 15.4,
+"title": "the question."
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 0,
+"id": "cd90a4e32d1",
+"text": "What do you plan to do if this whole dream of yours doesn't work out?",
+"at": 16.8,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 1
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 1,
+"id": "ccb82377032",
+"text": "He didn't even pause.",
+"at": 23.65,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 1
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 2,
+"id": "cfc2438df15",
+"text": "That doesn't even enter my consciousness.",
+"at": 25.65,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 1
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 3,
+"id": "ca8a1b32c84",
+"text": "Most of us couldn't answer like that.",
+"at": 28.9,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 1
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 4,
+"id": "cf00e4f885e",
+"text": "For most of us, that question is the one we spend our lives avoiding.",
+"at": 32.1,
+"dur": 5.6,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 5,
+"id": "cabb0b3acd1",
+"text": "Because underneath it is a fear almost nobody says out loud.",
+"at": 38.1,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 6,
+"id": "c580d89633b",
+"text": "What if it doesn't work out, and I end up ordinary?",
+"at": 42.900000000000006,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 7,
+"id": "c8767cbb6bd",
+"text": "What if I live, and die, and nobody ever remembers I was here?",
+"at": 47.7,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 8,
+"id": "c29a9702764",
+"text": "So this video is built around one question.",
+"at": 53.75,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 9,
+"id": "ca7515dab49",
+"text": "How does a man get to the point where failure doesn't even enter his mind?",
+"at": 57.35,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "line",
+"ch": 1,
+"k": 10,
+"id": "c36878fc9f3",
+"text": "And what is he afraid of, before he gets there?",
+"at": 63.75,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 2
+},
+{
+"kind": "chapter",
+"ch": 2,
+"at": 69.19999999999999,
+"title": "nothing to report."
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 0,
+"id": "cd714f13a97",
+"text": "Around a hundred billion people have lived on this planet.",
+"at": 70.6,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 3
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 1,
+"id": "c4a501898ad",
+"text": "Most of them left no name behind.",
+"at": 75.0,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 3
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 2,
+"id": "c8c9fcbb8ae",
+"text": "No grave anyone visits.",
+"at": 78.2,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 3
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 3,
+"id": "c2e48ea4792",
+"text": "No story anyone tells.",
+"at": 80.2,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 3
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 4,
+"id": "c346bed5ed7",
+"text": "Now think about a man at his cousin's wedding.",
+"at": 82.65,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 5,
+"id": "cb6b64d371e",
+"text": "An old uncle he barely knows asks him a softer version of that interviewer's question.",
+"at": 87.10000000000001,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 6,
+"id": "c6b0beda007",
+"text": "So, what are you doing these days?",
+"at": 93.50000000000001,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 7,
+"id": "cd5f0077a3d",
+"text": "And he hears himself answer.",
+"at": 96.70000000000002,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 8,
+"id": "c9ee78a704d",
+"text": "The job.",
+"at": 99.10000000000002,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 9,
+"id": "ca550bf98fd",
+"text": "The city.",
+"at": 100.30000000000003,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 10,
+"id": "c3da8975c1e",
+"text": "Nothing to report.",
+"at": 101.50000000000003,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 11,
+"id": "cd41886c89b",
+"text": "The uncle nods politely, and his eyes are already drifting to someone more interesting across the room.",
+"at": 103.10000000000002,
+"dur": 6.8,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 12,
+"id": "ca4de361166",
+"text": "It lasts three seconds.",
+"at": 110.75000000000003,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 4
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 13,
+"id": "c027addaee4",
+"text": "But on the drive home, the fear finally says itself.",
+"at": 112.75000000000003,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 5
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 14,
+"id": "ceaac9905b8",
+"text": "What if this is it?",
+"at": 117.65000000000003,
+"dur": 2.0,
+"big": null,
+"red": true,
+"where": 5
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 15,
+"id": "c8e90a44cee",
+"text": "What if I'm just ordinary?",
+"at": 120.35000000000004,
+"dur": 2.0,
+"big": "just ordinary",
+"red": false,
+"where": 5
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 16,
+"id": "c24c4cf7df4",
+"text": "The strange thing is, almost everyone secretly believes they're not.",
+"at": 123.35000000000004,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 17,
+"id": "c69fc651963",
+"text": "In nineteen eighty-one, the psychologist Ola Svenson asked students to rate their own driving skill.",
+"at": 127.75000000000004,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 18,
+"id": "c101ed80faf",
+"text": "Among the American students, about ninety-three percent put themselves in the top half.",
+"at": 134.15000000000003,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 19,
+"id": "c3df6a1ec0e",
+"text": "That's impossible.",
+"at": 139.75000000000003,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 20,
+"id": "c73c134ac68",
+"text": "Half of any group has to be below the middle.",
+"at": 140.95000000000002,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 21,
+"id": "c7e09d0ed86",
+"text": "But deep down, each of us expects to be the exception.",
+"at": 145.35000000000002,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 6
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 22,
+"id": "c03edd200da",
+"text": "And then, as Leon Festinger described back in the nineteen fifties, we judge ourselves by comparing with others.",
+"at": 150.60000000000002,
+"dur": 7.2,
+"big": null,
+"red": false,
+"where": 7
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 23,
+"id": "ce05021e6e8",
+"text": "Only now, the others are the best moments of millions of strangers, every night, on a screen in your hand.",
+"at": 158.20000000000002,
+"dur": 8.0,
+"big": null,
+"red": false,
+"where": 7
+},
+{
+"kind": "line",
+"ch": 2,
+"k": 24,
+"id": "c38b4f58ee9",
+"text": "Next to that, any normal life looks like failure.",
+"at": 166.60000000000002,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 7
+},
+{
+"kind": "chapter",
+"ch": 3,
+"at": 171.65,
+"title": "running from ordinary."
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 0,
+"id": "cf24135ebea",
+"text": "So our man decides he wants what the man in that interview has.",
+"at": 173.05,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 1,
+"id": "c92a6dbce5d",
+"text": "Greatness.",
+"at": 178.65,
+"dur": 0.4,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 2,
+"id": "c8052351df4",
+"text": "But there's a difference between them that he can't see yet.",
+"at": 179.9,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 3,
+"id": "c85ea43eda3",
+"text": "The anthropologist Ernest Becker won a Pulitzer Prize for a book called The Denial of Death.",
+"at": 185.15,
+"dur": 6.4,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 4,
+"id": "c5036fd8eba",
+"text": "His argument was that humans are the only animals who know they're going to die, and we can't bear it.",
+"at": 191.95000000000002,
+"dur": 8.0,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 5,
+"id": "c8405ebc9a8",
+"text": "So we build what he called immortality projects.",
+"at": 200.35000000000002,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 6,
+"id": "cd1a9c48fc6",
+"text": "Ways to matter.",
+"at": 203.95000000000002,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 7,
+"id": "ccc9f748a17",
+"text": "Ways to leave a mark that outlasts us.",
+"at": 205.55,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 8,
+"id": "c64225a0d59",
+"text": "Seen that way, a lot of ambition isn't really about greatness at all.",
+"at": 209.60000000000002,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 9,
+"id": "cb1b268d150",
+"text": "It's about escape.",
+"at": 215.20000000000002,
+"dur": 1.2,
+"big": "escape",
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 10,
+"id": "ca3bbd1f0e9",
+"text": "Escape from being forgettable.",
+"at": 217.4,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 8
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 11,
+"id": "c4b26e4c11a",
+"text": "The man in the interview is running toward something he loves.",
+"at": 219.85,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 12,
+"id": "c7ecc689672",
+"text": "Our man is running away from something he fears.",
+"at": 224.65,
+"dur": 3.6,
+"big": "running away",
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 13,
+"id": "c7509fde34a",
+"text": "From the outside, they look exactly the same.",
+"at": 229.25,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 14,
+"id": "c0a0c0bd1ad",
+"text": "Same hunger.",
+"at": 232.85,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 15,
+"id": "cae3fc6aebf",
+"text": "Same big words.",
+"at": 234.04999999999998,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 16,
+"id": "cf772f03c54",
+"text": "But a man who's running away will always hear that question.",
+"at": 236.1,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 17,
+"id": "c1956452127",
+"text": "What if it doesn't work out?",
+"at": 240.9,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "line",
+"ch": 3,
+"k": 18,
+"id": "c6a18c002b3",
+"text": "Because for him, not working out means being sent back to the thing he's running from.",
+"at": 243.70000000000002,
+"dur": 6.4,
+"big": null,
+"red": false,
+"where": 9
+},
+{
+"kind": "chapter",
+"ch": 4,
+"at": 251.55,
+"title": "the chase."
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 0,
+"id": "c0e39e004d5",
+"text": "So he decides he won't be ordinary.",
+"at": 252.95000000000002,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 1,
+"id": "c40c0319e1d",
+"text": "He quits the job.",
+"at": 256.6,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 2,
+"id": "c54f74f8fcf",
+"text": "He starts a business.",
+"at": 258.6,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 3,
+"id": "c9dd166c938",
+"text": "Two months later, it isn't growing fast enough, so he starts a channel instead.",
+"at": 260.6,
+"dur": 5.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 4,
+"id": "c1410dfdd5f",
+"text": "Then he learns to trade, because someone online made a fortune doing it.",
+"at": 266.6,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 5,
+"id": "ced34285520",
+"text": "Then a new idea, then another.",
+"at": 272.20000000000005,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 6,
+"id": "cedc146cb21",
+"text": "Every project starts with fire.",
+"at": 275.45000000000005,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 7,
+"id": "c91bd313747",
+"text": "Every project dies the moment it starts to feel normal.",
+"at": 277.85,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 8,
+"id": "c0657f60eea",
+"text": "Because the work of anything real is mostly normal.",
+"at": 282.25,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 9,
+"id": "c49259bc90b",
+"text": "Boring emails.",
+"at": 286.25,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 10,
+"id": "cccddcf679c",
+"text": "Slow progress.",
+"at": 287.45,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 11,
+"id": "c8fea9b7b7d",
+"text": "Days where nothing happens.",
+"at": 288.65,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 12,
+"id": "cf4835490b7",
+"text": "And every time it gets slow, the question comes back.",
+"at": 291.09999999999997,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 13,
+"id": "c22bd3b4248",
+"text": "What if this doesn't work out?",
+"at": 295.49999999999994,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 14,
+"id": "c7be7f77a77",
+"text": "And every time, he answers it the same way.",
+"at": 298.29999999999995,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 15,
+"id": "cf0d6456524",
+"text": "He quits before it can fail.",
+"at": 302.79999999999995,
+"dur": 2.4,
+"big": "quits",
+"red": true,
+"where": 10
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 16,
+"id": "c68d3fe9b32",
+"text": "A year later, he has five unfinished things and no savings.",
+"at": 306.49999999999994,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 17,
+"id": "cfeebc06c61",
+"text": "He avoids old friends, because they ask what he's working on now, and he's tired of a new answer every time.",
+"at": 311.29999999999995,
+"dur": 8.4,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 18,
+"id": "cc3ff27ad52",
+"text": "That's the trap.",
+"at": 320.54999999999995,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 19,
+"id": "ca3eb619298",
+"text": "The fear of being ordinary made him unable to do anything long enough to become good at it.",
+"at": 322.15,
+"dur": 7.2,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 20,
+"id": "cb1e431c2a5",
+"text": "Because becoming good at anything means spending a long stretch of time being ordinary at it first.",
+"at": 329.75,
+"dur": 6.8,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "line",
+"ch": 4,
+"k": 21,
+"id": "c2b6804ef41",
+"text": "And that was the one thing he couldn't stand.",
+"at": 336.95,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 11
+},
+{
+"kind": "chapter",
+"ch": 5,
+"at": 342.0,
+"title": "everyone is forgotten."
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 0,
+"id": "cf21bc45b3f",
+"text": "The way out came from the most powerful man in the world, two thousand years ago.",
+"at": 343.4,
+"dur": 6.4,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 1,
+"id": "c2ef40d8b90",
+"text": "Marcus Aurelius ruled the Roman Empire.",
+"at": 350.65,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 2,
+"id": "ca955931463",
+"text": "If anyone had escaped being ordinary, it was him.",
+"at": 353.45,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 3,
+"id": "c35c7b3735f",
+"text": "And yet in his private journal, he kept reminding himself of something humbling.",
+"at": 357.45,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 4,
+"id": "c0520f0ec60",
+"text": "Soon you will have forgotten everything, he wrote, and soon everything will have forgotten you.",
+"at": 363.05,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 5,
+"id": "c09eb4082a4",
+"text": "He listed famous names from a few generations before him, and pointed out that they were already half forgotten.",
+"at": 369.45,
+"dur": 7.6,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 6,
+"id": "c257f2a7257",
+"text": "Even emperors are forgotten.",
+"at": 378.4,
+"dur": 1.6,
+"big": "forgotten",
+"red": true,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 7,
+"id": "c5ff1a3160c",
+"text": "Being remembered was never the prize.",
+"at": 381.29999999999995,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 8,
+"id": "cec0b08fda9",
+"text": "Nobody gets to keep it.",
+"at": 384.09999999999997,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 9,
+"id": "cf3b063aef0",
+"text": "And strangely, that's freedom.",
+"at": 386.95,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 10,
+"id": "c9b3c5baf38",
+"text": "If everyone is forgotten in the end, then you don't have to escape anything.",
+"at": 388.95,
+"dur": 5.6,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 11,
+"id": "c87c3218bbc",
+"text": "The only thing left that matters is how you actually live the days you have.",
+"at": 394.95,
+"dur": 6.0,
+"big": null,
+"red": false,
+"where": 12
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 12,
+"id": "cf46756e05b",
+"text": "Anthony Bourdain understood that.",
+"at": 401.8,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 13,
+"id": "ce0997110bc",
+"text": "For more than twenty years, he was an ordinary cook in hot, loud kitchens.",
+"at": 403.8,
+"dur": 5.6,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 14,
+"id": "c83e0339d02",
+"text": "He was forty-three when his book Kitchen Confidential made him famous.",
+"at": 409.8,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 15,
+"id": "c751f99a70f",
+"text": "And here's the advice he gave.",
+"at": 414.6,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "speech",
+"ch": 5,
+"clip": "S024",
+"a": 0.0,
+"b": 22.6,
+"at": 418.15000000000003,
+"dur": 22.6
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 16,
+"id": "cb26ed388d3",
+"text": "There's no happy ending.",
+"at": 441.25000000000006,
+"dur": 1.6,
+"big": "no happy ending",
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 17,
+"id": "c0601ceec28",
+"text": "No finish line where you're finally special enough.",
+"at": 443.8500000000001,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 18,
+"id": "c5598ddd478",
+"text": "There's only the life itself.",
+"at": 447.4500000000001,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 19,
+"id": "cc34d857a95",
+"text": "Bourdain didn't skip the ordinary part to get to the remarkable one.",
+"at": 449.8500000000001,
+"dur": 4.8,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "line",
+"ch": 5,
+"k": 20,
+"id": "c5f09b3cff7",
+"text": "The ordinary part was where the remarkable one came from.",
+"at": 455.05000000000007,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 13
+},
+{
+"kind": "chapter",
+"ch": 6,
+"at": 460.5000000000001,
+"title": "why it never enters his mind."
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 0,
+"id": "c621343f918",
+"text": "So now go back to the man in the interview.",
+"at": 461.9000000000001,
+"dur": 4.0,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 1,
+"id": "c312804b97d",
+"text": "Why doesn't failure enter his consciousness?",
+"at": 466.30000000000007,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 2,
+"id": "cd9c09a26f6",
+"text": "Not because he's sure he'll win.",
+"at": 469.55000000000007,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 3,
+"id": "c9729bb0c86",
+"text": "Nobody can be sure of that.",
+"at": 472.3500000000001,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 4,
+"id": "c8dc4e10ff2",
+"text": "It's because he isn't betting on an outcome.",
+"at": 475.1500000000001,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 5,
+"id": "cd40e07fac8",
+"text": "The pursuit itself is who he is.",
+"at": 478.7500000000001,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 6,
+"id": "c6563a401ba",
+"text": "If one plan doesn't work out, he's still a man in pursuit of greatness the next morning.",
+"at": 481.9500000000001,
+"dur": 6.8,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 7,
+"id": "c7402146784",
+"text": "There's no version of failure that sends him back, because he was never running from anything.",
+"at": 489.1500000000001,
+"dur": 6.4,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 8,
+"id": "c379360003b",
+"text": "Brian Tracy put the same idea into a rule.",
+"at": 496.4000000000001,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 14
+},
+{
+"kind": "speech",
+"ch": 6,
+"clip": "S001",
+"a": 0.0,
+"b": 16.2,
+"at": 501.1500000000001,
+"dur": 16.2
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 9,
+"id": "c399770adac",
+"text": "So this time, our man does something that looks completely ordinary.",
+"at": 517.8500000000001,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 10,
+"id": "c9f11537169",
+"text": "He picks one thing.",
+"at": 522.6500000000001,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 11,
+"id": "ccd9f40363d",
+"text": "And he stays.",
+"at": 524.6500000000001,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 12,
+"id": "c845fd7460a",
+"text": "He stops comparing his chapter one with other people's chapter twenty.",
+"at": 526.7,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 13,
+"id": "c504874cf4a",
+"text": "The only fair question is: am I better than I was last month?",
+"at": 531.5,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 14,
+"id": "cfdaafb8d26",
+"text": "He makes peace with boring.",
+"at": 537.55,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 15,
+"id": "cec93030b65",
+"text": "The dull part is the work.",
+"at": 539.9499999999999,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 16,
+"id": "c586b35e8bb",
+"text": "Nobody becomes great at the exciting parts.",
+"at": 542.7499999999999,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 17,
+"id": "cdc35ca90b5",
+"text": "And he stops trying to be remembered, and starts trying to be useful.",
+"at": 546.3999999999999,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 18,
+"id": "c9a870a1eb7",
+"text": "To one customer.",
+"at": 551.9999999999999,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 19,
+"id": "ce78183a6c0",
+"text": "One reader.",
+"at": 553.5999999999999,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 20,
+"id": "c746ccd9017",
+"text": "One person.",
+"at": 554.8,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 15
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 21,
+"id": "c7b13884724",
+"text": "For a long time, his life looks more ordinary than ever.",
+"at": 556.4499999999999,
+"dur": 4.4,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 22,
+"id": "c4885b6b080",
+"text": "He gets up.",
+"at": 561.2499999999999,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 23,
+"id": "cf6fdd3ce42",
+"text": "He does the work.",
+"at": 562.8499999999999,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 24,
+"id": "cf8c68b9d03",
+"text": "He goes to bed.",
+"at": 564.8499999999999,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 25,
+"id": "c1696d443db",
+"text": "Nobody claps.",
+"at": 566.8499999999999,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 26,
+"id": "cd6ee08fc11",
+"text": "But something is building underneath.",
+"at": 568.05,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 27,
+"id": "c14becceb93",
+"text": "After a year, he's better at one thing than almost everyone he knows.",
+"at": 570.4499999999999,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 28,
+"id": "c0a993a0ff0",
+"text": "He didn't escape ordinary.",
+"at": 576.05,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 16
+},
+{
+"kind": "line",
+"ch": 6,
+"k": 29,
+"id": "c96699ee78c",
+"text": "He went straight through it.",
+"at": 578.05,
+"dur": 2.0,
+"big": "straight through it",
+"red": false,
+"where": 16
+},
+{
+"kind": "chapter",
+"ch": 7,
+"at": 581.65,
+"title": "the answer."
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 0,
+"id": "c4451e1c512",
+"text": "A year later, there's another wedding.",
+"at": 583.05,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 1,
+"id": "c29272f4e1a",
+"text": "The same old uncle.",
+"at": 585.8499999999999,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 2,
+"id": "c639cbc258f",
+"text": "The same question.",
+"at": 587.8499999999999,
+"dur": 1.2,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 3,
+"id": "c6b0beda007",
+"text": "So, what are you doing these days?",
+"at": 589.4499999999999,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 4,
+"id": "c49ba8f99ce",
+"text": "This time, he tells him.",
+"at": 593.0999999999999,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 5,
+"id": "c9091211cf2",
+"text": "Not with big words.",
+"at": 595.4999999999999,
+"dur": 1.6,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 6,
+"id": "ced1a23eb28",
+"text": "Just the work, and how much he loves it.",
+"at": 597.4999999999999,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 7,
+"id": "c97babc12b4",
+"text": "And the uncle, a little curious now, asks the question from the interview.",
+"at": 601.9499999999999,
+"dur": 5.2,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 8,
+"id": "c4c87326798",
+"text": "And what if it doesn't work out?",
+"at": 607.55,
+"dur": 2.8,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 9,
+"id": "c5d491cab14",
+"text": "He smiles.",
+"at": 611.1999999999999,
+"dur": 0.8,
+"big": null,
+"red": false,
+"where": 17
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 10,
+"id": "c70823b126f",
+"text": "Because for the first time, he understands the answer.",
+"at": 612.4,
+"dur": 3.6,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 11,
+"id": "c2c6680c784",
+"text": "It doesn't even enter his mind.",
+"at": 616.85,
+"dur": 2.4,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 12,
+"id": "cef31ed3010",
+"text": "Not because he can't fail.",
+"at": 619.65,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 13,
+"id": "c816d3c9bc1",
+"text": "Because there's nothing left he's running from.",
+"at": 622.05,
+"dur": 2.8,
+"big": "nothing left",
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 14,
+"id": "c6c86869479",
+"text": "Being ordinary was never the danger.",
+"at": 626.3499999999999,
+"dur": 2.4,
+"big": null,
+"red": true,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 15,
+"id": "cc7b36509e4",
+"text": "Being so afraid of it that you never stayed with anything long enough to become great, that was the danger.",
+"at": 629.4499999999999,
+"dur": 8.0,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 16,
+"id": "c30a472c184",
+"text": "Extraordinary isn't something you are.",
+"at": 638.3,
+"dur": 2.0,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 17,
+"id": "c8be8f16a67",
+"text": "It's ordinary days, done well, for longer than anyone else is willing to.",
+"at": 640.6999999999999,
+"dur": 5.2,
+"big": "ordinary days, done well",
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 18,
+"id": "c18a3ea2b7d",
+"text": "Write in the comments the dream you're chasing.",
+"at": 646.9,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 18
+},
+{
+"kind": "line",
+"ch": 7,
+"k": 19,
+"id": "c1e7bff6c4e",
+"text": "And under it, write \"doesn't enter my mind\".",
+"at": 650.5,
+"dur": 3.2,
+"big": null,
+"red": false,
+"where": 18
+}
+],
+"shots": [
+{
+"clip": "S012",
+"src": 0.0,
+"at": 0.0,
+"dur": 15.4,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "16",
+"src": 9.733,
+"at": 15.4,
+"dur": 10.25,
+"pool": 1
+},
+{
+"clip": "19",
+"src": 2.265,
+"at": 25.65,
+"dur": 6.45,
+"pool": 1
+},
+{
+"clip": "22",
+"src": 0.378,
+"at": 32.1,
+"dur": 21.65,
+"pool": 2
+},
+{
+"clip": "10",
+"src": 0.102,
+"at": 53.75,
+"dur": 15.45,
+"pool": 2
+},
+{
+"clip": "12",
+"src": 8.895,
+"at": 69.2,
+"dur": 13.45,
+"pool": 3
+},
+{
+"clip": "07",
+"src": 0.103,
+"at": 82.65,
+"dur": 16.45,
+"pool": 4
+},
+{
+"clip": "04",
+"src": 0.096,
+"at": 99.1,
+"dur": 13.65,
+"pool": 4
+},
+{
+"clip": "13",
+"src": 2.125,
+"at": 112.75,
+"dur": 4.8,
+"pool": 5
+},
+{
+"clip": "08",
+"src": 19.775,
+"at": 120.0,
+"dur": 30.6,
+"pool": 6
+},
+{
+"clip": "30",
+"src": 0.525,
+"at": 150.6,
+"dur": 16.0,
+"pool": 7
+},
+{
+"clip": "26",
+"src": 2.83,
+"at": 166.6,
+"dur": 5.05,
+"pool": 7
+},
+{
+"clip": "11",
+"src": 0.05,
+"at": 171.65,
+"dur": 10.3,
+"pool": 8
+},
+{
+"clip": "11",
+"src": 10.65,
+"at": 181.95,
+"dur": 10.0,
+"pool": 8
+},
+{
+"clip": "05",
+"src": 6.65,
+"at": 191.95,
+"dur": 1.1,
+"pool": 8
+},
+{
+"clip": "05",
+"src": 9.35,
+"at": 193.05,
+"dur": 18.779,
+"pool": 8
+},
+{
+"clip": "21",
+"src": 0.085,
+"at": 211.829,
+"dur": 8.021,
+"pool": 8
+},
+{
+"clip": "03",
+"src": 0.05,
+"at": 219.85,
+"dur": 18.8,
+"pool": 9
+},
+{
+"clip": "03",
+"src": 21.05,
+"at": 238.65,
+"dur": 12.9,
+"pool": 9
+},
+{
+"clip": "17",
+"src": 0.102,
+"at": 251.55,
+"dur": 18.726,
+"pool": 10
+},
+{
+"clip": "14",
+"src": 0.103,
+"at": 270.276,
+"dur": 17.174,
+"pool": 10
+},
+{
+"clip": "25",
+"src": 0.098,
+"at": 287.45,
+"dur": 15.25,
+"pool": 10
+},
+{
+"clip": "06",
+"src": 0.104,
+"at": 305.55,
+"dur": 18.759,
+"pool": 11
+},
+{
+"clip": "28",
+"src": 0.101,
+"at": 324.309,
+"dur": 17.691,
+"pool": 11
+},
+{
+"clip": "24",
+"src": 11.783,
+"at": 342.0,
+"dur": 36.3,
+"pool": 12
+},
+{
+"clip": "31",
+"src": 0.051,
+"at": 380.35,
+"dur": 7.873,
+"pool": 12
+},
+{
+"clip": "31",
+"src": 8.364,
+"at": 388.223,
+"dur": 13.577,
+"pool": 12
+},
+{
+"clip": "02",
+"src": 0.217,
+"at": 401.8,
+"dur": 16.35,
+"pool": 13
+},
+{
+"clip": "S024",
+"src": 0.0,
+"at": 418.15000000000003,
+"dur": 22.6,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "20",
+"src": 1.852,
+"at": 440.75,
+"dur": 19.75,
+"pool": 13
+},
+{
+"clip": "23",
+"src": 0.493,
+"at": 460.5,
+"dur": 40.65,
+"pool": 14
+},
+{
+"clip": "S001",
+"src": 0.0,
+"at": 501.1500000000001,
+"dur": 16.2,
+"pool": "speech",
+"speech": true
+},
+{
+"clip": "29",
+"src": 6.128,
+"at": 517.35,
+"dur": 39.1,
+"pool": 15
+},
+{
+"clip": "27",
+"src": 1.347,
+"at": 556.45,
+"dur": 25.2,
+"pool": 16
+},
+{
+"clip": "15",
+"src": 0.475,
+"at": 581.65,
+"dur": 25.9,
+"pool": 17
+},
+{
+"clip": "09",
+"src": 4.485,
+"at": 607.55,
+"dur": 4.85,
+"pool": 17
+},
+{
+"clip": "01",
+"src": 0.298,
+"at": 612.4,
+"dur": 13.85,
+"pool": 18
+},
+{
+"clip": "18",
+"src": 1.535,
+"at": 629.1,
+"dur": 27.95,
+"pool": 18
+}
+],
+"cards": [
+{
+"at": 117.55000000000004,
+"end": 120.00000000000003,
+"color": "#E00000"
+},
+{
+"at": 302.69999999999993,
+"end": 305.54999999999995,
+"color": "#E00000"
+},
+{
+"at": 378.29999999999995,
+"end": 380.35,
+"color": "#E00000"
+},
+{
+"at": 626.2499999999999,
+"end": 629.0999999999999,
+"color": "#E00000"
+}
+],
+"texts": [
+{
+"text": "PART",
+"at": 15.55,
+"end": 15.71,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 1:",
+"at": 15.71,
+"end": 15.87,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 1: the",
+"at": 15.87,
+"end": 16.03,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 1: the question.",
+"at": 16.03,
+"end": 19.4,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 69.35,
+"end": 69.51,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 2:",
+"at": 69.51,
+"end": 69.67,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 2: nothing",
+"at": 69.67,
+"end": 69.83,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 2: nothing to",
+"at": 69.83,
+"end": 69.99,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 2: nothing to report.",
+"at": 69.99,
+"end": 73.2,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 171.8,
+"end": 171.96,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 3:",
+"at": 171.96,
+"end": 172.12,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 3: running",
+"at": 172.12,
+"end": 172.28,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 3: running from",
+"at": 172.28,
+"end": 172.44,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 3: running from ordinary.",
+"at": 172.44,
+"end": 175.65,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 251.7,
+"end": 251.86,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 4:",
+"at": 251.86,
+"end": 252.02,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 4: the",
+"at": 252.02,
+"end": 252.18,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 4: the chase.",
+"at": 252.18,
+"end": 255.55,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 342.15,
+"end": 342.31,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 5:",
+"at": 342.31,
+"end": 342.47,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 5: everyone",
+"at": 342.47,
+"end": 342.63,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 5: everyone is",
+"at": 342.63,
+"end": 342.79,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 5: everyone is forgotten.",
+"at": 342.79,
+"end": 346.0,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 460.65,
+"end": 460.81,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6:",
+"at": 460.81,
+"end": 460.97,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why",
+"at": 460.97,
+"end": 461.13,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why it",
+"at": 461.13,
+"end": 461.29,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why it never",
+"at": 461.29,
+"end": 461.45,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why it never enters",
+"at": 461.45,
+"end": 461.61,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why it never enters his",
+"at": 461.61,
+"end": 461.77,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 6: why it never enters his mind.",
+"at": 461.77,
+"end": 464.5,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART",
+"at": 581.8,
+"end": 581.96,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 7:",
+"at": 581.96,
+"end": 582.12,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 7: the",
+"at": 582.12,
+"end": 582.28,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "PART 7: the answer.",
+"at": 582.28,
+"end": 585.65,
+"style": "part",
+"x": -880,
+"y": 60,
+"kind": "part",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 23.65,
+"end": 24.05,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't",
+"at": 24.05,
+"end": 24.45,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't even",
+"at": 24.45,
+"end": 24.85,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't even pause",
+"at": 24.85,
+"end": 25.5,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that",
+"at": 25.65,
+"end": 26.05,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that doesn't",
+"at": 26.05,
+"end": 26.45,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that doesn't even",
+"at": 26.45,
+"end": 26.85,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that doesn't even enter",
+"at": 26.85,
+"end": 27.25,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that doesn't even enter my",
+"at": 27.25,
+"end": 27.65,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that doesn't even enter my consciousness",
+"at": 27.65,
+"end": 28.3,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no",
+"at": 78.2,
+"end": 78.6,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no grave",
+"at": 78.6,
+"end": 79.0,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no grave anyone",
+"at": 79.0,
+"end": 79.4,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no grave anyone visits",
+"at": 79.4,
+"end": 80.05,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no",
+"at": 80.2,
+"end": 80.6,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no story",
+"at": 80.6,
+"end": 81.0,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no story anyone",
+"at": 81.0,
+"end": 81.4,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no story anyone tells",
+"at": 81.4,
+"end": 82.05,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 96.7,
+"end": 97.1,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he",
+"at": 97.1,
+"end": 97.5,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he hears",
+"at": 97.5,
+"end": 97.9,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he hears himself",
+"at": 97.9,
+"end": 98.3,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he hears himself answer",
+"at": 98.3,
+"end": 98.95,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 99.1,
+"end": 99.5,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the job",
+"at": 99.5,
+"end": 100.15,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 100.3,
+"end": 100.7,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the city",
+"at": 100.7,
+"end": 101.35,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing",
+"at": 101.5,
+"end": 101.9,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing to",
+"at": 101.9,
+"end": 102.3,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing to report",
+"at": 102.3,
+"end": 102.95,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it",
+"at": 110.75,
+"end": 111.15,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it lasts",
+"at": 111.15,
+"end": 111.55,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it lasts three",
+"at": 111.55,
+"end": 111.95,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it lasts three seconds",
+"at": 111.95,
+"end": 112.6,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what",
+"at": 117.65,
+"end": 118.05,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "what if",
+"at": 118.05,
+"end": 118.45,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this",
+"at": 118.45,
+"end": 118.85,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this is",
+"at": 118.85,
+"end": 119.25,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this is it?",
+"at": 119.25,
+"end": 120.0,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "just",
+"at": 121.55,
+"end": 121.95,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "just ordinary?",
+"at": 121.95,
+"end": 123.0,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "that's",
+"at": 139.75,
+"end": 140.15,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's impossible",
+"at": 140.15,
+"end": 140.8,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "greatness",
+"at": 178.65,
+"end": 179.3,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "ways",
+"at": 203.95,
+"end": 204.35,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "ways to",
+"at": 204.35,
+"end": 204.75,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "ways to matter",
+"at": 204.75,
+"end": 205.4,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "escape",
+"at": 216.0,
+"end": 217.05,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "escape",
+"at": 217.4,
+"end": 217.8,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "escape from",
+"at": 217.8,
+"end": 218.2,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "escape from being",
+"at": 218.2,
+"end": 218.6,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "escape from being forgettable",
+"at": 218.6,
+"end": 219.25,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "running",
+"at": 225.85,
+"end": 226.25,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "running away",
+"at": 226.25,
+"end": 228.9,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "same",
+"at": 232.85,
+"end": 233.25,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same hunger",
+"at": 233.25,
+"end": 233.9,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same",
+"at": 234.05,
+"end": 234.45,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same big",
+"at": 234.45,
+"end": 234.85,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "same big words",
+"at": 234.85,
+"end": 235.5,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what",
+"at": 240.9,
+"end": 241.3,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if",
+"at": 241.3,
+"end": 241.7,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if it",
+"at": 241.7,
+"end": 242.1,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if it doesn't",
+"at": 242.1,
+"end": 242.5,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if it doesn't work",
+"at": 242.5,
+"end": 242.9,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if it doesn't work out?",
+"at": 242.9,
+"end": 243.55,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 256.6,
+"end": 257.0,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits",
+"at": 257.0,
+"end": 257.4,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits the",
+"at": 257.4,
+"end": 257.8,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits the job",
+"at": 257.8,
+"end": 258.45,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 258.6,
+"end": 259.0,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he starts",
+"at": 259.0,
+"end": 259.4,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he starts a",
+"at": 259.4,
+"end": 259.8,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he starts a business",
+"at": 259.8,
+"end": 260.45,
+"style": "serif",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then",
+"at": 272.2,
+"end": 272.6,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then a",
+"at": 272.6,
+"end": 273.0,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then a new",
+"at": 273.0,
+"end": 273.4,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then a new idea",
+"at": 273.4,
+"end": 273.8,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then a new idea then",
+"at": 273.8,
+"end": 274.2,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "then a new idea then another",
+"at": 274.2,
+"end": 274.85,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every",
+"at": 275.45,
+"end": 275.85,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every project",
+"at": 275.85,
+"end": 276.25,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every project starts",
+"at": 276.25,
+"end": 276.65,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every project starts with",
+"at": 276.65,
+"end": 277.05,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "every project starts with fire",
+"at": 277.05,
+"end": 277.7,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "boring",
+"at": 286.25,
+"end": 286.65,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "boring emails",
+"at": 286.65,
+"end": 287.3,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "slow",
+"at": 287.45,
+"end": 287.85,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "slow progress",
+"at": 287.85,
+"end": 288.5,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "days",
+"at": 288.65,
+"end": 289.05,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "days where",
+"at": 289.05,
+"end": 289.45,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "days where nothing",
+"at": 289.45,
+"end": 289.85,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "days where nothing happens",
+"at": 289.85,
+"end": 290.5,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what",
+"at": 295.5,
+"end": 295.9,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if",
+"at": 295.9,
+"end": 296.3,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this",
+"at": 296.3,
+"end": 296.7,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this doesn't",
+"at": 296.7,
+"end": 297.1,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this doesn't work",
+"at": 297.1,
+"end": 297.5,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "what if this doesn't work out?",
+"at": 297.5,
+"end": 298.15,
+"style": "serif",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 302.8,
+"end": 303.2,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits",
+"at": 303.2,
+"end": 303.6,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits before",
+"at": 303.6,
+"end": 304.0,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits before it",
+"at": 304.0,
+"end": 304.4,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits before it can",
+"at": 304.4,
+"end": 304.8,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "he quits before it can fail",
+"at": 304.8,
+"end": 305.55,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "that's",
+"at": 320.55,
+"end": 320.95,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the",
+"at": 320.95,
+"end": 321.35,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "that's the trap",
+"at": 321.35,
+"end": 322.0,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus",
+"at": 350.65,
+"end": 351.05,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus aurelius",
+"at": 351.05,
+"end": 351.45,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus aurelius ruled",
+"at": 351.45,
+"end": 351.85,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus aurelius ruled the",
+"at": 351.85,
+"end": 352.25,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus aurelius ruled the roman",
+"at": 352.25,
+"end": 352.65,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "marcus aurelius ruled the roman empire",
+"at": 352.65,
+"end": 353.3,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "even",
+"at": 378.4,
+"end": 378.8,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "even emperors",
+"at": 378.8,
+"end": 379.2,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "even emperors are",
+"at": 379.2,
+"end": 379.6,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "even emperors are forgotten",
+"at": 379.6,
+"end": 380.35,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being",
+"at": 381.3,
+"end": 381.7,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "being remembered",
+"at": 381.7,
+"end": 382.1,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "being remembered was",
+"at": 382.1,
+"end": 382.5,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "being remembered was never",
+"at": 382.5,
+"end": 382.9,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "being remembered was never the",
+"at": 382.9,
+"end": 383.3,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "being remembered was never the prize",
+"at": 383.3,
+"end": 383.95,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody",
+"at": 384.1,
+"end": 384.5,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody gets",
+"at": 384.5,
+"end": 384.9,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody gets to",
+"at": 384.9,
+"end": 385.3,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody gets to keep",
+"at": 385.3,
+"end": 385.7,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody gets to keep it",
+"at": 385.7,
+"end": 386.35,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 386.95,
+"end": 387.35,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and strangely",
+"at": 387.35,
+"end": 387.75,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and strangely that's",
+"at": 387.75,
+"end": 388.15,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and strangely that's freedom",
+"at": 388.15,
+"end": 388.8,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "anthony",
+"at": 401.8,
+"end": 402.2,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "anthony bourdain",
+"at": 402.2,
+"end": 402.6,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "anthony bourdain understood",
+"at": 402.6,
+"end": 403.0,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "anthony bourdain understood that",
+"at": 403.0,
+"end": 403.65,
+"style": "serif",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 414.6,
+"end": 415.0,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and here's",
+"at": 415.0,
+"end": 415.4,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and here's the",
+"at": 415.4,
+"end": 415.8,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and here's the advice",
+"at": 415.8,
+"end": 416.2,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and here's the advice he",
+"at": 416.2,
+"end": 416.6,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and here's the advice he gave",
+"at": 416.6,
+"end": 417.25,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "no",
+"at": 441.65,
+"end": 442.05,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "no happy",
+"at": 442.05,
+"end": 442.45,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "no happy ending",
+"at": 442.45,
+"end": 443.5,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "there's",
+"at": 447.45,
+"end": 447.85,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's only",
+"at": 447.85,
+"end": 448.25,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's only the",
+"at": 448.25,
+"end": 448.65,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's only the life",
+"at": 448.65,
+"end": 449.05,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "there's only the life itself",
+"at": 449.05,
+"end": 449.7,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why",
+"at": 466.3,
+"end": 466.7,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why doesn't",
+"at": 466.7,
+"end": 467.1,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why doesn't failure",
+"at": 467.1,
+"end": 467.5,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why doesn't failure enter",
+"at": 467.5,
+"end": 467.9,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why doesn't failure enter his",
+"at": 467.9,
+"end": 468.3,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "why doesn't failure enter his consciousness?",
+"at": 468.3,
+"end": 468.95,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 469.55,
+"end": 469.95,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because",
+"at": 469.95,
+"end": 470.35,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he's",
+"at": 470.35,
+"end": 470.75,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he's sure",
+"at": 470.75,
+"end": 471.15,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he's sure he'll",
+"at": 471.15,
+"end": 471.55,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he's sure he'll win",
+"at": 471.55,
+"end": 472.2,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody",
+"at": 472.35,
+"end": 472.75,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody can",
+"at": 472.75,
+"end": 473.15,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody can be",
+"at": 473.15,
+"end": 473.55,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody can be sure",
+"at": 473.55,
+"end": 473.95,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody can be sure of",
+"at": 473.95,
+"end": 474.35,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody can be sure of that",
+"at": 474.35,
+"end": 475.0,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 522.65,
+"end": 523.05,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he picks",
+"at": 523.05,
+"end": 523.45,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he picks one",
+"at": 523.45,
+"end": 523.85,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he picks one thing",
+"at": 523.85,
+"end": 524.5,
+"style": "serif",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and",
+"at": 524.65,
+"end": 525.05,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he",
+"at": 525.05,
+"end": 525.45,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "and he stays",
+"at": 525.45,
+"end": 526.1,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 537.55,
+"end": 537.95,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he makes",
+"at": 537.95,
+"end": 538.35,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he makes peace",
+"at": 538.35,
+"end": 538.75,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he makes peace with",
+"at": 538.75,
+"end": 539.15,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he makes peace with boring",
+"at": 539.15,
+"end": 539.8,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 539.95,
+"end": 540.35,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the dull",
+"at": 540.35,
+"end": 540.75,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the dull part",
+"at": 540.75,
+"end": 541.15,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the dull part is",
+"at": 541.15,
+"end": 541.55,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the dull part is the",
+"at": 541.55,
+"end": 541.95,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the dull part is the work",
+"at": 541.95,
+"end": 542.6,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "to",
+"at": 552.0,
+"end": 552.4,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "to one",
+"at": 552.4,
+"end": 552.8,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "to one customer",
+"at": 552.8,
+"end": 553.45,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one",
+"at": 553.6,
+"end": 554.0,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one reader",
+"at": 554.0,
+"end": 554.65,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one",
+"at": 554.8,
+"end": 555.2,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "one person",
+"at": 555.2,
+"end": 555.85,
+"style": "serif",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 561.25,
+"end": 561.65,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he gets",
+"at": 561.65,
+"end": 562.05,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he gets up",
+"at": 562.05,
+"end": 562.7,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 562.85,
+"end": 563.25,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he does",
+"at": 563.25,
+"end": 563.65,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he does the",
+"at": 563.65,
+"end": 564.05,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he does the work",
+"at": 564.05,
+"end": 564.7,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 564.85,
+"end": 565.25,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he goes",
+"at": 565.25,
+"end": 565.65,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he goes to",
+"at": 565.65,
+"end": 566.05,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he goes to bed",
+"at": 566.05,
+"end": 566.7,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody",
+"at": 566.85,
+"end": 567.25,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nobody claps",
+"at": 567.25,
+"end": 567.9,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but",
+"at": 568.05,
+"end": 568.45,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but something",
+"at": 568.45,
+"end": 568.85,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but something is",
+"at": 568.85,
+"end": 569.25,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but something is building",
+"at": 569.25,
+"end": 569.65,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "but something is building underneath",
+"at": 569.65,
+"end": 570.3,
+"style": "plain",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 576.05,
+"end": 576.45,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't",
+"at": 576.45,
+"end": 576.85,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't escape",
+"at": 576.85,
+"end": 577.25,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he didn't escape ordinary",
+"at": 577.25,
+"end": 577.9,
+"style": "serif",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "straight",
+"at": 578.85,
+"end": 579.25,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "straight through",
+"at": 579.25,
+"end": 579.65,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "straight through it",
+"at": 579.65,
+"end": 580.7,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "a",
+"at": 583.05,
+"end": 583.45,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a year",
+"at": 583.45,
+"end": 583.85,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a year later",
+"at": 583.85,
+"end": 584.25,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a year later there's",
+"at": 584.25,
+"end": 584.65,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a year later there's another",
+"at": 584.65,
+"end": 585.05,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "a year later there's another wedding",
+"at": 585.05,
+"end": 585.7,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 585.85,
+"end": 586.25,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the same",
+"at": 586.25,
+"end": 586.65,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the same old",
+"at": 586.65,
+"end": 587.05,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the same old uncle",
+"at": 587.05,
+"end": 587.7,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the",
+"at": 587.85,
+"end": 588.25,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the same",
+"at": 588.25,
+"end": 588.65,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "the same question",
+"at": 588.65,
+"end": 589.3,
+"style": "plain",
+"x": 470,
+"y": -120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this",
+"at": 593.1,
+"end": 593.5,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this time",
+"at": 593.5,
+"end": 593.9,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this time he",
+"at": 593.9,
+"end": 594.3,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this time he tells",
+"at": 594.3,
+"end": 594.7,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "this time he tells him",
+"at": 594.7,
+"end": 595.35,
+"style": "plain",
+"x": -430,
+"y": -250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 595.5,
+"end": 595.9,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not with",
+"at": 595.9,
+"end": 596.3,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not with big",
+"at": 596.3,
+"end": 596.7,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not with big words",
+"at": 596.7,
+"end": 597.35,
+"style": "plain",
+"x": 430,
+"y": 250,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he",
+"at": 611.2,
+"end": 611.6,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "he smiles",
+"at": 611.6,
+"end": 612.25,
+"style": "serif",
+"x": 0,
+"y": 360,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it",
+"at": 616.85,
+"end": 617.25,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it doesn't",
+"at": 617.25,
+"end": 617.65,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it doesn't even",
+"at": 617.65,
+"end": 618.05,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it doesn't even enter",
+"at": 618.05,
+"end": 618.45,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it doesn't even enter his",
+"at": 618.45,
+"end": 618.85,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "it doesn't even enter his mind",
+"at": 618.85,
+"end": 619.5,
+"style": "plain",
+"x": -520,
+"y": 40,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not",
+"at": 619.65,
+"end": 620.05,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because",
+"at": 620.05,
+"end": 620.45,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he",
+"at": 620.45,
+"end": 620.85,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he can't",
+"at": 620.85,
+"end": 621.25,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "not because he can't fail",
+"at": 621.25,
+"end": 621.9,
+"style": "plain",
+"x": 520,
+"y": 120,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing",
+"at": 622.85,
+"end": 623.25,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "nothing left",
+"at": 623.25,
+"end": 625.5,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "being",
+"at": 626.35,
+"end": 626.75,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being ordinary",
+"at": 626.75,
+"end": 627.15,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being ordinary was",
+"at": 627.15,
+"end": 627.55,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being ordinary was never",
+"at": 627.55,
+"end": 627.95,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being ordinary was never the",
+"at": 627.95,
+"end": 628.35,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "being ordinary was never the danger",
+"at": 628.35,
+"end": 629.1,
+"style": "card",
+"x": 0,
+"y": 0,
+"kind": "card",
+"color": "#FFFFFF"
+},
+{
+"text": "extraordinary",
+"at": 638.3,
+"end": 638.7,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "extraordinary isn't",
+"at": 638.7,
+"end": 639.1,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "extraordinary isn't something",
+"at": 639.1,
+"end": 639.5,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "extraordinary isn't something you",
+"at": 639.5,
+"end": 639.9,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "extraordinary isn't something you are",
+"at": 639.9,
+"end": 640.55,
+"style": "plain",
+"x": -470,
+"y": 170,
+"kind": "caption",
+"color": "#FFFFFF"
+},
+{
+"text": "ordinary",
+"at": 641.1,
+"end": 641.5,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+},
+{
+"text": "ordinary days",
+"at": 641.5,
+"end": 646.55,
+"style": "accent",
+"x": 120,
+"y": 150,
+"kind": "accent",
+"color": "#FFFFFF"
+}
+],
+"gfx": [],
+"sfx": [
+{
+"name": "whoosh",
+"at": 15.4,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 15.55,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 15.71,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 15.870000000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 16.03,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 69.10000000000001,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 69.19999999999999,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 69.35,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 69.50999999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 69.66999999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 69.83,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 69.99,
+"gain": -8
+},
+{
+"name": "impact-bass-1",
+"at": 117.55000000000004,
+"gain": -9
+},
+{
+"name": "pop",
+"at": 121.55000000000004,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 150.5,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 171.65,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 171.8,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 171.96,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 172.12,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 172.28,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 172.44,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 211.729,
+"gain": -12
+},
+{
+"name": "pop",
+"at": 216.00000000000003,
+"gain": -10
+},
+{
+"name": "pop",
+"at": 225.85,
+"gain": -10
+},
+{
+"name": "whoosh",
+"at": 251.55,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 251.70000000000002,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 251.86,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 252.02,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 252.18,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 287.34999999999997,
+"gain": -12
+},
+{
+"name": "impact-bass-1",
+"at": 302.69999999999993,
+"gain": -9
+},
+{
+"name": "whoosh",
+"at": 342.0,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 342.15,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 342.31,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 342.46999999999997,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 342.63,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 342.78999999999996,
+"gain": -8
+},
+{
+"name": "impact-bass-1",
+"at": 378.29999999999995,
+"gain": -9
+},
+{
+"name": "pop",
+"at": 441.65000000000003,
+"gain": -10
+},
+{
+"name": "whoosh-short",
+"at": 460.4,
+"gain": -12
+},
+{
+"name": "whoosh",
+"at": 460.5000000000001,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 460.6500000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 460.8100000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 460.9700000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 461.1300000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 461.2900000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 461.4500000000001,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 461.61000000000007,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 461.7700000000001,
+"gain": -8
+},
+{
+"name": "pop",
+"at": 578.8499999999999,
+"gain": -10
+},
+{
+"name": "whoosh",
+"at": 581.65,
+"gain": -6
+},
+{
+"name": "key-press",
+"at": 581.8,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 581.9599999999999,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 582.12,
+"gain": -8
+},
+{
+"name": "key-press",
+"at": 582.28,
+"gain": -8
+},
+{
+"name": "whoosh-short",
+"at": 612.3,
+"gain": -12
+},
+{
+"name": "pop",
+"at": 622.8499999999999,
+"gain": -10
+},
+{
+"name": "impact-bass-1",
+"at": 626.2499999999999,
+"gain": -9
+},
+{
+"name": "pop",
+"at": 641.0999999999999,
+"gain": -10
+}
+],
+"music": [
+{
+"name": "sincerely",
+"bed": 0,
+"at": 0.0,
+"src": 0.0,
+"dur": 15.7,
+"low": true,
+"fade_in": 0.5,
+"fade_out": 0.15
+},
+{
+"name": "sincerely",
+"bed": 0,
+"at": 15.7,
+"src": 15.7,
+"dur": 156.95,
+"low": false,
+"fade_in": 0.15,
+"fade_out": 2.0
+},
+{
+"name": "study-and-relax",
+"bed": 1,
+"at": 170.65,
+"src": 0.0,
+"dur": 172.35,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 2.0
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 341.0,
+"src": 0.0,
+"dur": 76.85,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 0.15
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 417.85,
+"src": 76.85,
+"dur": 23.2,
+"low": true,
+"fade_in": 0.15,
+"fade_out": 0.15
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 441.05,
+"src": 100.05,
+"dur": 59.8,
+"low": false,
+"fade_in": 0.15,
+"fade_out": 0.15
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 500.85,
+"src": 159.85,
+"dur": 16.8,
+"low": true,
+"fade_in": 0.15,
+"fade_out": 0.15
+},
+{
+"name": "chill-wave",
+"bed": 0,
+"at": 517.65,
+"src": 8.0,
+"dur": 65.0,
+"low": false,
+"fade_in": 0.15,
+"fade_out": 2.0
+},
+{
+"name": "too-cool",
+"bed": 1,
+"at": 580.65,
+"src": 0.0,
+"dur": 76.4,
+"low": false,
+"fade_in": 2.0,
+"fade_out": 2.5
+}
+],
+"trans": [
+{
+"at": 69.19999999999999,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 171.65,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 251.55,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 342.0,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 460.5000000000001,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 581.65,
+"type": "flash",
+"in_f": 3,
+"out_f": 3
+},
+{
+"at": 69.2,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 150.6,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 211.829,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 287.45,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 460.5,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+},
+{
+"at": 612.4,
+"type": "slide_blur",
+"in_f": 4,
+"out_f": 4
+}
+],
+"uses": {
+"S012": [
+0,
+15.6
+],
+"16": [
+9.53,
+20.18
+],
+"19": [
+2.06,
+8.91
+],
+"22": [
+0.18,
+22.23
+],
+"10": [
+0,
+15.75
+],
+"12": [
+8.7,
+22.54
+],
+"07": [
+0,
+16.75
+],
+"04": [
+0,
+13.95
+],
+"13": [
+1.93,
+7.23
+],
+"08": [
+19.57,
+50.58
+],
+"30": [
+0.33,
+16.72
+],
+"26": [
+2.63,
+8.08
+],
+"11": [
+0,
+20.85
+],
+"05": [
+6.45,
+28.33
+],
+"21": [
+0,
+8.31
+],
+"03": [
+0,
+34.15
+],
+"17": [
+0,
+19.03
+],
+"14": [
+0,
+17.48
+],
+"25": [
+0,
+15.65
+],
+"06": [
+0,
+19.06
+],
+"28": [
+0,
+17.99
+],
+"24": [
+11.58,
+48.38
+],
+"31": [
+0,
+22.14
+],
+"02": [
+0.02,
+16.77
+],
+"S024": [
+0,
+22.8
+],
+"20": [
+1.65,
+21.8
+],
+"23": [
+0.29,
+41.34
+],
+"S001": [
+0,
+16.4
+],
+"29": [
+5.93,
+45.43
+],
+"27": [
+1.15,
+26.75
+],
+"15": [
+0.27,
+26.57
+],
+"09": [
+4.29,
+9.54
+],
+"01": [
+0.1,
+14.45
+],
+"18": [
+1.33,
+29.68
+]
+}
+}
