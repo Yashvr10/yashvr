@@ -1,10 +1,146 @@
 {
  "scenes": [
   {
+   "id": "spS012-0.00",
+   "speech": "S012",
+   "a": 0.0,
+   "b": 15.4,
+   "chap": 0
+  },
+  {
    "id": "ch1",
    "card": "chapter",
    "num": "I",
-   "title": "Forgettable",
+   "title": "The question",
+   "len": 4.2
+  },
+  {
+   "id": "cd90a4e32d1",
+   "text": "What do you plan to do if this whole dream of yours doesn't work out?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ccb82377032",
+   "text": "He didn't even pause.",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cfc2438df15",
+   "text": "That doesn't even enter my consciousness.",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ca8a1b32c84",
+   "text": "Most of us couldn't answer like that.",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cf00e4f885e",
+   "text": "For most of us, that question is the one we spend our lives avoiding.",
+   "th": [
+    "question"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "cabb0b3acd1",
+   "text": "Because underneath it is a fear almost nobody says out loud.",
+   "th": [
+    "question"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c580d89633b",
+   "text": "What if it doesn't work out, and I end up ordinary?",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c8767cbb6bd",
+   "text": "What if I live, and die, and nobody ever remembers I was here?",
+   "th": [
+    "question",
+    "terror"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "c29a9702764",
+   "text": "So this video is built around one question.",
+   "th": [
+    "question"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "ca7515dab49",
+   "text": "How does a man get to the point where failure doesn't even enter his mind?",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.4
+  },
+  {
+   "id": "c36878fc9f3",
+   "text": "And what is he afraid of, before he gets there?",
+   "th": [
+    "question"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 1,
+   "gap": 0.85
+  },
+  {
+   "id": "ch2",
+   "card": "chapter",
+   "num": "II",
+   "title": "Nothing to report",
    "len": 4.2
   },
   {
@@ -15,19 +151,18 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
    "id": "c4a501898ad",
    "text": "Most of them left no name behind.",
    "th": [
-    "crowd",
-    "chase"
+    "crowd"
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -38,18 +173,18 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
    "id": "c2e48ea4792",
    "text": "No story anyone tells.",
    "th": [
-    "quiet"
+    "crowd"
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.85
   },
   {
@@ -60,18 +195,19 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.85
   },
   {
-   "id": "c2a09ba37b1",
-   "text": "An old uncle he barely knows asks him the question.",
+   "id": "cb6b64d371e",
+   "text": "An old uncle he barely knows asks him a softer version of that interviewer's question.",
    "th": [
+    "hook",
     "wedding"
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -82,7 +218,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -93,7 +229,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -104,7 +240,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -115,7 +251,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -126,7 +262,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -137,41 +273,29 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.85
   },
   {
    "id": "ca4de361166",
    "text": "It lasts three seconds.",
    "th": [
-    "mastery"
+    "quiet"
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
-   "id": "ca69adf54b3",
-   "text": "But it stays with him all night.",
-   "th": [
-    "drive",
-    "work"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 1,
-   "gap": 0.85
-  },
-  {
-   "id": "c71fc2ee57a",
-   "text": "Because on the drive home, a thought he's been avoiding for years finally says itself out loud.",
+   "id": "c027addaee4",
+   "text": "But on the drive home, the fear finally says itself.",
    "th": [
     "drive"
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -182,7 +306,7 @@
    ],
    "big": null,
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 0.4
   },
   {
@@ -193,81 +317,19 @@
    ],
    "big": "just ordinary",
    "red": false,
-   "chap": 1,
+   "chap": 2,
    "gap": 1.0
   },
   {
-   "id": "c105f030b71",
-   "text": "What if I become one of those hundred billion, and nobody ever remembers I was here?",
-   "th": [
-    "crowd"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 1,
-   "gap": 0.85
-  },
-  {
-   "id": "ca05d97b470",
-   "text": "That fear sits under more lives than you'd think.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 1,
-   "gap": 0.4
-  },
-  {
-   "id": "cbc10c09739",
-   "text": "Maybe under yours.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 1,
-   "gap": 0.85
-  },
-  {
-   "id": "c7a4f701091",
-   "text": "So this video asks one question.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 1,
-   "gap": 0.4
-  },
-  {
-   "id": "cac6feaa70b",
-   "text": "Is being ordinary really the worst thing that could happen to you?",
-   "th": [
-    "quiet"
-   ],
-   "big": "the worst thing",
-   "red": false,
-   "chap": 1,
-   "gap": 1.0
-  },
-  {
-   "id": "ch2",
-   "card": "chapter",
-   "num": "II",
-   "title": "Everyone thinks they're special",
-   "len": 4.2
-  },
-  {
-   "id": "c3d64f00f87",
-   "text": "The strange thing is, almost everyone secretly believes they're not ordinary.",
+   "id": "c24c4cf7df4",
+   "text": "The strange thing is, almost everyone secretly believes they're not.",
    "th": [
     "quiet"
    ],
    "big": null,
    "red": false,
    "chap": 2,
-   "gap": 0.85
+   "gap": 0.4
   },
   {
    "id": "c69fc651963",
@@ -284,8 +346,7 @@
    "id": "c101ed80faf",
    "text": "Among the American students, about ninety-three percent put themselves in the top half.",
    "th": [
-    "special",
-    "mastery"
+    "special"
    ],
    "big": null,
    "red": false,
@@ -293,8 +354,8 @@
    "gap": 0.4
   },
   {
-   "id": "c6d359ce15c",
-   "text": "That's impossible, of course.",
+   "id": "c3df6a1ec0e",
+   "text": "That's impossible.",
    "th": [
     "quiet"
    ],
@@ -307,17 +368,6 @@
    "id": "c73c134ac68",
    "text": "Half of any group has to be below the middle.",
    "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 2,
-   "gap": 0.4
-  },
-  {
-   "id": "cf1dedb6a5e",
-   "text": "But that's how we're built.",
-   "th": [
     "special"
    ],
    "big": null,
@@ -326,8 +376,8 @@
    "gap": 0.4
   },
   {
-   "id": "cdc954bfb4a",
-   "text": "Deep down, each of us expects to be the exception.",
+   "id": "c7e09d0ed86",
+   "text": "But deep down, each of us expects to be the exception.",
    "th": [
     "special"
    ],
@@ -337,19 +387,8 @@
    "gap": 0.85
   },
   {
-   "id": "c4dd1a54969",
-   "text": "And then life keeps handing us evidence that we might not be.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 2,
-   "gap": 0.85
-  },
-  {
-   "id": "cfa924a04c8",
-   "text": "Back in the nineteen fifties, Leon Festinger described how people judge themselves by comparing with others.",
+   "id": "c03edd200da",
+   "text": "And then, as Leon Festinger described back in the nineteen fifties, we judge ourselves by comparing with others.",
    "th": [
     "phone",
     "work"
@@ -360,8 +399,8 @@
    "gap": 0.4
   },
   {
-   "id": "ced0e9c6f79",
-   "text": "That used to mean your neighbours, your classmates, your town.",
+   "id": "ce05021e6e8",
+   "text": "Only now, the others are the best moments of millions of strangers, every night, on a screen in your hand.",
    "th": [
     "phone"
    ],
@@ -369,70 +408,30 @@
    "red": false,
    "chap": 2,
    "gap": 0.4
-  },
-  {
-   "id": "cbba4593f4d",
-   "text": "Now it means the best moments of millions of strangers, every single night, on a screen in your hand.",
-   "th": [
-    "phone"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 2,
-   "gap": 0.85
   },
   {
    "id": "c38b4f58ee9",
    "text": "Next to that, any normal life looks like failure.",
    "th": [
-    "chase"
+    "phone"
    ],
    "big": null,
    "red": false,
    "chap": 2,
    "gap": 0.85
-  },
-  {
-   "id": "c471358f276",
-   "text": "So people start chasing greatness.",
-   "th": [
-    "mastery"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 2,
-   "gap": 0.4
-  },
-  {
-   "id": "ca8777c1a2e",
-   "text": "And some of them chase it with a hunger that's almost frightening.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 2,
-   "gap": 0.85
-  },
-  {
-   "id": "spS012-0.00",
-   "speech": "S012",
-   "a": 0.0,
-   "b": 15.4,
-   "chap": 2
   },
   {
    "id": "ch3",
    "card": "chapter",
    "num": "III",
-   "title": "The terror underneath",
+   "title": "Running from ordinary",
    "len": 4.2
   },
   {
-   "id": "c5f82db2ec3",
-   "text": "That hunger is real, and it can be beautiful.",
+   "id": "cf24135ebea",
+   "text": "So our man decides he wants what the man in that interview has.",
    "th": [
-    "quiet"
+    "hook"
    ],
    "big": null,
    "red": false,
@@ -440,10 +439,21 @@
    "gap": 0.4
   },
   {
-   "id": "c39d8c16549",
-   "text": "But for a lot of people, something darker is driving it.",
+   "id": "c92a6dbce5d",
+   "text": "Greatness.",
    "th": [
-    "special"
+    "mastery"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "c8052351df4",
+   "text": "But there's a difference between them that he can't see yet.",
+   "th": [
+    "quiet"
    ],
    "big": null,
    "red": false,
@@ -454,7 +464,8 @@
    "id": "c85ea43eda3",
    "text": "The anthropologist Ernest Becker won a Pulitzer Prize for a book called The Denial of Death.",
    "th": [
-    "terror"
+    "terror",
+    "rome"
    ],
    "big": null,
    "red": false,
@@ -488,7 +499,7 @@
    "id": "cd1a9c48fc6",
    "text": "Ways to matter.",
    "th": [
-    "quiet"
+    "terror"
    ],
    "big": null,
    "red": false,
@@ -507,10 +518,10 @@
    "gap": 0.85
   },
   {
-   "id": "c736213763c",
-   "text": "Seen that way, the fear of being ordinary is really the fear of disappearing.",
+   "id": "c64225a0d59",
+   "text": "Seen that way, a lot of ambition isn't really about greatness at all.",
    "th": [
-    "terror"
+    "mastery"
    ],
    "big": null,
    "red": false,
@@ -518,8 +529,19 @@
    "gap": 0.4
   },
   {
-   "id": "cf0fde093b5",
-   "text": "Of being one more face in the crowd that time forgets.",
+   "id": "cb1b268d150",
+   "text": "It's about escape.",
+   "th": [
+    "terror"
+   ],
+   "big": "escape",
+   "red": false,
+   "chap": 3,
+   "gap": 1.0
+  },
+  {
+   "id": "ca3bbd1f0e9",
+   "text": "Escape from being forgettable.",
    "th": [
     "terror"
    ],
@@ -529,10 +551,11 @@
    "gap": 0.85
   },
   {
-   "id": "c7e1350143c",
-   "text": "And that's the villain in our man's story.",
+   "id": "c4b26e4c11a",
+   "text": "The man in the interview is running toward something he loves.",
    "th": [
-    "quiet"
+    "hook",
+    "running"
    ],
    "big": null,
    "red": false,
@@ -540,30 +563,19 @@
    "gap": 0.4
   },
   {
-   "id": "c5fb14787ef",
-   "text": "Not ambition.",
+   "id": "c7ecc689672",
+   "text": "Our man is running away from something he fears.",
    "th": [
-    "quiet"
+    "running"
    ],
-   "big": null,
-   "red": false,
-   "chap": 3,
-   "gap": 0.4
-  },
-  {
-   "id": "c89b841f661",
-   "text": "Fear wearing ambition's clothes.",
-   "th": [
-    "quiet"
-   ],
-   "big": "ambition's clothes",
+   "big": "running away",
    "red": false,
    "chap": 3,
    "gap": 1.0
   },
   {
-   "id": "cad59a3bf26",
-   "text": "Because a man running from ordinary isn't running toward anything.",
+   "id": "c7509fde34a",
+   "text": "From the outside, they look exactly the same.",
    "th": [
     "quiet"
    ],
@@ -573,15 +585,59 @@
    "gap": 0.4
   },
   {
-   "id": "ca82b47438e",
-   "text": "He's just running.",
+   "id": "c0a0c0bd1ad",
+   "text": "Same hunger.",
+   "th": [
+    "running"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "cae3fc6aebf",
+   "text": "Same big words.",
+   "th": [
+    "wedding"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
+  },
+  {
+   "id": "cf772f03c54",
+   "text": "But a man who's running away will always hear that question.",
+   "th": [
+    "running"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.4
+  },
+  {
+   "id": "c1956452127",
+   "text": "What if it doesn't work out?",
    "th": [
     "quiet"
    ],
-   "big": "just running",
+   "big": null,
    "red": false,
    "chap": 3,
-   "gap": 1.0
+   "gap": 0.4
+  },
+  {
+   "id": "c6a18c002b3",
+   "text": "Because for him, not working out means being sent back to the thing he's running from.",
+   "th": [
+    "running"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 3,
+   "gap": 0.85
   },
   {
    "id": "ch4",
@@ -706,7 +762,7 @@
    "id": "cccddcf679c",
    "text": "Slow progress.",
    "th": [
-    "quiet"
+    "chase"
    ],
    "big": null,
    "red": false,
@@ -725,64 +781,19 @@
    "gap": 0.85
   },
   {
-   "id": "c69c6116860",
-   "text": "And every night he still scrolls, comparing his beginning to someone else's peak.",
-   "th": [
-    "phone"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 4,
-   "gap": 0.85
-  },
-  {
-   "id": "c68d3fe9b32",
-   "text": "A year later, he has five unfinished things and no savings.",
-   "th": [
-    "chase",
-    "mastery"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 4,
-   "gap": 0.4
-  },
-  {
-   "id": "c60b946e218",
-   "text": "And the fear is worse than ever.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 4,
-   "gap": 0.4
-  },
-  {
-   "id": "c7ed7f9713b",
-   "text": "Because now he doesn't only feel ordinary.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 4,
-   "gap": 0.4
-  },
-  {
-   "id": "c306d3dc7cd",
-   "text": "He feels like a failure at trying not to be.",
+   "id": "cf4835490b7",
+   "text": "And every time it gets slow, the question comes back.",
    "th": [
     "chase"
    ],
    "big": null,
    "red": false,
    "chap": 4,
-   "gap": 0.85
+   "gap": 0.4
   },
   {
-   "id": "cdb7beeeacc",
-   "text": "He starts to avoid old friends, because they ask what he's working on now, and he's tired of a new answer every time.",
+   "id": "c22bd3b4248",
+   "text": "What if this doesn't work out?",
    "th": [
     "quiet"
    ],
@@ -792,8 +803,8 @@
    "gap": 0.4
   },
   {
-   "id": "c7e4fd1ee1f",
-   "text": "He stops telling his family his plans.",
+   "id": "c7be7f77a77",
+   "text": "And every time, he answers it the same way.",
    "th": [
     "quiet"
    ],
@@ -803,8 +814,30 @@
    "gap": 0.4
   },
   {
-   "id": "c8d2114d72e",
-   "text": "He feels behind everyone, all the time, in a race nobody else even knows they're running.",
+   "id": "cf0d6456524",
+   "text": "He quits before it can fail.",
+   "th": [
+    "chase"
+   ],
+   "big": "quits",
+   "red": false,
+   "chap": 4,
+   "gap": 1.0
+  },
+  {
+   "id": "c68d3fe9b32",
+   "text": "A year later, he has five unfinished things and no savings.",
+   "th": [
+    "chase"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 4,
+   "gap": 0.4
+  },
+  {
+   "id": "cfeebc06c61",
+   "text": "He avoids old friends, because they ask what he's working on now, and he's tired of a new answer every time.",
    "th": [
     "chase"
    ],
@@ -817,7 +850,7 @@
    "id": "cc3ff27ad52",
    "text": "That's the trap.",
    "th": [
-    "quiet"
+    "chase"
    ],
    "big": null,
    "red": false,
@@ -828,7 +861,7 @@
    "id": "ca3eb619298",
    "text": "The fear of being ordinary made him unable to do anything long enough to become good at it.",
    "th": [
-    "quiet"
+    "chase"
    ],
    "big": null,
    "red": false,
@@ -890,7 +923,7 @@
    "id": "ca955931463",
    "text": "If anyone had escaped being ordinary, it was him.",
    "th": [
-    "quiet"
+    "terror"
    ],
    "big": null,
    "red": false,
@@ -912,7 +945,7 @@
    "id": "c0520f0ec60",
    "text": "Soon you will have forgotten everything, he wrote, and soon everything will have forgotten you.",
    "th": [
-    "crowd"
+    "rome"
    ],
    "big": null,
    "red": false,
@@ -920,10 +953,9 @@
    "gap": 0.4
   },
   {
-   "id": "c7ee86e9711",
-   "text": "He listed famous names from a few generations before him, people who'd been celebrated, and pointed out that they were already half forgotten.",
+   "id": "c09eb4082a4",
+   "text": "He listed famous names from a few generations before him, and pointed out that they were already half forgotten.",
    "th": [
-    "crowd",
     "rome"
    ],
    "big": null,
@@ -932,33 +964,21 @@
    "gap": 0.85
   },
   {
-   "id": "c155b6ec1fc",
-   "text": "Read that again from our man's side.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
-   "gap": 0.4
-  },
-  {
    "id": "c257f2a7257",
    "text": "Even emperors are forgotten.",
    "th": [
-    "crowd",
     "rome"
    ],
-   "big": null,
+   "big": "forgotten",
    "red": false,
    "chap": 5,
-   "gap": 0.4
+   "gap": 1.0
   },
   {
    "id": "c5ff1a3160c",
    "text": "Being remembered was never the prize.",
    "th": [
-    "crowd"
+    "rome"
    ],
    "big": null,
    "red": false,
@@ -988,10 +1008,23 @@
    "gap": 0.4
   },
   {
-   "id": "c87dc6d8465",
-   "text": "If everyone is forgotten in the end, then the only thing left that matters is how you actually live the days you have.",
+   "id": "c9b3c5baf38",
+   "text": "If everyone is forgotten in the end, then you don't have to escape anything.",
    "th": [
-    "crowd"
+    "terror",
+    "rome"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 5,
+   "gap": 0.4
+  },
+  {
+   "id": "c87c3218bbc",
+   "text": "The only thing left that matters is how you actually live the days you have.",
+   "th": [
+    "terror",
+    "quiet"
    ],
    "big": null,
    "red": false,
@@ -999,8 +1032,8 @@
    "gap": 0.85
   },
   {
-   "id": "cfb4c69a977",
-   "text": "Anthony Bourdain understood that better than most.",
+   "id": "cf46756e05b",
+   "text": "Anthony Bourdain understood that.",
    "th": [
     "kitchen"
    ],
@@ -1024,8 +1057,7 @@
    "id": "c83e0339d02",
    "text": "He was forty-three when his book Kitchen Confidential made him famous.",
    "th": [
-    "kitchen",
-    "mastery"
+    "kitchen"
    ],
    "big": null,
    "red": false,
@@ -1036,7 +1068,7 @@
    "id": "c751f99a70f",
    "text": "And here's the advice he gave.",
    "th": [
-    "mastery"
+    "quiet"
    ],
    "big": null,
    "red": false,
@@ -1054,7 +1086,7 @@
    "id": "cb26ed388d3",
    "text": "There's no happy ending.",
    "th": [
-    "quiet"
+    "kitchen"
    ],
    "big": "no happy ending",
    "red": false,
@@ -1065,7 +1097,7 @@
    "id": "c0601ceec28",
    "text": "No finish line where you're finally special enough.",
    "th": [
-    "quiet"
+    "kitchen"
    ],
    "big": null,
    "red": false,
@@ -1081,68 +1113,14 @@
    "big": null,
    "red": false,
    "chap": 5,
-   "gap": 0.85
-  },
-  {
-   "id": "c5d59b405eb",
-   "text": "Think about what that means for our man.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
    "gap": 0.4
   },
   {
-   "id": "c5cbd314b06",
-   "text": "He's been treating his life like a waiting room.",
+   "id": "cc34d857a95",
+   "text": "Bourdain didn't skip the ordinary part to get to the remarkable one.",
    "th": [
-    "wedding"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
-   "gap": 0.4
-  },
-  {
-   "id": "c1c38770254",
-   "text": "Something to get through until he becomes someone.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
-   "gap": 0.4
-  },
-  {
-   "id": "cb37bb8ba92",
-   "text": "But Bourdain's whole life was the opposite.",
-   "th": [
+    "terror",
     "kitchen"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
-   "gap": 0.4
-  },
-  {
-   "id": "cb4b462d518",
-   "text": "Long nights over a stove, burned hands, bad meals in strange places, years nobody noticed.",
-   "th": [
-    "kitchen"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 5,
-   "gap": 0.4
-  },
-  {
-   "id": "cccf17afeda",
-   "text": "He didn't skip the ordinary part to get to the remarkable one.",
-   "th": [
-    "terror"
    ],
    "big": null,
    "red": false,
@@ -1153,7 +1131,8 @@
    "id": "c5f09b3cff7",
    "text": "The ordinary part was where the remarkable one came from.",
    "th": [
-    "terror"
+    "terror",
+    "kitchen"
    ],
    "big": null,
    "red": false,
@@ -1164,8 +1143,115 @@
    "id": "ch6",
    "card": "chapter",
    "num": "VI",
-   "title": "Ordinary days, done well",
+   "title": "Why it never enters his mind",
    "len": 4.2
+  },
+  {
+   "id": "c621343f918",
+   "text": "So now go back to the man in the interview.",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c312804b97d",
+   "text": "Why doesn't failure enter his consciousness?",
+   "th": [
+    "hook"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "cd9c09a26f6",
+   "text": "Not because he's sure he'll win.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c9729bb0c86",
+   "text": "Nobody can be sure of that.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c8dc4e10ff2",
+   "text": "It's because he isn't betting on an outcome.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "cd40e07fac8",
+   "text": "The pursuit itself is who he is.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c6563a401ba",
+   "text": "If one plan doesn't work out, he's still a man in pursuit of greatness the next morning.",
+   "th": [
+    "hook",
+    "mastery"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.4
+  },
+  {
+   "id": "c7402146784",
+   "text": "There's no version of failure that sends him back, because he was never running from anything.",
+   "th": [
+    "running"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "c379360003b",
+   "text": "Brian Tracy put the same idea into a rule.",
+   "th": [
+    "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 6,
+   "gap": 0.85
+  },
+  {
+   "id": "spS001-0.00",
+   "speech": "S001",
+   "a": 0.0,
+   "b": 16.2,
+   "chap": 6
   },
   {
    "id": "c399770adac",
@@ -1201,10 +1287,11 @@
    "gap": 0.85
   },
   {
-   "id": "c8012d44d84",
-   "text": "First, he stops comparing his chapter one with other people's chapter twenty.",
+   "id": "c845fd7460a",
+   "text": "He stops comparing his chapter one with other people's chapter twenty.",
    "th": [
-    "phone"
+    "phone",
+    "work"
    ],
    "big": null,
    "red": false,
@@ -1212,32 +1299,10 @@
    "gap": 0.4
   },
   {
-   "id": "cdc9fadeb94",
-   "text": "When he catches himself scrolling, he asks one question.",
+   "id": "c504874cf4a",
+   "text": "The only fair question is: am I better than I was last month?",
    "th": [
-    "phone"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.4
-  },
-  {
-   "id": "c52352d58e3",
-   "text": "Am I better than I was last month?",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.4
-  },
-  {
-   "id": "cfa2956e71f",
-   "text": "That's the only comparison that's fair.",
-   "th": [
-    "phone"
+    "work"
    ],
    "big": null,
    "red": false,
@@ -1245,8 +1310,8 @@
    "gap": 0.85
   },
   {
-   "id": "caf60744691",
-   "text": "Second, he makes peace with boring.",
+   "id": "cfdaafb8d26",
+   "text": "He makes peace with boring.",
    "th": [
     "work"
    ],
@@ -1256,8 +1321,8 @@
    "gap": 0.4
   },
   {
-   "id": "c5647e369f5",
-   "text": "He learns that the dull part is the work.",
+   "id": "cec93030b65",
+   "text": "The dull part is the work.",
    "th": [
     "work"
    ],
@@ -1270,6 +1335,7 @@
    "id": "c586b35e8bb",
    "text": "Nobody becomes great at the exciting parts.",
    "th": [
+    "work",
     "mastery"
    ],
    "big": null,
@@ -1278,10 +1344,9 @@
    "gap": 0.85
   },
   {
-   "id": "c538cde0d07",
-   "text": "Third, he stops trying to be remembered, and starts trying to be useful.",
+   "id": "cdc35ca90b5",
+   "text": "And he stops trying to be remembered, and starts trying to be useful.",
    "th": [
-    "crowd",
     "work"
    ],
    "big": null,
@@ -1321,46 +1386,6 @@
    "red": false,
    "chap": 6,
    "gap": 0.85
-  },
-  {
-   "id": "c2f954eaed1",
-   "text": "And fourth, when it gets hard, he doesn't switch.",
-   "th": [
-    "work"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.4
-  },
-  {
-   "id": "c8266ae7c7b",
-   "text": "Brian Tracy described what actually separates the people who make it.",
-   "th": [
-    "work"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.85
-  },
-  {
-   "id": "spS001-16.68",
-   "speech": "S001",
-   "a": 16.68,
-   "b": 31.3,
-   "chap": 6
-  },
-  {
-   "id": "c09238b3331",
-   "text": "None of this looks special from the outside.",
-   "th": [
-    "quiet"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.4
   },
   {
    "id": "c7b13884724",
@@ -1415,11 +1440,11 @@
    "big": null,
    "red": false,
    "chap": 6,
-   "gap": 0.85
+   "gap": 0.4
   },
   {
-   "id": "cf75b1508c7",
-   "text": "But something is building underneath, one plain day at a time.",
+   "id": "cd6ee08fc11",
+   "text": "But something is building underneath.",
    "th": [
     "mastery"
    ],
@@ -1440,21 +1465,10 @@
    "gap": 0.4
   },
   {
-   "id": "cd6be117765",
-   "text": "After three, people start asking him for advice.",
-   "th": [
-    "mastery"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 6,
-   "gap": 0.4
-  },
-  {
    "id": "c0a993a0ff0",
    "text": "He didn't escape ordinary.",
    "th": [
-    "quiet"
+    "terror"
    ],
    "big": null,
    "red": false,
@@ -1476,14 +1490,47 @@
    "id": "ch7",
    "card": "chapter",
    "num": "VII",
-   "title": "The extraordinary ordinary",
+   "title": "The answer",
    "len": 4.2
   },
   {
-   "id": "c69dacdaff1",
-   "text": "So, is being ordinary the worst thing that could happen to you?",
+   "id": "c4451e1c512",
+   "text": "A year later, there's another wedding.",
    "th": [
-    "quiet"
+    "wedding2"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c29272f4e1a",
+   "text": "The same old uncle.",
+   "th": [
+    "wedding2"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c639cbc258f",
+   "text": "The same question.",
+   "th": [
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c6b0beda007",
+   "text": "So, what are you doing these days?",
+   "th": [
+    "answer"
    ],
    "big": null,
    "red": false,
@@ -1491,10 +1538,10 @@
    "gap": 0.85
   },
   {
-   "id": "cb8b9f1367a",
-   "text": "No.",
+   "id": "c49ba8f99ce",
+   "text": "This time, he tells him.",
    "th": [
-    "quiet"
+    "wedding2"
    ],
    "big": null,
    "red": false,
@@ -1502,10 +1549,10 @@
    "gap": 0.4
   },
   {
-   "id": "cd613d505ba",
-   "text": "Being ordinary is where every extraordinary person started.",
+   "id": "c9091211cf2",
+   "text": "Not with big words.",
    "th": [
-    "quiet"
+    "wedding2"
    ],
    "big": null,
    "red": false,
@@ -1513,32 +1560,10 @@
    "gap": 0.4
   },
   {
-   "id": "c53fd357df9",
-   "text": "Bourdain in his kitchens.",
+   "id": "ced1a23eb28",
+   "text": "Just the work, and how much he loves it.",
    "th": [
-    "kitchen"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 7,
-   "gap": 0.4
-  },
-  {
-   "id": "c4f1229d6bc",
-   "text": "Our man at that wedding.",
-   "th": [
-    "wedding"
-   ],
-   "big": null,
-   "red": false,
-   "chap": 7,
-   "gap": 0.4
-  },
-  {
-   "id": "c2bedf3980c",
-   "text": "You, right now, wherever you're watching this.",
-   "th": [
-    "quiet"
+    "answer"
    ],
    "big": null,
    "red": false,
@@ -1546,10 +1571,11 @@
    "gap": 0.85
   },
   {
-   "id": "cd4bc2511ad",
-   "text": "The real danger was never being ordinary.",
+   "id": "c97babc12b4",
+   "text": "And the uncle, a little curious now, asks the question from the interview.",
    "th": [
-    "quiet"
+    "hook",
+    "wedding2"
    ],
    "big": null,
    "red": false,
@@ -1557,10 +1583,87 @@
    "gap": 0.4
   },
   {
-   "id": "c7a04bc989e",
-   "text": "It was being so afraid of it that you never stayed with anything long enough to become great.",
+   "id": "c4c87326798",
+   "text": "And what if it doesn't work out?",
    "th": [
-    "mastery"
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c5d491cab14",
+   "text": "He smiles.",
+   "th": [
+    "wedding2"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c70823b126f",
+   "text": "Because for the first time, he understands the answer.",
+   "th": [
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.85
+  },
+  {
+   "id": "c2c6680c784",
+   "text": "It doesn't even enter his mind.",
+   "th": [
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cef31ed3010",
+   "text": "Not because he can't fail.",
+   "th": [
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "c816d3c9bc1",
+   "text": "Because there's nothing left he's running from.",
+   "th": [
+    "answer"
+   ],
+   "big": "nothing left",
+   "red": false,
+   "chap": 7,
+   "gap": 1.0
+  },
+  {
+   "id": "c6c86869479",
+   "text": "Being ordinary was never the danger.",
+   "th": [
+    "answer"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 7,
+   "gap": 0.4
+  },
+  {
+   "id": "cc7b36509e4",
+   "text": "Being so afraid of it that you never stayed with anything long enough to become great, that was the danger.",
+   "th": [
+    "answer"
    ],
    "big": null,
    "red": false,
@@ -1571,7 +1674,7 @@
    "id": "c30a472c184",
    "text": "Extraordinary isn't something you are.",
    "th": [
-    "quiet"
+    "answer"
    ],
    "big": null,
    "red": false,
@@ -1582,7 +1685,7 @@
    "id": "c8be8f16a67",
    "text": "It's ordinary days, done well, for longer than anyone else is willing to.",
    "th": [
-    "quiet"
+    "answer"
    ],
    "big": "ordinary days, done well",
    "red": false,
@@ -1590,10 +1693,21 @@
    "gap": 1.0
   },
   {
-   "id": "c82d900259f",
-   "text": "Write in the comments the one ordinary thing you're going to do well, every day, starting tomorrow.",
+   "id": "c18a3ea2b7d",
+   "text": "Write in the comments the dream you're chasing.",
    "th": [
     "quiet"
+   ],
+   "big": null,
+   "red": false,
+   "chap": 8,
+   "gap": 0.4
+  },
+  {
+   "id": "c1e7bff6c4e",
+   "text": "And under it, write \"doesn't enter my mind\".",
+   "th": [
+    "hook"
    ],
    "big": null,
    "red": false,

@@ -7,22 +7,27 @@ import json, hashlib, re, collections
 ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII".split()
 # scene for each line: the picture pool it draws from (src/plan.py); first match wins, else the chapter's default
 RULES = [
- (r"hundred billion|planet|grave|name behind|forgot|remember", "crowd"),
- (r"wedding|cousin|uncle|eyes|room|nods", "wedding"),
- (r"drive home|all night|out loud|avoiding", "drive"),
- (r"Svenson|driving|students|top half|exception|built", "special"),
- (r"Festinger|comparing|compar|screen|scroll|strangers|neighbours|millions", "phone"),
- (r"Becker|death|die|immortality|disappear|mark|crowd", "terror"),
- (r"quits|business|channel|trade|fortune|project|fire|emails|five unfinished|savings|failure|race|behind", "chase"),
- (r"Marcus|Rome|Roman|emperor|journal|generations|celebrated", "rome"),
- (r"Bourdain|cook|kitchen|stove|meal|burned|Kitchen Confidential", "kitchen"),
- (r"picks one|stays|boring|dull|useful|customer|reader|switch|gets up|does the work|bed|claps", "work"),
- (r"building|a year|three|advice|better at|went straight through|great", "mastery"),
+ (r"didn't even pause|enter (my|his) (consciousness|mind)|couldn't answer|interview|pursuit of greatness|in pursuit|has\. Greatness", "hook"),
+ (r"avoiding|out loud|underneath it|nobody ever remembers|one question|afraid of", "question"),
+ (r"hundred billion|planet|grave|name behind|story anyone", "crowd"),
+ (r"wedding|cousin|uncle|eyes|room|nods|tells him|smiles|big words", "wedding"),
+ (r"drive home|says itself", "drive"),
+ (r"Svenson|driving|students|top half|exception|middle", "special"),
+ (r"Festinger|comparing|compar|screen|strangers|millions|failure\.$", "phone"),
+ (r"Becker|death|die|immortality|matter|mark|escape|forgettable", "terror"),
+ (r"running|toward|away|hunger|sent back", "running"),
+ (r"quits|business|channel|trade|fortune|project|fire|emails|five unfinished|savings|slow|old friends|trap|long enough", "chase"),
+ (r"Marcus|Rome|Roman|emperor|journal|generations|forgotten|prize", "rome"),
+ (r"Bourdain|cook|kitchen|Kitchen Confidential|happy ending|finish line|remarkable", "kitchen"),
+ (r"freedom|days you have|actually live", "quiet"),
+ (r"picks one|stays|boring|dull|useful|customer|reader|chapter one|last month|gets up|does the work|bed|claps|exciting", "work"),
+ (r"building|after a year|better at|went straight through|great|extraordinary|ordinary days|longer than", "mastery"),
 ]
-KEYS = [("what if i'm just ordinary", "just ordinary"), ("is being ordinary really the worst thing", "the worst thing"),
-        ("fear wearing ambition's clothes", "ambition's clothes"), ("he's just running", "just running"),
-        ("everyone has forgotten you", "forgotten"), ("there's no happy ending", "no happy ending"),
-        ("he went straight through it", "straight through it"), ("ordinary days, done well", "ordinary days, done well")]
+KEYS = [("what if i'm just ordinary", "just ordinary"), ("it's about escape", "escape"),
+        ("running away from something he fears", "running away"), ("he quits before it can fail", "quits"),
+        ("even emperors are forgotten", "forgotten"), ("there's no happy ending", "no happy ending"),
+        ("he went straight through it", "straight through it"), ("nothing left he's running from", "nothing left"),
+        ("ordinary days, done well", "ordinary days, done well")]
 LIMIT = {}
 def theme(t):
     th = [n for p, n in RULES if re.search(p, t, re.I)]
@@ -55,7 +60,9 @@ for para in open("src/narration.txt").read().strip().split("\n"):
         t = t.strip()
         if not t: continue
         last = i == len(sents) - 1
-        S.append(dict(id="c" + hashlib.sha1(t.encode()).hexdigest()[:10], text=t, th=theme(t), big=big(t), red=False, chap=ch,
+        th = theme(t)
+        if ch == 7: th = [("wedding2" if x == "wedding" else x) for x in th] if "wedding" in th else ["answer"]
+        S.append(dict(id="c" + hashlib.sha1(t.encode()).hexdigest()[:10], text=t, th=th, big=big(t), red=False, chap=ch,
                       gap=round((0.85 if last else 0.4) * (1.0), 2)))
 for x in S:                                                   # a breath around the key lines (editing style, pillar 1)
     if x.get("big"): x["gap"] = 1.0
