@@ -14,12 +14,12 @@ def lufs(f, a=None, b=None):
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
 out = np.zeros(int((P["end"] + 1) * SR), dtype=np.float32)
 for it in P["items"]:
-    if it["kind"] != "line": continue
-    x = decode(f"assets/vo/{it['id']}.mp3"); i = int(it["at"] * SR); out[i:i + len(x)] += x[:len(out) - i]
+    if it["kind"] != "line" and not it.get("vo"): continue
+    x = decode(f"assets/vo/{it.get('vo') or it['id']}.mp3"); i = int(it["at"] * SR); out[i:i + len(x)] += x[:len(out) - i]
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", ".render/narration.wav"], input=out.tobytes(), check=True)
 nl = lufs(".render/narration.wav")
 G = dict(narration_gain=round(-17 - nl, 1), music={}, speech={})
 for name in sorted(set(m["name"] for m in P["music"])): G["music"][name] = round(-30 - lufs(f"assets/music/{name}.mp3", 20, 140), 1)
 for it in P["items"]:
-    if it["kind"] == "speech": G["speech"][it["clip"]] = round(-17 - lufs(f"{RAW}/{it['clip']}.mp4", it["a"], it["b"]), 1)
+    if it["kind"] == "speech" and not it.get("mute"): G["speech"][it["clip"]] = round(-17 - lufs(f"{RAW}/{it['clip']}.mp4", it["a"], it["b"]), 1)
 json.dump(G, open(".render/levels.json", "w"), indent=1); print(round(len(out) / SR, 1), "s narration at", nl, "LUFS;", G)

@@ -70,9 +70,9 @@ if "place" in STEPS:
         f0, f1 = F(s["at"]), F(s["at"] + s["dur"])
         if f1 <= f0: continue
         a = s["src"] - USES[s["clip"]][0]
-        place.append(dict(op="place_media", asset=ids.get(s["clip"] + "-b2") or ids[s["clip"] + "-b"], track=V1, at_f=f0, source_start_seconds=round(a, 4),
-                          source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech")),
-                          **({"audio_track": TR["Speech"]} if s.get("speech") else {})))
+        place.append(dict(op="place_media", asset=ids.get(s["clip"] + "-b3") or ids.get(s["clip"] + "-b2") or ids[s["clip"] + "-b"], track=V1, at_f=f0, source_start_seconds=round(a, 4),
+                          source_end_seconds=round(a + (f1 - f0) / FPS, 4), mode="overwrite", linked_audio=bool(s.get("speech") and not s.get("mute")),
+                          **({"audio_track": TR["Speech"]} if s.get("speech") and not s.get("mute") else {})))
     made = batch(place, "place"); print("placed", len(made), flush=True)
     vclips = clips_only(made); aclips = [m["id"] for m in made if m["kind"] == "audio_clip"]
     shots = [s for s in P["shots"] if F(s["at"] + s["dur"]) > F(s["at"])]
@@ -197,7 +197,7 @@ if "audio" in STEPS:
         ops += [dict(op="set_audio_gain", target=a, gain_db=G["music"][m["name"]]),
                 dict(op="set_audio_fades", clip=a, fade_in_f=F(m["fade_in"]), fade_out_f=F(m["fade_out"]))]
     for a, x in zip(state["sfx"], P["sfx"]): ops.append(dict(op="set_audio_gain", target=a, gain_db=x["gain"]))
-    sp = [it["clip"] for it in P["items"] if it["kind"] == "speech"]
+    sp = [it["clip"] for it in P["items"] if it["kind"] == "speech" and not it.get("mute")]
     for a, c in zip(state["speech_audio"], sp): ops.append(dict(op="set_audio_gain", target=a, gain_db=G["speech"][c]))
     batch(ops, "audio", 60)
     change([dict(op="set_sidechain_source", timeline="T1", track=TR["Voice"]),

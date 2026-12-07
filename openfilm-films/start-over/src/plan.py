@@ -38,6 +38,8 @@ RED = {"Is it too late to start over?": "is it too late?", "It really is too lat
        "Maybe that moment is right now.": "maybe that moment is right now."}
 PARTS = ["3 a.m.", "the life nobody chose.", "where the years went.", "the first fall.", "the second life.",
          "how he starts again.", "it's not too late."]
+# owner, 2026-12-07: mute S015 (Bryan Cranston) and narrate its words in Yash Voice instead; the music bed stays, ducked
+MUTE = {"S015": "c6e635cbada"}
 # ---- timing
 items, t, ch, k = [], 0.0, 0, 0
 LEAD = 1.4                                    # a chapter opens on its PART label over the first shot
@@ -47,8 +49,10 @@ for x in S:
         ch += 1; k = 0; items.append(dict(kind="chapter", ch=ch, at=t, title=PARTS[ch - 1])); t += LEAD; continue
     if x.get("speech"):
         t += 2.0 if x["speech"] == "S010" else 0.5             # S010: music stops, a riser fills the gap
-        L = x["b"] - x["a"]
-        items.append(dict(kind="speech", ch=ch, clip=x["speech"], a=x["a"], b=x["b"], at=t, dur=L))
+        L = x["b"] - x["a"]; vo = MUTE.get(x["speech"])
+        if vo:                                 # muted: the clip plays silent under our own narration of its words
+            vd = dur(f"assets/vo/{vo}.mp3"); L = max(L, vd + 0.3)
+        items.append(dict(kind="speech", ch=ch, clip=x["speech"], a=x["a"], b=x["a"] + L, at=t, dur=L, **({"vo": vo, "mute": True} if vo else {})))
         t += L + (1.2 if x["speech"] == "S010" else 0.5); continue                    # a beat of silence after S010
     if "text" not in x: continue
     red = x["text"] in RED
@@ -72,7 +76,7 @@ for i, it in enumerate(items):
     nxt = items[i + 1]["at"] if i + 1 < len(items) else END
     if it["kind"] == "speech":
         e = it["at"] + it["dur"]
-        shots.append(dict(clip=it["clip"], src=it["a"], at=it["at"], dur=round(it["dur"], 3), pool="speech", speech=True))
+        shots.append(dict(clip=it["clip"], src=it["a"], at=it["at"], dur=round(it["dur"], 3), pool="speech", speech=True, **({"mute": True} if it.get("mute") else {})))
         slots.append(None)
         if nxt - e > 0.05:
             if it["clip"] == "S010": cards.append(dict(at=e, end=nxt, color="#000000"))   # held black: the silence after it
@@ -284,7 +288,7 @@ TRACKS = {1: "lightless-dawn", 2: "hiding-your-reality", 3: "hiding-your-reality
           6: "inspired", 7: "clean-soul"}
 chap_at = {it["ch"]: it["at"] for it in items if it["kind"] == "chapter"}
 holes = [(c["at"] - 0.6, c["end"]) for c in cards if c["color"] != "#000000"] + \
-        [(it["at"] - 0.2, it["at"] + it["dur"] + 0.2) for it in items if it["kind"] == "speech"] + [(s010["at"] - 2.0, s010["at"] + s010["dur"] + 1.2)]
+        [(it["at"] - 0.2, it["at"] + it["dur"] + 0.2) for it in items if it["kind"] == "speech" and not it.get("mute")] + [(s010["at"] - 2.0, s010["at"] + s010["dur"] + 1.2)]
 music, src_at = [], {}
 for c in range(1, 8):
     name = TRACKS[c]; a = chap_at[c]; b = chap_at.get(c + 1, END) - 0.5; Lm = dur(f"assets/music/{name}.mp3")
