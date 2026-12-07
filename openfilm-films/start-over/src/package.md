@@ -13,17 +13,17 @@ The dying nurse Bronnie Ware heard the same regret again and again: "I wish I'd 
 In this video:
 0:00 3 a.m.
 0:54 The life nobody chose
-2:28 Where the years went
-3:55 The first fall
-5:42 The second life
-7:40 How he starts again
-9:26 It's not too late
+2:27 Where the years went
+3:54 The first fall
+5:40 The second life
+7:36 How he starts again
+9:22 It's not too late
 
 Referenced: Bronnie Ware, The Top Five Regrets of the Dying (2011); Seneca, On the Shortness of Life; Dai, Milkman & Riis, "The Fresh Start Effect", Management Science (2014); Polivy & Herman on the "what-the-hell effect"; C. G. Jung, "The Stages of Life" (1930).
 Speech clips: Brian Tracy; a podcast clip. (Bryan Cranston quoted in the narration.)
 
 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/):
-"Lightless Dawn", "Hiding Your Reality", "Dark Fog", "Ossuary 6 - Air", "Inspired", "Clean Soul".
+"Sincerely", "Study and Relax", "Chill Wave", "Too Cool".
 Sound effects: Pixabay.
 
 Write in the comments the age you are right now, and one thing your second life starts with.
