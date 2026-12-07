@@ -320,7 +320,9 @@
 "a": 20.86,
 "b": 36.6,
 "at": 99.78599999999999,
-"dur": 15.740000000000002
+"dur": 15.740000000000002,
+"vo": "c6e635cbada",
+"mute": true
 },
 {
 "kind": "line",
@@ -2178,7 +2180,8 @@
 "at": 99.78599999999999,
 "dur": 15.74,
 "pool": "speech",
-"speech": true
+"speech": true,
+"mute": true
 },
 {
 "clip": "19",
@@ -4744,24 +4747,15 @@
 "name": "hiding-your-reality",
 "at": 54.336,
 "src": 0.0,
-"dur": 45.25,
+"dur": 93.378,
 "ch": 2,
-"fade_out": 0.3,
+"fade_out": 1.8,
 "fade_in": 0.8
 },
 {
 "name": "hiding-your-reality",
-"at": 115.726,
-"src": 45.25,
-"dur": 31.988,
-"ch": 2,
-"fade_out": 1.8,
-"fade_in": 0.3
-},
-{
-"name": "hiding-your-reality",
 "at": 148.214,
-"src": 77.238,
+"src": 93.378,
 "dur": 47.228,
 "ch": 3,
 "fade_out": 0.3,
@@ -4770,7 +4764,7 @@
 {
 "name": "hiding-your-reality",
 "at": 209.142,
-"src": 124.466,
+"src": 140.606,
 "dur": 26.188,
 "ch": 3,
 "fade_out": 1.8,

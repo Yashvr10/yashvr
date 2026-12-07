@@ -88,7 +88,7 @@ if "place" in STEPS:
     cards = [dict(op="add_shape", track=V1, preset="rectangle", at_f=F(c["at"]), duration_f=F(c["end"]) - F(c["at"]),
                   width=1920, height=1080, x=0, y=0, fill=c["color"]) for c in P["cards"] if F(c["end"]) > F(c["at"])]
     state["cards"] = clips_only(batch(cards, "cards"))
-    snd = [dict(op="place_media", asset=ids["narration"], track=TR["Voice"], at_f=0, source_start_seconds=0,
+    snd = [dict(op="place_media", asset=ids.get("narration-v2") or ids["narration"], track=TR["Voice"], at_f=0, source_start_seconds=0,
                 source_end_seconds=round(P["end"], 3), mode="overwrite", linked_audio=False)]
     snd += [dict(op="place_media", asset=ids[m["name"]], track=TR["Music"], at_f=F(m["at"]), source_start_seconds=m["src"],
                  source_end_seconds=round(m["src"] + m["dur"], 3), mode="overwrite", linked_audio=False) for m in P["music"]]
