@@ -1,0 +1,57 @@
+[
+{
+"word": "He",
+"start": 0.02,
+"end": 0.5
+},
+{
+"word": "was",
+"start": 0.5,
+"end": 0.66
+},
+{
+"word": "forty-three",
+"start": 0.66,
+"end": 1.28
+},
+{
+"word": "when",
+"start": 1.28,
+"end": 1.66
+},
+{
+"word": "his",
+"start": 1.66,
+"end": 1.84
+},
+{
+"word": "book",
+"start": 1.84,
+"end": 2.08
+},
+{
+"word": "Kitchen",
+"start": 2.08,
+"end": 2.52
+},
+{
+"word": "Confidential",
+"start": 2.52,
+"end": 3.3
+},
+{
+"word": "made",
+"start": 3.3,
+"end": 3.54
+},
+{
+"word": "him",
+"start": 3.54,
+"end": 3.72
+},
+{
+"word": "famous.",
+"start": 3.72,
+"end": 4.06
+}
+]

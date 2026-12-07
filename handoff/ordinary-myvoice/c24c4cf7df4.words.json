@@ -1,0 +1,52 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "strange",
+"start": 0.12,
+"end": 0.6
+},
+{
+"word": "thing",
+"start": 0.6,
+"end": 0.84
+},
+{
+"word": "is,",
+"start": 0.84,
+"end": 1.2
+},
+{
+"word": "almost",
+"start": 1.2,
+"end": 1.88
+},
+{
+"word": "everyone",
+"start": 1.88,
+"end": 2.52
+},
+{
+"word": "secretly",
+"start": 2.52,
+"end": 3.02
+},
+{
+"word": "believes",
+"start": 3.02,
+"end": 3.52
+},
+{
+"word": "they're",
+"start": 3.52,
+"end": 3.84
+},
+{
+"word": "not.",
+"start": 3.84,
+"end": 4.0
+}
+]
