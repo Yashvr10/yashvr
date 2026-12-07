@@ -5,20 +5,22 @@ SPEECH CLIPS: lines starting with "> [SPEECH" are NOT narrated. Play that clip f
 Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). Protagonist: a composite man, always introduced as "picture a man", never presented as a real case.
 Editing: OpenFilm's previous style (as in video 12), with continuous background music under the narration (standing orders, 7 Dec).
 One idea: **the fear of being ordinary stops you from doing ordinary things well, and ordinary things done well, every day, are the only road anyone has ever taken to an extraordinary life.**
-Sources: Leon Festinger, "A theory of social comparison processes", Human Relations (1954); Ola Svenson, "Are we all less risky and more skillful than our fellow drivers?", Acta Psychologica (1981); Ernest Becker, The Denial of Death (1973); Marcus Aurelius, Meditations 7.21 and 4.33; Anthony Bourdain, Kitchen Confidential (2000; he was 43 when it was published, after more than two decades in restaurant kitchens).
+Sources: Population Reference Bureau estimate that roughly 100-117 billion humans have ever lived; Leon Festinger, "A theory of social comparison processes", Human Relations (1954); Ola Svenson, "Are we all less risky and more skillful than our fellow drivers?", Acta Psychologica (1981); Ernest Becker, The Denial of Death (1973); Marcus Aurelius, Meditations 7.21 and 4.33; Anthony Bourdain, Kitchen Confidential (2000; he was 43 when it was published, after more than two decades in restaurant kitchens).
 Speech clips used: S012 (interview, 0.00 to 15.40 s), S024 (Anthony Bourdain, 0.00 to 22.60 s), S001 (Brian Tracy, 16.68 to 31.30 s).
 
 ---
 
 ## Chapter 1: Forgettable
 
-Picture a man lying awake at one in the morning, scrolling.
+Around a hundred billion people have lived on this planet. Most of them left no name behind. No grave anyone visits. No story anyone tells.
 
-Someone his age just sold a company. Someone younger just signed a record deal. An old classmate is travelling the world. Another one is famous now, somehow.
+Now think about a man at his cousin's wedding.
 
-And he's here. Twenty-six. Same job, same room, same life. Nothing wrong with it. Nothing special about it either.
+An old uncle he barely knows asks him the question. So, what are you doing these days? And he hears himself answer. The job. The city. Nothing to report. The uncle nods politely, and his eyes are already drifting to someone more interesting across the room.
 
-Then the thought arrives, the one he never says out loud. What if this is it? What if I'm just ordinary? What if I live my whole life, and die, and nobody ever remembers I was here?
+It lasts three seconds. But it stays with him all night.
+
+Because on the drive home, a thought he's been avoiding for years finally says itself out loud. What if this is it? What if I'm just ordinary? What if I become one of those hundred billion, and nobody ever remembers I was here?
 
 That fear sits under more lives than you'd think. Maybe under yours.
 
@@ -108,7 +110,7 @@ But something is building underneath, one plain day at a time. After a year, he'
 
 So, is being ordinary the worst thing that could happen to you?
 
-No. Being ordinary is where every extraordinary person started. Bourdain in his kitchens. You in your room at one in the morning.
+No. Being ordinary is where every extraordinary person started. Bourdain in his kitchens. Our man at that wedding. You, right now, wherever you're watching this.
 
 The real danger was never being ordinary. It was being so afraid of it that you never stayed with anything long enough to become great.
 
