@@ -64,7 +64,9 @@ And every night he still scrolls, comparing his beginning to someone else's peak
 
 A year later, he has five unfinished things and no savings. And the fear is worse than ever. Because now he doesn't only feel ordinary. He feels like a failure at trying not to be.
 
-That's the trap. The fear of being ordinary made him unable to do anything long enough to become good at it.
+He starts to avoid old friends, because they ask what he's working on now, and he's tired of a new answer every time. He stops telling his family his plans. He feels behind everyone, all the time, in a race nobody else even knows they're running.
+
+That's the trap. The fear of being ordinary made him unable to do anything long enough to become good at it. Because becoming good at anything means spending a long stretch of time being ordinary at it first. And that was the one thing he couldn't stand.
 
 ## Chapter 5: Everyone is forgotten
 
@@ -82,6 +84,8 @@ Anthony Bourdain understood that better than most. For more than twenty years, h
 
 There's no happy ending. No finish line where you're finally special enough. There's only the life itself.
 
+Think about what that means for our man. He's been treating his life like a waiting room. Something to get through until he becomes someone. But Bourdain's whole life was the opposite. Long nights over a stove, burned hands, bad meals in strange places, years nobody noticed. He didn't skip the ordinary part to get to the remarkable one. The ordinary part was where the remarkable one came from.
+
 ## Chapter 6: Ordinary days, done well
 
 So this time, our man does something that looks completely ordinary. He picks one thing. And he stays.
@@ -96,7 +100,9 @@ And fourth, when it gets hard, he doesn't switch. Brian Tracy described what act
 
 > [SPEECH S001 · Brian Tracy, seminar · 16.68 to 31.30 s · "Every person here is here because they refuse to quit when the going got rough. Your ability to persist in the face of setbacks and disappointments is vital to all great achievement and it's always a decision that you make. It's not the external environment, it's always the internal environment."]
 
-None of this looks special from the outside. For a long time, his life looks more ordinary than ever. But something is building underneath, one plain day at a time.
+None of this looks special from the outside. For a long time, his life looks more ordinary than ever. He gets up. He does the work. He goes to bed. Nobody claps.
+
+But something is building underneath, one plain day at a time. After a year, he's better at one thing than almost everyone he knows. After three, people start asking him for advice. He didn't escape ordinary. He went straight through it.
 
 ## Chapter 7: The extraordinary ordinary
 
