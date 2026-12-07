@@ -1,3 +1,5 @@
+> RETIRED 7 Dec 2026 by the owner: videos are edited in OpenFilm's previous style again. Kept for reference only.
+
 # Acharne editing style (from 2026-12-06)
 
 The owner's rule: every video from #13 on is edited with these principles and these sound effects.

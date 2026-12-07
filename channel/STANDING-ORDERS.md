@@ -30,3 +30,8 @@
   Every script from #13 on follows channel/SCRIPT-STYLE.md: Hook (conflict/goal as a question) -> Confirmation (real
   stakes, struggle) -> Failure (setback at the halfway point) -> Climax (answers the hook) -> Resolution (earned line + CTA),
   told through one protagonist.
+- Editing REVERTED (owner, 7 Dec 2026): "Ask open film to edit all video in previous style leave the rules which I sent you
+  today, make both is it too late and men don't cry in previous style". channel/EDITING-STYLE.md (the four-pillar tutorial
+  rules and the clip-length note) is RETIRED: do not attach it to briefs. OpenFilm edits every video in its previous style
+  (as used up to video 12). The 5-step story script style (SCRIPT-STYLE.md) is a writing rule and stays unless the owner
+  says otherwise. The 1:40 S015 mute + voiceover fix on video 13 stays.
