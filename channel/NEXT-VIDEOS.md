@@ -58,12 +58,12 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 | Idea | Proven by | Story hook | Clips that fit |
 |---|---|---|---|
 | The Voice in Your Head Isn't You | inner monologues 2.8M (140x) | He's spent his whole life arguing with a voice that's never once been on his side | S027 Bill Nighy ("no one knows what's going on in my head") |
-| The Privilege of Failure | 516K (5x) | Losing everything was the only thing that ever set him free | S020 Shi Heng Yi ("don't give up"), S005 Kipling "If" |
+| The Privilege of Failure | 516K (5x) | Losing everything was the only thing that ever set him free | S016 Shi Heng Yi ("the biggest mistake is to give up"), S007 Kipling's "If" |
 | The Fear of Becoming Yourself | 542K (5x) | He knows exactly who he could be, and that's what scares him | S003 Bleach ("become a Soul Reaper to change things") |
-| How to Live While Falling Apart | 286K (14x) | Everything is breaking at once and he still has to go to work on Monday | S007 Alfred ("Endure, Master Wayne"), S020 Shi Heng Yi |
+| How to Live While Falling Apart | 286K (14x) | Everything is breaking at once and he still has to go to work on Monday | S008 Alfred ("Endure, Master Wayne"), S016 Shi Heng Yi |
 | Never Explain Yourself | our #3 ("Never Explain Your Plans") | Every time he explained his dream, he lost a little of it | S023 De Niro ("just be calm") |
-| The Loneliness of Growing | identity lane (fear of becoming yourself, not yourself anymore) | The better he gets, the fewer people he can talk to | S007 Alfred ("they'll hate you for it"), S019 Naruto |
-| The Privilege of Chasing Your Dreams | 417K (4x) | He thinks the chase is the pain; one day it hits him that it's the gift | S022 (pursuit / chasing), S029 Pursuit of Happyness |
+| The Loneliness of Growing | identity lane (fear of becoming yourself, not yourself anymore) | The better he gets, the fewer people he can talk to | S008 Alfred ("they'll hate you for it"), S019 Naruto |
+| The Privilege of Chasing Your Dreams | 417K (4x) | He thinks the chase is the pain; one day it hits him that it's the gift | S009 Brian Tracy ("go confidently in the direction of your dreams") |
 | Stop Doing Things That Mean Nothing to You | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
-| Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("go confidently") |
+| Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("commit to becoming the best person you can be") |
 | Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
