@@ -40,9 +40,8 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 GROUPS = [                                                   # (scenes, clips in order) - chosen from the contact sheets
- (["voice"], ["03", "27"]), (["man"], ["10", "17"]), (["mirror"], ["12"]), (["meeting"], ["01"]), (["phone"], ["06"]),
- (["midnight"], ["05"]), (["years"], ["11"]), (["child"], ["07"]), (["echoes", "harsh"], ["21", "04"]),
- (["minds", "habit"], ["15", "24"]), (["affirm", "bear"], ["19"]), (["offer"], ["18"]), (["dread"], ["14"]),
+ (["voice"], ["03", "27", "14"]), (["man"], ["10", "17"]), (["mirror"], ["12"]), (["meeting"], ["01"]), (["phone", "midnight"], ["06"]), (["years"], ["11"]), (["child"], ["07"]), (["echoes", "harsh"], ["21", "04"]),
+ (["minds", "habit"], ["15", "24"]), (["affirm", "bear"], ["19"]), (["offer"], ["18"]), (["dread"], ["05"]),
  (["sayno"], ["08"]), (["bed"], ["16"]), (["roommate"], ["23", "02"]), (["act"], ["22"]),
  (["steps", "name", "whose", "byname", "act2"], ["25", "09"]), (["second", "radio"], ["13"]), (["stand"], ["20"]),
  (["night2", "answer"], ["26"]),

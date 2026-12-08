@@ -11,6 +11,7 @@
 import json, os, re, subprocess, sys, hashlib
 import numpy as np
 RAW = sys.argv[1]; STEPS = sys.argv[2:] or ["clips", "cards", "subs", "audio", "video"]
+UPTO = float(os.environ.get("UPTO", "0"))                # test renders: only the first UPTO seconds
 P = json.load(open("src/plan.json")); END = P["end"]; FPS = P["fps"]
 R = ".render"; C = f"{R}/clips"; os.makedirs(C, exist_ok=True)
 CL = os.path.abspath("../_clips16/src/clips.py")
@@ -144,7 +145,7 @@ if "audio" in STEPS:
     for m in P["music"]:
         a, b = m["at"], min(m["end"], END + 0.5); L = b - a
         x = decode(f"assets/music/{m['name']}.mp3", 0, L + 0.1)[: int(L * SR)]
-        x = gain(x, -36.0)
+        x = gain(x, -38.0)
         f = int(2.0 * SR)
         if m is not P["music"][0]: x[:f] *= np.sqrt(np.linspace(0, 1, f))[:, None]
         if m is not P["music"][-1]: x[-f:] *= np.sqrt(np.linspace(1, 0, f))[:, None]
@@ -206,9 +207,9 @@ if "video" in STEPS:
             q = used.get(m.group(1), 0); used[m.group(1)] = q + 1; fl[k] = f"[i{m.group(1)}_{q}]" + fl[k][len(m.group(0)):]
     graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0[v0];[v0]subtitles={R}/subs.ass:fontsdir=fonts[v]"
     open(f"{R}/graph.txt", "w").write(graph)
-    args = ["ffmpeg", "-v", "error", "-stats", "-y"]
+    args = ["ffmpeg", "-v", "error", "-y"]
     for f in ins: args += ["-i", f]
     args += ["-i", f"{R}/mix.wav", "-filter_complex_script", f"{R}/graph.txt", "-map", "[v]", "-map", f"{len(ins)}:a",
-             "-t", f"{END:.3f}", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
-             "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", f"{R}/master.mp4"]
+             "-t", f"{UPTO or END:.3f}", "-c:v", "libx264", "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
+             "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", f"{R}/test.mp4" if UPTO else f"{R}/master.mp4"]
     sh(*args); print("master done")

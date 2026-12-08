@@ -13,7 +13,7 @@ AREA.update({"S009": [1920, 1080, 0, 0], "S016": [1440, 1080, 0, 0], "S027": [10
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
  "02": (TOP, None),                                      # subtitles at 0.95
- "03": ("1316:740:16:16", None),                         # purple border; lyrics subtitle at 0.92
+ "03": ("1296:728:26:26", [(0, 13.2)]),                  # purple border; lyrics subtitle at 0.92; dark from 13.5 s
  "26": ("1600:900:158:0", None),                         # typewriter subtitles at 0.88
  "24": ("1600:900:158:0", None),                         # subtitles at 0.9
  "09": (None, [(0, 24.4)]),                              # watermark at the end
