@@ -44,3 +44,4 @@ fear of being ordinary, fear of being average, what if im just ordinary, being o
 - DELIVERED by OpenFilm 7 Dec (10:41, rounded-corner clips, continuous BGM). 720p: https://github.com/yashvr10/yashvr/raw/claude/openfilm-skills-package-sqanbv/openfilm-films/ordinary/video/the-fear-of-being-ordinary-720p.mp4 . Waiting for the owner's thumbnail.
 - Thumbnail v2 (owner's no-text triple split: study desk / wings / chess note) arrived 8 Dec; v1 kept as thumbnail-v1-text.jpg.
 - SCHEDULED via Metricool 8 Dec 20:37 IST for 21:05 IST (post 459450304, uuid 6763586353034118089), public, EDUCATION, AI-content declared.
+- PUBLISHED 8 Dec 21:06 IST: https://youtu.be/idGbmwXd4dI (oEmbed 200). It went out with the earlier v2 thumbnail; the owner's FINAL one (lighter shadow per panel, now in thumbnail.jpg) has to be set in YouTube Studio, because the Metricool update didn't run before publishing.
