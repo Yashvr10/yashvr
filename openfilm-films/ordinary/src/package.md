@@ -1,4 +1,4 @@
-# Package: video 15 (thumbnail: owner supplies; footage: the owner's clips sent 2026-12-07)
+# Package: video 15 (thumbnail: `thumbnail/thumbnail-v2.jpg`, chosen by the owner 2026-12-08; footage: the owner's clips sent 2026-12-07)
 
 ## Title
 The Fear of Being Ordinary
