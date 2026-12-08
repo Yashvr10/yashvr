@@ -14,7 +14,7 @@ import numpy as np
 def vignette(p):
     w, h = p.size; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     r = np.sqrt(((xx - w / 2) / (w * 0.62)) ** 2 + ((yy - h * 0.48) / (h * 0.62)) ** 2)
-    m = np.clip(1 - np.clip((r - 0.26) / 0.64, 0, 1) ** 1.3, 0.0, 1.0) * 0.98 + 0.02
+    m = np.clip(1 - np.clip((r - 0.34) / 0.70, 0, 1) ** 1.4, 0.0, 1.0) * 0.62 + 0.38      # lighter (owner, 2026-12-08)
     return Image.fromarray(np.clip(np.asarray(p).astype(np.float32) * m[..., None], 0, 255).astype(np.uint8))
 out = Image.new("RGB", (W, H), (0, 0, 0))
 for i, (f, cx, t, b) in enumerate(PANELS):
