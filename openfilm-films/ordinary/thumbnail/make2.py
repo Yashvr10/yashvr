@@ -18,5 +18,13 @@ for i, (f, cx, t, b) in enumerate(PANELS):
     p = ImageEnhance.Contrast(p).enhance(1.08); p = ImageEnhance.Color(p).enhance(0.9)
     if p.size[1] / ch > 1.6: p = p.filter(ImageFilter.UnsharpMask(2, 80, 2))      # small source: sharpen the upscale
     out.paste(p, (EDGE[i], 0))
+# a heavy black vignette around the whole frame, as in the owner's reference (pin 4DzOjriBQ, 2026-12-08): the edges and
+# corners fall off to black, the light stays in the middle
+import numpy as np
+yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H * 0.47) / (H * 0.66)) ** 2)
+m = np.clip(1 - np.clip((r - 0.30) / 0.55, 0, 1) ** 1.15, 0.0, 1.0) * 0.98 + 0.02
+a = np.asarray(out).astype(np.float32) * m[..., None]
+out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 # no text of ours (owner, 2026-12-08: "remove the text, don't write anything"); the pictures keep their own words
 out.save("thumbnail/thumbnail-v2.jpg", quality=92); print("thumbnail/thumbnail-v2.jpg")
