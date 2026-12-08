@@ -2,46 +2,46 @@
 {
 "word": "He",
 "start": 0.0,
-"end": 0.5
+"end": 0.18
 },
 {
 "word": "types",
-"start": 0.5,
-"end": 0.8
+"start": 0.18,
+"end": 0.48
 },
 {
 "word": "an",
-"start": 0.8,
-"end": 0.98
+"start": 0.48,
+"end": 0.68
 },
 {
 "word": "answer,",
-"start": 0.98,
-"end": 1.28
+"start": 0.68,
+"end": 0.92
 },
 {
 "word": "deletes",
-"start": 1.52,
-"end": 1.8
+"start": 1.06,
+"end": 1.48
 },
 {
 "word": "it,",
-"start": 1.8,
-"end": 1.92
+"start": 1.48,
+"end": 1.66
 },
 {
 "word": "types",
-"start": 2.04,
-"end": 2.2
+"start": 1.96,
+"end": 2.1
 },
 {
 "word": "it",
-"start": 2.2,
-"end": 2.36
+"start": 2.1,
+"end": 2.3
 },
 {
 "word": "again.",
-"start": 2.36,
-"end": 2.68
+"start": 2.3,
+"end": 2.56
 }
 ]
