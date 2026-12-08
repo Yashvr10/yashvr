@@ -51,3 +51,19 @@ Each: 8-10 min, 5-step story script, previous editing style + continuous BGM, on
 | 19 | The Shadow: What Makes a Good Man Do Evil | What makes someone evil 2.6M (130x) | A good man does something he never thought he could. Jung's shadow, Milgram, Zimbardo | S004 Limitless (only if it fits), else none |
 | 20 | How to Lock In When You Feel Nothing | the secret to actually lock in 1.5M (14x) | He has the plan, the goals, and zero drive. Discipline without motivation | S026 Brian Tracy (invest in yourself) |
 | 21 | The Cost of Becoming Who You're Meant to Be | cost of greatness 425K, fear of becoming yourself 542K | What he had to lose (friends, comfort, the old self) to become someone | S025 Uchtdorf, S008 Alfred (if not used in #14) |
+
+## NEW TOPIC IDEAS (8 Dec, owner: "Find other topics")
+Taken from competitor outliers we haven't used yet and from our own best performers. Nothing is scheduled until the owner picks.
+
+| Idea | Proven by | Story hook | Clips that fit |
+|---|---|---|---|
+| The Voice in Your Head Isn't You | inner monologues 2.8M (140x) | He's spent his whole life arguing with a voice that's never once been on his side | S027 Bill Nighy ("no one knows what's going on in my head") |
+| The Privilege of Failure | 516K (5x) | Losing everything was the only thing that ever set him free | S020 Shi Heng Yi ("don't give up"), S005 Kipling "If" |
+| The Fear of Becoming Yourself | 542K (5x) | He knows exactly who he could be, and that's what scares him | S003 Bleach ("become a Soul Reaper to change things") |
+| How to Live While Falling Apart | 286K (14x) | Everything is breaking at once and he still has to go to work on Monday | S007 Alfred ("Endure, Master Wayne"), S020 Shi Heng Yi |
+| Never Explain Yourself | our #3 ("Never Explain Your Plans") | Every time he explained his dream, he lost a little of it | S023 De Niro ("just be calm") |
+| The Loneliness of Growing | identity lane (fear of becoming yourself, not yourself anymore) | The better he gets, the fewer people he can talk to | S007 Alfred ("they'll hate you for it"), S019 Naruto |
+| The Privilege of Chasing Your Dreams | 417K (4x) | He thinks the chase is the pain; one day it hits him that it's the gift | S022 (pursuit / chasing), S029 Pursuit of Happyness |
+| Stop Doing Things That Mean Nothing to You | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
+| Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("go confidently") |
+| Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
