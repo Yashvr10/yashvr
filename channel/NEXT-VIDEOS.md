@@ -57,7 +57,7 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 
 | Idea | Proven by | Story hook | Clips that fit |
 |---|---|---|---|
-| **#16 IN PROGRESS (script written 8 Dec, awaiting approval)** The Voice in Your Head Isn't You | inner monologues 2.8M (140x) | He's spent his whole life arguing with a voice that's never once been on his side | S027 Bill Nighy ("no one knows what's going on in my head") |
+| **#16 APPROVED 8 Dec, at OpenFilm** The Voice in Your Head Isn't You | inner monologues 2.8M (140x) | He's spent his whole life arguing with a voice that's never once been on his side | S027 Bill Nighy ("no one knows what's going on in my head") |
 | The Privilege of Failure | 516K (5x) | Losing everything was the only thing that ever set him free | S016 Shi Heng Yi ("the biggest mistake is to give up"), S007 Kipling's "If" |
 | The Fear of Becoming Yourself | 542K (5x) | He knows exactly who he could be, and that's what scares him | S003 Bleach ("become a Soul Reaper to change things") |
 | How to Live While Falling Apart | 286K (14x) | Everything is breaking at once and he still has to go to work on Monday | S008 Alfred ("Endure, Master Wayne"), S016 Shi Heng Yi |
