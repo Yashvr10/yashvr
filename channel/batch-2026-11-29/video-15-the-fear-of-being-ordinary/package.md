@@ -42,3 +42,5 @@ fear of being ordinary, fear of being average, what if im just ordinary, being o
 ## Status
 - v2 (S012 cold open) APPROVED by the owner 7 Dec and sent to OpenFilm (previous style + continuous BGM). v1 kept as script-v1-wedding-hook.md. Upload when done + owner thumbnail.
 - DELIVERED by OpenFilm 7 Dec (10:41, rounded-corner clips, continuous BGM). 720p: https://github.com/yashvr10/yashvr/raw/claude/openfilm-skills-package-sqanbv/openfilm-films/ordinary/video/the-fear-of-being-ordinary-720p.mp4 . Waiting for the owner's thumbnail.
+- Thumbnail v2 (owner's no-text triple split: study desk / wings / chess note) arrived 8 Dec; v1 kept as thumbnail-v1-text.jpg.
+- SCHEDULED via Metricool 8 Dec 20:37 IST for 21:05 IST (post 459450304, uuid 6763586353034118089), public, EDUCATION, AI-content declared.
