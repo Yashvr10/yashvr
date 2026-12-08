@@ -3,19 +3,20 @@
 # with a heavy white headline and one yellow word, after the split-screen format in reel DgklN2Cy71l.
 #   python3 thumbnail/make2.py  (from openfilm-films/ordinary)  -> thumbnail/thumbnail-v2.jpg (1280x720)
 from PIL import Image, ImageFilter, ImageEnhance
-W, H, GAP = 1280, 720, 6
-PW = (W - 2 * GAP) // 3
+W, H = 1280, 720
+EDGE = [round(i * W / 3) for i in range(4)]     # panels edge to edge, no dividers (owner, 2026-12-08)
 # (file, crop centre x as a fraction, crop box top/bottom as fractions)
 PANELS = [("thumbnail/v2-desk.jpg", 0.34, 0.555, 1.0), ("thumbnail/v2-wings.jpg", 0.66, 0.0, 1.0),
           ("thumbnail/v2-chess.jpg", 0.56, 0.0, 1.0)]
 out = Image.new("RGB", (W, H), (0, 0, 0))
 for i, (f, cx, t, b) in enumerate(PANELS):
     im = Image.open(f).convert("RGB"); w, h = im.size
+    PW = EDGE[i + 1] - EDGE[i]
     y0, y1 = int(h * t), int(h * b); ch = y1 - y0; cw = int(ch * PW / H)
     x0 = max(0, min(w - cw, int(w * cx - cw / 2)))
     p = im.crop((x0, y0, x0 + cw, y1)).resize((PW, H), Image.LANCZOS)
     p = ImageEnhance.Contrast(p).enhance(1.08); p = ImageEnhance.Color(p).enhance(0.9)
     if p.size[1] / ch > 1.6: p = p.filter(ImageFilter.UnsharpMask(2, 80, 2))      # small source: sharpen the upscale
-    out.paste(p, (i * (PW + GAP), 0))
+    out.paste(p, (EDGE[i], 0))
 # no text of ours (owner, 2026-12-08: "remove the text, don't write anything"); the pictures keep their own words
 out.save("thumbnail/thumbnail-v2.jpg", quality=92); print("thumbnail/thumbnail-v2.jpg")
