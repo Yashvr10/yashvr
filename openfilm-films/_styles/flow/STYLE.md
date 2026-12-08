@@ -13,24 +13,25 @@ no captions of ours over speech clips, crop burned-in captions from other clips,
 - **Every spoken line is captioned**, building **word by word** as it is spoken: "this" → "this magical" →
   "this magical thing" → "this magical thing called". Each word appears on its own spoken frame (hard cut, no fade).
   A caption holds 1-6 words (one short phrase); the next phrase replaces it.
-- **Font:** a heavy, tightly tracked grotesque sans: Inter Tight Bold/ExtraBold (letter-spacing about -3 %),
-  **lower case**, no outline, a very soft dark shadow only for legibility.
-- **Size:** mostly medium (about 54-64 px at 1080p); sometimes a small line (about 34 px) for an aside; sometimes a
-  large word (about 90 px) for one key word.
-- **Colour:** white on dark pictures, near-black (#111) on white or light pictures, and **acid yellow `#F6FD00`**
-  (ASS `&H0000FDF6`) for key words and for whole lines over busy footage. Roughly a third of captions are yellow.
-- **Placement moves with the picture:** centre, upper left, top centre, lower third, or beside the subject (in the empty
-  side of the frame, never over a face). Two-line captions are tight (line height about 0.95), left- or centre-aligned
-  to match where they sit.
-- **Emphasis:** an occasional underline on one word ("this *magical* thing"), quoted lines in “curly quotes”,
+- **Font:** a heavy, tightly tracked display grotesque: **Inter Display Bold**, letter-spacing about -4 px at 1080p,
+  **lower case**, **no outline and no shadow** (owner, 2026-12-08: "make it exactly like the video I sent").
+- **Size:** big. About 92-100 px at 1080p, and **one line**: the whole phrase sits on a single line. It wraps to two
+  tight lines only when it would run past about 1500 px. Rarely, a smaller aside line of about 64 px.
+- **Colour:** white on dark pictures and **near-black (#111) on light pictures** (decided per caption from the
+  picture's brightness where the caption sits). **Acid yellow `#F6FD00`** (ASS `&H0000FDF6`) marks key lines.
+  Now and then **red** (`&H001A1AE8`) marks a negative line ("but that", "never", "don't").
+- **Placement:** mostly centred horizontally (middle, upper third, top, lower third), sometimes upper-left or left;
+  never the same spot twice in a row. While a chapter label is up, the caption drops to the lower third.
+- **Emphasis:** an underline on one key word of an accent line, and occasionally elsewhere ("this <u>magical</u> thing"), quoted lines in “curly quotes”,
   stage directions in square brackets in yellow: "[curiosity]", "[making a cup of coffee]".
-- Implementation: word timings from the VoiceStudio alignment (or Whisper word timestamps); ASS events, one per word
-  step; a per-shot `POS` (centre / upper-left / top / low / left / right) chosen from the clip's empty side and its
-  brightness (light → black text).
+- Implementation: `openfilm-films/voice/src/render.py` (subs step). Word timings come from Whisper alignment, with one
+  ASS event per word step. A `POS` list gives the placements, and `lum_at()` picks the colour from the picture's
+  brightness.
 
 ## 2. Chapters and list items
-- **Chapter label:** small white lower-case text, centred over footage, ending with a full stop:
-  "part3. the flow trigger ritual." (no space after "part"), about 34 px, held about 2 s. No card, no sound swell.
+- **Chapter label:** lower-case Inter Display Bold, about 76 px, centred over footage, ending with a full stop:
+  "part3. the flow trigger ritual." (no space after "part"). It's white, or black on light pictures, and held about 2 s.
+  No card, no sound swell.
 - **Numbered list items** (when the script counts steps): a **plain white card**, "*Ingredient 1.*" in italic black
   (about 60 px) with the item's title under it in bold ("eliminate distractions"), held about 1.5 s, hard cut in and
   out. Use our own word for the list (step, rule, lesson …) from the script.
