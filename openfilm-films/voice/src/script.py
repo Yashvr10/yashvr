@@ -89,7 +89,7 @@ for para in open("src/narration.txt").read().strip().split("\n"):
         data = next((g for p, g in DATA if re.search(p, t, re.I)), None)
         acc = next((k for k in KEYS if k in t.lower()), None)
         S.append(dict(id="c" + hashlib.sha1(t.encode()).hexdigest()[:10], text=t, scene=scene, data=data, acc=acc,
-                      chap=ch, gap=0.7 if i == len(m) - 1 else 0.3))
+                      chap=ch, gap=0.55 if i == len(m) - 1 else 0.22))
 json.dump(dict(scenes=S), open("src/scenes.json", "w"), indent=1, ensure_ascii=False)
 lines = {x["id"]: x["text"] for x in S if "text" in x}
 json.dump(lines, open("src/lines.json", "w"), indent=1, ensure_ascii=False)

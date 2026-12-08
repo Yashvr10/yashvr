@@ -22,6 +22,7 @@ OVER = {
  "23": (None, [(0, 19.6)]),                              # "Like Share Follow Save" end card
  "27": (None, [(0, 5.6)]),                               # "VALIENTE" title from 6 s
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
+MERGE = {"25"}                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ("S009", "S027", "S016")                         # shown whole with their own sound and captions
 # the frame: picture inset with rounded corners on a dark ground
 W, H, R, BG = 1792, 1008, 40, (11, 11, 12)
@@ -62,6 +63,7 @@ if __name__ == "__main__":
                 for x0, x1 in bl:
                     s = [x for sa, sb in s for x in ((sa, min(sb, x0)), (max(sa, x1), sb)) if x[1] - x[0] > 0.6]
                 segs += s
+            if k in MERGE: segs = [(segs[0][0], segs[-1][1])]
             av[k] = [(round(a + 0.05, 2), round(b - 0.05, 2)) for a, b in segs]
             print(k, crop16(k), round(sum(b - a for a, b in av[k]), 1), flush=True)
         json.dump(av, open(P, "w"), indent=0)

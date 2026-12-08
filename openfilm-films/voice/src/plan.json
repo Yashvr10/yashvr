@@ -1,0 +1,2190 @@
+{
+"fps": 30,
+"end": 584.598,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "the voice",
+"at": 0.5,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "cfacc82d37c",
+"text": "There's a voice reading these words to you right now.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c5f6bc133f7",
+"text": "You didn't ask for it, and it never really stops.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 4.458,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "c8557d2af04",
+"text": "It comments on your face in the mirror.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.798,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "c432a99ced7",
+"text": "It replays the thing you said five years ago.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.682,
+"len": 3.096
+},
+{
+"kind": "line",
+"id": "c37373211f6",
+"text": "It tells you not to raise your hand, not to send the message, not to try.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 13.998,
+"len": 4.68
+},
+{
+"kind": "line",
+"id": "cb8f5d7eab9",
+"text": "And you've always assumed that voice is you.",
+"scene": "voice",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 19.228,
+"len": 2.856
+},
+{
+"kind": "line",
+"id": "c29e8f1b7ed",
+"text": "Picture a man who has never once questioned it.",
+"scene": "man",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 22.634,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "cbd3c41e04a",
+"text": "He's twenty-seven, smart, capable.",
+"scene": "man",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 25.926,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c0a1d9bd900",
+"text": "And every important decision of his life has been made by a voice he never chose.",
+"scene": "man",
+"acc": "a voice he never chose",
+"data": null,
+"chap": 1,
+"at": 28.522,
+"len": 5.328
+},
+{
+"kind": "line",
+"id": "c7ded86072b",
+"text": "So here's the question this video is about.",
+"scene": "man",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 34.4,
+"len": 2.952
+},
+{
+"kind": "line",
+"id": "c3aa390fe01",
+"text": "If the voice in your head isn't you, then who is it?",
+"scene": "man",
+"acc": "isn't you",
+"data": null,
+"chap": 1,
+"at": 37.572,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c719f709f4d",
+"text": "And who's the one listening?",
+"scene": "man",
+"acc": "who's the one listening",
+"data": null,
+"chap": 1,
+"at": 41.176,
+"len": 2.16
+},
+{
+"kind": "part",
+"num": 2,
+"title": "a day with the voice",
+"at": 44.786,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "c99b22aacbe",
+"text": "Follow him through one ordinary day.",
+"scene": "mirror",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 44.786,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c504f349e10",
+"text": "Seven a.m., the mirror.",
+"scene": "mirror",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 47.664,
+"len": 2.136
+},
+{
+"kind": "list",
+"title": "7 a.m.",
+"sub": "the mirror",
+"at": 47.664,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c3bf1bff0c5",
+"text": "Look at you.",
+"scene": "mirror",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 50.02,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "c3331b51184",
+"text": "Same as yesterday.",
+"scene": "mirror",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 51.944,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "cba4011c716",
+"text": "Nine thirty, a meeting.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 54.246,
+"len": 2.136
+},
+{
+"kind": "list",
+"title": "9:30",
+"sub": "the meeting",
+"at": 54.246,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c9cb15882f2",
+"text": "He has a good idea.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 56.602,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c72afc581da",
+"text": "The voice gets there first.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 58.574,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c46f9d37c0e",
+"text": "Don't.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 61.026,
+"len": 1.392
+},
+{
+"kind": "line",
+"id": "c5d8040350a",
+"text": "They'll think it's stupid.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 62.638,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "cea15d49b86",
+"text": "Someone else says almost the same idea ten minutes later.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 65.042,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "c1b2a62a6a0",
+"text": "Everyone loves it.",
+"scene": "meeting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 69.054,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "ce3457af698",
+"text": "One p.m., his phone.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 71.524,
+"len": 1.992
+},
+{
+"kind": "list",
+"title": "1 p.m.",
+"sub": "the phone",
+"at": 71.524,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c77319d4db8",
+"text": "A woman he likes has replied to his message.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 73.736,
+"len": 2.904
+},
+{
+"kind": "line",
+"id": "cc483e65e89",
+"text": "He types an answer, deletes it, types it again.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 76.86,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "cab8859894d",
+"text": "The voice reads every version out loud in a mocking tone.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 80.248,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "c5bab4704c0",
+"text": "He sends nothing.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 84.26,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c26a43b308a",
+"text": "Midnight.",
+"scene": "midnight",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 86.778,
+"len": 1.608
+},
+{
+"kind": "list",
+"title": "midnight.",
+"sub": "the review",
+"at": 86.778,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cd26ebf60b4",
+"text": "The voice gives its review of the day.",
+"scene": "midnight",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 88.606,
+"len": 2.592
+},
+{
+"kind": "line",
+"id": "cfa5129de30",
+"text": "You wasted it again.",
+"scene": "midnight",
+"acc": "you wasted it again",
+"data": null,
+"chap": 2,
+"at": 91.418,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c7626a9efab",
+"text": "None of those moments was a disaster.",
+"scene": "years",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 94.104,
+"len": 2.64
+},
+{
+"kind": "line",
+"id": "cbc682d780b",
+"text": "But add them up over ten years, and you get a life he never lived, because a voice talked him out of it one small moment at a time.",
+"scene": "years",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 96.964,
+"len": 8.232
+},
+{
+"kind": "part",
+"num": 3,
+"title": "where the voice comes from",
+"at": 106.646,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "c3ec8e78ca1",
+"text": "So where did this voice come from?",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 106.646,
+"len": 2.448
+},
+{
+"kind": "line",
+"id": "c59ae07e2a4",
+"text": "The Russian psychologist Lev Vygotsky noticed something about children.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 109.644,
+"len": 4.968
+},
+{
+"kind": "line",
+"id": "c362dfef39e",
+"text": "Before they think in words, they talk out loud.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 114.832,
+"len": 3.192
+},
+{
+"kind": "line",
+"id": "c9396e0b331",
+"text": "They repeat what adults say to them.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 118.244,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c16a5ab3ee0",
+"text": "Careful.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 120.84,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "cbbb9000287",
+"text": "Don't touch that.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 122.716,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c26da994a0a",
+"text": "Bad boy.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 124.88,
+"len": 1.416
+},
+{
+"kind": "line",
+"id": "c4d32dba1ea",
+"text": "Slowly that out-loud talk turns inward and goes quiet, and it becomes the voice we think with.",
+"scene": "child",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 126.516,
+"len": 6.168
+},
+{
+"kind": "line",
+"id": "c2a277c2b93",
+"text": "In other words, your inner voice was built from other people's voices.",
+"scene": "echoes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 133.234,
+"len": 4.776
+},
+{
+"kind": "line",
+"id": "c6d6cd38087",
+"text": "A father's tone.",
+"scene": "echoes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 138.23,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c5c631a2ec2",
+"text": "A teacher's sigh.",
+"scene": "echoes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 140.298,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "cfeeee52ae7",
+"text": "The kid who laughed at you in class.",
+"scene": "echoes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 142.438,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cee3b3c5807",
+"text": "You heard their words so often that you started speaking them to yourself, and you forgot they were never yours.",
+"scene": "echoes",
+"acc": "never yours",
+"data": null,
+"chap": 3,
+"at": 146.158,
+"len": 8.3
+},
+{
+"kind": "line",
+"id": "c56fb60c2d4",
+"text": "And because bad is stronger than good, as psychologists put it, we hold on to criticism far longer than praise.",
+"scene": "harsh",
+"acc": null,
+"data": "scale",
+"chap": 3,
+"at": 155.008,
+"len": 8.3
+},
+{
+"kind": "line",
+"id": "cf17a2d1191",
+"text": "So the voice keeps the harshest lines.",
+"scene": "harsh",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 163.528,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c2804751615",
+"text": "The psychologist Russell Hurlburt spent decades checking in on people's minds at random moments.",
+"scene": "minds",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 167.178,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c14bbbb263b",
+"text": "Most swear they hear their inner voice all day.",
+"scene": "minds",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 173.298,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c09f82e47d8",
+"text": "On average, it showed up in only about a quarter of the moments.",
+"scene": "minds",
+"acc": null,
+"data": "quarter",
+"chap": 3,
+"at": 177.418,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c2070d12c64",
+"text": "And some people have almost no inner voice at all.",
+"scene": "minds",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 183.138,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c6d2587ab64",
+"text": "So the voice isn't a law of nature.",
+"scene": "habit",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 187.988,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c73f01ee4fa",
+"text": "It's a habit.",
+"scene": "habit",
+"acc": "it's a habit",
+"data": null,
+"chap": 3,
+"at": 191.708,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c5b5480ccab",
+"text": "And what was learned can be unlearned.",
+"scene": "habit",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 193.428,
+"len": 3.1
+},
+{
+"kind": "part",
+"num": 4,
+"title": "the war",
+"at": 197.978,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "c1480fb7e06",
+"text": "So our man declares war on the voice.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 197.978,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cd46bcba6a5",
+"text": "He writes affirmations on his mirror.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 202.028,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c957f5920ef",
+"text": "I am confident.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 204.948,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c2e61af03dd",
+"text": "I am unstoppable.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 206.668,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c352c3a7325",
+"text": "I am enough.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 208.388,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cbbaea0e6af",
+"text": "Every morning he says them out loud.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 210.108,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c8055575b83",
+"text": "And it gets worse.",
+"scene": "affirm",
+"acc": "and it gets worse",
+"data": null,
+"chap": 4,
+"at": 213.758,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c31fb9de993",
+"text": "There's a reason for that.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 216.208,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c4a06213f1f",
+"text": "In two thousand nine, the psychologist Joanne Wood had people with low self-esteem repeat the sentence \"I am a lovable person\".",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 218.728,
+"len": 8.7
+},
+{
+"kind": "line",
+"id": "c0d0fc659d5",
+"text": "It didn't help them.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 227.648,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c7d991ad8db",
+"text": "They felt worse than the people who hadn't said it.",
+"scene": "affirm",
+"acc": null,
+"data": "wood",
+"chap": 4,
+"at": 229.768,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c21d3b5f568",
+"text": "When you say something you don't believe, the voice argues back.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 234.288,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cebabed8551",
+"text": "No, you're not.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 239.208,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c17472b9c97",
+"text": "And now it's won another argument.",
+"scene": "affirm",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 240.928,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c20210220c9",
+"text": "So he tries to shut it out instead.",
+"scene": "bear",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 244.178,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c481ee8af4c",
+"text": "But when the psychologist Daniel Wegner told people not to think about a white bear, they thought about it more than ever.",
+"scene": "bear",
+"acc": "white bear",
+"data": "bear",
+"chap": 4,
+"at": 247.898,
+"len": 9.1
+},
+{
+"kind": "line",
+"id": "cd66d69409b",
+"text": "Then the day that matters comes.",
+"scene": "offer",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 257.548,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c41453a7332",
+"text": "His manager offers him the chance to present the project he's built for a year, in front of the people who decide promotions.",
+"scene": "offer",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 260.468,
+"len": 9.5
+},
+{
+"kind": "line",
+"id": "ca78a56c46e",
+"text": "The voice goes to work.",
+"scene": "dread",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 270.518,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c2cb446d440",
+"text": "You'll freeze.",
+"scene": "dread",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 273.038,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c2a931070f3",
+"text": "You'll forget everything.",
+"scene": "dread",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 274.358,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c6810a8efe6",
+"text": "They'll finally see you're a fraud.",
+"scene": "dread",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 276.078,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c0402399982",
+"text": "He says no.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 279.328,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cc11fa71a99",
+"text": "Someone else presents his work.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 281.048,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c9bf75bdf26",
+"text": "And that night the voice says the cruellest line of all.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 283.568,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cd6395e8a52",
+"text": "See?",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 288.488,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c45b8c7f416",
+"text": "This is who you are.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 289.408,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cf530c9e593",
+"text": "He fought the voice, and he lost.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 292.258,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c83a26b57f2",
+"text": "Because you can't win an argument with yourself by arguing harder.",
+"scene": "sayno",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 295.578,
+"len": 4.7
+},
+{
+"kind": "part",
+"num": 5,
+"title": "the one who's listening",
+"at": 301.728,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "ca0e4339460",
+"text": "But a few weeks later, something small happens.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 301.728,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c2e29df3e84",
+"text": "He's lying in bed while the voice runs its usual review, and for a second he notices something new.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 305.778,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "c7721818a8b",
+"text": "He can hear it.",
+"scene": "bed",
+"acc": "he can hear it",
+"data": null,
+"chap": 5,
+"at": 314.228,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c49e5242471",
+"text": "And if he can hear it, then he can't be it.",
+"scene": "bed",
+"acc": "he can hear it",
+"data": null,
+"chap": 5,
+"at": 316.678,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cba52945041",
+"text": "There's the voice.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 321.598,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c41e733cc9f",
+"text": "And there's someone listening to the voice.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 323.318,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c16b50933e9",
+"text": "The writer Michael Singer compared it to a roommate in your head who never stops talking.",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 326.968,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "ce191094ee8",
+"text": "You'd never take advice from a stranger who panicked like that.",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 333.888,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c925b6077b3",
+"text": "But because the roommate speaks in your voice, you've believed every word.",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 338.808,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cee907af674",
+"text": "You are not the roommate.",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 344.458,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cb240232114",
+"text": "You're the one who notices the roommate.",
+"scene": "roommate",
+"acc": "you're the one who notices",
+"data": null,
+"chap": 5,
+"at": 346.978,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cbcf376ec47",
+"text": "And if you're not the voice, then what are you?",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 350.628,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "cefa8708edd",
+"text": "Brian Tracy gives the answer.",
+"scene": "roommate",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 355.148,
+"len": 2.3
+},
+{
+"kind": "speech",
+"clip": "S009",
+"a": 11.16,
+"b": 22.38,
+"at": 358.348,
+"len": 11.22,
+"chap": 5
+},
+{
+"kind": "line",
+"id": "cdd114de0bd",
+"text": "Not what you say.",
+"scene": "act",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 370.018,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c619227b381",
+"text": "Not what the voice says.",
+"scene": "act",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 372.138,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cf6bad97ca2",
+"text": "Only what you do.",
+"scene": "act",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 374.658,
+"len": 1.9
+},
+{
+"kind": "part",
+"num": 6,
+"title": "how he stops obeying it",
+"at": 378.008,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "c57586b53b4",
+"text": "So he stops fighting the voice and starts doing four things.",
+"scene": "steps",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 378.008,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cddf593897d",
+"text": "First, he notices it and names it.",
+"scene": "name",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 383.258,
+"len": 3.1
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "name it",
+"at": 383.258,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c09dbb8f887",
+"text": "When the voice says \"you'll look stupid\", he adds a few words in front.",
+"scene": "name",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 386.578,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "cff6cf228bd",
+"text": "I'm having the thought that I'll look stupid.",
+"scene": "name",
+"acc": "i'm having the thought",
+"data": null,
+"chap": 6,
+"at": 392.698,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cf531076ea4",
+"text": "Therapists call this defusion.",
+"scene": "name",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 396.418,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cbc82ad93f2",
+"text": "The thought is still there, but now it's a thought he's having, not a fact about the world.",
+"scene": "name",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 398.538,
+"len": 7.5
+},
+{
+"kind": "line",
+"id": "c2f1ea6f2f3",
+"text": "Second, he asks whose voice it is.",
+"scene": "whose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 406.588,
+"len": 3.1
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "whose voice is it?",
+"at": 406.588,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c46609722a2",
+"text": "When it says \"who do you think you are?\", he listens to the tone, and often it's someone he can name.",
+"scene": "whose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 409.908,
+"len": 8.7
+},
+{
+"kind": "line",
+"id": "c48463292cf",
+"text": "A voice you can name is a voice you can disagree with.",
+"scene": "whose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 418.828,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c77826ed8e1",
+"text": "Third, he talks back to himself by name.",
+"scene": "byname",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 424.478,
+"len": 3.5
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "talk to yourself by name",
+"at": 424.478,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c15e6a1714c",
+"text": "Not \"I can't do this\", but his own name, then \"you've prepared for this\".",
+"scene": "byname",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 428.198,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c81a44c430b",
+"text": "The psychologist Ethan Kross found that people who coached themselves using their own name, like talking to a friend, felt less anxious before a stressful speech, and performed better.",
+"scene": "byname",
+"acc": null,
+"data": "kross",
+"chap": 6,
+"at": 434.318,
+"len": 11.9
+},
+{
+"kind": "line",
+"id": "c23f07e3e7f",
+"text": "Fourth, and most important, he acts while the voice is still talking.",
+"scene": "act2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 446.768,
+"len": 5.1
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "act while it's still talking",
+"at": 446.768,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c1db3147865",
+"text": "It's never going to go quiet first.",
+"scene": "act2",
+"acc": "it's never going to go quiet first",
+"data": null,
+"chap": 6,
+"at": 452.088,
+"len": 3.1
+},
+{
+"kind": "speech",
+"clip": "S027",
+"a": 0.0,
+"b": 16.9,
+"at": 456.088,
+"len": 16.9,
+"chap": 6
+},
+{
+"kind": "line",
+"id": "c26555733ea",
+"text": "You're supposed to be scared.",
+"scene": "act2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 473.438,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c29b29f7752",
+"text": "The fear doesn't mean stop.",
+"scene": "act2",
+"acc": "the fear doesn't mean stop",
+"data": null,
+"chap": 6,
+"at": 475.958,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "ccd94cdcd3a",
+"text": "It means this matters.",
+"scene": "act2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 478.478,
+"len": 1.9
+},
+{
+"kind": "part",
+"num": 7,
+"title": "the second chance",
+"at": 481.828,
+"len": 2.2
+},
+{
+"kind": "line",
+"id": "c5b3c5fefd3",
+"text": "Six months later, there's another presentation.",
+"scene": "second",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 481.828,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c67c82a6fde",
+"text": "The voice shows up right on time.",
+"scene": "second",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 485.078,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c2cb446d440",
+"text": "You'll freeze.",
+"scene": "second",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 488.398,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cd18cc406af",
+"text": "They'll see right through you.",
+"scene": "second",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 489.718,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c7a803905b3",
+"text": "And this time, he listens to it the way you'd listen to an old radio playing in another room.",
+"scene": "radio",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 492.568,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "c5710fc037e",
+"text": "I'm having the thought that I'll freeze.",
+"scene": "radio",
+"acc": "i'm having the thought",
+"data": null,
+"chap": 7,
+"at": 500.688,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c6099fe7162",
+"text": "Thanks.",
+"scene": "radio",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 504.008,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cc6cf528ba1",
+"text": "Noted.",
+"scene": "radio",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 504.928,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cf57363ecca",
+"text": "Then he stands up and does it anyway, heart pounding, the voice in his ear the whole way through.",
+"scene": "stand",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 506.178,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "cf2ede4eb3d",
+"text": "He stumbles once.",
+"scene": "stand",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 514.628,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c40f7f6e87c",
+"text": "Nobody cares.",
+"scene": "stand",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 516.348,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c9bd71b9be0",
+"text": "Afterwards his manager shakes his hand.",
+"scene": "stand",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 517.668,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cbdd192bcdb",
+"text": "That night the voice tries one more time.",
+"scene": "night2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 520.918,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cf5a01f73e8",
+"text": "You got lucky.",
+"scene": "night2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 524.638,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c3253eaceac",
+"text": "And he almost laughs.",
+"scene": "night2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 526.358,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "ce10e671dab",
+"text": "Because for the first time, it isn't the one in charge.",
+"scene": "night2",
+"acc": "it isn't the one in charge",
+"data": null,
+"chap": 7,
+"at": 528.478,
+"len": 4.7
+},
+{
+"kind": "speech",
+"clip": "S016",
+"a": 0.0,
+"b": 22.64,
+"at": 534.078,
+"len": 22.64,
+"chap": 7
+},
+{
+"kind": "line",
+"id": "ca45e49ad14",
+"text": "The voice in your head will probably never go quiet.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 557.168,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c6d580f585c",
+"text": "It doesn't have to.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 561.688,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c687d53b670",
+"text": "You're not the voice.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 564.138,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c5da6abaab5",
+"text": "You're the one who hears it.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 566.258,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c48b15d7d52",
+"text": "And you're the one who decides what happens next.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 569.178,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c3e96ca7c2f",
+"text": "Write in the comments the one sentence your inner voice says to you most.",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 573.628,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c209fed5e95",
+"text": "Then under it, write \"that's not me\".",
+"scene": "answer",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 579.748,
+"len": 3.1
+},
+{
+"kind": "graphic",
+"g": "scale",
+"at": 155.008,
+"len": 4.2
+},
+{
+"kind": "graphic",
+"g": "quarter",
+"at": 177.418,
+"len": 4.6
+},
+{
+"kind": "graphic",
+"g": "wood",
+"at": 229.768,
+"len": 4.2
+},
+{
+"kind": "graphic",
+"g": "bear",
+"at": 247.898,
+"len": 4.6
+},
+{
+"kind": "graphic",
+"g": "kross",
+"at": 434.318,
+"len": 4.6
+}
+],
+"pics": [
+{
+"clip": "03",
+"at": 0.0,
+"len": 17.133,
+"off": 0.0
+},
+{
+"clip": "27",
+"at": 17.133,
+"len": 5.501,
+"off": 0.0
+},
+{
+"clip": "10",
+"at": 22.634,
+"len": 12.57,
+"off": 0.0
+},
+{
+"clip": "17",
+"at": 35.204,
+"len": 9.582,
+"off": 0.0
+},
+{
+"clip": "12",
+"at": 44.786,
+"len": 2.878,
+"off": 0.0
+},
+{
+"card": "7 a.m.",
+"sub": "the mirror",
+"at": 47.664,
+"len": 1.25
+},
+{
+"clip": "12",
+"at": 48.914,
+"len": 5.332,
+"off": 2.878
+},
+{
+"card": "9:30",
+"sub": "the meeting",
+"at": 54.246,
+"len": 1.25
+},
+{
+"clip": "01",
+"at": 55.496,
+"len": 16.028,
+"off": 0.0
+},
+{
+"card": "1 p.m.",
+"sub": "the phone",
+"at": 71.524,
+"len": 1.25
+},
+{
+"clip": "06",
+"at": 72.774,
+"len": 14.004,
+"off": 0.0
+},
+{
+"card": "midnight.",
+"sub": "the review",
+"at": 86.778,
+"len": 1.25
+},
+{
+"clip": "05",
+"at": 88.028,
+"len": 6.076,
+"off": 0.0
+},
+{
+"clip": "11",
+"at": 94.104,
+"len": 12.542,
+"off": 0.0
+},
+{
+"clip": "07",
+"at": 106.646,
+"len": 26.588,
+"off": 0.0
+},
+{
+"clip": "21",
+"at": 133.234,
+"len": 11.776,
+"off": 0.0
+},
+{
+"clip": "04",
+"at": 145.01,
+"len": 9.998,
+"off": 0.0
+},
+{
+"graphic": "scale",
+"at": 155.008,
+"len": 4.2
+},
+{
+"clip": "04",
+"at": 159.208,
+"len": 7.97,
+"off": 9.998
+},
+{
+"clip": "15",
+"at": 167.178,
+"len": 10.24,
+"off": 0.0
+},
+{
+"graphic": "quarter",
+"at": 177.418,
+"len": 4.6
+},
+{
+"clip": "15",
+"at": 182.018,
+"len": 1.216,
+"off": 10.24
+},
+{
+"clip": "24",
+"at": 183.234,
+"len": 14.744,
+"off": 0.0
+},
+{
+"clip": "19",
+"at": 197.978,
+"len": 31.79,
+"off": 0.0
+},
+{
+"graphic": "wood",
+"at": 229.768,
+"len": 4.2
+},
+{
+"clip": "19",
+"at": 233.968,
+"len": 13.93,
+"off": 31.79
+},
+{
+"graphic": "bear",
+"at": 247.898,
+"len": 4.6
+},
+{
+"clip": "19",
+"at": 252.498,
+"len": 5.05,
+"off": 45.72
+},
+{
+"clip": "18",
+"at": 257.548,
+"len": 12.97,
+"off": 0.0
+},
+{
+"clip": "14",
+"at": 270.518,
+"len": 8.81,
+"off": 0.0
+},
+{
+"clip": "08",
+"at": 279.328,
+"len": 22.4,
+"off": 0.0
+},
+{
+"clip": "16",
+"at": 301.728,
+"len": 25.144,
+"off": 0.0
+},
+{
+"clip": "23",
+"at": 326.968,
+"len": 19.971,
+"off": 0.0
+},
+{
+"clip": "02",
+"at": 346.939,
+"len": 11.409,
+"off": 0.0
+},
+{
+"clip": "S009",
+"at": 358.348,
+"len": 11.22,
+"off": 0.0,
+"speech": true
+},
+{
+"clip": "02",
+"at": 369.568,
+"len": 0.45,
+"off": 11.409
+},
+{
+"clip": "22",
+"at": 370.018,
+"len": 7.99,
+"off": 0.0
+},
+{
+"clip": "25",
+"at": 378.008,
+"len": 5.25,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "name it",
+"at": 383.258,
+"len": 1.25
+},
+{
+"clip": "25",
+"at": 384.508,
+"len": 22.08,
+"off": 5.25
+},
+{
+"card": "Step 2.",
+"sub": "whose voice is it?",
+"at": 406.588,
+"len": 1.25
+},
+{
+"clip": "25",
+"at": 407.838,
+"len": 16.64,
+"off": 27.33
+},
+{
+"card": "Step 3.",
+"sub": "talk to yourself by name",
+"at": 424.478,
+"len": 1.25
+},
+{
+"clip": "25",
+"at": 425.728,
+"len": 8.59,
+"off": 43.97
+},
+{
+"graphic": "kross",
+"at": 434.318,
+"len": 4.6
+},
+{
+"clip": "25",
+"at": 438.918,
+"len": 6.426,
+"off": 52.56
+},
+{
+"clip": "09",
+"at": 445.344,
+"len": 1.424,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "act while it's still talking",
+"at": 446.768,
+"len": 1.25
+},
+{
+"clip": "09",
+"at": 448.018,
+"len": 8.07,
+"off": 1.424
+},
+{
+"clip": "S027",
+"at": 456.088,
+"len": 16.9,
+"off": 0.0,
+"speech": true
+},
+{
+"clip": "09",
+"at": 472.988,
+"len": 8.84,
+"off": 9.494
+},
+{
+"clip": "13",
+"at": 481.828,
+"len": 24.35,
+"off": 0.0
+},
+{
+"clip": "20",
+"at": 506.178,
+"len": 14.74,
+"off": 0.0
+},
+{
+"clip": "26",
+"at": 520.918,
+"len": 13.16,
+"off": 0.0
+},
+{
+"clip": "S016",
+"at": 534.078,
+"len": 22.64,
+"off": 0.0,
+"speech": true
+},
+{
+"clip": "26",
+"at": 556.718,
+"len": 27.88,
+"off": 13.16
+}
+],
+"uses": {
+"03": [
+0.05,
+17.183
+],
+"27": [
+0.05,
+5.551
+],
+"10": [
+0.05,
+12.62
+],
+"17": [
+0.05,
+9.632
+],
+"12": [
+0.05,
+8.26
+],
+"01": [
+0.05,
+16.078
+],
+"06": [
+0.05,
+14.054
+],
+"05": [
+0.05,
+6.126
+],
+"11": [
+0.05,
+12.592
+],
+"07": [
+0.05,
+26.638
+],
+"21": [
+0.05,
+11.826
+],
+"04": [
+0.05,
+18.018
+],
+"15": [
+0.05,
+11.506
+],
+"24": [
+0.05,
+14.794
+],
+"19": [
+39.05,
+89.82
+],
+"18": [
+0.05,
+13.02
+],
+"14": [
+0.38,
+9.19
+],
+"08": [
+0.05,
+22.45
+],
+"16": [
+0.056,
+25.2
+],
+"23": [
+0.051,
+20.022
+],
+"02": [
+0.051,
+11.911
+],
+"22": [
+0.05,
+8.04
+],
+"25": [
+0.05,
+59.036
+],
+"09": [
+0.05,
+18.384
+],
+"13": [
+0.054,
+24.404
+],
+"20": [
+0.05,
+14.79
+],
+"26": [
+0.053,
+41.093
+]
+},
+"slow": {
+"03": 1.0,
+"27": 1.0,
+"16": 0.9,
+"23": 0.976,
+"02": 0.976,
+"13": 0.918,
+"26": 0.935
+},
+"music": [
+{
+"name": "funky-chunk",
+"at": 0.0,
+"end": 107.646
+},
+{
+"name": "covert-affair",
+"at": 105.646,
+"end": 302.728
+},
+{
+"name": "smooth-lovin",
+"at": 300.728,
+"end": 379.008
+},
+{
+"name": "hackbeat",
+"at": 377.008,
+"end": 482.828
+},
+{
+"name": "bossa-antigua",
+"at": 480.828,
+"end": 584.598
+}
+]
+}

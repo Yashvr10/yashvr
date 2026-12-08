@@ -1,0 +1,52 @@
+[
+{
+"word": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "didn't",
+"start": 0.14,
+"end": 0.44
+},
+{
+"word": "ask",
+"start": 0.44,
+"end": 0.66
+},
+{
+"word": "for",
+"start": 0.66,
+"end": 0.96
+},
+{
+"word": "it,",
+"start": 0.96,
+"end": 1.2
+},
+{
+"word": "and",
+"start": 1.2,
+"end": 1.52
+},
+{
+"word": "it",
+"start": 1.52,
+"end": 1.62
+},
+{
+"word": "never",
+"start": 1.62,
+"end": 1.78
+},
+{
+"word": "really",
+"start": 1.78,
+"end": 2.06
+},
+{
+"word": "stops.",
+"start": 2.06,
+"end": 2.46
+}
+]

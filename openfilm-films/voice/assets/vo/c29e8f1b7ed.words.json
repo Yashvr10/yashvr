@@ -1,0 +1,47 @@
+[
+{
+"word": "Picture",
+"start": 0.0,
+"end": 0.32
+},
+{
+"word": "a",
+"start": 0.32,
+"end": 0.6
+},
+{
+"word": "man",
+"start": 0.6,
+"end": 0.9
+},
+{
+"word": "who",
+"start": 0.9,
+"end": 1.12
+},
+{
+"word": "has",
+"start": 1.12,
+"end": 1.22
+},
+{
+"word": "never",
+"start": 1.22,
+"end": 1.5
+},
+{
+"word": "once",
+"start": 1.5,
+"end": 1.88
+},
+{
+"word": "questioned",
+"start": 1.88,
+"end": 2.38
+},
+{
+"word": "it.",
+"start": 2.38,
+"end": 2.64
+}
+]
