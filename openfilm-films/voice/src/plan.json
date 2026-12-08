@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 574.698,
+"end": 542.446,
 "items": [
 {
 "kind": "part",
@@ -804,7 +804,7 @@
 "data": null,
 "chap": 4,
 "at": 229.308,
-"len": 1.5
+"len": 1.872
 },
 {
 "kind": "line",
@@ -814,8 +814,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 231.028,
-"len": 2.7
+"at": 231.4,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -825,8 +825,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 234.278,
-"len": 3.5
+"at": 234.254,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -836,8 +836,8 @@
 "acc": "white bear",
 "data": "bear",
 "chap": 4,
-"at": 237.998,
-"len": 9.1
+"at": 236.73,
+"len": 8.016
 },
 {
 "kind": "line",
@@ -847,8 +847,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 247.648,
-"len": 2.7
+"at": 245.296,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -858,8 +858,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 250.568,
-"len": 9.5
+"at": 247.772,
+"len": 7.488
 },
 {
 "kind": "line",
@@ -869,8 +869,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 260.618,
-"len": 2.3
+"at": 255.81,
+"len": 2.064
 },
 {
 "kind": "line",
@@ -880,8 +880,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 263.138,
-"len": 1.1
+"at": 258.094,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -891,8 +891,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 264.458,
-"len": 1.5
+"at": 260.234,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -902,8 +902,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 266.178,
-"len": 2.7
+"at": 262.71,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -913,8 +913,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 269.428,
-"len": 1.5
+"at": 265.588,
+"len": 1.656
 },
 {
 "kind": "line",
@@ -924,8 +924,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 271.148,
-"len": 2.3
+"at": 267.464,
+"len": 2.232
 },
 {
 "kind": "line",
@@ -935,8 +935,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 273.668,
-"len": 4.7
+"at": 269.916,
+"len": 3.648
 },
 {
 "kind": "line",
@@ -946,8 +946,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 278.588,
-"len": 0.7
+"at": 273.784,
+"len": 1.344
 },
 {
 "kind": "line",
@@ -957,8 +957,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 279.508,
-"len": 2.3
+"at": 275.348,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -968,8 +968,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 282.358,
-"len": 3.1
+"at": 277.842,
+"len": 2.424
 },
 {
 "kind": "line",
@@ -979,14 +979,14 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 285.678,
-"len": 4.7
+"at": 280.486,
+"len": 4.536
 },
 {
 "kind": "part",
 "num": 5,
 "title": "the one who's listening",
-"at": 291.828,
+"at": 286.472,
 "len": 2.2
 },
 {
@@ -997,8 +997,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 291.828,
-"len": 3.5
+"at": 286.472,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -1008,8 +1008,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 295.878,
-"len": 7.9
+"at": 290.286,
+"len": 6.36
 },
 {
 "kind": "line",
@@ -1019,8 +1019,8 @@
 "acc": "he can hear it",
 "data": null,
 "chap": 5,
-"at": 304.328,
-"len": 1.9
+"at": 297.196,
+"len": 1.896
 },
 {
 "kind": "line",
@@ -1030,8 +1030,8 @@
 "acc": "he can hear it",
 "data": null,
 "chap": 5,
-"at": 306.778,
-"len": 4.7
+"at": 299.642,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -1041,8 +1041,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 311.698,
-"len": 1.5
+"at": 302.646,
+"len": 1.728
 },
 {
 "kind": "line",
@@ -1052,8 +1052,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 313.418,
-"len": 3.1
+"at": 304.594,
+"len": 3.024
 },
 {
 "kind": "line",
@@ -1063,8 +1063,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 317.068,
-"len": 6.7
+"at": 308.168,
+"len": 5.952
 },
 {
 "kind": "line",
@@ -1074,8 +1074,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 323.988,
-"len": 4.7
+"at": 314.34,
+"len": 4.176
 },
 {
 "kind": "line",
@@ -1085,8 +1085,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 328.908,
-"len": 5.1
+"at": 318.736,
+"len": 5.04
 },
 {
 "kind": "line",
@@ -1096,8 +1096,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 334.558,
-"len": 2.3
+"at": 324.326,
+"len": 2.136
 },
 {
 "kind": "line",
@@ -1107,8 +1107,8 @@
 "acc": "you're the one who notices",
 "data": null,
 "chap": 5,
-"at": 337.078,
-"len": 3.1
+"at": 326.682,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -1118,8 +1118,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 340.728,
-"len": 4.3
+"at": 329.8,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -1129,15 +1129,15 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 345.248,
-"len": 2.3
+"at": 332.924,
+"len": 2.256
 },
 {
 "kind": "speech",
 "clip": "S009",
 "a": 11.16,
 "b": 22.38,
-"at": 348.448,
+"at": 336.08,
 "len": 11.22,
 "chap": 5
 },
@@ -1149,8 +1149,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 360.118,
-"len": 1.9
+"at": 347.75,
+"len": 1.824
 },
 {
 "kind": "line",
@@ -1160,8 +1160,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 362.238,
-"len": 2.3
+"at": 349.794,
+"len": 2.064
 },
 {
 "kind": "line",
@@ -1171,14 +1171,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 364.758,
-"len": 1.9
+"at": 352.078,
+"len": 1.896
 },
 {
 "kind": "part",
 "num": 6,
 "title": "how he stops obeying it",
-"at": 368.108,
+"at": 355.424,
 "len": 2.2
 },
 {
@@ -1189,8 +1189,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 368.108,
-"len": 4.7
+"at": 355.424,
+"len": 3.984
 },
 {
 "kind": "line",
@@ -1200,14 +1200,14 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 373.358,
-"len": 3.1
+"at": 359.958,
+"len": 2.4
 },
 {
 "kind": "list",
 "title": "Step 1.",
 "sub": "name it",
-"at": 373.358,
+"at": 359.958,
 "len": 1.25
 },
 {
@@ -1218,8 +1218,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 376.678,
-"len": 5.9
+"at": 362.578,
+"len": 4.56
 },
 {
 "kind": "line",
@@ -1229,8 +1229,8 @@
 "acc": "i'm having the thought",
 "data": null,
 "chap": 6,
-"at": 382.798,
-"len": 3.5
+"at": 367.358,
+"len": 2.928
 },
 {
 "kind": "line",
@@ -1240,8 +1240,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 386.518,
-"len": 1.9
+"at": 370.506,
+"len": 2.184
 },
 {
 "kind": "line",
@@ -1251,8 +1251,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 388.638,
-"len": 7.5
+"at": 372.91,
+"len": 5.856
 },
 {
 "kind": "line",
@@ -1262,14 +1262,14 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 396.688,
-"len": 3.1
+"at": 379.316,
+"len": 2.352
 },
 {
 "kind": "list",
 "title": "Step 2.",
 "sub": "whose voice is it?",
-"at": 396.688,
+"at": 379.316,
 "len": 1.25
 },
 {
@@ -1280,8 +1280,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 400.008,
-"len": 8.7
+"at": 381.888,
+"len": 6.312
 },
 {
 "kind": "line",
@@ -1291,8 +1291,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 408.928,
-"len": 5.1
+"at": 388.42,
+"len": 3.6
 },
 {
 "kind": "line",
@@ -1302,14 +1302,14 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 414.578,
-"len": 3.5
+"at": 392.57,
+"len": 2.688
 },
 {
 "kind": "list",
 "title": "Step 3.",
 "sub": "talk to yourself by name",
-"at": 414.578,
+"at": 392.57,
 "len": 1.25
 },
 {
@@ -1320,8 +1320,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 418.298,
-"len": 5.9
+"at": 395.478,
+"len": 4.368
 },
 {
 "kind": "line",
@@ -1331,8 +1331,8 @@
 "acc": null,
 "data": "kross",
 "chap": 6,
-"at": 424.418,
-"len": 11.9
+"at": 400.066,
+"len": 11.232
 },
 {
 "kind": "line",
@@ -1342,14 +1342,14 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 436.868,
-"len": 5.1
+"at": 411.848,
+"len": 4.68
 },
 {
 "kind": "list",
 "title": "Step 4.",
 "sub": "act while it's still talking",
-"at": 436.868,
+"at": 411.848,
 "len": 1.25
 },
 {
@@ -1360,15 +1360,15 @@
 "acc": "it's never going to go quiet first",
 "data": null,
 "chap": 6,
-"at": 442.188,
-"len": 3.1
+"at": 416.748,
+"len": 2.328
 },
 {
 "kind": "speech",
 "clip": "S027",
 "a": 0.0,
 "b": 16.9,
-"at": 446.188,
+"at": 419.976,
 "len": 16.9,
 "chap": 6
 },
@@ -1380,8 +1380,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 463.538,
-"len": 2.3
+"at": 437.326,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -1391,8 +1391,8 @@
 "acc": "the fear doesn't mean stop",
 "data": null,
 "chap": 6,
-"at": 466.058,
-"len": 2.3
+"at": 439.298,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -1402,14 +1402,14 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 468.578,
-"len": 1.9
+"at": 441.846,
+"len": 2.184
 },
 {
 "kind": "part",
 "num": 7,
 "title": "the second chance",
-"at": 471.928,
+"at": 445.48,
 "len": 2.2
 },
 {
@@ -1420,8 +1420,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 471.928,
-"len": 2.7
+"at": 445.48,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -1431,8 +1431,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 475.178,
-"len": 3.1
+"at": 449.294,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -1442,8 +1442,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 478.498,
-"len": 1.1
+"at": 451.77,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -1453,8 +1453,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 479.818,
-"len": 2.3
+"at": 453.91,
+"len": 2.28
 },
 {
 "kind": "line",
@@ -1464,8 +1464,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 482.668,
-"len": 7.9
+"at": 456.74,
+"len": 5.904
 },
 {
 "kind": "line",
@@ -1475,8 +1475,8 @@
 "acc": "i'm having the thought",
 "data": null,
 "chap": 7,
-"at": 490.788,
-"len": 3.1
+"at": 462.864,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -1486,8 +1486,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 494.108,
-"len": 0.7
+"at": 465.796,
+"len": 1.248
 },
 {
 "kind": "line",
@@ -1497,8 +1497,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 495.028,
-"len": 0.7
+"at": 467.264,
+"len": 1.272
 },
 {
 "kind": "line",
@@ -1508,8 +1508,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 496.278,
-"len": 7.9
+"at": 469.086,
+"len": 6.192
 },
 {
 "kind": "line",
@@ -1519,8 +1519,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 504.728,
-"len": 1.5
+"at": 475.828,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -1530,8 +1530,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 506.448,
-"len": 1.1
+"at": 478.04,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -1541,8 +1541,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 507.768,
-"len": 2.7
+"at": 479.892,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -1552,8 +1552,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 511.018,
-"len": 3.5
+"at": 483.346,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -1563,8 +1563,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 514.738,
-"len": 1.5
+"at": 486.47,
+"len": 1.848
 },
 {
 "kind": "line",
@@ -1574,8 +1574,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 516.458,
-"len": 1.9
+"at": 488.538,
+"len": 2.088
 },
 {
 "kind": "line",
@@ -1585,15 +1585,15 @@
 "acc": "it isn't the one in charge",
 "data": null,
 "chap": 7,
-"at": 518.578,
-"len": 4.7
+"at": 490.846,
+"len": 3.576
 },
 {
 "kind": "speech",
 "clip": "S016",
 "a": 0.0,
 "b": 22.64,
-"at": 524.178,
+"at": 495.322,
 "len": 22.64,
 "chap": 7
 },
@@ -1605,8 +1605,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 547.268,
-"len": 4.3
+"at": 518.412,
+"len": 3.576
 },
 {
 "kind": "line",
@@ -1616,8 +1616,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 551.788,
-"len": 1.9
+"at": 522.208,
+"len": 1.968
 },
 {
 "kind": "line",
@@ -1627,8 +1627,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 554.238,
-"len": 1.9
+"at": 524.726,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -1638,8 +1638,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 556.358,
-"len": 2.7
+"at": 526.89,
+"len": 2.232
 },
 {
 "kind": "line",
@@ -1649,8 +1649,8 @@
 "acc": null,
 "data": null,
 "chap": 7,
-"at": 559.278,
-"len": 3.9
+"at": 529.342,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -1660,8 +1660,8 @@
 "acc": null,
 "data": null,
 "chap": 8,
-"at": 563.728,
-"len": 5.9
+"at": 533.276,
+"len": 4.728
 },
 {
 "kind": "line",
@@ -1671,8 +1671,8 @@
 "acc": null,
 "data": null,
 "chap": 8,
-"at": 569.848,
-"len": 3.1
+"at": 538.224,
+"len": 2.472
 },
 {
 "kind": "graphic",
@@ -1695,13 +1695,13 @@
 {
 "kind": "graphic",
 "g": "bear",
-"at": 237.998,
+"at": 236.73,
 "len": 4.6
 },
 {
 "kind": "graphic",
 "g": "kross",
-"at": 424.418,
+"at": 400.066,
 "len": 4.6
 }
 ],
@@ -1862,189 +1862,189 @@
 {
 "clip": "19",
 "at": 225.316,
-"len": 12.682,
+"len": 11.414,
 "off": 30.478
 },
 {
 "graphic": "bear",
-"at": 237.998,
+"at": 236.73,
 "len": 4.6
 },
 {
 "clip": "19",
-"at": 242.598,
-"len": 5.05,
-"off": 43.16
+"at": 241.33,
+"len": 3.966,
+"off": 41.892
 },
 {
 "clip": "18",
-"at": 247.648,
-"len": 12.97,
+"at": 245.296,
+"len": 10.514,
 "off": 0.0
 },
 {
 "clip": "05",
-"at": 260.618,
-"len": 8.81,
+"at": 255.81,
+"len": 9.778,
 "off": 0.0
 },
 {
 "clip": "08",
-"at": 269.428,
-"len": 22.4,
+"at": 265.588,
+"len": 20.884,
 "off": 0.0
 },
 {
 "clip": "16",
-"at": 291.828,
-"len": 25.144,
+"at": 286.472,
+"len": 21.696,
 "off": 0.0
 },
 {
 "clip": "23",
-"at": 317.068,
-"len": 19.971,
+"at": 308.168,
+"len": 17.795,
 "off": 0.0
 },
 {
 "clip": "02",
-"at": 337.039,
-"len": 11.409,
+"at": 325.963,
+"len": 10.117,
 "off": 0.0
 },
 {
 "clip": "S009",
-"at": 348.448,
+"at": 336.08,
 "len": 11.22,
 "off": 0.0,
 "speech": true
 },
 {
 "clip": "02",
-"at": 359.668,
+"at": 347.3,
 "len": 0.45,
-"off": 11.409
+"off": 10.117
 },
 {
 "clip": "22",
-"at": 360.118,
-"len": 7.99,
+"at": 347.75,
+"len": 7.674,
 "off": 0.0
 },
 {
 "clip": "25",
-"at": 368.108,
-"len": 5.25,
+"at": 355.424,
+"len": 4.534,
 "off": 0.0
 },
 {
 "card": "Step 1.",
 "sub": "name it",
-"at": 373.358,
+"at": 359.958,
 "len": 1.25
 },
 {
 "clip": "25",
-"at": 374.608,
-"len": 22.08,
-"off": 5.25
+"at": 361.208,
+"len": 18.108,
+"off": 4.534
 },
 {
 "card": "Step 2.",
 "sub": "whose voice is it?",
-"at": 396.688,
+"at": 379.316,
 "len": 1.25
 },
 {
 "clip": "25",
-"at": 397.938,
-"len": 16.64,
-"off": 27.33
+"at": 380.566,
+"len": 12.004,
+"off": 22.642
 },
 {
 "card": "Step 3.",
 "sub": "talk to yourself by name",
-"at": 414.578,
+"at": 392.57,
 "len": 1.25
 },
 {
 "clip": "25",
-"at": 415.828,
-"len": 8.59,
-"off": 43.97
+"at": 393.82,
+"len": 6.246,
+"off": 34.646
 },
 {
 "graphic": "kross",
-"at": 424.418,
+"at": 400.066,
 "len": 4.6
 },
 {
 "clip": "25",
-"at": 429.018,
-"len": 6.426,
-"off": 52.56
-},
-{
-"clip": "09",
-"at": 435.444,
-"len": 1.424,
-"off": 0.0
+"at": 404.666,
+"len": 7.182,
+"off": 40.892
 },
 {
 "card": "Step 4.",
 "sub": "act while it's still talking",
-"at": 436.868,
+"at": 411.848,
 "len": 1.25
 },
 {
+"clip": "25",
+"at": 413.098,
+"len": 0.412,
+"off": 48.074
+},
+{
 "clip": "09",
-"at": 438.118,
-"len": 8.07,
-"off": 1.424
+"at": 413.51,
+"len": 6.466,
+"off": 0.0
 },
 {
 "clip": "S027",
-"at": 446.188,
+"at": 419.976,
 "len": 16.9,
 "off": 0.0,
 "speech": true
 },
 {
 "clip": "09",
-"at": 463.088,
-"len": 8.84,
-"off": 9.494
+"at": 436.876,
+"len": 8.604,
+"off": 6.466
 },
 {
 "clip": "13",
-"at": 471.928,
-"len": 24.35,
+"at": 445.48,
+"len": 23.606,
 "off": 0.0
 },
 {
 "clip": "20",
-"at": 496.278,
-"len": 14.74,
+"at": 469.086,
+"len": 14.26,
 "off": 0.0
 },
 {
 "clip": "26",
-"at": 511.018,
-"len": 13.16,
+"at": 483.346,
+"len": 11.976,
 "off": 0.0
 },
 {
 "clip": "S016",
-"at": 524.178,
+"at": 495.322,
 "len": 22.64,
 "off": 0.0,
 "speech": true
 },
 {
 "clip": "26",
-"at": 546.818,
-"len": 27.88,
-"off": 13.16
+"at": 517.962,
+"len": 24.484,
+"off": 11.976
 }
 ],
 "uses": {
@@ -2106,63 +2106,59 @@
 ],
 "19": [
 39.05,
-87.26
+84.908
 ],
 "18": [
 0.05,
-13.02
+10.564
 ],
 "05": [
 0.05,
-8.86
+9.828
 ],
 "08": [
 0.05,
-22.45
+20.934
 ],
 "16": [
-0.056,
-25.2
+0.05,
+21.746
 ],
 "23": [
-0.051,
-20.022
+0.05,
+17.845
 ],
 "02": [
-0.051,
-11.911
+0.05,
+10.617
 ],
 "22": [
 0.05,
-8.04
+7.724
 ],
 "25": [
 0.05,
-59.036
+48.536
 ],
 "09": [
 0.05,
-18.384
+15.12
 ],
 "13": [
-0.054,
-24.404
+0.053,
+23.659
 ],
 "20": [
 0.05,
-14.79
+14.31
 ],
 "26": [
-0.053,
-41.093
+0.05,
+36.51
 ]
 },
 "slow": {
-"16": 0.9,
-"23": 0.976,
-"02": 0.976,
-"13": 0.918,
-"26": 0.935
+"13": 0.947
 },
 "music": [
 {
@@ -2173,22 +2169,22 @@
 {
 "name": "covert-affair",
 "at": 105.646,
-"end": 292.828
+"end": 287.472
 },
 {
 "name": "smooth-lovin",
-"at": 290.828,
-"end": 369.108
+"at": 285.472,
+"end": 356.424
 },
 {
 "name": "hackbeat",
-"at": 367.108,
-"end": 472.928
+"at": 354.424,
+"end": 446.48
 },
 {
 "name": "bossa-antigua",
-"at": 470.928,
-"end": 574.698
+"at": 444.48,
+"end": 542.446
 }
 ]
 }
