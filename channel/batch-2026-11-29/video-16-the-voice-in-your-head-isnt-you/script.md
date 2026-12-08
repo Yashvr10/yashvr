@@ -5,7 +5,7 @@ SPEECH CLIPS: lines starting with "> [SPEECH" are NOT narrated. Play that clip f
 Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). The protagonist is a composite man, always introduced as "picture a man" and never presented as a real case.
 Hook: a new kind of opening. It doesn't use the 1 a.m./3 a.m. scene or a cold-open speech clip. It points at the voice the viewer is hearing while reading or listening, right now.
 Editing: OpenFilm's previous style (as in video 12), with continuous background music under the narration (standing orders, 7 Dec).
-Editing update (8 Dec, owner's flow-state reference, relayed by OpenFilm): the style is in openfilm-films/_styles/flow/STYLE.md, with every line captioned, "partN. title." chapter labels, data shown as 3D graphics, and a continuous music bed. Data points and lists for charts and cards:
+Editing update (8 Dec, owner's flow-state reference, relayed by OpenFilm): the style is in openfilm-films/_styles/flow/STYLE.md, with every line captioned, "partN. title." chapter labels, data shown as 3D graphics, and a continuous funk/jazz music bed (Funky Chunk, Smooth Lovin, Bossa Antigua, Covert Affair, Hackbeat; Kevin MacLeod). Data points and lists for charts and cards:
 - [DATA] Ch 3, Hurlburt: inner voice in about 1 in 4 sampled moments, against "all day" (chart: 25% vs 100% expected).
 - [DATA] Ch 3, "bad is stronger than good": a scale with criticism outweighing praise.
 - [DATA] Ch 4, Wood 2009: "I am a lovable person" left people with low self-esteem feeling worse (two bars: said it / didn't).

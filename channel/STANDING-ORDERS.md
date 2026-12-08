@@ -40,3 +40,4 @@
   as in videos 5-11. Include this in every OpenFilm brief.
 
 - Editing style update (owner via OpenFilm, 8 Dec 2026): from video 16 on, OpenFilm edits in the style of the owner's reference video "How to easily enter flow state anytime you want" (openfilm-films/_styles/flow/STYLE.md on claude/openfilm-skills-package-sqanbv): word-by-word captions, "partN. title." chapter labels, 3D data graphics, fast hard cuts, a continuous soft music bed. Scripts mark [DATA] and [LIST] beats in the header for charts and numbered cards.
+- BGM update (owner via OpenFilm, 8 Dec 2026: "use similar bgm also"): from video 16 on, the continuous music bed is a laid-back funk/jazz groove matching the flow reference, using Kevin MacLeod (CC BY 4.0) tracks: Funky Chunk, Smooth Lovin, Bossa Antigua, Covert Affair, Hackbeat (openfilm-films/_styles/flow/music/). It sits 18-22 dB under the voice. Credit the tracks actually used in each description.
