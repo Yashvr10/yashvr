@@ -24,3 +24,4 @@ men dont cry, men don't cry, why men dont cry, strong men cry, men's mental heal
 
 ## Status
 - CANCELLED by the owner 7 Dec: "Don't make the men don't cry video I'll give you the script". OpenFilm told to stop. This script is NOT used; wait for the owner's script.
+- DROPPED by the owner 8 Dec: "Don't make men don't cry". Not being made at all; no owner script expected.
