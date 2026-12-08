@@ -38,3 +38,5 @@
 - Background music (owner, 7 Dec 2026): "Add bgm to every video from now on like you were doing earlier". Every video has
   continuous background music start to finish under the narration (ducked but clearly audible, no long silent gaps),
   as in videos 5-11. Include this in every OpenFilm brief.
+
+- Editing style update (owner via OpenFilm, 8 Dec 2026): from video 16 on, OpenFilm edits in the style of the owner's reference video "How to easily enter flow state anytime you want" (openfilm-films/_styles/flow/STYLE.md on claude/openfilm-skills-package-sqanbv): word-by-word captions, "partN. title." chapter labels, 3D data graphics, fast hard cuts, a continuous soft music bed. Scripts mark [DATA] and [LIST] beats in the header for charts and numbered cards.

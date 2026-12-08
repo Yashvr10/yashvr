@@ -5,6 +5,14 @@ SPEECH CLIPS: lines starting with "> [SPEECH" are NOT narrated. Play that clip f
 Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). The protagonist is a composite man, always introduced as "picture a man" and never presented as a real case.
 Hook: a new kind of opening. It doesn't use the 1 a.m./3 a.m. scene or a cold-open speech clip. It points at the voice the viewer is hearing while reading or listening, right now.
 Editing: OpenFilm's previous style (as in video 12), with continuous background music under the narration (standing orders, 7 Dec).
+Editing update (8 Dec, owner's flow-state reference, relayed by OpenFilm): the style is in openfilm-films/_styles/flow/STYLE.md, with every line captioned, "partN. title." chapter labels, data shown as 3D graphics, and a continuous music bed. Data points and lists for charts and cards:
+- [DATA] Ch 3, Hurlburt: inner voice in about 1 in 4 sampled moments, against "all day" (chart: 25% vs 100% expected).
+- [DATA] Ch 3, "bad is stronger than good": a scale with criticism outweighing praise.
+- [DATA] Ch 4, Wood 2009: "I am a lovable person" left people with low self-esteem feeling worse (two bars: said it / didn't).
+- [DATA] Ch 4, Wegner 1987: "don't think of a white bear" led to more white-bear thoughts.
+- [DATA] Ch 6, Kross 2014: talking to yourself by your own name meant less anxiety and a better speech.
+- [LIST] Ch 2, the day timeline: 7 a.m. mirror / 9:30 meeting / 1 p.m. phone / midnight review.
+- [LIST] Ch 6, the four steps: 1 name it ("I'm having the thought that…"), 2 whose voice is it?, 3 talk to yourself by name, 4 act while it's still talking.
 Proven topic: "How Different Are Our Inner Monologues?" 2.8M views (140x channel median, @voidedthoughts).
 One idea: **the voice in your head is made of other people's words and old fears; you are not the voice, you are the one who hears it, and the one who decides what to do next.**
 Sources:
