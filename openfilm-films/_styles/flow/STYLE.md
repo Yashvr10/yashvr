@@ -67,8 +67,19 @@ them. The kinds used:
 
 ## 5. Sound
 - Calm, even narration, close and dry.
-- **A soft ambient/cinematic music bed plays continuously** under the whole video (no silences over 0.6 s at -45 dB
-  in the reference), well below the voice (our rule: 18-22 dB under), with gentle changes between parts.
+- **Music bed: a laid-back, "confident and cool" funk/jazz groove** (clean bass guitar, light drums, a little brass,
+  playful but never busy), measured from the speech gaps in the reference (earshot: funk z +3.3, jazz z +3.0, mood
+  "confident and cool" z +2.8, instruments brass / bass guitar). It plays **continuously** under the whole video (no
+  silences over 0.6 s at -45 dB in the reference). In the reference it sits only about 9-10 dB under the voice; we keep
+  the owner's standing level (18-22 dB under the voice, still clearly audible on phone speakers) unless the owner says otherwise.
+- **Our palette** (Kevin MacLeod, incompetech.com, CC BY 4.0; the nearest matches to the reference bed by earshot
+  `compare`), in `music/`:
+  - "Funky Chunk" (best overall match): the default opening bed.
+  - "Smooth Lovin": smoother, for reflective chapters.
+  - "Bossa Antigua": the nearest in timbre; light and warm.
+  - "Covert Affair": cool and a bit mysterious, for "the problem" chapters.
+  - "Hackbeat": punchier, for the "how to / do it now" chapters and the call to action.
+  Change tracks between parts with 2 s crossfades; list the credits on delivery.
 - Sound effects are sparse and soft: a light whoosh or tick on some graphics, nothing on the captions.
 - The reference sits at -21.5 LUFS; ours stays at -15 LUFS (owner standard).
 
