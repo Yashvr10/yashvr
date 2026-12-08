@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- Video 16 data graphics (flow style: clean 3D-look objects on a studio floor, caption-font labels).
+     g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IT;src:url(fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IB;src:url(fonts/Inter-Bold.otf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+canvas{position:absolute;left:0;top:0}
+.l{position:absolute;font-family:IT;letter-spacing:-0.03em;line-height:.95;color:#111;white-space:nowrap;transform:translate(-50%,-50%)}
+.s{font-family:IB;font-size:40px}
+</style></head><body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const G = new URLSearchParams(location.search).get("g");
+const W = 1920, H = 1080;
+const R = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
+const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lab = [];
+function label(html, cls = "") { const d = document.createElement("div"); d.className = "l " + cls; d.innerHTML = html; document.body.appendChild(d); lab.push(d); return d; }
+function place(d, v, size, op) { C.updateMatrixWorld(); const p = v.clone().project(C); d.style.left = (p.x + 1) / 2 * W + "px"; d.style.top = (1 - p.y) / 2 * H + "px"; if (size) d.style.fontSize = size + "px"; d.style.opacity = op; }
+function studio(bg, floorCol) {                                   // seamless light-grey studio floor with soft shadows
+  S.background = new THREE.Color(bg); S.fog = new THREE.Fog(bg, 18, 40);
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({color: floorCol, roughness: .9}));
+  f.rotation.x = -Math.PI / 2; f.receiveShadow = true; S.add(f);
+  S.add(new THREE.HemisphereLight(0xffffff, 0x8a8a8a, 1.2));
+  const d = new THREE.DirectionalLight(0xffffff, 2.2); d.position.set(-5, 12, 8); d.castShadow = true;
+  d.shadow.mapSize.set(2048, 2048); Object.assign(d.shadow.camera, {left: -12, right: 12, top: 12, bottom: -12}); d.shadow.radius = 6; S.add(d);
+  return f;
+}
+function box(w, h, d, col, r = 0.12) {                             // rounded glossy block, pivot at its base
+  const g = new THREE.BoxGeometry(w, h, d, 6, 6, 6), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {                               // round the edges: push vertices toward a rounded box
+    v.fromBufferAttribute(p, i); const hx = w / 2 - r, hy = h / 2 - r, hz = d / 2 - r;
+    const c = new THREE.Vector3(clamp(v.x, -hx, hx), clamp(v.y, -hy, hy), clamp(v.z, -hz, hz));
+    const n = v.clone().sub(c); if (n.length() > 0) { n.setLength(r); v.copy(c.add(n)); } p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); g.translate(0, h / 2, 0);
+  const m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({color: col, roughness: .25, clearcoat: 1, clearcoatRoughness: .15}));
+  m.castShadow = m.receiveShadow = true; return m;
+}
+let draw;
+// ---------- bar charts: two bars growing, numbers / names under them ----------
+function bars(spec) {
+  studio(0xe9e9eb, 0xdedee1);
+  C.position.set(0, 5, 21); C.lookAt(0, 2.6, 0);
+  const B = spec.bars.map((b, i) => { const m = box(2.4, 1, 2.4, b.col); m.position.x = (i - (spec.bars.length - 1) / 2) * 4.2; S.add(m);
+    return {m, b, top: label(b.top), name: label(b.name, "s")}; });
+  const title = label(spec.title); title.style.color = "#111";
+  draw = t => {
+    C.position.set(0.6 * Math.sin(t * 0.25), 5 + 0.06 * t, 21 - 0.45 * t); C.lookAt(0, 2.6, 0);
+    B.forEach(({m, b, top, name}, i) => {
+      const g = ease((t - 0.25 - i * 0.35) / 1.3), h = Math.max(0.02, b.h * g);
+      m.scale.y = h; place(top, new THREE.Vector3(m.position.x, h + 0.95, 0), 84, clamp((t - 0.6 - i * 0.35) * 3));
+      place(name, new THREE.Vector3(m.position.x, 0.05, 2.6), 0, clamp((t - 0.2 - i * 0.35) * 3));
+    });
+    title.style.left = "960px"; title.style.top = "120px"; title.style.fontSize = "64px"; title.style.opacity = clamp(t * 4);
+    
+  };
+}
+// ---------- the scale: criticism outweighs praise ----------
+function scale() {
+  studio(0xe9e9eb, 0xdedee1); C.position.set(0, 4.8, 21); C.lookAt(0, 3.0, 0);
+  const mat = new THREE.MeshPhysicalMaterial({color: 0x2b2b2e, roughness: .3, metalness: .6, clearcoat: 1});
+  const post = new THREE.Mesh(new THREE.CylinderGeometry(.16, .16, 5, 32), mat); post.position.y = 2.5; post.castShadow = true; S.add(post);
+  const foot = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.6, .3, 64), mat); foot.position.y = .15; foot.castShadow = true; S.add(foot);
+  const beam = new THREE.Group(); beam.position.y = 5; S.add(beam);
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(8.4, .26, .36), mat); bar.castShadow = true; beam.add(bar);
+  const pans = [-4, 4].map(x => { const g = new THREE.Group(); g.position.x = x; beam.add(g);
+    const rope = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, 1.6, 8), mat); rope.position.y = -.8; g.add(rope);
+    const pan = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.1, .2, 64), mat); pan.position.y = -1.65; pan.castShadow = pan.receiveShadow = true; g.add(pan);
+    return g; });
+  const heavy = box(1.9, 1.5, 1.9, 0xe0281f, .14); heavy.position.y = -1.55; pans[0].add(heavy);     // criticism
+  const light = new THREE.Mesh(new THREE.SphereGeometry(.42, 48, 32), new THREE.MeshPhysicalMaterial({color: 0x3fc8e6, roughness: .2, clearcoat: 1}));
+  light.position.y = -1.13; light.castShadow = true; pans[1].add(light);                                // praise
+  const L1 = label("criticism"), L2 = label("praise"); L1.style.color = "#111"; L2.style.color = "#111";
+  draw = t => {
+    C.position.set(0, 4.8, 21 - 0.5 * t); C.lookAt(0, 3.0, 0);
+    const drop = ease((t - 0.3) / 0.6);
+    heavy.position.y = -1.55 + 6 * (1 - drop); heavy.visible = t > 0.3;
+    const tilt = 0.32 * ease((t - 0.75) / 1.1) + 0.015 * Math.sin(t * 5) * Math.exp(-2 * Math.max(0, t - 1.6));
+    beam.rotation.z = tilt; pans.forEach(p => p.rotation.z = -tilt);
+    const w0 = pans[0].localToWorld(new THREE.Vector3(0, -2.5, 1.6)), w1 = pans[1].localToWorld(new THREE.Vector3(0, -2.3, 1.6));
+    place(L1, w0, 62, clamp((t - 0.6) * 3)); place(L2, w1, 62, clamp((t - 0.9) * 3));
+    
+  };
+}
+// ---------- the white bear: suppressed thoughts multiply ----------
+function bear() {
+  S.background = new THREE.Color(0x0c0c10);
+  S.add(new THREE.HemisphereLight(0xffffff, 0x222233, 1.1));
+  const d = new THREE.DirectionalLight(0xffffff, 2.4); d.position.set(-4, 6, 8); S.add(d);
+  const rim = new THREE.DirectionalLight(0xa7b8ff, 1.4); rim.position.set(6, -2, -6); S.add(rim);
+  C.position.set(0, 0, 18); C.lookAt(0, 0, 0);
+  const mat = new THREE.MeshPhysicalMaterial({color: 0xf4f4f6, roughness: .35, clearcoat: .8, sheen: 1, sheenColor: 0xffffff});
+  const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(7);
+  const N = 70, P = [];
+  for (let i = 0; i < N; i++) {                                     // sphere packing outward from the centre (Fibonacci-ish)
+    const k = i / N, r = 0.8 + 4.6 * Math.sqrt(k), a = i * 2.39996;
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.3 + 0.36 * rnd(), 40, 28), mat);
+    m.position.set(r * Math.cos(a) * 1.5, r * Math.sin(a) * 0.62, (rnd() - .5) * 2); S.add(m); P.push(m);
+  }
+  const T = label("don't think of a white bear."); T.style.color = "#fff";
+  const sub = label("…and the thoughts come back", "s"); sub.style.color = "#F6FD00";
+  draw = t => {
+    const n = 1 + Math.floor(N * ease(clamp((t - 0.5) / 2.6)) * 0.999);
+    P.forEach((m, i) => { const born = 0.5 + 2.6 * (1 - Math.pow(1 - i / N, 1 / 3)); const g = ease((t - born) / 0.35);
+      m.scale.setScalar(Math.max(0.001, i === 0 ? ease(t / 0.4) : g)); m.position.y += 0; });
+    Object.assign(T.style, {left: "960px", top: "110px", fontSize: "66px", opacity: clamp(t * 4)}); Object.assign(sub.style, {left: "960px", top: "985px", opacity: clamp((t - 1.4) * 3)});
+    C.position.set(0, 0, 21 - 0.8 * t); C.rotation.z = 0.01 * t;
+  };
+}
+// ---------- by name: a red arrow rising over cyan blocks ----------
+function arrow() {
+  studio(0xe9e9eb, 0xd9d9dc); C.position.set(-1, 4.2, 22); C.lookAt(0.3, 2.6, 0);
+  const blocks = [1.0, 1.7, 2.6].map((h, i) => { const m = box(2.2, h, 2.2, 0x3fc8e6, .25); m.position.set(-3 + i * 3, 0, 0); S.add(m); return [m, h]; });
+  const pts = []; for (let i = 0; i <= 60; i++) { const x = -6 + 12.5 * i / 60; pts.push(new THREE.Vector3(x, 1.4 + 0.022 * Math.pow(x + 6, 2.05), 1.5)); }
+  const curve = new THREE.CatmullRomCurve3(pts);
+  const red = new THREE.MeshPhysicalMaterial({color: 0xe0281f, roughness: .3, clearcoat: 1});
+  const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 200, 0.16, 24), red); tube.castShadow = true; S.add(tube);
+  const head = new THREE.Mesh(new THREE.ConeGeometry(0.42, 1.0, 32), red); head.castShadow = true; S.add(head);
+  const idx = tube.geometry.index.count;
+  const L = label("by your own name"), L2 = label("less anxiety. a better speech.", "s"); L.style.color = "#111"; L2.style.color = "#111";
+  draw = t => {
+    blocks.forEach(([m, h], i) => { m.scale.y = Math.max(.02, ease((t - 0.2 - i * 0.25) / 0.9)); });
+    const g = ease((t - 0.6) / 1.8);
+    tube.geometry.setDrawRange(0, Math.max(6, Math.floor(idx * g / 6) * 6));
+    const p = curve.getPointAt(Math.max(0.01, g)), tg = curve.getTangentAt(Math.max(0.01, g));
+    head.position.copy(p); head.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tg); head.visible = g > 0.01;
+    Object.assign(L.style, {left: "560px", top: "170px", fontSize: "68px", opacity: clamp((t - 0.3) * 3)}); Object.assign(L2.style, {left: "560px", top: "245px", opacity: clamp((t - 1.2) * 3)});
+    C.position.set(-1 + 0.3 * t, 4.2 + 0.05 * t, 22 - 0.5 * t); C.lookAt(0.3, 2.6, 0);
+  };
+}
+if (G === "quarter") bars({title: "how often the inner voice speaks", bars: [
+  {h: 4.6, col: 0xd6d6da, top: "all day", name: "what people expect"},
+  {h: 1.15, col: 0xF6FD00, top: "~25%", name: "what sampling found"}]});
+if (G === "wood") bars({title: "mood after saying “I am a lovable person” (low self-esteem)", bars: [
+  {h: 3.6, col: 0x3fc8e6, top: "", name: "didn’t say it"},
+  {h: 2.2, col: 0xe0281f, top: "felt worse", name: "said it"}]});
+if (G === "scale") scale();
+if (G === "bear") bear();
+if (G === "kross") arrow();
+window.setT = t => { draw(t); R.render(S, C); return true; };
+window.ready = true;
+</script></body></html>
