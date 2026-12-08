@@ -17,7 +17,7 @@ OVER = {
  "26": ("1600:900:158:0", None),                         # typewriter subtitles at 0.88
  "24": ("1600:900:158:0", None),                         # subtitles at 0.9
  "09": (None, [(0, 24.4)]),                              # watermark at the end
- "19": (None, [(0, 36.5), (39.0, None)]),                # "Legend of the Galactic Heroes" title card at 37-38 s
+ "19": (None, [(0, 5.8), (7.6, 36.5), (40.6, None)]),  # "AD 2527 UNIFICATION CONGRESS" text 6-7 s; "Legend of the Galactic Heroes" title 37.5-40.4 s
  "21": (None, [(0, 16.4), (23.6, None)]),                # classroom subtitles 17-23 s (mid-frame, can't be cropped)
  "23": (None, [(0, 19.6)]),                              # "Like Share Follow Save" end card
  "27": (None, [(0, 5.6)]),                               # "VALIENTE" title from 6 s

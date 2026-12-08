@@ -198,9 +198,17 @@ if "audio" in STEPS:
         x = decode("assets/sfx/whoosh-short.mp3"); x = gain(x, -30.0); i = max(0, int((g["at"] - 0.15) * SR)); sfx[i:i + len(x)] += x[:N - i]
     mix = vo + spc + bed + sfx
     L = lufs_arr(mix); mix *= 10 ** ((-15.0 - L) / 20)
-    pk = np.abs(mix).max()
-    if pk > 0.95: mix *= 0.95 / pk
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s16le", f"{R}/mix.wav"], input=mix.astype(np.float32).tobytes(), check=True)
+    # a brick-wall limiter catches the few peaks, so the whole mix stays at -15 LUFS (true peak under -1 dB)
+    # the limiter takes some loudness off: measure the result and correct the gain (two or three passes)
+    g = 0.0
+    for _ in range(4):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af",
+                        f"volume={g:.2f}dB,alimiter=limit=0.84:attack=2:release=50:level=false", "-c:a", "pcm_s16le", f"{R}/mix.wav"],
+                       input=mix.astype(np.float32).tobytes(), check=True)
+        e = subprocess.run(["ffmpeg", "-i", f"{R}/mix.wav", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+        got = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1]); print("limited mix", got, "LUFS at", round(g, 2), "dB")
+        if abs(got + 15.0) < 0.2: break
+        g += -15.0 - got
     v, bd = lufs_arr(vo), lufs_arr(bed); print("mix", round(lufs_arr(mix), 1), "LUFS; voice", v, "bed", bd, "-> bed", round(v - bd, 1), "dB under")
 # ---------------------------------------------------------------- video
 if "video" in STEPS:
@@ -209,20 +217,26 @@ if "video" in STEPS:
     def inp(f):
         if f not in idx: idx[f] = len(ins); ins.append(f)
         return idx[f]
-    segs, cur = [], 0.0
-    for j, p in enumerate(pics):
-        if p["at"] > cur + 0.02:                                 # a hole: dark ground
-            segs.append(("bg", cur, p["at"] - cur))
-        if "graphic" in p: f = f"{C}/g-{p['graphic']}.mp4"; off = 0.0
-        elif "card" in p: f = f"{C}/{card_name(p['card'])}.mp4"; off = 0.0
-        else: f = f"{C}/{p['clip']}-b.mp4"; off = p.get("off", 0.0)
-        segs.append((f, off, p["len"])); cur = p["at"] + p["len"]
-    if cur < END: segs.append(("bg", cur, END - cur))
+    # frame-exact: every boundary is rounded on the timeline once, so cuts never drift against the sound and captions
+    FR = lambda t: int(round(t * FPS))
+    segs, cur = [], 0
+    for p in pics:
+        f0, f1 = FR(p["at"]), FR(p["at"] + p["len"])
+        if f0 > cur: segs.append(("bg", 0, f0 - cur)); cur = f0
+        f0 = max(f0, cur)
+        if f1 <= f0: continue
+        if "graphic" in p: f = f"{C}/g-{p['graphic']}.mp4"; off = 0
+        elif "card" in p: f = f"{C}/{card_name(p['card'])}.mp4"; off = 0
+        else: f = f"{C}/{p['clip']}-b.mp4"; off = FR(p.get("off", 0.0))
+        segs.append((f, off, f1 - f0)); cur = f1
+    if FR(END) > cur: segs.append(("bg", 0, FR(END) - cur))
     parts = []
     for n, (f, off, L) in enumerate(segs):
-        if f == "bg": fl.append(f"color=c=0x0b0b0c:s=1920x1080:r=30:d={L:.4f},format=yuv420p[s{n}]")
+        if f == "bg": fl.append(f"color=c=0x0b0b0c:s=1920x1080:r=30:d={L / FPS:.4f},format=yuv420p,trim=end_frame={L}[s{n}]")
         else:
-            i = inp(f); fl.append(f"[{i}:v]trim=start={off:.4f}:duration={L:.4f},setpts=PTS-STARTPTS,fps=30,format=yuv420p,setsar=1[s{n}]")
+            i = inp(f)
+            fl.append(f"[{i}:v]fps=30,trim=start_frame={off}:end_frame={off + L},setpts=PTS-STARTPTS,format=yuv420p,setsar=1,"
+                      f"tpad=stop_mode=clone:stop={L},trim=end_frame={L}[s{n}]")
         parts.append(f"[s{n}]")
     # split inputs used more than once (a clip resumes after a speech clip / graphic / card)
     cnt = {}
