@@ -47,9 +47,9 @@ if "cards" in STEPS:
     print("cards done")
 # ---------------------------------------------------------------- subtitles
 def ts(t): t = max(0, t); return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
-YEL, WHT, BLK = "&H0000FDF6&", "&H00FFFFFF&", "&H00111111&"
+YEL, WHT, BLK, RED = "&H0000FDF6&", "&H00FFFFFF&", "&H00111111&", "&H001A1AE8&"
 def phrases(words):
-    """split a line's words into caption phrases: break at punctuation, at most 5 words, no one-word tails"""
+    """caption phrases as in the reference: break at punctuation, at most 5 words, no one-word tails"""
     out, cur = [], []
     for i, w in enumerate(words):
         cur.append(w); end = re.search(r"[.,?!;:]$", w["w"])
@@ -63,18 +63,36 @@ def clean(t):
     t = t.lower().replace("’", "'").replace("“", "").replace("”", "").replace('"', "")
     t = re.sub(r"[.,;:]", "", t); t = re.sub(r"\s+", " ", t).strip()
     return t
-def wrap(t):
-    if len(t) <= 22: return t
+def wrap(t, size):                       # the reference keeps a phrase on one line; two tight lines only when very long
+    if len(t) * size * 0.47 <= 1500: return t
     ws = t.split(" "); best = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(" ".join(ws[k:]))))
     return " ".join(ws[:best]) + "\\N" + " ".join(ws[best:])
-POS = [(5, 960, 540), (7, 190, 190), (8, 960, 175), (1, 190, 900), (2, 960, 905), (9, 1730, 190), (3, 1730, 900), (4, 190, 540), (6, 1730, 540)]
+# where the reference puts captions: mostly centred (middle, upper third, lower third), sometimes upper-left / left
+POS = [(5, 960, 540), (8, 960, 150), (5, 960, 540), (2, 960, 930), (7, 110, 140), (5, 960, 330), (4, 110, 540), (5, 960, 760)]
+REDW = re.compile(r"\b(no|not|don't|never|can't|won't|didn't|isn't|stop|worse|fraud|freeze|wasted|stupid|cruellest)\b")
+_lum = {}
+def lum_at(t, al, x, y):
+    """brightness of the picture where the caption sits (0-255): black text on light pictures, as in the reference"""
+    pic = next((p for p in P["pics"] if p["at"] <= t < p["at"] + p["len"]), None)
+    if not pic: return 20
+    if "card" in pic: return 250
+    f = f"{C}/g-{pic['graphic']}.mp4" if "graphic" in pic else f"{C}/{pic['clip']}-b.mp4"
+    off = (t - pic["at"]) + (pic.get("off", 0.0) if "clip" in pic else 0.0)
+    key = (f, round(off, 1))
+    if key not in _lum:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{off:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=96:54", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+        _lum[key] = np.frombuffer(r, np.uint8).reshape(54, 96) if len(r) == 96 * 54 else np.zeros((54, 96), np.uint8)
+    a = _lum[key]; cy = int(y / 20); cx = int(x / 20)
+    y0, y1 = {8: (cy, cy + 6), 2: (cy - 6, cy)}.get(al, (cy - 3, cy + 3)) if al in (2, 5, 8) else ((cy, cy + 6) if al == 7 else (cy - 3, cy + 3))
+    x0, x1 = (cx - 25, cx + 25) if al in (2, 5, 8) else (cx, cx + 45)
+    return float(a[max(0, y0):max(1, y1), max(0, x0):max(1, x1)].mean())
 if "subs" in STEPS:
     ev = []
     items = P["items"]; pics = P["pics"]
     gfx = [(g["at"], g["at"] + g["len"], g["g"]) for g in items if g["kind"] == "graphic"]
     cards = [(c["at"], c["at"] + c["len"]) for c in items if c["kind"] == "list"]
     parts = [(p["at"], p["at"] + p["len"]) for p in items if p["kind"] == "part"]
-    n = 0
+    n = 0; last = None
     for it in [i for i in items if i["kind"] == "line"]:
         if not os.path.exists(f"assets/vo/{it['id']}.words.json"): print("no words yet:", it["id"]); continue
         W = json.load(open(f"assets/vo/{it['id']}.words.json"))
@@ -83,25 +101,39 @@ if "subs" in STEPS:
         for k, p in enumerate(ph):
             a = p[0]["s"]; b = ph[k + 1][0]["s"] if k + 1 < len(ph) else p[-1]["e"] + 0.25
             if any(c0 - 0.05 <= a < c1 for c0, c1 in cards): continue            # the list card says it
-            text = " ".join(w["w"] for w in p); n += 1
-            acc = it.get("acc") and any(x in clean(text) for x in clean(it["acc"]).split(" ") if len(x) > 3) and clean(it["acc"])[:12] in clean(" ".join(w["w"] for w in words))
-            yellow = bool(acc) or (n % 4 == 0 and len(p) >= 2)
+            text = clean(" ".join(w["w"] for w in p)); n += 1
+            accp = clean(it["acc"]) if it.get("acc") else ""
+            is_acc = bool(accp) and (accp in text or text in accp)
             g = next((g for g0, g1, g in gfx if g0 - 0.05 <= a < g1), None)
-            if g:                                                               # over a graphic: low centre
-                al, x, y = 2, 960, 965; col = WHT if g == "bear" else BLK
-                if g != "bear" and yellow: col = BLK
+            h = int(hashlib.md5((it["id"] + str(k)).encode()).hexdigest(), 16)
+            size = 100 if len(p) <= 3 else (92 if len(text) <= 26 else 82)
+            if g:                                                               # over a graphic: low centre, dark text
+                al, x, y = 2, 960, 1000; size = 64
             else:
-                h = int(hashlib.md5(it["id"].encode()).hexdigest(), 16) + k
                 al, x, y = POS[h % len(POS)]
-                if any(p0 - 0.05 <= a < p1 for p0, p1 in parts) and al == 5: al, x, y = 2, 960, 905
-                col = YEL if yellow else WHT
-            for i, w in enumerate(p):                                           # build word by word
-                s = w["s"]; e = p[i + 1]["s"] if i + 1 < len(p) else b
-                shown = clean(" ".join(v["w"] for v in p[:i + 1]))
-                if not shown: continue
-                ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\an{al}\\pos({x},{y})\\c{col}}}{wrap(shown)}")
+                if (al, x, y) == last: al, x, y = POS[(h + 3) % len(POS)]
+                if any(p0 - 0.05 <= a < p1 for p0, p1 in parts): al, x, y = 2, 960, 930     # the chapter label holds the middle
+            last = (al, x, y)
+            if len(text) > 18 and h % 23 == 0 and not g: size = 64                # now and then a small aside line
+            light = lum_at((a + b) / 2, al, x, y) > 150
+            red = bool(REDW.search(text)) and h % 4 == 0 and not is_acc
+            col = YEL if is_acc or (n % 5 == 0 and len(p) >= 2 and not light) else (RED if red else (BLK if light else WHT))
+            if col == YEL and light: col = BLK
+            under = None                                                       # one underlined key word, sometimes
+            if is_acc or h % 7 == 0:
+                cand = [i for i, w in enumerate(p) if len(clean(w["w"])) >= 6]
+                if cand: under = cand[h % len(cand)]
+            for i, w in enumerate(p):                                           # build word by word, hard cuts
+                s0 = w["s"]; e0 = p[i + 1]["s"] if i + 1 < len(p) else b
+                ws = [clean(v["w"]) for v in p[:i + 1]]
+                if not "".join(ws): continue
+                if under is not None and under <= i:
+                    ws[under] = "{\\u1}" + ws[under] + "{\\u0}"
+                shown = wrap(" ".join(x_ for x_ in ws if x_), size)
+                ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},Cap,,0,0,0,,{{\\an{al}\\pos({x},{y})\\fs{size}\\c{col}}}{shown}")
     for p in [i for i in items if i["kind"] == "part"]:
-        ev.append(f"Dialogue: 1,{ts(p['at'])},{ts(p['at'] + p['len'])},Part,,0,0,0,,{{\\an5\\pos(960,540)\\fad(120,180)}}part{p['num']}. {p['title']}.")
+        light = lum_at(p["at"] + 1.0, 5, 960, 540) > 150
+        ev.append(f"Dialogue: 1,{ts(p['at'])},{ts(p['at'] + p['len'])},Part,,0,0,0,,{{\\an5\\pos(960,540)\\c{BLK if light else WHT}}}part{p['num']}. {p['title']}.")
     head = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920
@@ -111,8 +143,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Inter ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,-2,0,1,0,2.2,5,0,0,0,1
-Style: Part,Inter,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,-1,0,1,0,2,5,0,0,0,1
+Style: Cap,Inter Display,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,-4,0,1,0,0,5,0,0,0,1
+Style: Part,Inter Display,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,-3,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
