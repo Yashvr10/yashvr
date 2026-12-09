@@ -1,0 +1,34 @@
+# Package: Why You Don't Feel Like Yourself Anymore
+
+## Title options
+- A (chosen): Why You Don't Feel Like Yourself Anymore
+- B: You're Not Lost, You're In Between
+- C: When You Don't Recognise Yourself Anymore
+
+## Description (OpenFilm fills in the chapter times and credits on delivery)
+You hear the song you used to love, and you feel nothing. The jokes, the hobbies, even old friends don't feel the same. You don't feel sad, exactly. You just don't feel like yourself anymore.
+
+This video follows one man through that strange gap: why it happens to almost everyone, why trying to go back makes it worse, and how to find the self that's waiting on the other side. With the end of history illusion, the psychology of transitions, and what actually makes you "still you".
+
+In this video:
+0:00 The song
+(remaining chapter times from OpenFilm)
+
+Referenced: Quoidbach, Gilbert & Wilson (2013), "The end of history illusion", Science; Hershfield et al. (2009) on the future self; Strohminger & Nichols (2014), "The essential moral self", Cognition; Arnold van Gennep, The Rites of Passage (1909); Victor Turner (1967) on the liminal; William Bridges, Transitions (1980); Herminia Ibarra, Working Identity (2003); Sedikides, Wildschut et al. on nostalgia and self-continuity.
+
+Write one thing you used to love that doesn't feel the same anymore. Then write "still becoming".
+
+#Identity #SelfImprovement #Psychology
+
+Music: (Kevin MacLeod tracks from OpenFilm on delivery, CC BY 4.0)
+Sound effects: Pixabay.
+Film and animation excerpts: (from OpenFilm on delivery)
+
+Narration: the creator's own voice, generated with a voice model.
+
+## Tags
+why dont i feel like myself, not feeling like myself, i dont feel like myself anymore, lost yourself, identity crisis, who am i, finding yourself, outgrowing people, outgrowing your old self, personal growth, end of history illusion, liminal space, transitions, becoming a new person, self discovery, change, psychology, self improvement, motivation, mindset
+
+## Status
+- Script APPROVED by the owner 9 Dec and sent to OpenFilm. Narration only (no speech clips). Flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
+- Thumbnail: the owner will send their own. Do NOT use thumbnail-rejected-v1.jpg or thumbnail-rejected-v2.jpg.
