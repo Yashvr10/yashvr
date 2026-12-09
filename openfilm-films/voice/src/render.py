@@ -112,28 +112,20 @@ if "subs" in STEPS:
             else:
                 al, x, y = POS[h % len(POS)]
                 if (al, x, y) == last: al, x, y = POS[(h + 3) % len(POS)]
-                if any(p0 - 0.05 <= a < p1 for p0, p1 in parts): al, x, y = 2, 960, 930     # the chapter label holds the middle
             last = (al, x, y)
             if len(text) > 18 and h % 23 == 0 and not g: size = 64                # now and then a small aside line
             light = lum_at((a + b) / 2, al, x, y) > 150
             red = bool(REDW.search(text)) and h % 4 == 0 and not is_acc
             col = YEL if is_acc or (n % 5 == 0 and len(p) >= 2 and not light) else (RED if red else (BLK if light else WHT))
             if col == YEL and light: col = BLK
-            under = None                                                       # one underlined key word, sometimes
-            if is_acc or h % 7 == 0:
-                cand = [i for i, w in enumerate(p) if len(clean(w["w"])) >= 6]
-                if cand: under = cand[h % len(cand)]
+            # no underlines (owner, 2026-12-09)
             for i, w in enumerate(p):                                           # build word by word, hard cuts
                 s0 = w["s"]; e0 = p[i + 1]["s"] if i + 1 < len(p) else b
                 ws = [clean(v["w"]) for v in p[:i + 1]]
                 if not "".join(ws): continue
-                if under is not None and under <= i:
-                    ws[under] = "{\\u1}" + ws[under] + "{\\u0}"
                 shown = wrap(" ".join(x_ for x_ in ws if x_), size)
                 ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},Cap,,0,0,0,,{{\\an{al}\\pos({x},{y})\\fs{size}\\c{col}}}{shown}")
-    for p in [i for i in items if i["kind"] == "part"]:
-        light = lum_at(p["at"] + 1.0, 5, 960, 540) > 150
-        ev.append(f"Dialogue: 1,{ts(p['at'])},{ts(p['at'] + p['len'])},Part,,0,0,0,,{{\\an5\\pos(960,540)\\c{BLK if light else WHT}}}part{p['num']}. {p['title']}.")
+    # no chapter labels on screen (owner, 2026-12-09): chapters live only in the YouTube timestamps; the film runs on in one flow
     head = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920

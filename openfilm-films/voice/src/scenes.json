@@ -929,23 +929,7 @@
    "data": null,
    "acc": null,
    "chap": 5,
-   "gap": 0.22
-  },
-  {
-   "id": "cefa8708edd",
-   "text": "Brian Tracy gives the answer.",
-   "scene": "roommate",
-   "data": null,
-   "acc": null,
-   "chap": 5,
    "gap": 0.55
-  },
-  {
-   "id": "spS009-11.16",
-   "speech": "S009",
-   "a": 11.16,
-   "b": 22.38,
-   "chap": 5
   },
   {
    "id": "cdd114de0bd",
@@ -1140,13 +1124,6 @@
    "gap": 0.55
   },
   {
-   "id": "spS027-0.00",
-   "speech": "S027",
-   "a": 0.0,
-   "b": 16.9,
-   "chap": 6
-  },
-  {
    "id": "c26555733ea",
    "text": "You're supposed to be scared.",
    "scene": "act2",
@@ -1323,13 +1300,6 @@
    "acc": "it isn't the one in charge",
    "chap": 7,
    "gap": 0.55
-  },
-  {
-   "id": "spS016-0.00",
-   "speech": "S016",
-   "a": 0.0,
-   "b": 22.64,
-   "chap": 7
   },
   {
    "id": "ca45e49ad14",

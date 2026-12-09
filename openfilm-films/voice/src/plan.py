@@ -11,14 +11,14 @@ SPEECH_LEN = {}
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 # --- the timeline ------------------------------------------------------------------------------------------------
 LEAD = 0.5                 # silence before the first word
-PART_GAP = 0.9             # a beat before each chapter (its label sits over the first line)
+PART_GAP = 0.0             # no break between chapters: one flow, chapters only in the timestamps (owner, 2026-12-09)
 CARD = 1.25                # a numbered list card (flow style), shown over the start of its line
 items, t, ch = [], LEAD, 0
 pending_card = None
 for x in S:
     if x.get("card") == "part":
         if t > LEAD: t += PART_GAP
-        items.append(dict(kind="part", num=x["num"], title=x["title"], at=round(t, 3), len=2.2)); continue
+        items.append(dict(kind="part", num=x["num"], title=x["title"], at=round(t, 3), len=0.0)); continue
     if x.get("card") == "list":
         pending_card = dict(kind="list", title=x["title"], sub=x["sub"]); continue
     if "speech" in x:
