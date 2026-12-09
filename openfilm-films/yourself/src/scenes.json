@@ -1,0 +1,1486 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "the song",
+   "len": 0.0
+  },
+  {
+   "id": "cb51da88e79",
+   "text": "Picture a man who hears his favourite song from five years ago, and feels nothing.",
+   "scene": "song",
+   "data": null,
+   "acc": "feels nothing",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c88cc42728d",
+   "text": "It comes on in a shop.",
+   "scene": "song",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc201c4e2ee",
+   "text": "The song he played on every drive.",
+   "scene": "song",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c022b615491",
+   "text": "The one that used to make him feel like he could do anything.",
+   "scene": "song",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cafe27ecc90",
+   "text": "He waits for the feeling, and it doesn't come.",
+   "scene": "song",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c7413c625a2",
+   "text": "It's just a song.",
+   "scene": "song",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c49246761ce",
+   "text": "And it isn't only the song.",
+   "scene": "fading",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc2fc4f0ded",
+   "text": "The jokes that used to kill him barely make him smile.",
+   "scene": "fading",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c1169c08bee",
+   "text": "The hobbies he loved feel like homework.",
+   "scene": "fading",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c5a5a8bd4d5",
+   "text": "Some of his oldest friends feel like people he used to know.",
+   "scene": "fading",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c1942309dce",
+   "text": "When someone asks how he is, he says fine.",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c9e72fbe9a7",
+   "text": "But the truth is stranger than that.",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c804d5258f5",
+   "text": "He doesn't feel sad, exactly.",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c549c3ec396",
+   "text": "He just doesn't feel like himself anymore.",
+   "scene": "fine",
+   "data": null,
+   "acc": "doesn't feel like himself anymore",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8a9c5c6f25",
+   "text": "So that's the question.",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c04bbb41ac7",
+   "text": "Where did he go?",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c41c40c7a92",
+   "text": "And is the man he used to be ever coming back?",
+   "scene": "fine",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "a stranger in his own life",
+   "len": 0.0
+  },
+  {
+   "id": "c92c9647c1b",
+   "text": "It sneaks up on him.",
+   "scene": "photos",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cb410671595",
+   "text": "He looks at old photos and doesn't recognise the guy who's laughing in them.",
+   "scene": "photos",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c97003366a7",
+   "text": "He reads old messages he sent and thinks, who talks like that?",
+   "scene": "photos",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ccf4e12a11e",
+   "text": "He opens his old playlists and skips almost every song.",
+   "scene": "photos",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c0adafe10e9",
+   "text": "Even his own room feels like a set from someone else's life.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ca43855c4a2",
+   "text": "The posters.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c15e154583f",
+   "text": "The books.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c142093e71e",
+   "text": "The goals he wrote on a sticky note years ago, still on the wall, that he doesn't care about anymore.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c07e125927d",
+   "text": "He starts to worry that something is wrong with him.",
+   "scene": "worry",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cccf9ee76b3",
+   "text": "That he's broken, or depressed, or just getting old and boring.",
+   "scene": "worry",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8428b210da",
+   "text": "Everyone else seems so sure of who they are.",
+   "scene": "worry",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c9b6c5836b0",
+   "text": "And he can't even answer the simplest question anymore.",
+   "scene": "worry",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd11c4ccf3a",
+   "text": "What do you actually like?",
+   "scene": "worry",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc0ad612edb",
+   "text": "The scariest part isn't losing the old self.",
+   "scene": "gap",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c381b4badeb",
+   "text": "It's that nothing has come to replace it.",
+   "scene": "gap",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd27a5eb393",
+   "text": "There's just a gap where he used to be.",
+   "scene": "gap",
+   "data": null,
+   "acc": "a gap where he used to be",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "nobody sees it coming",
+   "len": 0.0
+  },
+  {
+   "id": "c63f14757d5",
+   "text": "Here's the thing nobody tells you.",
+   "scene": "finished",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0bc7f918a4",
+   "text": "Almost everyone thinks they've finished changing.",
+   "scene": "finished",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cdabe9ea6a0",
+   "text": "In two thousand thirteen, the psychologists Jordi Quoidbach, Daniel Gilbert and Timothy Wilson surveyed thousands of people, from teenagers to the elderly.",
+   "scene": "survey",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c3616217db0",
+   "text": "They asked how much they'd changed over the last ten years, and how much they expected to change in the next ten.",
+   "scene": "survey",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf6de923212",
+   "text": "At every age, people said they'd changed a lot in the past.",
+   "scene": "survey",
+   "data": "history",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c64635a1f0d",
+   "text": "And at every age, they predicted they'd barely change in the future.",
+   "scene": "survey",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c35dbbf3a3e",
+   "text": "The researchers called it the end of history illusion.",
+   "scene": "survey",
+   "data": null,
+   "acc": "end of history illusion",
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6579b66e9e",
+   "text": "We all believe the person we are today is the finished version.",
+   "scene": "survey",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c86ce1733bc",
+   "text": "And it gets stranger.",
+   "scene": "brain",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c238dada56d",
+   "text": "The psychologist Hal Hershfield scanned people's brains while they thought about themselves, about strangers, and about themselves ten years in the future.",
+   "scene": "brain",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf77d25065e",
+   "text": "Thinking about their future self looked more like thinking about a stranger.",
+   "scene": "brain",
+   "data": "future",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c3567e13073",
+   "text": "Which means that when you finally become that future self, it can feel exactly like that.",
+   "scene": "brain",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd4bf58fa5a",
+   "text": "Like waking up as a stranger.",
+   "scene": "brain",
+   "data": null,
+   "acc": "like waking up as a stranger",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c9712e27947",
+   "text": "That's what happened to our man.",
+   "scene": "changed",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5b49d75831",
+   "text": "He didn't lose himself.",
+   "scene": "changed",
+   "data": null,
+   "acc": "he didn't lose himself",
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6cf5107eb0",
+   "text": "He changed, the way everyone does, and nobody warned him what it would feel like from the inside.",
+   "scene": "changed",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "going back",
+   "len": 0.0
+  },
+  {
+   "id": "c76ba1789d5",
+   "text": "But he doesn't know any of that yet.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8fa1e82e3d",
+   "text": "So he does what almost everyone does.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf5700734b9",
+   "text": "He tries to go back.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c03533a9e6d",
+   "text": "He calls up the old group.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c2cd7820d9f",
+   "text": "He goes back to the old spots.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c17ccd8d2a5",
+   "text": "He starts the hobby he dropped.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c48a311837f",
+   "text": "He makes a playlist of every song from those years and plays it on repeat, waiting for the old feeling to switch back on.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c5b53ffcfe1",
+   "text": "For a while, it almost works.",
+   "scene": "goback",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd94c2661c3",
+   "text": "Then comes the reunion.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c56254af4b6",
+   "text": "A whole night with the friends he grew up with.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c30fdc826fa",
+   "text": "Same jokes.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf91bda5f07",
+   "text": "Same stories they've told a hundred times.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c44c761cc42",
+   "text": "Same complaints about the same things.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc5719ff217",
+   "text": "Everyone falls straight back into their old roles, and he falls into his.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c7cacd0ecab",
+   "text": "And sitting there, laughing at a story he's heard twenty times, he feels lonelier than he's ever felt on his own.",
+   "scene": "reunion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce2ecd11368",
+   "text": "On the drive home, the old song comes on.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c1b3f141ab8",
+   "text": "Nothing.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce60f7b97bd",
+   "text": "That's the moment it hits him.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cdb41d924c7",
+   "text": "He can't go back.",
+   "scene": "drive",
+   "data": null,
+   "acc": "he can't go back",
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7a3fd3ad27",
+   "text": "The door's gone.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ccaf56ec87e",
+   "text": "And if he can't go back, and he doesn't know where he's going, then who is he?",
+   "scene": "drive",
+   "data": null,
+   "acc": "he can't go back",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c524296e9d9",
+   "text": "He sits in the car outside his house for a long time.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf56609f109",
+   "text": "It's the lowest he's been.",
+   "scene": "drive",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "in between",
+   "len": 0.0
+  },
+  {
+   "id": "c214d79d54f",
+   "text": "But what he's feeling has a name.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c15bcba07c2",
+   "text": "It's been described for over a hundred years.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c0cf41834a2",
+   "text": "In nineteen nine, the anthropologist Arnold van Gennep studied rites of passage in cultures all over the world.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc5288f4e4d",
+   "text": "Boys becoming men.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c64f4d19f35",
+   "text": "Strangers becoming family.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf32c55380a",
+   "text": "He found that every big change has three stages.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5ba21deccc",
+   "text": "First, you leave the old life.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c12f3a361b9",
+   "text": "Last, you enter the new one.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb80aa90754",
+   "text": "And in the middle there's a strange stage where you're neither.",
+   "scene": "rites",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5f5f508c6e",
+   "text": "Later, the anthropologist Victor Turner called it being betwixt and between.",
+   "scene": "rites",
+   "data": null,
+   "acc": "betwixt and between",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cde5208365e",
+   "text": "The writer William Bridges saw the same thing in ordinary lives.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Stage 1.",
+   "card": "list",
+   "title": "Stage 1.",
+   "sub": "an ending",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "cffd9dc20db",
+   "text": "Every transition, he said, begins with an ending.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Stage 2.",
+   "card": "list",
+   "title": "Stage 2.",
+   "sub": "the neutral zone",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c1b3a94765e",
+   "text": "Then comes what he called the neutral zone.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cda95cc741b",
+   "text": "Empty.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd1a6e88417",
+   "text": "Confusing.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cba885645ba",
+   "text": "Nothing feels right.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Stage 3.",
+   "card": "list",
+   "title": "Stage 3.",
+   "sub": "a new beginning",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c500207448e",
+   "text": "And only after that does something new begin.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c214bd4e96a",
+   "text": "Our man isn't broken.",
+   "scene": "neutral",
+   "data": null,
+   "acc": "our man isn't broken",
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cbb1952282e",
+   "text": "He's in the neutral zone.",
+   "scene": "neutral",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c5ff9ce8705",
+   "text": "There's a reason it feels so bad.",
+   "scene": "chrysalis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5ad1c4353c",
+   "text": "Inside a chrysalis, a caterpillar doesn't just grow wings.",
+   "scene": "chrysalis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5f458ec5b0",
+   "text": "Much of its body breaks down, and something new is built from a few clusters of cells it carried all along.",
+   "scene": "chrysalis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c461a68b019",
+   "text": "Halfway through, it's neither a caterpillar nor a butterfly.",
+   "scene": "chrysalis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cd5e918bc08",
+   "text": "So what stays the same through all of it?",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c9e14377999",
+   "text": "In two thousand fourteen, the researchers Nina Strohminger and Shaun Nichols asked people what makes someone still the same person.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0441e01006",
+   "text": "Losing memories mattered less than you'd think.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb797999c7",
+   "text": "Changing tastes and hobbies barely mattered at all.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca2c438e10c",
+   "text": "What mattered most was moral character.",
+   "scene": "core",
+   "data": "moral",
+   "acc": "moral character",
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2186ee6730",
+   "text": "Kindness.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c39ffdd895e",
+   "text": "Honesty.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c63c5d5cd7b",
+   "text": "Loyalty.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd0048c5dd3",
+   "text": "Courage.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c070589366f",
+   "text": "His songs changed.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce332613d38",
+   "text": "His friends changed.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c994ad7f13e",
+   "text": "His hobbies changed.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cae811d429e",
+   "text": "But that was never the core of him.",
+   "scene": "core",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "how he goes forward",
+   "len": 0.0
+  },
+  {
+   "id": "cfdb8dd7858",
+   "text": "So he stops trying to go back, and starts doing four things.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 1.",
+   "card": "list",
+   "title": "Step 1.",
+   "sub": "stop trying to go back",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c7a64caafcd",
+   "text": "First, he lets the old self go.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9dedc201fa",
+   "text": "Bridges said every new beginning starts with an ending, and endings need to be grieved.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cdcc20095a3",
+   "text": "So he stops forcing the old songs and the old nights.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc819948068",
+   "text": "He's grateful for who he was.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c900167f96e",
+   "text": "He just stops trying to be him.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 2.",
+   "card": "list",
+   "title": "Step 2.",
+   "sub": "find what stayed",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c013cbea013",
+   "text": "Second, he finds what stayed.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c84a0eecd51",
+   "text": "He writes down the things that were true about him at fifteen, at twenty, and now.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c2340fad4cb",
+   "text": "Not his favourite things.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c665647fbb9",
+   "text": "His values.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cab0ca86a84",
+   "text": "The way he treats people.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cd5c64870f5",
+   "text": "What he won't do, even when nobody's watching.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c34a78aa169",
+   "text": "That list hasn't changed.",
+   "scene": "stayed",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb0eb61ab6",
+   "text": "That's him.",
+   "scene": "stayed",
+   "data": null,
+   "acc": "that's him",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 3.",
+   "card": "list",
+   "title": "Step 3.",
+   "sub": "run small experiments",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "ce64fb4e782",
+   "text": "Third, he runs small experiments.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c2a250f76a9",
+   "text": "The researcher Herminia Ibarra studied people who reinvented their careers and their lives.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c1972ee2089",
+   "text": "Almost none of them figured out who they were by thinking.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc98d1636f1",
+   "text": "They found out by trying things.",
+   "scene": "experiments",
+   "data": null,
+   "acc": "they found out by trying things",
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c7f7022e206",
+   "text": "So he says yes to things the old him would have skipped.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c74404cd0f6",
+   "text": "A class.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c53e3138d1e",
+   "text": "A trip alone.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9e38b5a257",
+   "text": "A new kind of book.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c1197d05175",
+   "text": "Most don't stick.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c878eac9290",
+   "text": "A few light something up.",
+   "scene": "experiments",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 4.",
+   "card": "list",
+   "title": "Step 4.",
+   "sub": "keep the thread",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cc374894a42",
+   "text": "And fourth, he keeps the thread.",
+   "scene": "thread",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c4f46c4866e",
+   "text": "Researchers who study nostalgia have found that looking back fondly can strengthen your sense that your life is one continuous story.",
+   "scene": "thread",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c26df7261f3",
+   "text": "So he doesn't erase the past.",
+   "scene": "thread",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9fa72a628a",
+   "text": "He visits it.",
+   "scene": "thread",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce4eb6f1688",
+   "text": "He just doesn't move back in.",
+   "scene": "thread",
+   "data": null,
+   "acc": "doesn't move back in",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "someone new",
+   "len": 0.0
+  },
+  {
+   "id": "c6bcdf1f525",
+   "text": "A year later, he's in a shop, and that song comes on again.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c10a8defeb9",
+   "text": "It still doesn't hit him the way it used to.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c6844318aab",
+   "text": "But this time, he smiles.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ccca4dff091",
+   "text": "He remembers the kid who played it on every drive, dreaming about the future.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c74f7e5559b",
+   "text": "And he realises he's living in that future now.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cb16cce2f19",
+   "text": "Different from how the kid imagined.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c340037a0ed",
+   "text": "But his.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c7241e1bdb8",
+   "text": "He has new songs now.",
+   "scene": "new",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cd971d952f5",
+   "text": "A few new friends.",
+   "scene": "new",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ca8db8945a8",
+   "text": "Things he loves that the old him would never have guessed.",
+   "scene": "new",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c25fe8d1d59",
+   "text": "There's an old line, handed down from the philosopher Heraclitus.",
+   "scene": "river",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c585ca59b57",
+   "text": "You can never step into the same river twice, because it's not the same river, and you're not the same man.",
+   "scene": "river",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c4fa8cd903f",
+   "text": "You don't feel like yourself anymore because you're not.",
+   "scene": "river",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c56bea130d8",
+   "text": "You're becoming someone you haven't met yet.",
+   "scene": "becoming",
+   "data": null,
+   "acc": "you're becoming someone you haven't met yet",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c645d7c9e51",
+   "text": "Write in the comments one thing you used to love that doesn't feel the same anymore.",
+   "scene": "becoming",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.22
+  },
+  {
+   "id": "c1a66a2a814",
+   "text": "Then under it, write \"still becoming\".",
+   "scene": "becoming",
+   "data": null,
+   "acc": "still becoming",
+   "chap": 8,
+   "gap": 0.55
+  }
+ ]
+}
