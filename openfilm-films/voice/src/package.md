@@ -18,7 +18,7 @@
 Sound effects: Pixabay.
 
 ## Speech clips
-Brian Tracy (seminar); Bill Nighy; Shi Heng Yi.
+None (removed by the owner, 2026-12-09).
 
 ## Referenced
 Lev Vygotsky, Thought and Language (1934); Russell Hurlburt and Christopher Heavey, descriptive experience sampling
