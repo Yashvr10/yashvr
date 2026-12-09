@@ -42,7 +42,7 @@ Notes
 Each: 8-10 min, 5-step story script, previous editing style + continuous BGM, one image + 1-3 word thumbnail.
 #14 "Men Don't Cry" is DROPPED (owner, 8 Dec: "Don't make men don't cry"). No video, no owner script expected.
 
-| # | Title | Proven by | Story hook | Speech clips |
+| # | Title | Proven by | Story hook | Speech clips (NOT used: no speech clips from 9 Dec) |
 |---|---|---|---|---|
 | 15 | The Fear of Being Ordinary | fear of being average 3.3M (30x); fear of being just another person 356K (18x) | He's 26 and realises he might be completely forgettable. Is ordinary a curse or a lie? | S012 (pursuit of greatness), S024 Bourdain, S001 Brian Tracy |
 | 16 | Why You Don't Feel Like Yourself Anymore | Why you're not yourself anymore 422K (21x) | One day he looks in the mirror and doesn't recognise the man. Jung's persona and the self underneath | S019 Naruto (loneliness), S003 Bleach |
@@ -67,3 +67,5 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 | Stop Doing Things That Mean Nothing to You | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
 | Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("commit to becoming the best person you can be") |
 | Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
+
+Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip columns above are for reference only. Future scripts are narration only.
