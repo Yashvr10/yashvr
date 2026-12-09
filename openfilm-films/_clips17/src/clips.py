@@ -14,6 +14,7 @@ OVER = {
  "12": (TOP, None),                                      # subtitles along the bottom
  "14": ("1600:900:0:0", None),                           # camcorder date stamp bottom right
  "19": ("600:338:20:40", None),                          # magenta border at the sides
+ "25": (None, [(3.6, None)]),                            # burned-in "HAPPY NEW YEAR, LIEUTENANT DAN!" to 3.5 s
  "26": (None, [(0, 22.9)]),                              # "HELLO my name is Peter B. Parker" name tag from 23 s; subtitles cropped (centre crop)
  "28": ("1104:620:87:0", None),                          # subtitles along the bottom
  "31": ("620:348:0:60", None),                           # camcorder date stamps bottom right
