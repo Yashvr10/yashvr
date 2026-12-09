@@ -18,8 +18,8 @@ OVER = {
  "24": ("1600:900:158:0", None),                         # subtitles at 0.9
  "09": (None, [(0, 24.4)]),                              # watermark at the end
  "19": (None, [(0, 5.8), (7.6, 36.5), (40.6, None)]),  # "AD 2527 UNIFICATION CONGRESS" text 6-7 s; "Legend of the Galactic Heroes" title 37.5-40.4 s
- "21": (None, [(0, 16.4), (23.6, None)]),                # classroom subtitles 17-23 s (mid-frame, can't be cropped)
- "23": (None, [(0, 19.6)]),                              # "Like Share Follow Save" end card
+ "21": (None, [(0, 7.0), (13.45, 16.4), (23.6, None)]),  # subtitles "Paper or plastic?"/"Sorry?" 7.1-10.95 s, "I didn't see you." 12.7-13.4 s, classroom 17-23 s (owner, 2026-12-09)
+ "23": (None, [(0, 2.8), (4.2, 10.75), (11.2, 19.6)]),   # "CINEMA" text 2.85-4.15 s, "DOCTHOR" title 10.8-11.15 s (owner, 2026-12-09); end card from 20 s
  "27": (None, [(0, 5.6)]),                               # "VALIENTE" title from 6 s
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = {"25"}                                           # brief dips to black inside the reel's own edit: kept (one stretch)

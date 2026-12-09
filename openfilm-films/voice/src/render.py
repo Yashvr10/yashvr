@@ -4,7 +4,7 @@
 #          the data graphics, rounded like the clips -> .render/clips/g-<id>.mp4
 # cards  : the numbered list cards (white rounded card, italic number + bold title) -> .render/clips/card-<n>.mp4
 # subs   : .render/subs.ass: captions on every line building word by word (heavy lower-case Inter, white / near-black /
-#          acid yellow #F6FD00 accents, placed around the frame), "partN. title." chapter labels
+#          acid yellow #F6FD00 accents, placed around the frame); no underlines and no chapter labels (owner, 2026-12-09)
 # audio  : .render/mix.wav: narration, speech clips (own sound), the music bed (continuous, crossfades, about 20 dB
 #          under the voice, low under the speech clips), soft whooshes on the graphics; -15 LUFS
 # video  : .render/master.mp4 (1080p) and video/<slug>-720p.mp4
