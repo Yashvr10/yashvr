@@ -43,3 +43,9 @@
 - BGM update (owner via OpenFilm, 8 Dec 2026: "use similar bgm also"): from video 16 on, the continuous music bed is a laid-back funk/jazz groove matching the flow reference, using Kevin MacLeod (CC BY 4.0) tracks: Funky Chunk, Smooth Lovin, Bossa Antigua, Covert Affair, Hackbeat (openfilm-films/_styles/flow/music/). It sits 18-22 dB under the voice. Credit the tracks actually used in each description.
 - No on-screen chapters (owner via OpenFilm, 9 Dec 2026): no chapter labels or chapter breaks on screen; the video runs in one flow, and chapters exist only as YouTube timestamps in the description. No underlined captions. Video 16 was also re-cut WITHOUT its speech clips at the owner's request (S009, S027 and S016 are free again). (Superseded by the rule below.)
 - NO SPEECH CLIPS (owner, 9 Dec 2026: "Don't use speech clips from now on"). From video 17 on, scripts contain no "> [SPEECH" clips: narration only. This replaces every earlier rule about using the speeches library (channel/speeches) where it fits. Quotes may still be narrated in the owner's voice, short and attributed. Size length by narrated words alone (about 1,150–1,300 words for 8:30–9:30).
+- THUMBNAIL HOUSE STYLE (owner, 9 Dec 2026: "copy the same thumbnail type for every time I tell you to create one"). Reference: the "Why Not You?" image (IMG_2560). Whenever the owner asks me to make a thumbnail, use channel/thumbnails/inset-glow/make_thumb.py:
+  - the owner's pictures as a full-frame split, dim, desaturated and warm, with a dark bar across the top;
+  - the same split repeated as a half-size, brighter inset in the middle, with its own thin dark top bar;
+  - a short Title Case line in white Times-style serif with a soft glow, centred on the inset (moved down with --y only to keep a face clear);
+  - moody, low lighting and light grain.
+  The owner gives the text; if they don't, propose 2-4 words.
