@@ -1,0 +1,62 @@
+[
+{
+"word": "He",
+"start": 0.0,
+"end": 0.36
+},
+{
+"word": "sits",
+"start": 0.36,
+"end": 0.68
+},
+{
+"word": "in",
+"start": 0.68,
+"end": 0.84
+},
+{
+"word": "the",
+"start": 0.84,
+"end": 0.94
+},
+{
+"word": "car",
+"start": 0.94,
+"end": 1.16
+},
+{
+"word": "outside",
+"start": 1.16,
+"end": 1.54
+},
+{
+"word": "his",
+"start": 1.54,
+"end": 1.78
+},
+{
+"word": "house",
+"start": 1.78,
+"end": 2.04
+},
+{
+"word": "for",
+"start": 2.04,
+"end": 2.24
+},
+{
+"word": "a",
+"start": 2.24,
+"end": 2.34
+},
+{
+"word": "long",
+"start": 2.34,
+"end": 2.52
+},
+{
+"word": "time.",
+"start": 2.52,
+"end": 2.9
+}
+]
