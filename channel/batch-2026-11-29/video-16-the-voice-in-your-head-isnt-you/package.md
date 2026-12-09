@@ -44,3 +44,5 @@ voice in your head, inner voice, inner monologue, the voice in your head isnt yo
 - Waiting for: OpenFilm delivery, then the owner's thumbnail, then upload.
 - DELIVERED by OpenFilm 8 Dec (9:02, flow style). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/voice/video/the-voice-in-your-head-isnt-you-720p.mp4 . Waiting for the owner's thumbnail.
 - REVISED by OpenFilm 9 Dec at the owner's request: 8:01; no underlined captions; no on-screen chapter labels or breaks; speech clips removed; burned-in text cut from two clips. Same 720p URL. Description updated (chapters, no speech-clip line). Not uploaded yet. Waiting for the owner's thumbnail.
+- Thumbnail: photo-dump 3x2 grid of the owner's six images, no gaps, light shadow (approved 9 Dec, "Use it").
+- SCHEDULED via Metricool 9 Dec 14:57 IST for 15:25 IST (post 460534787, uuid 2798936051074747183), public, EDUCATION, AI-content declared.
