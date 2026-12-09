@@ -1,0 +1,122 @@
+<!doctype html>
+<!-- Video 17 data graphics (flow style: clean 3D-look objects on a studio floor, caption-font labels).
+     g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IT;src:url(fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IB;src:url(fonts/Inter-Bold.otf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+canvas{position:absolute;left:0;top:0}
+.l{position:absolute;font-family:IT;letter-spacing:-0.03em;line-height:.95;color:#111;white-space:nowrap;transform:translate(-50%,-50%)}
+.s{font-family:IB;font-size:40px}
+</style></head><body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const G = new URLSearchParams(location.search).get("g");
+const W = 1920, H = 1080;
+const R = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
+const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lab = [];
+function label(html, cls = "") { const d = document.createElement("div"); d.className = "l " + cls; d.innerHTML = html; document.body.appendChild(d); lab.push(d); return d; }
+function place(d, v, size, op) { C.updateMatrixWorld(); const p = v.clone().project(C); d.style.left = (p.x + 1) / 2 * W + "px"; d.style.top = (1 - p.y) / 2 * H + "px"; if (size) d.style.fontSize = size + "px"; d.style.opacity = op; }
+function studio(bg, floorCol) {                                   // seamless light-grey studio floor with soft shadows
+  S.background = new THREE.Color(bg); S.fog = new THREE.Fog(bg, 18, 40);
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({color: floorCol, roughness: .9}));
+  f.rotation.x = -Math.PI / 2; f.receiveShadow = true; S.add(f);
+  S.add(new THREE.HemisphereLight(0xffffff, 0x8a8a8a, 1.2));
+  const d = new THREE.DirectionalLight(0xffffff, 2.2); d.position.set(-5, 12, 8); d.castShadow = true;
+  d.shadow.mapSize.set(2048, 2048); Object.assign(d.shadow.camera, {left: -12, right: 12, top: 12, bottom: -12}); d.shadow.radius = 6; S.add(d);
+  return f;
+}
+function box(w, h, d, col, r = 0.12) {                             // rounded glossy block, pivot at its base
+  const g = new THREE.BoxGeometry(w, h, d, 6, 6, 6), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {                               // round the edges: push vertices toward a rounded box
+    v.fromBufferAttribute(p, i); const hx = w / 2 - r, hy = h / 2 - r, hz = d / 2 - r;
+    const c = new THREE.Vector3(clamp(v.x, -hx, hx), clamp(v.y, -hy, hy), clamp(v.z, -hz, hz));
+    const n = v.clone().sub(c); if (n.length() > 0) { n.setLength(r); v.copy(c.add(n)); } p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); g.translate(0, h / 2, 0);
+  const m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({color: col, roughness: .25, clearcoat: 1, clearcoatRoughness: .15}));
+  m.castShadow = m.receiveShadow = true; return m;
+}
+let draw;
+// ---------- bar charts: two bars growing, numbers / names under them ----------
+function bars(spec) {
+  studio(0xe9e9eb, 0xdedee1);
+  C.position.set(0, 5, 21); C.lookAt(0, 2.6, 0);
+  const B = spec.bars.map((b, i) => { const m = box(2.4, 1, 2.4, b.col); m.position.x = (i - (spec.bars.length - 1) / 2) * 4.2; S.add(m);
+    return {m, b, top: label(b.top), name: label(b.name, "s")}; });
+  const title = label(spec.title); title.style.color = "#111";
+  draw = t => {
+    C.position.set(0.6 * Math.sin(t * 0.25), 5 + 0.06 * t, 21 - 0.45 * t); C.lookAt(0, 2.6, 0);
+    B.forEach(({m, b, top, name}, i) => {
+      const g = ease((t - 0.25 - i * 0.35) / 1.3), h = Math.max(0.02, b.h * g);
+      m.scale.y = h; place(top, new THREE.Vector3(m.position.x, h + 0.95, 0), 84, clamp((t - 0.6 - i * 0.35) * 3));
+      place(name, new THREE.Vector3(m.position.x, 0.05, 2.6), 0, clamp((t - 0.2 - i * 0.35) * 3));
+    });
+    title.style.left = "960px"; title.style.top = "120px"; title.style.fontSize = "64px"; title.style.opacity = clamp(t * 4);
+    
+  };
+}
+
+// ---------- grouped bars: two bars per group, a legend, no numbers (the study gives no single figure) ----------
+function grouped(spec) {
+  studio(0xe9e9eb, 0xdedee1);
+  const n = spec.groups.length, gap = 4.4;
+  const B = [];
+  spec.groups.forEach((g, i) => {
+    const x0 = (i - (n - 1) / 2) * gap;
+    spec.series.forEach((s, j) => { const m = box(1.5, 1, 1.5, s.col, .12); m.position.x = x0 + (j - .5) * 1.75; S.add(m); B.push({m, h: g.h[j], i, j}); });
+    g.lab = label(g.name, "s");
+  });
+  const title = label(spec.title); title.style.color = "#111";
+  const leg = spec.series.map(s => { const d = label(`<span style="display:inline-block;width:34px;height:34px;border-radius:8px;background:#${s.col.toString(16).padStart(6, "0")};vertical-align:-4px;margin-right:14px"></span>${s.name}`, "s"); d.style.color = "#111"; return d; });
+  draw = t => {
+    C.position.set(0.5 * Math.sin(t * 0.25), 6 + 0.05 * t, 25 - 0.5 * t); C.lookAt(0, 2.2, 0);
+    B.forEach(({m, h, i, j}) => { m.scale.y = Math.max(0.02, h * ease((t - 0.3 - i * 0.18 - j * 0.45) / 1.1)); });
+    spec.groups.forEach((g, i) => place(g.lab, new THREE.Vector3((i - (n - 1) / 2) * gap, 0.05, 2.4), 0, clamp((t - 0.2 - i * 0.18) * 3)));
+    Object.assign(title.style, {left: "960px", top: "110px", fontSize: "64px", opacity: clamp(t * 4)});
+    leg.forEach((d, j) => Object.assign(d.style, {left: (690 + j * 540) + "px", top: "190px", opacity: clamp((t - 0.3 - j * 0.45) * 3)}));
+  };
+}
+// ---------- future self: three heads; "future me" lights up like the stranger, not like "me" ----------
+function heads() {
+  studio(0xe9e9eb, 0xdedee1);
+  const ME = 0xF6FD00, ST = 0x3fc8e6, NEU = 0xcfcfd4;
+  const mk = x => { const g = new THREE.Group(); g.position.x = x; S.add(g);
+    const neck = box(0.9, 0.8, 0.9, 0x2b2b2e, .2); g.add(neck);
+    const mat = new THREE.MeshPhysicalMaterial({color: NEU, roughness: .25, clearcoat: 1, emissive: 0x000000});
+    const head = new THREE.Mesh(new THREE.SphereGeometry(1.25, 64, 48), mat); head.scale.set(.9, 1.1, 1); head.position.y = 2.05; head.castShadow = true; g.add(head);
+    return {g, mat}; };
+  const H3 = [mk(-4.6), mk(0), mk(4.6)];
+  const names = ["me", "a stranger", "future me"].map(s => { const d = label(s); d.style.color = "#111"; return d; });
+  const title = label("what the brain does when you think about…"); title.style.color = "#111";
+  const tag = label("future me = a stranger", "s"); tag.style.color = "#111";
+  const cME = new THREE.Color(ME), cST = new THREE.Color(ST), cN = new THREE.Color(NEU);
+  draw = t => {
+    C.position.set(0.4 * Math.sin(t * .3), 4.2, 19 - 0.45 * t); C.lookAt(0, 2.0, 0);
+    const a = ease((t - 0.4) / 0.6), b = ease((t - 1.0) / 0.6), c = ease((t - 2.0) / 0.9);
+    H3[0].mat.color.copy(cN).lerp(cME, a); H3[1].mat.color.copy(cN).lerp(cST, b); H3[2].mat.color.copy(cN).lerp(cST, c);
+    H3.forEach(({g}, i) => g.position.y = 0.12 * ease((t - 0.4 - i * 0.6) / 0.3) * Math.max(0, 1 - (t - 0.7 - i * 0.6) * 2));
+    names.forEach((d, i) => place(d, new THREE.Vector3(H3[i].g.position.x, -0.2, 2.2), 58, clamp((t - 0.3 - i * 0.6) * 3)));
+    Object.assign(title.style, {left: "960px", top: "110px", fontSize: "60px", opacity: clamp(t * 4)});
+    Object.assign(tag.style, {left: "960px", top: "190px", opacity: clamp((t - 2.6) * 3)});
+  };
+}
+if (G === "history") grouped({title: "how much you change in ten years", series: [
+  {name: "the last ten years", col: 0x3fc8e6}, {name: "the next ten (expected)", col: 0xF6FD00}],
+  groups: [{name: "teens", h: [4.2, 1.6]}, {name: "20s-30s", h: [3.6, 1.3]}, {name: "40s-50s", h: [3.0, 1.0]}, {name: "60s+", h: [2.5, 0.8]}]});
+if (G === "future") heads();
+if (G === "moral") bars({title: "what makes someone still the same person", bars: [
+  {h: 0.9, col: 0xd6d6da, top: "", name: "tastes & hobbies"},
+  {h: 2.0, col: 0x3fc8e6, top: "", name: "memories"},
+  {h: 4.8, col: 0xe0281f, top: "most", name: "moral character"}]});
+window.setT = t => { draw(t); R.render(S, C); return true; };
+window.ready = true;
+</script></body></html>
