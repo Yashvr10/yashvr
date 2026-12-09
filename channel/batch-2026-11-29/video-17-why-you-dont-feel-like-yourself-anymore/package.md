@@ -31,4 +31,5 @@ why dont i feel like myself, not feeling like myself, i dont feel like myself an
 
 ## Status
 - Script APPROVED by the owner 9 Dec and sent to OpenFilm. Narration only (no speech clips). Flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
-- Thumbnail: the owner will send their own. Do NOT use thumbnail-rejected-v1.jpg or thumbnail-rejected-v2.jpg.
+- Thumbnail: APPROVED 9 Dec ("Use this one"): thumbnail.jpg, True Detective / Fight Club / Taxi Driver stills, house lighting, "Not Me Anymore" centred. Do NOT use thumbnail-rejected-v1.jpg or thumbnail-rejected-v2.jpg.
+- Waiting for: OpenFilm delivery, then upload.
