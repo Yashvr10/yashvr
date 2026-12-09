@@ -1,0 +1,62 @@
+[
+{
+"word": "Thinking",
+"start": 0.05,
+"end": 0.65
+},
+{
+"word": "about",
+"start": 0.65,
+"end": 0.93
+},
+{
+"word": "their",
+"start": 0.93,
+"end": 1.15
+},
+{
+"word": "future",
+"start": 1.15,
+"end": 1.51
+},
+{
+"word": "self",
+"start": 1.51,
+"end": 2.07
+},
+{
+"word": "looked",
+"start": 2.07,
+"end": 2.81
+},
+{
+"word": "more",
+"start": 2.81,
+"end": 3.19
+},
+{
+"word": "like",
+"start": 3.19,
+"end": 3.47
+},
+{
+"word": "thinking",
+"start": 3.47,
+"end": 3.87
+},
+{
+"word": "about",
+"start": 3.87,
+"end": 4.13
+},
+{
+"word": "a",
+"start": 4.13,
+"end": 4.25
+},
+{
+"word": "stranger.",
+"start": 4.25,
+"end": 4.71
+}
+]

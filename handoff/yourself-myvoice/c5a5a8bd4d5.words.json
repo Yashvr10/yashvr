@@ -1,0 +1,62 @@
+[
+{
+"word": "Some",
+"start": 0.02,
+"end": 0.54
+},
+{
+"word": "of",
+"start": 0.54,
+"end": 0.68
+},
+{
+"word": "his",
+"start": 0.68,
+"end": 0.84
+},
+{
+"word": "oldest",
+"start": 0.84,
+"end": 1.14
+},
+{
+"word": "friends",
+"start": 1.14,
+"end": 1.58
+},
+{
+"word": "feel",
+"start": 1.58,
+"end": 2.02
+},
+{
+"word": "like",
+"start": 2.02,
+"end": 2.22
+},
+{
+"word": "people",
+"start": 2.22,
+"end": 2.6
+},
+{
+"word": "he",
+"start": 2.6,
+"end": 2.78
+},
+{
+"word": "used",
+"start": 2.78,
+"end": 2.98
+},
+{
+"word": "to",
+"start": 2.98,
+"end": 3.16
+},
+{
+"word": "know.",
+"start": 3.16,
+"end": 3.36
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"word": "Even",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "his",
+"start": 0.5,
+"end": 0.7
+},
+{
+"word": "own",
+"start": 0.7,
+"end": 0.88
+},
+{
+"word": "room",
+"start": 0.88,
+"end": 1.22
+},
+{
+"word": "feels",
+"start": 1.22,
+"end": 1.58
+},
+{
+"word": "like",
+"start": 1.58,
+"end": 1.82
+},
+{
+"word": "a",
+"start": 1.82,
+"end": 1.96
+},
+{
+"word": "set",
+"start": 1.96,
+"end": 2.18
+},
+{
+"word": "from",
+"start": 2.18,
+"end": 2.4
+},
+{
+"word": "someone",
+"start": 2.4,
+"end": 2.72
+},
+{
+"word": "else's",
+"start": 2.72,
+"end": 3.04
+},
+{
+"word": "life.",
+"start": 3.04,
+"end": 3.38
+}
+]
