@@ -49,4 +49,4 @@
   - a short Title Case line in white Times-style serif with a soft glow, centred on the inset (moved down with --y only to keep a face clear);
   - moody, low lighting and light grain.
   The owner gives the text; if they don't, propose 2-4 words.
-  CLARIFIED (owner, 9 Dec: "Just copy text and lighting keep the image same"): copy ONLY the reference's lighting (dim, muted, warm, light grain, soft dark edges) and its glowing white serif text. Keep the picture layout the owner asks for (e.g. edge-to-edge triple split). No inset and no top bar. Use make_thumb.py --plain.
+  CLARIFIED (owner, 9 Dec: "Just copy text and lighting keep the image same"): copy ONLY the reference's lighting (dim, muted, warm, light grain, soft dark edges) and its glowing white serif text. Keep the picture layout the owner asks for (e.g. edge-to-edge triple split). No inset and no top bar. Use make_thumb.py --plain. Text goes in the MIDDLE of the screen (default --y=0.5; owner, 9 Dec: "Make the text in the middle of screen").
