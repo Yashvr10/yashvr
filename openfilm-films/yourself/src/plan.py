@@ -40,11 +40,12 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 GROUPS = [                                                   # (scenes, clips in order) - chosen from the contact sheets
- (["voice"], ["03", "27", "14"]), (["man"], ["10", "17"]), (["mirror"], ["12"]), (["meeting"], ["01"]), (["phone", "midnight"], ["06"]), (["years"], ["11"]), (["child"], ["07"]), (["echoes", "harsh"], ["21", "04"]),
- (["minds", "habit"], ["15", "24"]), (["affirm", "bear"], ["19"]), (["offer"], ["18"]), (["dread"], ["05"]),
- (["sayno"], ["08"]), (["bed"], ["16"]), (["roommate", "act"], ["23", "02", "22"]),
- (["steps", "name", "whose", "byname", "act2"], ["25", "09"]), (["second", "radio"], ["13"]), (["stand"], ["20"]),
- (["night2", "answer"], ["26"]),
+ (["song"], ["19", "13"]), (["fading"], ["16"]), (["fine"], ["01", "25"]), (["photos", "room"], ["29", "17"]),
+ (["worry", "gap"], ["04", "26"]), (["finished", "survey"], ["37", "15"]), (["brain", "changed"], ["35", "34", "36"]),
+ (["goback"], ["11"]), (["reunion"], ["12"]), (["drive"], ["03", "27"]), (["rites"], ["21", "24"]),
+ (["neutral"], ["23", "05"]), (["chrysalis"], ["09", "30"]), (["core"], ["33", "20", "07"]), (["letgo"], ["22", "10"]),
+ (["stayed"], ["32", "31"]), (["experiments"], ["06", "14"]), (["thread"], ["28"]), (["again", "new", "river"], ["08"]),
+ (["becoming"], ["18"]),
 ]
 def longest(k):                                              # the clip's longest usable stretch
     return max(AV[k], key=lambda ab: ab[1] - ab[0])

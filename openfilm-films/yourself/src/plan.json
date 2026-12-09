@@ -1,0 +1,2298 @@
+{
+"fps": 30,
+"end": 542.54,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "the song",
+"at": 0.5,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "cb51da88e79",
+"text": "Picture a man who hears his favourite song from five years ago, and feels nothing.",
+"scene": "song",
+"acc": "feels nothing",
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 4.752
+},
+{
+"kind": "line",
+"id": "c88cc42728d",
+"text": "It comes on in a shop.",
+"scene": "song",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 5.802,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "cc201c4e2ee",
+"text": "The song he played on every drive.",
+"scene": "song",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.99,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c022b615491",
+"text": "The one that used to make him feel like he could do anything.",
+"scene": "song",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.61,
+"len": 3.528
+},
+{
+"kind": "line",
+"id": "cafe27ecc90",
+"text": "He waits for the feeling, and it doesn't come.",
+"scene": "song",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 14.358,
+"len": 3.144
+},
+{
+"kind": "line",
+"id": "c7413c625a2",
+"text": "It's just a song.",
+"scene": "song",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 17.722,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c49246761ce",
+"text": "And it isn't only the song.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 20.024,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "cc2fc4f0ded",
+"text": "The jokes that used to kill him barely make him smile.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 22.428,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "c1169c08bee",
+"text": "The hobbies he loved feel like homework.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 26.104,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c5a5a8bd4d5",
+"text": "Some of his oldest friends feel like people he used to know.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 29.06,
+"len": 3.864
+},
+{
+"kind": "line",
+"id": "c1942309dce",
+"text": "When someone asks how he is, he says fine.",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 33.474,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c9e72fbe9a7",
+"text": "But the truth is stranger than that.",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 36.502,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c804d5258f5",
+"text": "He doesn't feel sad, exactly.",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 39.098,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c549c3ec396",
+"text": "He just doesn't feel like himself anymore.",
+"scene": "fine",
+"acc": "doesn't feel like himself anymore",
+"data": null,
+"chap": 1,
+"at": 41.454,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c8a9c5c6f25",
+"text": "So that's the question.",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 44.836,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c04bbb41ac7",
+"text": "Where did he go?",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 47.216,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c41c40c7a92",
+"text": "And is the man he used to be ever coming back?",
+"scene": "fine",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 49.26,
+"len": 3.096
+},
+{
+"kind": "part",
+"num": 2,
+"title": "a stranger in his own life",
+"at": 52.906,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c92c9647c1b",
+"text": "It sneaks up on him.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 52.906,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "cb410671595",
+"text": "He looks at old photos and doesn't recognise the guy who's laughing in them.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 55.352,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "c97003366a7",
+"text": "He reads old messages he sent and thinks, who talks like that?",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 60.468,
+"len": 4.224
+},
+{
+"kind": "line",
+"id": "ccf4e12a11e",
+"text": "He opens his old playlists and skips almost every song.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 64.912,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "c0adafe10e9",
+"text": "Even his own room feels like a set from someone else's life.",
+"scene": "room",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 69.254,
+"len": 3.888
+},
+{
+"kind": "line",
+"id": "ca43855c4a2",
+"text": "The posters.",
+"scene": "room",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 73.362,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c15e154583f",
+"text": "The books.",
+"scene": "room",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 75.406,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "c142093e71e",
+"text": "The goals he wrote on a sticky note years ago, still on the wall, that he doesn't care about anymore.",
+"scene": "room",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 77.138,
+"len": 6.384
+},
+{
+"kind": "line",
+"id": "c07e125927d",
+"text": "He starts to worry that something is wrong with him.",
+"scene": "worry",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 84.072,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "cccf9ee76b3",
+"text": "That he's broken, or depressed, or just getting old and boring.",
+"scene": "worry",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 87.628,
+"len": 4.2
+},
+{
+"kind": "line",
+"id": "c8428b210da",
+"text": "Everyone else seems so sure of who they are.",
+"scene": "worry",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 92.048,
+"len": 2.976
+},
+{
+"kind": "line",
+"id": "c9b6c5836b0",
+"text": "And he can't even answer the simplest question anymore.",
+"scene": "worry",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 95.244,
+"len": 3.624
+},
+{
+"kind": "line",
+"id": "cd11c4ccf3a",
+"text": "What do you actually like?",
+"scene": "worry",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 99.088,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cc0ad612edb",
+"text": "The scariest part isn't losing the old self.",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 101.894,
+"len": 2.976
+},
+{
+"kind": "line",
+"id": "c381b4badeb",
+"text": "It's that nothing has come to replace it.",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 105.09,
+"len": 2.856
+},
+{
+"kind": "line",
+"id": "cd27a5eb393",
+"text": "There's just a gap where he used to be.",
+"scene": "gap",
+"acc": "a gap where he used to be",
+"data": null,
+"chap": 2,
+"at": 108.166,
+"len": 2.616
+},
+{
+"kind": "part",
+"num": 3,
+"title": "nobody sees it coming",
+"at": 111.332,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c63f14757d5",
+"text": "Here's the thing nobody tells you.",
+"scene": "finished",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 111.332,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c0bc7f918a4",
+"text": "Almost everyone thinks they've finished changing.",
+"scene": "finished",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 113.904,
+"len": 3.312
+},
+{
+"kind": "line",
+"id": "cdabe9ea6a0",
+"text": "In two thousand thirteen, the psychologists Jordi Quoidbach, Daniel Gilbert and Timothy Wilson surveyed thousands of people, from teenagers to the elderly.",
+"scene": "survey",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 117.766,
+"len": 10.176
+},
+{
+"kind": "line",
+"id": "c3616217db0",
+"text": "They asked how much they'd changed over the last ten years, and how much they expected to change in the next ten.",
+"scene": "survey",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 128.162,
+"len": 7.248
+},
+{
+"kind": "line",
+"id": "cf6de923212",
+"text": "At every age, people said they'd changed a lot in the past.",
+"scene": "survey",
+"acc": null,
+"data": "history",
+"chap": 3,
+"at": 135.96,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "c64635a1f0d",
+"text": "And at every age, they predicted they'd barely change in the future.",
+"scene": "survey",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 140.02,
+"len": 4.368
+},
+{
+"kind": "line",
+"id": "c35dbbf3a3e",
+"text": "The researchers called it the end of history illusion.",
+"scene": "survey",
+"acc": "end of history illusion",
+"data": null,
+"chap": 3,
+"at": 144.608,
+"len": 3.648
+},
+{
+"kind": "line",
+"id": "c6579b66e9e",
+"text": "We all believe the person we are today is the finished version.",
+"scene": "survey",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 148.476,
+"len": 4.2
+},
+{
+"kind": "line",
+"id": "c86ce1733bc",
+"text": "And it gets stranger.",
+"scene": "brain",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 153.226,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c238dada56d",
+"text": "The psychologist Hal Hershfield scanned people's brains while they thought about themselves, about strangers, and about themselves ten years in the future.",
+"scene": "brain",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 155.486,
+"len": 10.152
+},
+{
+"kind": "line",
+"id": "cf77d25065e",
+"text": "Thinking about their future self looked more like thinking about a stranger.",
+"scene": "brain",
+"acc": null,
+"data": "future",
+"chap": 3,
+"at": 165.858,
+"len": 5.232
+},
+{
+"kind": "line",
+"id": "c3567e13073",
+"text": "Which means that when you finally become that future self, it can feel exactly like that.",
+"scene": "brain",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 171.64,
+"len": 5.928
+},
+{
+"kind": "line",
+"id": "cd4bf58fa5a",
+"text": "Like waking up as a stranger.",
+"scene": "brain",
+"acc": "like waking up as a stranger",
+"data": null,
+"chap": 3,
+"at": 177.788,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c9712e27947",
+"text": "That's what happened to our man.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 180.594,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c5b49d75831",
+"text": "He didn't lose himself.",
+"scene": "changed",
+"acc": "he didn't lose himself",
+"data": null,
+"chap": 3,
+"at": 183.07,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c6cf5107eb0",
+"text": "He changed, the way everyone does, and nobody warned him what it would feel like from the inside.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 185.402,
+"len": 6.336
+},
+{
+"kind": "part",
+"num": 4,
+"title": "going back",
+"at": 192.288,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c76ba1789d5",
+"text": "But he doesn't know any of that yet.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 192.288,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c8fa1e82e3d",
+"text": "So he does what almost everyone does.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 194.764,
+"len": 2.568
+},
+{
+"kind": "line",
+"id": "cf5700734b9",
+"text": "He tries to go back.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 197.552,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c03533a9e6d",
+"text": "He calls up the old group.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 200.142,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c2cd7820d9f",
+"text": "He goes back to the old spots.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 202.618,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c17ccd8d2a5",
+"text": "He starts the hobby he dropped.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 205.142,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c48a311837f",
+"text": "He makes a playlist of every song from those years and plays it on repeat, waiting for the old feeling to switch back on.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 207.69,
+"len": 7.824
+},
+{
+"kind": "line",
+"id": "c5b53ffcfe1",
+"text": "For a while, it almost works.",
+"scene": "goback",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 216.064,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "cd94c2661c3",
+"text": "Then comes the reunion.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 218.516,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c56254af4b6",
+"text": "A whole night with the friends he grew up with.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 221.202,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c30fdc826fa",
+"text": "Same jokes.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 224.494,
+"len": 1.536
+},
+{
+"kind": "line",
+"id": "cf91bda5f07",
+"text": "Same stories they've told a hundred times.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 226.25,
+"len": 2.976
+},
+{
+"kind": "line",
+"id": "c44c761cc42",
+"text": "Same complaints about the same things.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 229.446,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "cc5719ff217",
+"text": "Everyone falls straight back into their old roles, and he falls into his.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 232.09,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "c7cacd0ecab",
+"text": "And sitting there, laughing at a story he's heard twenty times, he feels lonelier than he's ever felt on his own.",
+"scene": "reunion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 237.536,
+"len": 7.128
+},
+{
+"kind": "line",
+"id": "ce2ecd11368",
+"text": "On the drive home, the old song comes on.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 245.214,
+"len": 2.784
+},
+{
+"kind": "line",
+"id": "c1b3f141ab8",
+"text": "Nothing.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 248.218,
+"len": 0.936
+},
+{
+"kind": "line",
+"id": "ce60f7b97bd",
+"text": "That's the moment it hits him.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 249.704,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "cdb41d924c7",
+"text": "He can't go back.",
+"scene": "drive",
+"acc": "he can't go back",
+"data": null,
+"chap": 4,
+"at": 252.276,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c7a3fd3ad27",
+"text": "The door's gone.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 254.464,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "ccaf56ec87e",
+"text": "And if he can't go back, and he doesn't know where he's going, then who is he?",
+"scene": "drive",
+"acc": "he can't go back",
+"data": null,
+"chap": 4,
+"at": 256.388,
+"len": 4.8
+},
+{
+"kind": "line",
+"id": "c524296e9d9",
+"text": "He sits in the car outside his house for a long time.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 261.738,
+"len": 3.36
+},
+{
+"kind": "line",
+"id": "cf56609f109",
+"text": "It's the lowest he's been.",
+"scene": "drive",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 265.318,
+"len": 2.208
+},
+{
+"kind": "part",
+"num": 5,
+"title": "in between",
+"at": 268.076,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c214d79d54f",
+"text": "But what he's feeling has a name.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 268.076,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c15bcba07c2",
+"text": "It's been described for over a hundred years.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 270.48,
+"len": 3.096
+},
+{
+"kind": "line",
+"id": "c0cf41834a2",
+"text": "In nineteen nine, the anthropologist Arnold van Gennep studied rites of passage in cultures all over the world.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 274.126,
+"len": 7.632
+},
+{
+"kind": "line",
+"id": "cc5288f4e4d",
+"text": "Boys becoming men.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 281.978,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c64f4d19f35",
+"text": "Strangers becoming family.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 284.19,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "cf32c55380a",
+"text": "He found that every big change has three stages.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 286.618,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c5ba21deccc",
+"text": "First, you leave the old life.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 290.102,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c12f3a361b9",
+"text": "Last, you enter the new one.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 292.698,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "cb80aa90754",
+"text": "And in the middle there's a strange stage where you're neither.",
+"scene": "rites",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 295.126,
+"len": 4.104
+},
+{
+"kind": "line",
+"id": "c5f5f508c6e",
+"text": "Later, the anthropologist Victor Turner called it being betwixt and between.",
+"scene": "rites",
+"acc": "betwixt and between",
+"data": null,
+"chap": 5,
+"at": 299.45,
+"len": 5.232
+},
+{
+"kind": "line",
+"id": "cde5208365e",
+"text": "The writer William Bridges saw the same thing in ordinary lives.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 305.232,
+"len": 4.296
+},
+{
+"kind": "line",
+"id": "cffd9dc20db",
+"text": "Every transition, he said, begins with an ending.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 309.748,
+"len": 3.216
+},
+{
+"kind": "list",
+"title": "Stage 1.",
+"sub": "an ending",
+"at": 309.748,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c1b3a94765e",
+"text": "Then comes what he called the neutral zone.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 313.184,
+"len": 3.0
+},
+{
+"kind": "list",
+"title": "Stage 2.",
+"sub": "the neutral zone",
+"at": 313.184,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cda95cc741b",
+"text": "Empty.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 316.404,
+"len": 1.272
+},
+{
+"kind": "line",
+"id": "cd1a6e88417",
+"text": "Confusing.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 317.896,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "cba885645ba",
+"text": "Nothing feels right.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 319.82,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c500207448e",
+"text": "And only after that does something new begin.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 322.104,
+"len": 3.024
+},
+{
+"kind": "list",
+"title": "Stage 3.",
+"sub": "a new beginning",
+"at": 322.104,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c214bd4e96a",
+"text": "Our man isn't broken.",
+"scene": "neutral",
+"acc": "our man isn't broken",
+"data": null,
+"chap": 5,
+"at": 325.678,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "cbb1952282e",
+"text": "He's in the neutral zone.",
+"scene": "neutral",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 327.938,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c5ff9ce8705",
+"text": "There's a reason it feels so bad.",
+"scene": "chrysalis",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 330.576,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c5ad1c4353c",
+"text": "Inside a chrysalis, a caterpillar doesn't just grow wings.",
+"scene": "chrysalis",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 332.98,
+"len": 3.744
+},
+{
+"kind": "line",
+"id": "c5f458ec5b0",
+"text": "Much of its body breaks down, and something new is built from a few clusters of cells it carried all along.",
+"scene": "chrysalis",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 336.944,
+"len": 6.864
+},
+{
+"kind": "line",
+"id": "c461a68b019",
+"text": "Halfway through, it's neither a caterpillar nor a butterfly.",
+"scene": "chrysalis",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 344.028,
+"len": 4.224
+},
+{
+"kind": "line",
+"id": "cd5e918bc08",
+"text": "So what stays the same through all of it?",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 348.802,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c9e14377999",
+"text": "In two thousand fourteen, the researchers Nina Strohminger and Shaun Nichols asked people what makes someone still the same person.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 351.83,
+"len": 8.52
+},
+{
+"kind": "line",
+"id": "c0441e01006",
+"text": "Losing memories mattered less than you'd think.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 360.57,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "cfb797999c7",
+"text": "Changing tastes and hobbies barely mattered at all.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 364.126,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "ca2c438e10c",
+"text": "What mattered most was moral character.",
+"scene": "core",
+"acc": "moral character",
+"data": "moral",
+"chap": 5,
+"at": 367.73,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c2186ee6730",
+"text": "Kindness.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 370.758,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c39ffdd895e",
+"text": "Honesty.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 372.634,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c63c5d5cd7b",
+"text": "Loyalty.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 374.534,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "cd0048c5dd3",
+"text": "Courage.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 376.314,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "c070589366f",
+"text": "His songs changed.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 378.424,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "ce332613d38",
+"text": "His friends changed.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 380.708,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c994ad7f13e",
+"text": "His hobbies changed.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 382.896,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "cae811d429e",
+"text": "But that was never the core of him.",
+"scene": "core",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 385.012,
+"len": 2.376
+},
+{
+"kind": "part",
+"num": 6,
+"title": "how he goes forward",
+"at": 387.938,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "cfdb8dd7858",
+"text": "So he stops trying to go back, and starts doing four things.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 387.938,
+"len": 3.912
+},
+{
+"kind": "line",
+"id": "c7a64caafcd",
+"text": "First, he lets the old self go.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 392.4,
+"len": 2.328
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "stop trying to go back",
+"at": 392.4,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c9dedc201fa",
+"text": "Bridges said every new beginning starts with an ending, and endings need to be grieved.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 394.948,
+"len": 5.76
+},
+{
+"kind": "line",
+"id": "cdcc20095a3",
+"text": "So he stops forcing the old songs and the old nights.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 400.928,
+"len": 3.432
+},
+{
+"kind": "line",
+"id": "cc819948068",
+"text": "He's grateful for who he was.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 404.58,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c900167f96e",
+"text": "He just stops trying to be him.",
+"scene": "letgo",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 406.984,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c013cbea013",
+"text": "Second, he finds what stayed.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 409.862,
+"len": 2.28
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "find what stayed",
+"at": 409.862,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c84a0eecd51",
+"text": "He writes down the things that were true about him at fifteen, at twenty, and now.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 412.362,
+"len": 5.424
+},
+{
+"kind": "line",
+"id": "c2340fad4cb",
+"text": "Not his favourite things.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 418.006,
+"len": 1.776
+},
+{
+"kind": "line",
+"id": "c665647fbb9",
+"text": "His values.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 420.002,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "cab0ca86a84",
+"text": "The way he treats people.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 421.782,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "cd5c64870f5",
+"text": "What he won't do, even when nobody's watching.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 423.97,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c34a78aa169",
+"text": "That list hasn't changed.",
+"scene": "stayed",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 427.262,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cfb0eb61ab6",
+"text": "That's him.",
+"scene": "stayed",
+"acc": "that's him",
+"data": null,
+"chap": 6,
+"at": 429.738,
+"len": 1.584
+},
+{
+"kind": "line",
+"id": "ce64fb4e782",
+"text": "Third, he runs small experiments.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 431.872,
+"len": 2.328
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "run small experiments",
+"at": 431.872,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c2a250f76a9",
+"text": "The researcher Herminia Ibarra studied people who reinvented their careers and their lives.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 434.42,
+"len": 6.264
+},
+{
+"kind": "line",
+"id": "c1972ee2089",
+"text": "Almost none of them figured out who they were by thinking.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 440.904,
+"len": 3.768
+},
+{
+"kind": "line",
+"id": "cc98d1636f1",
+"text": "They found out by trying things.",
+"scene": "experiments",
+"acc": "they found out by trying things",
+"data": null,
+"chap": 6,
+"at": 444.892,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c7f7022e206",
+"text": "So he says yes to things the old him would have skipped.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 447.464,
+"len": 3.648
+},
+{
+"kind": "line",
+"id": "c74404cd0f6",
+"text": "A class.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 451.332,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "c53e3138d1e",
+"text": "A trip alone.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 453.184,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c9e38b5a257",
+"text": "A new kind of book.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 455.252,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c1197d05175",
+"text": "Most don't stick.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 457.344,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c878eac9290",
+"text": "A few light something up.",
+"scene": "experiments",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 459.532,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "cc374894a42",
+"text": "And fourth, he keeps the thread.",
+"scene": "thread",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 462.242,
+"len": 2.328
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "keep the thread",
+"at": 462.242,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c4f46c4866e",
+"text": "Researchers who study nostalgia have found that looking back fondly can strengthen your sense that your life is one continuous story.",
+"scene": "thread",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 464.79,
+"len": 8.88
+},
+{
+"kind": "line",
+"id": "c26df7261f3",
+"text": "So he doesn't erase the past.",
+"scene": "thread",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 473.89,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c9fa72a628a",
+"text": "He visits it.",
+"scene": "thread",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 476.414,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "ce4eb6f1688",
+"text": "He just doesn't move back in.",
+"scene": "thread",
+"acc": "doesn't move back in",
+"data": null,
+"chap": 6,
+"at": 478.458,
+"len": 2.208
+},
+{
+"kind": "part",
+"num": 7,
+"title": "someone new",
+"at": 481.216,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c6bcdf1f525",
+"text": "A year later, he's in a shop, and that song comes on again.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 481.216,
+"len": 3.816
+},
+{
+"kind": "line",
+"id": "c10a8defeb9",
+"text": "It still doesn't hit him the way it used to.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 485.582,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c6844318aab",
+"text": "But this time, he smiles.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 488.634,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "ccca4dff091",
+"text": "He remembers the kid who played it on every drive, dreaming about the future.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 490.99,
+"len": 5.136
+},
+{
+"kind": "line",
+"id": "c74f7e5559b",
+"text": "And he realises he's living in that future now.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 496.346,
+"len": 3.096
+},
+{
+"kind": "line",
+"id": "cb16cce2f19",
+"text": "Different from how the kid imagined.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 499.662,
+"len": 2.616
+},
+{
+"kind": "line",
+"id": "c340037a0ed",
+"text": "But his.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 502.498,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c7241e1bdb8",
+"text": "He has new songs now.",
+"scene": "new",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 504.656,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "cd971d952f5",
+"text": "A few new friends.",
+"scene": "new",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 506.7,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "ca8db8945a8",
+"text": "Things he loves that the old him would never have guessed.",
+"scene": "new",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 508.768,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "c25fe8d1d59",
+"text": "There's an old line, handed down from the philosopher Heraclitus.",
+"scene": "river",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 513.11,
+"len": 4.44
+},
+{
+"kind": "line",
+"id": "c585ca59b57",
+"text": "You can never step into the same river twice, because it's not the same river, and you're not the same man.",
+"scene": "river",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 517.77,
+"len": 6.768
+},
+{
+"kind": "line",
+"id": "c4fa8cd903f",
+"text": "You don't feel like yourself anymore because you're not.",
+"scene": "river",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 525.088,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "c56bea130d8",
+"text": "You're becoming someone you haven't met yet.",
+"scene": "becoming",
+"acc": "you're becoming someone you haven't met yet",
+"data": null,
+"chap": 7,
+"at": 529.1,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c645d7c9e51",
+"text": "Write in the comments one thing you used to love that doesn't feel the same anymore.",
+"scene": "becoming",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 532.722,
+"len": 5.304
+},
+{
+"kind": "line",
+"id": "c1a66a2a814",
+"text": "Then under it, write \"still becoming\".",
+"scene": "becoming",
+"acc": "still becoming",
+"data": null,
+"chap": 8,
+"at": 538.246,
+"len": 2.544
+},
+{
+"kind": "graphic",
+"g": "history",
+"at": 135.96,
+"len": 4.8
+},
+{
+"kind": "graphic",
+"g": "future",
+"at": 165.858,
+"len": 4.6
+},
+{
+"kind": "graphic",
+"g": "moral",
+"at": 367.73,
+"len": 4.4
+}
+],
+"pics": [
+{
+"clip": "19",
+"at": 0.0,
+"len": 11.106,
+"off": 0.0
+},
+{
+"clip": "13",
+"at": 11.106,
+"len": 8.918,
+"off": 0.0
+},
+{
+"clip": "16",
+"at": 20.024,
+"len": 13.45,
+"off": 0.0
+},
+{
+"clip": "01",
+"at": 33.474,
+"len": 11.588,
+"off": 0.0
+},
+{
+"clip": "25",
+"at": 45.062,
+"len": 7.844,
+"off": 0.0
+},
+{
+"clip": "29",
+"at": 52.906,
+"len": 17.067,
+"off": 0.0
+},
+{
+"clip": "17",
+"at": 69.973,
+"len": 14.099,
+"off": 0.0
+},
+{
+"clip": "04",
+"at": 84.072,
+"len": 12.461,
+"off": 0.0
+},
+{
+"clip": "26",
+"at": 96.533,
+"len": 14.799,
+"off": 0.0
+},
+{
+"clip": "37",
+"at": 111.332,
+"len": 24.557,
+"off": 0.0
+},
+{
+"clip": "15",
+"at": 135.889,
+"len": 0.071,
+"off": 0.0
+},
+{
+"graphic": "history",
+"at": 135.96,
+"len": 4.8
+},
+{
+"clip": "15",
+"at": 140.76,
+"len": 12.466,
+"off": 0.071
+},
+{
+"clip": "35",
+"at": 153.226,
+"len": 3.419,
+"off": 0.0
+},
+{
+"clip": "34",
+"at": 156.645,
+"len": 5.701,
+"off": 0.0
+},
+{
+"clip": "36",
+"at": 162.345,
+"len": 3.513,
+"off": 0.0
+},
+{
+"graphic": "future",
+"at": 165.858,
+"len": 4.6
+},
+{
+"clip": "36",
+"at": 170.458,
+"len": 21.83,
+"off": 3.513
+},
+{
+"clip": "11",
+"at": 192.288,
+"len": 26.228,
+"off": 0.0
+},
+{
+"clip": "12",
+"at": 218.516,
+"len": 26.698,
+"off": 0.0
+},
+{
+"clip": "03",
+"at": 245.214,
+"len": 8.976,
+"off": 0.0
+},
+{
+"clip": "27",
+"at": 254.19,
+"len": 13.886,
+"off": 0.0
+},
+{
+"clip": "21",
+"at": 268.076,
+"len": 14.921,
+"off": 0.0
+},
+{
+"clip": "24",
+"at": 282.997,
+"len": 22.235,
+"off": 0.0
+},
+{
+"clip": "23",
+"at": 305.232,
+"len": 4.516,
+"off": 0.0
+},
+{
+"card": "Stage 1.",
+"sub": "an ending",
+"at": 309.748,
+"len": 1.25
+},
+{
+"clip": "23",
+"at": 310.998,
+"len": 2.186,
+"off": 4.516
+},
+{
+"card": "Stage 2.",
+"sub": "the neutral zone",
+"at": 313.184,
+"len": 1.25
+},
+{
+"clip": "23",
+"at": 314.434,
+"len": 2.557,
+"off": 6.702
+},
+{
+"clip": "05",
+"at": 316.991,
+"len": 5.113,
+"off": 0.0
+},
+{
+"card": "Stage 3.",
+"sub": "a new beginning",
+"at": 322.104,
+"len": 1.25
+},
+{
+"clip": "05",
+"at": 323.354,
+"len": 7.222,
+"off": 5.113
+},
+{
+"clip": "09",
+"at": 330.576,
+"len": 9.791,
+"off": 0.0
+},
+{
+"clip": "30",
+"at": 340.367,
+"len": 8.435,
+"off": 0.0
+},
+{
+"clip": "33",
+"at": 348.802,
+"len": 13.125,
+"off": 0.0
+},
+{
+"clip": "20",
+"at": 361.927,
+"len": 5.803,
+"off": 0.0
+},
+{
+"graphic": "moral",
+"at": 367.73,
+"len": 4.4
+},
+{
+"clip": "20",
+"at": 372.13,
+"len": 7.467,
+"off": 5.803
+},
+{
+"clip": "07",
+"at": 379.597,
+"len": 8.341,
+"off": 0.0
+},
+{
+"clip": "22",
+"at": 387.938,
+"len": 4.462,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "stop trying to go back",
+"at": 392.4,
+"len": 1.25
+},
+{
+"clip": "22",
+"at": 393.65,
+"len": 6.587,
+"off": 4.462
+},
+{
+"clip": "10",
+"at": 400.237,
+"len": 9.625,
+"off": 0.0
+},
+{
+"card": "Step 2.",
+"sub": "find what stayed",
+"at": 409.862,
+"len": 1.25
+},
+{
+"clip": "32",
+"at": 411.112,
+"len": 11.455,
+"off": 0.0
+},
+{
+"clip": "31",
+"at": 422.567,
+"len": 9.305,
+"off": 0.0
+},
+{
+"card": "Step 3.",
+"sub": "run small experiments",
+"at": 431.872,
+"len": 1.25
+},
+{
+"clip": "06",
+"at": 433.122,
+"len": 15.812,
+"off": 0.0
+},
+{
+"clip": "14",
+"at": 448.934,
+"len": 13.308,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "keep the thread",
+"at": 462.242,
+"len": 1.25
+},
+{
+"clip": "28",
+"at": 463.492,
+"len": 17.724,
+"off": 0.0
+},
+{
+"clip": "08",
+"at": 481.216,
+"len": 47.884,
+"off": 0.0
+},
+{
+"clip": "18",
+"at": 529.1,
+"len": 13.44,
+"off": 0.0
+}
+],
+"uses": {
+"19": [
+0.05,
+11.156
+],
+"13": [
+0.05,
+8.968
+],
+"16": [
+0.05,
+13.5
+],
+"01": [
+0.05,
+11.638
+],
+"25": [
+0.05,
+7.894
+],
+"29": [
+0.05,
+17.117
+],
+"17": [
+8.32,
+22.419
+],
+"04": [
+0.05,
+12.511
+],
+"26": [
+0.32,
+15.119
+],
+"37": [
+0.05,
+24.607
+],
+"15": [
+0.05,
+12.587
+],
+"35": [
+0.05,
+3.469
+],
+"34": [
+0.05,
+5.751
+],
+"36": [
+0.05,
+25.393
+],
+"11": [
+0.053,
+26.281
+],
+"12": [
+0.05,
+26.748
+],
+"03": [
+0.05,
+9.026
+],
+"27": [
+0.05,
+13.936
+],
+"21": [
+0.05,
+14.971
+],
+"24": [
+0.05,
+22.285
+],
+"23": [
+0.05,
+9.309
+],
+"05": [
+0.05,
+12.385
+],
+"09": [
+0.05,
+9.841
+],
+"30": [
+0.05,
+8.485
+],
+"33": [
+0.05,
+13.175
+],
+"20": [
+0.05,
+13.32
+],
+"07": [
+0.05,
+8.391
+],
+"22": [
+0.05,
+11.099
+],
+"10": [
+0.05,
+9.675
+],
+"32": [
+0.05,
+11.505
+],
+"31": [
+0.05,
+9.355
+],
+"06": [
+0.05,
+15.862
+],
+"14": [
+0.05,
+13.358
+],
+"28": [
+0.05,
+17.774
+],
+"08": [
+0.05,
+47.934
+],
+"18": [
+0.05,
+13.49
+]
+},
+"slow": {
+"11": 0.945
+},
+"music": [
+{
+"name": "funky-chunk",
+"at": 0.0,
+"end": 112.332
+},
+{
+"name": "covert-affair",
+"at": 110.332,
+"end": 193.288
+},
+{
+"name": "smooth-lovin",
+"at": 191.288,
+"end": 388.938
+},
+{
+"name": "hackbeat",
+"at": 386.938,
+"end": 482.216
+},
+{
+"name": "bossa-antigua",
+"at": 480.216,
+"end": 542.54
+}
+]
+}
