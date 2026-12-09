@@ -10,9 +10,11 @@ The look:
   * Low, moody lighting overall plus light film grain.
 
 Usage:
-  python3 make_thumb.py OUT.jpg "Text" [--y=0.57] img1[:focusx] img2[:focusx] [img3[:focusx]]
+  python3 make_thumb.py OUT.jpg "Text" [--plain] [--y=0.57] img1[:focusx] img2[:focusx] [img3[:focusx]]
 --y is the text's vertical position on the inset (0.57 = as in the reference); move it
 to keep a face clear.
+--plain (the DEFAULT for the owner since 9 Dec): keep the picture layout, copy only the
+lighting and the glowing serif text.
 focusx (0-1) is where to centre each panel's crop horizontally (default 0.5).
 """
 import sys, random
@@ -39,6 +41,36 @@ def grade(im, bright, sat):
     im = ImageEnhance.Brightness(im).enhance(bright)
     warm = Image.new("RGB", im.size, (60, 45, 35))
     return Image.blend(im, warm, 0.08)
+
+
+def glow_text(bg, text, cx, cy, size=64):
+    font = ImageFont.truetype(FONT, size)
+    l, t, r, b = font.getbbox(text)
+    tx, ty = cx - (r - l) // 2 - l, cy - (b - t) // 2 - t
+    glow = Image.new("L", bg.size, 0)
+    ImageDraw.Draw(glow).text((tx, ty), text, font=font, fill=255)
+    for radius, strength in ((26, 0.7), (10, 0.9), (3, 0.6)):
+        g = glow.filter(ImageFilter.GaussianBlur(radius)).point(lambda v: int(v * strength))
+        bg = Image.composite(Image.new("RGB", bg.size, "white"), bg, g)
+    ImageDraw.Draw(bg).text((tx, ty), text, font=font, fill=(250, 250, 248))
+    return bg
+
+
+def grain(bg):
+    noise = Image.effect_noise(bg.size, 22).convert("RGB")
+    return Image.blend(bg, noise, 0.06)
+
+
+def make_plain(out_path, text, paths, text_y=0.5):
+    """Owner's preferred variant (9 Dec): keep the picture layout as it is (edge-to-edge
+    split, no inset, no bar) and copy only the reference's LIGHTING and TEXT."""
+    bg = grade(split(paths, W, H), 0.72, 0.62)
+    m = Image.new("L", (W, H), 255)
+    ImageDraw.Draw(m).rounded_rectangle((70, 60, W - 70, H - 60), radius=120, fill=0)
+    m = m.filter(ImageFilter.GaussianBlur(70)).point(lambda v: int(v * 0.5))
+    bg = Image.composite(Image.new("RGB", (W, H), "black"), bg, m)
+    bg = glow_text(bg, text, W // 2, int(H * text_y), size=84)
+    grain(bg).save(out_path, quality=92)
 
 
 def make(out_path, text, paths, text_y=0.57):
@@ -79,6 +111,12 @@ def make(out_path, text, paths, text_y=0.57):
 if __name__ == "__main__":
     args = sys.argv[3:]
     ty = 0.57
+    plain = False
+    if args and args[0] == "--plain":
+        plain = True
+        args.pop(0)
+        ty = 0.5
     if args and args[0].startswith("--y="):
         ty = float(args.pop(0)[4:])
-    make(sys.argv[1], sys.argv[2].replace("'", "\u2019"), args, ty)
+    text = sys.argv[2].replace("'", "\u2019")
+    (make_plain if plain else make)(sys.argv[1], text, args, ty)
