@@ -19,6 +19,6 @@ for i,(f,fx,fy) in enumerate(tiles):
 # vignette: black frame, soft inner edge
 m=Image.new("L",(W,H),255)
 ImageDraw.Draw(m).rounded_rectangle((70,60,W-70,H-60),radius=120,fill=0)
-m=m.filter(ImageFilter.GaussianBlur(70)).point(lambda v:int(v*0.85))
+m=m.filter(ImageFilter.GaussianBlur(70)).point(lambda v:int(v*0.55))
 out=Image.composite(Image.new("RGB",(W,H),"black"),out,m)
 out.save(os.path.join(here,"..","thumbnail.jpg"),quality=92)
