@@ -1,92 +1,97 @@
 [
 {
 "word": "In",
-"start": 0.02,
-"end": 0.46
+"start": 0.18,
+"end": 0.68
 },
 {
 "word": "nineteen",
-"start": 0.46,
-"end": 0.98
+"start": 0.68,
+"end": 1.14
+},
+{
+"word": "oh",
+"start": 1.14,
+"end": 1.6
 },
 {
 "word": "nine,",
-"start": 0.98,
-"end": 1.5
+"start": 1.6,
+"end": 2.06
 },
 {
 "word": "the",
-"start": 1.5,
-"end": 1.58
+"start": 2.06,
+"end": 2.14
 },
 {
 "word": "anthropologist",
-"start": 1.58,
-"end": 2.3
+"start": 2.14,
+"end": 2.72
 },
 {
 "word": "Arnold",
-"start": 2.3,
-"end": 2.78
+"start": 2.72,
+"end": 3.06
 },
 {
 "word": "van",
-"start": 2.78,
-"end": 3.08
+"start": 3.06,
+"end": 3.32
 },
 {
 "word": "Gennep",
-"start": 3.08,
-"end": 3.5
+"start": 3.32,
+"end": 3.9
 },
 {
 "word": "studied",
-"start": 3.5,
-"end": 4.34
+"start": 3.9,
+"end": 4.42
 },
 {
 "word": "rites",
-"start": 4.34,
-"end": 4.68
+"start": 4.42,
+"end": 4.72
 },
 {
 "word": "of",
-"start": 4.68,
-"end": 4.88
+"start": 4.72,
+"end": 4.94
 },
 {
 "word": "passage",
-"start": 4.88,
-"end": 5.24
+"start": 4.94,
+"end": 5.3
 },
 {
 "word": "in",
-"start": 5.24,
-"end": 5.46
+"start": 5.3,
+"end": 5.52
 },
 {
 "word": "cultures",
-"start": 5.46,
-"end": 5.82
+"start": 5.52,
+"end": 5.96
 },
 {
 "word": "all",
-"start": 5.82,
-"end": 6.24
+"start": 5.96,
+"end": 6.42
 },
 {
 "word": "over",
-"start": 6.24,
-"end": 6.5
+"start": 6.42,
+"end": 6.72
 },
 {
 "word": "the",
-"start": 6.5,
-"end": 6.62
+"start": 6.72,
+"end": 6.86
 },
 {
 "word": "world.",
-"start": 6.62,
-"end": 6.96
+"start": 6.86,
+"end": 7.18
 }
 ]
