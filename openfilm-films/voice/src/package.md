@@ -1,20 +1,20 @@
 # Package: video 16 "The Voice in Your Head Isn't You" (flow style; footage: the owner's 27 reels sent 2026-12-08; thumbnail: from the owner)
 
-## Chapters
+## Chapters (YouTube timestamps only; no chapter labels in the video)
 0:00 The voice
-0:44 A day with the voice
-1:46 Where the voice comes from
-3:10 The war
-4:46 The one who's listening
-5:55 How he stops obeying it
-7:25 The second chance
+0:43 A day with the voice
+1:44 Where the voice comes from
+3:07 The war
+4:42 The one who's listening
+5:36 How he stops obeying it
+6:48 The second chance
 
 ## Music (Kevin MacLeod, incompetech.com, licensed under Creative Commons: By Attribution 4.0, creativecommons.org/licenses/by/4.0/)
-- "Funky Chunk": 0:00-1:47
-- "Covert Affair": 1:45-4:47
-- "Smooth Lovin": 4:45-5:56
-- "Hackbeat": 5:54-7:26
-- "Bossa Antigua": 7:24-end
+- "Funky Chunk": 0:00-1:45
+- "Covert Affair": 1:43-4:43
+- "Smooth Lovin": 4:41-5:37
+- "Hackbeat": 5:35-6:49
+- "Bossa Antigua": 6:47-end
 Sound effects: Pixabay.
 
 ## Speech clips
