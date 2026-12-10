@@ -1,0 +1,42 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "man",
+"start": 0.1,
+"end": 0.32
+},
+{
+"word": "with",
+"start": 0.32,
+"end": 0.52
+},
+{
+"word": "integrity",
+"start": 0.52,
+"end": 0.98
+},
+{
+"word": "isn't",
+"start": 0.98,
+"end": 1.32
+},
+{
+"word": "a",
+"start": 1.32,
+"end": 1.42
+},
+{
+"word": "perfect",
+"start": 1.42,
+"end": 1.72
+},
+{
+"word": "man.",
+"start": 1.72,
+"end": 2.08
+}
+]

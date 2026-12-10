@@ -1,0 +1,67 @@
+[
+{
+"word": "And",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "one",
+"start": 0.16,
+"end": 0.44
+},
+{
+"word": "night,",
+"start": 0.44,
+"end": 0.7
+},
+{
+"word": "at",
+"start": 0.7,
+"end": 0.9
+},
+{
+"word": "the",
+"start": 0.9,
+"end": 1.02
+},
+{
+"word": "self-checkout,",
+"start": 1.02,
+"end": 2.02
+},
+{
+"word": "he",
+"start": 2.02,
+"end": 2.22
+},
+{
+"word": "notices",
+"start": 2.22,
+"end": 2.6
+},
+{
+"word": "an",
+"start": 2.6,
+"end": 2.92
+},
+{
+"word": "item",
+"start": 2.92,
+"end": 3.2
+},
+{
+"word": "that",
+"start": 3.2,
+"end": 3.44
+},
+{
+"word": "didn't",
+"start": 3.44,
+"end": 3.78
+},
+{
+"word": "scan.",
+"start": 3.78,
+"end": 4.08
+}
+]

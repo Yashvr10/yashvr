@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.24,
+"end": 0.7
+},
+{
+"word": "applause",
+"start": 0.7,
+"end": 1.02
+},
+{
+"word": "was",
+"start": 1.02,
+"end": 1.28
+},
+{
+"word": "giving",
+"start": 1.28,
+"end": 1.54
+},
+{
+"word": "him",
+"start": 1.54,
+"end": 1.74
+},
+{
+"word": "the",
+"start": 1.74,
+"end": 1.92
+},
+{
+"word": "feeling",
+"start": 1.92,
+"end": 2.3
+},
+{
+"word": "of",
+"start": 2.3,
+"end": 2.5
+},
+{
+"word": "progress",
+"start": 2.5,
+"end": 2.94
+},
+{
+"word": "without",
+"start": 2.94,
+"end": 3.62
+},
+{
+"word": "the",
+"start": 3.62,
+"end": 3.84
+},
+{
+"word": "progress.",
+"start": 3.84,
+"end": 4.26
+}
+]
