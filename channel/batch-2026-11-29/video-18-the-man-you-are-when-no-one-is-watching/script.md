@@ -13,14 +13,14 @@ Not used again: Seneca's watcher (video 11), Seneca generally (videos 1, 2, 11, 
 Sources:
 - Plato, Republic, Book II: the Ring of Gyges, told by Glaucon.
 - Melissa Bateson, Daniel Nettle and Gilbert Roberts, "Cues of being watched enhance cooperation in a real-world setting", Biology Letters (2006): a picture of eyes above an office honesty box brought in nearly three times as much money as a picture of flowers.
-- Urs Fischbacher and Franziska Föllmi-Heusi, "Lies in disguise", Journal of the European Economic Association (2013): people who rolled a die in private reported suspiciously many high numbers, yet most lied only a little, and some never lied at all.
+- Urs Fischbacher and Franziska Föllmi-Heusi, "Lies in disguise", Journal of the European Economic Association (2013): people who rolled a die in private (1-5 paid that amount, a six paid nothing) reported far too many fives and too few sixes, yet many lied only partly, and some never lied at all.
 - Daryl Bem, self-perception theory (1972): we learn who we are partly by watching our own behaviour, the way an outsider would.
 - Aristotle, Nicomachean Ethics, Book II: we become just by doing just acts, brave by doing brave acts.
 - "Integrity" comes from the Latin integer, whole or undivided.
 - "The true test of a man's character is what he does when no one is watching": often attributed to the coach John Wooden, though the exact origin is uncertain (so it's narrated as "often attributed").
 Data points and lists for charts and numbered cards:
 - [DATA] Ch 3, Bateson 2006: eyes vs flowers above the honesty box, nearly 3x the money (two bars; eyes icon vs flower icon).
-- [DATA] Ch 3, Fischbacher 2013: private die roll. Expected one in six for each number, but too many sixes and fives reported (a bar chart with the expected line).
+- [DATA] Ch 3, Fischbacher 2013: private die roll. Expected one in six for each number; fives far above the line, sixes below it (a six paid nothing). A bar chart with the expected line, and no exact figures.
 - [LIST] Ch 2: his two lives. Public: the posts, the handshake, the promise / Private: the snooze button, the skipped set, the small lie.
 - [LIST] Ch 6: the four steps. 1 keep the small promises, 2 do one thing nobody will ever know about, 3 stop announcing, 4 the camera test.
 
@@ -66,7 +66,7 @@ Modern psychology suggests he was partly right. In two thousand six, researchers
 
 Just a picture of eyes. That's how much being watched changes us.
 
-In another study, people rolled a die in private and reported the number themselves, and higher numbers paid more money. Far too many people reported sixes. But here's the twist. Most of them didn't lie as much as they could have. And some never lied at all, even when nobody could ever check.
+In another study, people rolled a die in private and reported the number themselves. The higher the number, the more they were paid, except a six, which paid nothing. Far too many people reported fives, the number that paid the most. But here's the twist. Most of them didn't lie as much as they could have. And some never lied at all, even when nobody could ever check.
 
 So some people really are the same man in the dark. Glaucon was only partly right.
 
