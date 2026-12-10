@@ -69,7 +69,8 @@ def make_plain(out_path, text, paths, text_y=0.5):
     ImageDraw.Draw(m).rounded_rectangle((70, 60, W - 70, H - 60), radius=120, fill=0)
     m = m.filter(ImageFilter.GaussianBlur(70)).point(lambda v: int(v * 0.5))
     bg = Image.composite(Image.new("RGB", (W, H), "black"), bg, m)
-    bg = glow_text(bg, text, W // 2, int(H * text_y), size=84)
+    if text.strip():  # an empty text means a picture-only thumbnail
+        bg = glow_text(bg, text, W // 2, int(H * text_y), size=84)
     grain(bg).save(out_path, quality=92)
 
 
