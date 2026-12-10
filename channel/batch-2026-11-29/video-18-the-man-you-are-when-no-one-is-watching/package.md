@@ -41,4 +41,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE (owner, 10 Dec:
 - Script APPROVED by the owner 10 Dec and sent to OpenFilm. Narration only, flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
 - Clips: 38 sent by the owner 10 Dec (owner-clips.txt); "use clips wherever they fit"; stock footage for the marathon finish.
 - Thumbnail: APPROVED 10 Dec ("Use it"): thumbnail.jpg, triple split of theatre / drummer (middle) / phone note, no added text, lighter shadow.
-- Delivered by OpenFilm 10 Dec (8:57). SCHEDULED via Metricool for 11 Dec 00:15 IST (post 462849399), AI box OFF. Unused clips: 3 photo posts and 2 login-locked reels.
+- PUBLISHED 11 Dec 00:16 IST: https://youtu.be/ENZNmRcDJ5E (Metricool post 462849399, 8:57), AI box OFF. Unused clips: 3 photo posts and 2 login-locked reels.
