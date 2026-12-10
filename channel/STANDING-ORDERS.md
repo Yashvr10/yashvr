@@ -50,3 +50,4 @@
   - moody, low lighting and light grain.
   The owner gives the text; if they don't, propose 2-4 words.
   CLARIFIED (owner, 9 Dec: "Just copy text and lighting keep the image same"): copy ONLY the reference's lighting (dim, muted, warm, light grain, soft dark edges) and its glowing white serif text. Keep the picture layout the owner asks for (e.g. edge-to-edge triple split). No inset and no top bar. Use make_thumb.py --plain. Text goes in the MIDDLE of the screen (default --y=0.5; owner, 9 Dec: "Make the text in the middle of screen").
+- AI-CONTENT BOX OFF (owner, 10 Dec 2026: "Don't tick the ai box from now on"). Metricool YouTube uploads use isAiGeneratedContent: false from now on. This replaces the earlier "isAiGeneratedContent true" setting. All other upload settings are unchanged (public, EDUCATION, madeForKids false).
