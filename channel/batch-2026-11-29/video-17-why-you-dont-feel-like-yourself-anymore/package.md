@@ -43,3 +43,4 @@ why dont i feel like myself, not feeling like myself, i dont feel like myself an
 - Script APPROVED by the owner 9 Dec and sent to OpenFilm. Narration only (no speech clips). Flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
 - Thumbnail: APPROVED 9 Dec ("Use this one"): thumbnail.jpg, True Detective / Fight Club / Taxi Driver stills, house lighting, "Not Me Anymore" centred. Do NOT use thumbnail-rejected-v1.jpg or thumbnail-rejected-v2.jpg.
 - DELIVERED by OpenFilm 9 Dec (9:02, narration only, flow style). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/yourself/video/why-you-dont-feel-like-yourself-anymore-720p.mp4
+- SCHEDULED via Metricool 10 Dec 09:25 IST for 09:50 IST (post 461841529, uuid -5955497394421805077), public, EDUCATION, AI-content declared. (The delivery came in at night on 9 Dec; a worker restart delayed the upload to the morning.)
