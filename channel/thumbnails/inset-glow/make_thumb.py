@@ -10,7 +10,7 @@ The look:
   * Low, moody lighting overall plus light film grain.
 
 Usage:
-  python3 make_thumb.py OUT.jpg "Text" [--plain] [--y=0.57] img1[:focusx] img2[:focusx] [img3[:focusx]]
+  python3 make_thumb.py OUT.jpg "Text" [--plain] [--shadow=1.0] [--y=0.57] img1[:focusx] img2[:focusx] [img3[:focusx]]
 --y is the text's vertical position on the inset (0.57 = as in the reference); move it
 to keep a face clear.
 --plain (the DEFAULT for the owner since 9 Dec): keep the picture layout, copy only the
@@ -61,13 +61,16 @@ def grain(bg):
     return Image.blend(bg, noise, 0.06)
 
 
+SHADOW = 1.0  # 1.0 = house default; lower = lighter shadow (set with --shadow=)
+
+
 def make_plain(out_path, text, paths, text_y=0.5):
     """Owner's preferred variant (9 Dec): keep the picture layout as it is (edge-to-edge
     split, no inset, no bar) and copy only the reference's LIGHTING and TEXT."""
-    bg = grade(split(paths, W, H), 0.72, 0.62)
+    bg = grade(split(paths, W, H), 1 - 0.28 * SHADOW, 0.62)
     m = Image.new("L", (W, H), 255)
     ImageDraw.Draw(m).rounded_rectangle((70, 60, W - 70, H - 60), radius=120, fill=0)
-    m = m.filter(ImageFilter.GaussianBlur(70)).point(lambda v: int(v * 0.5))
+    m = m.filter(ImageFilter.GaussianBlur(70)).point(lambda v: int(v * 0.5 * SHADOW))
     bg = Image.composite(Image.new("RGB", (W, H), "black"), bg, m)
     if text.strip():  # an empty text means a picture-only thumbnail
         bg = glow_text(bg, text, W // 2, int(H * text_y), size=84)
@@ -117,6 +120,8 @@ if __name__ == "__main__":
         plain = True
         args.pop(0)
         ty = 0.5
+    if args and args[0].startswith("--shadow="):
+        SHADOW = float(args.pop(0)[9:])
     if args and args[0].startswith("--y="):
         ty = float(args.pop(0)[4:])
     text = sys.argv[2].replace("'", "\u2019")
