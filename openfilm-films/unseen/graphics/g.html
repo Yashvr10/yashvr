@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Video 17 data graphics (flow style: clean 3D-look objects on a studio floor, caption-font labels).
+<!-- Video 18 data graphics (flow style: clean 3D-look objects on a studio floor, caption-font labels).
      g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
 <html><head><meta charset="utf-8">
 <style>
@@ -49,17 +49,25 @@ let draw;
 // ---------- bar charts: two bars growing, numbers / names under them ----------
 function bars(spec) {
   studio(0xe9e9eb, 0xdedee1);
-  C.position.set(0, 5, 21); C.lookAt(0, 2.6, 0);
-  const B = spec.bars.map((b, i) => { const m = box(2.4, 1, 2.4, b.col); m.position.x = (i - (spec.bars.length - 1) / 2) * 4.2; S.add(m);
+  const bw = spec.w || 2.4, gap = spec.gap || 4.2, cz = spec.z || 21;
+  C.position.set(0, 5, cz); C.lookAt(0, 2.6, 0);
+  const B = spec.bars.map((b, i) => { const m = box(bw, 1, bw, b.col); m.position.x = (i - (spec.bars.length - 1) / 2) * gap; S.add(m);
     return {m, b, top: label(b.top), name: label(b.name, "s")}; });
   const title = label(spec.title); title.style.color = "#111";
+  let line = null, lineLab = null;
+  if (spec.line) { const L = spec.bars.length * gap + 0.6;
+    line = new THREE.Mesh(new THREE.BoxGeometry(L, 0.1, 0.1), new THREE.MeshStandardMaterial({color: 0x111111, roughness: .5}));
+    line.geometry.translate(L / 2, 0, 0); line.position.set(-L / 2, spec.line.h, bw / 2 + 0.1); S.add(line);
+    lineLab = label(spec.line.text, "s"); lineLab.style.color = "#111"; }
   draw = t => {
-    C.position.set(0.6 * Math.sin(t * 0.25), 5 + 0.06 * t, 21 - 0.45 * t); C.lookAt(0, 2.6, 0);
+    C.position.set(0.6 * Math.sin(t * 0.25), 5 + 0.06 * t, cz - 0.45 * t); C.lookAt(0, 2.6, 0);
+    const st = spec.step || 0.35;
     B.forEach(({m, b, top, name}, i) => {
-      const g = ease((t - 0.25 - i * 0.35) / 1.3), h = Math.max(0.02, b.h * g);
-      m.scale.y = h; place(top, new THREE.Vector3(m.position.x, h + 0.95, 0), 84, clamp((t - 0.6 - i * 0.35) * 3));
-      place(name, new THREE.Vector3(m.position.x, 0.05, 2.6), 0, clamp((t - 0.2 - i * 0.35) * 3));
+      const g = ease((t - 0.25 - i * st) / 1.3), h = Math.max(0.02, b.h * g);
+      m.scale.y = h; place(top, new THREE.Vector3(m.position.x, h + 0.95, 0), spec.topSize || 84, clamp((t - 0.6 - i * st) * 3));
+      place(name, new THREE.Vector3(m.position.x, 0.05, bw / 2 + 1.4), spec.nameSize || 0, clamp((t - 0.2 - i * st) * 3));
     });
+    if (line) { const g = ease((t - spec.line.at) / 0.6); line.scale.x = Math.max(0.001, g); place(lineLab, new THREE.Vector3(spec.line.lx, spec.line.h + 1.3, 0), 0, clamp((t - spec.line.at - 0.3) * 3)); }
     title.style.left = "960px"; title.style.top = "120px"; title.style.fontSize = "64px"; title.style.opacity = clamp(t * 4);
     
   };
@@ -109,14 +117,13 @@ function heads() {
     Object.assign(tag.style, {left: "960px", top: "190px", opacity: clamp((t - 2.6) * 3)});
   };
 }
-if (G === "history") grouped({title: "how much you change in ten years", series: [
-  {name: "the last ten years", col: 0x3fc8e6}, {name: "the next ten (expected)", col: 0xF6FD00}],
-  groups: [{name: "teens", h: [4.2, 1.6]}, {name: "20s-30s", h: [3.6, 1.3]}, {name: "40s-50s", h: [3.0, 1.0]}, {name: "60s+", h: [2.5, 0.8]}]});
-if (G === "future") heads();
-if (G === "moral") bars({title: "what makes someone still the same person", bars: [
-  {h: 0.9, col: 0xd6d6da, top: "", name: "tastes & hobbies"},
-  {h: 2.0, col: 0x3fc8e6, top: "", name: "memories"},
-  {h: 4.8, col: 0xe0281f, top: "most", name: "moral character"}]});
+if (G === "eyes") bars({title: "money in the honesty box", bars: [
+  {h: 1.5, col: 0xd6d6da, top: "1x", name: '<svg width="48" height="48" viewBox="0 0 48 48" style="vertical-align:-12px;margin-right:12px"><g fill="#f29ac0" stroke="#111" stroke-width="3"><circle cx="24" cy="10" r="8"/><circle cx="38" cy="22" r="8"/><circle cx="32" cy="38" r="8"/><circle cx="16" cy="38" r="8"/><circle cx="10" cy="22" r="8"/></g><circle cx="24" cy="26" r="7" fill="#F6FD00" stroke="#111" stroke-width="3"/></svg>flowers'},
+  {h: 4.2, col: 0xF6FD00, top: "nearly 3x", name: '<svg width="64" height="40" viewBox="0 0 64 40" style="vertical-align:-8px;margin-right:12px"><path d="M2 20C14 3 50 3 62 20C50 37 14 37 2 20Z" fill="#fff" stroke="#111" stroke-width="4"/><circle cx="32" cy="20" r="10" fill="#111"/></svg>eyes'}], step: 0.9});
+if (G === "dice") bars({title: "the number people reported, rolling in private", w: 1.6, gap: 2.3, z: 22, nameSize: 64, step: 0.18,
+  line: {h: 1.6, at: 1.9, lx: -3.5, text: "if everyone told the truth: 1 in 6"},
+  bars: [{h: 0.7, col: 0xd6d6da, top: "", name: "1"}, {h: 0.9, col: 0xd6d6da, top: "", name: "2"}, {h: 1.2, col: 0xd6d6da, top: "", name: "3"},
+         {h: 1.5, col: 0xd6d6da, top: "", name: "4"}, {h: 2.6, col: 0x3fc8e6, top: "", name: "5"}, {h: 3.4, col: 0xF6FD00, top: "", name: "6"}]});
 window.setT = t => { draw(t); R.render(S, C); return true; };
 window.ready = true;
 </script></body></html>

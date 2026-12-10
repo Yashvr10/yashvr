@@ -1,10 +1,10 @@
-// Renders the video 17 data graphics from g.html, frame by frame, to <out>/<id>.mp4 (1920x1080, 30 fps, no audio).
+// Renders the video 18 data graphics from g.html, frame by frame, to <out>/<id>.mp4 (1920x1080, 30 fps, no audio).
 //   node render.mjs OUT_DIR [id ...] [--still]     (--still: one PNG at t=3 s for a quick look)
 import { createRequire } from "module"; const { chromium } = createRequire(import.meta.url)("playwright");
 import http from "http"; import fs from "fs"; import path from "path"; import { spawn } from "child_process";
 const HERE = path.dirname(new URL(import.meta.url).pathname);
 const args = process.argv.slice(2), OUT = args[0], still = args.includes("--still");
-const LEN = {history: 4.8, future: 4.6, moral: 4.4};
+const LEN = {eyes: 4.8, dice: 5.0};
 const ids = args.slice(1).filter(a => !a.startsWith("--")); const todo = ids.length ? ids : Object.keys(LEN);
 fs.mkdirSync(OUT, {recursive: true});
 const srv = http.createServer((q, r) => { const f = path.join(HERE, decodeURIComponent(q.url.split("?")[0]));
