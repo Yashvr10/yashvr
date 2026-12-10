@@ -7,7 +7,7 @@
   wait for my permission from now on for every video").
   - Route: Metricool (brand 8442588), createScheduledPost, a few minutes ahead.
   - File: the best public copy OpenFilm provides (1080p if linked, else 720p).
-  - Settings: public, category EDUCATION, madeForKids false, isAiGeneratedContent true (generated voice).
+  - Settings: public, category EDUCATION, madeForKids false, isAiGeneratedContent false (owner, 10 Dec: "Don't tick the ai box"; was true).
   - Title / description / tags: from the video's package.md. Paste OpenFilm's music (CC BY) and
     art credits into the description; final chapter timestamps from OpenFilm.
   - Thumbnail: WAIT for the owner's thumbnail before uploading (owner, 1 Dec 2026: "just wait for
