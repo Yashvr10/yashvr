@@ -1,5 +1,6 @@
-# The owner's clips for video 17 "Why You Don't Feel Like Yourself Anymore" (reels sent 2026-12-09, numbered in the
-# order of src/reels.txt; 02 is age-restricted and not downloadable). No speech clips (owner rule from video 17 on).
+# The owner's clips for video 18 "The Man You Are When No One Is Watching" (sent 2026-12-10, numbered in the order of
+# src/reels.txt; 05, 08 and 10 are photo posts, not used; 39-41 are Mixkit stock clips: 39 a medal held up (45912),
+# 40 a jogger catching his breath (723), 41 a runner's silhouette (608)). No speech clips (owner rule from video 17 on).
 # Each clip: its picture area (cropdetect, area.json), cropped to 16:9 (centred, or top-aligned where captions sit low),
 # and the stretches to keep. Burned-in captions, watermarks and titles are cropped away or cut out (owner rules,
 # 2026-12-01). Every clip is shown with rounded corners, inset in the frame on a dark ground (as on videos 15 and 16).
@@ -11,6 +12,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "01": ("820:461:200:417", None),                        # "@DrClownPhD" watermark bottom left
+ "21": ("1000:562:140:30", None),                        # F1 logo and "BELGIUM 2011" along the bottom
+ "25": (None, [(0, 13.8), (15.5, 23.9), (25.2, 31.9), (36.4, None)]),  # small pillarboxed inserts
+ "27": ("760:428:10:600", None),                          # "M+" channel logo top right
+ "31": ("1000:562:40:640", None),                        # meme caption along the top
+ "32": (None, [(0, 5.9)]),                               # meme caption "Me who already" from 6 s
+ "35": ("1000:562:40:692", None),                        # meme caption along the top
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions

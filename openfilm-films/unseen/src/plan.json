@@ -1,0 +1,2374 @@
+{
+"fps": 30,
+"end": 537.508,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "the checkout",
+"at": 0.5,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "cbf25fcd067",
+"text": "Picture a man at a self-checkout, late at night.",
+"scene": "checkout",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "cebcf284d13",
+"text": "He scans his things, bags them, and pays.",
+"scene": "checkout",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 4.218,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "cfb9e69ab9e",
+"text": "Then, halfway to the door, he notices it.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.246,
+"len": 2.76
+},
+{
+"kind": "line",
+"id": "c98327ecb51",
+"text": "The last item never scanned.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.226,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "cfb35c55d3d",
+"text": "It's sitting in his bag.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 12.678,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c25e64ad15c",
+"text": "Nobody saw.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 15.058,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "c76906a04a6",
+"text": "The cashier's gone home.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 16.622,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "cd44ec47280",
+"text": "The camera's pointed somewhere else.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 18.81,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c5052f6ea9f",
+"text": "Nobody will ever know.",
+"scene": "unscanned",
+"acc": "nobody will ever know",
+"data": null,
+"chap": 1,
+"at": 21.454,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c13963b3166",
+"text": "It's a small thing.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 24.14,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c36076ea422",
+"text": "Pocket change.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 26.232,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "cd5420d6ae8",
+"text": "He keeps walking.",
+"scene": "unscanned",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 28.156,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c84f48ada1b",
+"text": "And that's not really the story.",
+"scene": "window",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 30.674,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "ca1df54914e",
+"text": "Most people would never steal on purpose.",
+"scene": "window",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 33.294,
+"len": 2.52
+},
+{
+"kind": "line",
+"id": "cae7313aed4",
+"text": "But this tiny moment is a window into something bigger.",
+"scene": "window",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 36.034,
+"len": 3.528
+},
+{
+"kind": "line",
+"id": "c54e58f0bfd",
+"text": "Because the version of him at that door is the same version that shows up everywhere nobody's looking.",
+"scene": "window",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 39.782,
+"len": 6.48
+},
+{
+"kind": "line",
+"id": "c78644e028b",
+"text": "So here's the question.",
+"scene": "question",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 46.812,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c8f1b6c6627",
+"text": "Who is he when no one is watching?",
+"scene": "question",
+"acc": "who is he when no one is watching",
+"data": null,
+"chap": 1,
+"at": 49.144,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "cab500055de",
+"text": "And does it even matter, if no one ever finds out?",
+"scene": "question",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 51.764,
+"len": 3.288
+},
+{
+"kind": "part",
+"num": 2,
+"title": "two lives",
+"at": 55.602,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c4f1db4689e",
+"text": "From the outside, our man has a good life.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 55.602,
+"len": 2.88
+},
+{
+"kind": "list",
+"title": "Life 1.",
+"sub": "the one everyone sees",
+"at": 55.602,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "ca94535bd87",
+"text": "He's the one people trust.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 59.032,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "cb33bed18b5",
+"text": "Firm handshake.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 61.484,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c2ad8ce0348",
+"text": "Good at his job.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 63.384,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c4a670544e9",
+"text": "He posts his early-morning gym photos.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 65.476,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "c98a8e957cf",
+"text": "He tells everyone about the business he's going to start and the book he's going to write.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 68.36,
+"len": 5.856
+},
+{
+"kind": "line",
+"id": "c2e5011743a",
+"text": "Everybody thinks he's disciplined.",
+"scene": "public",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 74.436,
+"len": 2.52
+},
+{
+"kind": "line",
+"id": "c2716be08a1",
+"text": "But there's a second life, and it only happens in private.",
+"scene": "private",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 77.506,
+"len": 3.792
+},
+{
+"kind": "list",
+"title": "Life 2.",
+"sub": "the one nobody sees",
+"at": 77.506,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "ca29e27cfa3",
+"text": "When the trainer walks away, he skips the last set.",
+"scene": "private",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 81.848,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "c37ec6ad8bb",
+"text": "He tells himself he'll wake up at six, and the snooze button wins almost every morning.",
+"scene": "private",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 85.404,
+"len": 5.616
+},
+{
+"kind": "line",
+"id": "c6d342cdff9",
+"text": "He says he's working late, and he spends two hours scrolling.",
+"scene": "private",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 91.24,
+"len": 3.864
+},
+{
+"kind": "line",
+"id": "c6f62d3e3ee",
+"text": "He makes small promises to himself every day, and quietly breaks most of them.",
+"scene": "private",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 95.324,
+"len": 5.184
+},
+{
+"kind": "line",
+"id": "c19474049ed",
+"text": "Nothing dramatic.",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 101.058,
+"len": 1.776
+},
+{
+"kind": "line",
+"id": "c6095e55321",
+"text": "No scandal.",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 103.054,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c64738bb664",
+"text": "Just a steady gap between the man everyone sees and the man who's alone in the room.",
+"scene": "gap",
+"acc": "a steady gap",
+"data": null,
+"chap": 2,
+"at": 104.882,
+"len": 5.28
+},
+{
+"kind": "line",
+"id": "c2188ffba78",
+"text": "And he's sure that gap doesn't matter.",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 110.712,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "cb0e531c34a",
+"text": "Because what counts is what people see, right?",
+"scene": "gap",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 113.308,
+"len": 3.024
+},
+{
+"kind": "part",
+"num": 3,
+"title": "the ring",
+"at": 116.882,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c31c3e99610",
+"text": "That exact question is one of the oldest in philosophy.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 116.882,
+"len": 3.72
+},
+{
+"kind": "line",
+"id": "c895a2757d6",
+"text": "In Plato's Republic, written almost two and a half thousand years ago, a character named Glaucon tells the story of a shepherd called Gyges.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 121.152,
+"len": 8.808
+},
+{
+"kind": "line",
+"id": "cf1fc1ad110",
+"text": "Gyges finds a gold ring, and when he turns it on his finger, he becomes invisible.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 130.18,
+"len": 5.328
+},
+{
+"kind": "line",
+"id": "c1a7f2040e0",
+"text": "No one can see him.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 135.728,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "cb6224c5f87",
+"text": "No one can ever catch him.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 137.868,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c4be01d1c9b",
+"text": "So what does he do?",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 140.602,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "ca5b64ec788",
+"text": "He uses it to take everything he wants.",
+"scene": "ring",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 142.67,
+"len": 2.688
+},
+{
+"kind": "line",
+"id": "cd8e2312a38",
+"text": "Glaucon's challenge is brutal.",
+"scene": "fear",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 145.908,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "cbb6e54674f",
+"text": "He says anyone with that ring would do the same.",
+"scene": "fear",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 148.528,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c4b3f7adb19",
+"text": "People are only good because they're afraid of getting caught.",
+"scene": "fear",
+"acc": "afraid of getting caught",
+"data": null,
+"chap": 3,
+"at": 152.012,
+"len": 4.272
+},
+{
+"kind": "line",
+"id": "c91643e0925",
+"text": "Modern psychology suggests he was partly right.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 156.834,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "cba55b562c6",
+"text": "In two thousand six, researchers at Newcastle University ran a quiet experiment in an office kitchen.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 160.222,
+"len": 6.84
+},
+{
+"kind": "line",
+"id": "c136ffa54e9",
+"text": "There was an honesty box for coffee and tea.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 167.282,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c1528b45826",
+"text": "Some weeks, they put a picture of flowers above it.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 170.31,
+"len": 3.312
+},
+{
+"kind": "line",
+"id": "ce3fe3cbcd6",
+"text": "Other weeks, a picture of a pair of eyes.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 173.842,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "c9fd20588e6",
+"text": "When the eyes were there, people paid nearly three times as much.",
+"scene": "eyes",
+"acc": "nearly three times as much",
+"data": "eyes",
+"chap": 3,
+"at": 176.726,
+"len": 4.296
+},
+{
+"kind": "line",
+"id": "c472a75af58",
+"text": "Just a picture of eyes.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 181.572,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c331a2efa35",
+"text": "That's how much being watched changes us.",
+"scene": "eyes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 183.832,
+"len": 2.856
+},
+{
+"kind": "line",
+"id": "c7fa7658e4d",
+"text": "In another study, people rolled a die in private and reported the number themselves.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 187.238,
+"len": 5.304
+},
+{
+"kind": "line",
+"id": "c20af6aa4ed",
+"text": "The higher the number, the more they were paid, except a six, which paid nothing.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 192.762,
+"len": 5.328
+},
+{
+"kind": "line",
+"id": "c59668dd0b7",
+"text": "Far too many people reported fives, the number that paid the most.",
+"scene": "dice",
+"acc": null,
+"data": "dice",
+"chap": 3,
+"at": 198.31,
+"len": 4.248
+},
+{
+"kind": "line",
+"id": "cab16276b0a",
+"text": "But here's the twist.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 202.778,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "ccd4d80851b",
+"text": "Most of them didn't lie as much as they could have.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 204.99,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c47b681176c",
+"text": "And some never lied at all, even when nobody could ever check.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 208.594,
+"len": 4.056
+},
+{
+"kind": "line",
+"id": "c6b99cc96a0",
+"text": "So some people really are the same man in the dark.",
+"scene": "dice",
+"acc": "same man in the dark",
+"data": null,
+"chap": 3,
+"at": 213.2,
+"len": 3.24
+},
+{
+"kind": "line",
+"id": "ccd10e63870",
+"text": "Glaucon was only partly right.",
+"scene": "dice",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 216.66,
+"len": 2.304
+},
+{
+"kind": "part",
+"num": 4,
+"title": "race day",
+"at": 219.514,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c5fb398ba67",
+"text": "Our man has never thought of himself as dishonest.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 219.514,
+"len": 3.36
+},
+{
+"kind": "line",
+"id": "c662214dbaa",
+"text": "He'd never steal.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 223.094,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c7a7ccb8478",
+"text": "He'd never cheat anyone.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 225.186,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "ce4474d65d1",
+"text": "But one day, the private gap catches up with him.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 227.518,
+"len": 3.312
+},
+{
+"kind": "line",
+"id": "cec6a0775f1",
+"text": "At a dinner with friends, he announces he's running a marathon in six months.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 231.38,
+"len": 4.752
+},
+{
+"kind": "line",
+"id": "cdfc58aab70",
+"text": "Everyone cheers.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 236.352,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "cbaca39a2e5",
+"text": "He posts it that night.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 238.516,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c05c731830d",
+"text": "Hundreds of likes.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 240.728,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cb52a04d9b7",
+"text": "He feels like he's already halfway there.",
+"scene": "announce",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 242.964,
+"len": 2.784
+},
+{
+"kind": "line",
+"id": "cb1a3cda342",
+"text": "Then the private part begins.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 246.298,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c7054e9c18f",
+"text": "The training runs that nobody sees.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 248.798,
+"len": 2.448
+},
+{
+"kind": "line",
+"id": "ccf4e6a3623",
+"text": "Cold mornings.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 251.466,
+"len": 1.776
+},
+{
+"kind": "line",
+"id": "c3601e0406e",
+"text": "Rain.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 253.462,
+"len": 1.32
+},
+{
+"kind": "line",
+"id": "c1d7e0a2e3a",
+"text": "And alone, without an audience, the old pattern takes over.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 255.002,
+"len": 3.96
+},
+{
+"kind": "line",
+"id": "c9bd8ace1c9",
+"text": "He'll run tomorrow.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 259.182,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "ceeb756543b",
+"text": "He'll make up for it this weekend.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 261.37,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c6625a0a032",
+"text": "He posts the one good run, and quietly skips the three bad ones.",
+"scene": "training",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 263.942,
+"len": 4.08
+},
+{
+"kind": "line",
+"id": "cb5a8a22d37",
+"text": "Race day comes.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 268.572,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c48b7b8502a",
+"text": "The crowd is there.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 270.64,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "cf230cc64fd",
+"text": "The photos are there.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 272.852,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "ca73f674d5a",
+"text": "And at kilometre twelve, his legs simply stop.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 275.04,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c97bc00e64d",
+"text": "Because the race wasn't decided that morning.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 278.428,
+"len": 3.216
+},
+{
+"kind": "line",
+"id": "ce6a1c02016",
+"text": "It was decided on a hundred mornings when nobody was watching.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 281.864,
+"len": 4.008
+},
+{
+"kind": "line",
+"id": "c8adcca0638",
+"text": "He walks off the course.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 286.422,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c3c3328ccf0",
+"text": "And the worst part isn't the people who saw.",
+"scene": "trainhome",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 288.706,
+"len": 2.904
+},
+{
+"kind": "line",
+"id": "c257f27a7ae",
+"text": "It's what he hears inside on the train home.",
+"scene": "trainhome",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 291.83,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c0901d0cd59",
+"text": "You knew this would happen.",
+"scene": "trainhome",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 294.882,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c6394bbe94e",
+"text": "You always knew.",
+"scene": "trainhome",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 297.334,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "cf7f9ca943a",
+"text": "He'd fooled everyone.",
+"scene": "trainhome",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 299.876,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c0e934c2db8",
+"text": "Except the one person who was there for every skipped run.",
+"scene": "trainhome",
+"acc": "except the one person",
+"data": null,
+"chap": 4,
+"at": 302.256,
+"len": 3.528
+},
+{
+"kind": "part",
+"num": 5,
+"title": "the one witness",
+"at": 306.334,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c79ecb6f765",
+"text": "That's what he'd missed all along.",
+"scene": "witness",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 306.334,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c0919db9eba",
+"text": "There's never really no one watching.",
+"scene": "witness",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 308.93,
+"len": 2.616
+},
+{
+"kind": "line",
+"id": "c12980b6f28",
+"text": "There's always one witness.",
+"scene": "witness",
+"acc": "always one witness",
+"data": null,
+"chap": 5,
+"at": 311.766,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c7c365df92b",
+"text": "The psychologist Daryl Bem described something strange about how we know ourselves.",
+"scene": "bem",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 314.476,
+"len": 5.472
+},
+{
+"kind": "line",
+"id": "ca27d12a906",
+"text": "We like to think we just know who we are.",
+"scene": "bem",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 320.168,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c2698d508af",
+"text": "But Bem argued that, in large part, we learn who we are the same way other people do.",
+"scene": "bem",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 323.124,
+"len": 5.4
+},
+{
+"kind": "line",
+"id": "ce93d0e857f",
+"text": "By watching what we do.",
+"scene": "bem",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 328.744,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "ca3e653ce6b",
+"text": "Every time our man snoozed the alarm, someone was watching and taking notes.",
+"scene": "notes",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 331.334,
+"len": 5.016
+},
+{
+"kind": "line",
+"id": "c26e114f010",
+"text": "Him.",
+"scene": "notes",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 336.57,
+"len": 1.272
+},
+{
+"kind": "line",
+"id": "c1286824d8a",
+"text": "And slowly, morning after morning, he taught himself a lesson.",
+"scene": "notes",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 338.062,
+"len": 4.152
+},
+{
+"kind": "line",
+"id": "cc7ca0b7a9c",
+"text": "I'm someone who says things and doesn't do them.",
+"scene": "notes",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 342.434,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "c74726eeeda",
+"text": "That's why the private gap matters so much.",
+"scene": "always",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 346.104,
+"len": 2.904
+},
+{
+"kind": "line",
+"id": "c2c3b487095",
+"text": "Not because someone might find out.",
+"scene": "always",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 349.228,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "cae1e3d6e7a",
+"text": "Because you always find out.",
+"scene": "always",
+"acc": "you always find out",
+"data": null,
+"chap": 5,
+"at": 351.92,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "cdafef2ef06",
+"text": "Aristotle said the same thing over two thousand years ago.",
+"scene": "aristotle",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 354.51,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "c3e743e1a2d",
+"text": "We become just by doing just acts.",
+"scene": "aristotle",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 358.57,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "ca647be4b01",
+"text": "We become brave by doing brave acts.",
+"scene": "aristotle",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 361.214,
+"len": 2.544
+},
+{
+"kind": "line",
+"id": "c07d7ecbb28",
+"text": "Character isn't something you have.",
+"scene": "aristotle",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 363.978,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "ce83d24b5c3",
+"text": "It's something you build, one choice at a time, and most of those choices happen when nobody's around.",
+"scene": "aristotle",
+"acc": "something you build",
+"data": null,
+"chap": 5,
+"at": 366.574,
+"len": 6.432
+},
+{
+"kind": "line",
+"id": "c983984b820",
+"text": "There's a line, often attributed to the basketball coach John Wooden.",
+"scene": "wooden",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 373.556,
+"len": 4.56
+},
+{
+"kind": "line",
+"id": "c460e0b6c99",
+"text": "The true test of a man's character is what he does when no one is watching.",
+"scene": "wooden",
+"acc": "when no one is watching",
+"data": null,
+"chap": 5,
+"at": 378.336,
+"len": 4.704
+},
+{
+"kind": "line",
+"id": "c60815ebd2e",
+"text": "Even the word integrity says it.",
+"scene": "integrity",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 383.59,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c53c7ea1d28",
+"text": "It comes from the Latin integer.",
+"scene": "integrity",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 386.21,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c1cffb95e80",
+"text": "Whole.",
+"scene": "integrity",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 388.758,
+"len": 1.104
+},
+{
+"kind": "line",
+"id": "c9cbdbe9a3c",
+"text": "Undivided.",
+"scene": "integrity",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 390.082,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c0b71dd6b4c",
+"text": "A man with integrity isn't a perfect man.",
+"scene": "integrity",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 391.958,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "c62045ca8f8",
+"text": "He's one man, not two.",
+"scene": "integrity",
+"acc": "one man, not two",
+"data": null,
+"chap": 5,
+"at": 394.842,
+"len": 2.016
+},
+{
+"kind": "part",
+"num": 6,
+"title": "closing the gap",
+"at": 397.408,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c897c8342c7",
+"text": "So he decides to close the gap, and he starts doing four things.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 397.408,
+"len": 4.176
+},
+{
+"kind": "line",
+"id": "c1d6e0f1374",
+"text": "First, he keeps the small promises.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 402.134,
+"len": 2.424
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "keep the small promises",
+"at": 402.134,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c6868628055",
+"text": "Not giant goals.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 404.778,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c967490a796",
+"text": "Tiny ones.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 406.822,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c66c195fe84",
+"text": "If he says he'll get up at six, he gets up at six.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 408.65,
+"len": 3.048
+},
+{
+"kind": "line",
+"id": "c03ed40d098",
+"text": "If he says ten pages, he reads ten pages.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 411.918,
+"len": 2.64
+},
+{
+"kind": "line",
+"id": "ccfc08fd841",
+"text": "Every kept promise is evidence.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 414.778,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c1fc36a1d7d",
+"text": "And slowly, he starts to trust himself again.",
+"scene": "promises",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 417.374,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "cc0a6abbfd2",
+"text": "Second, he does one thing every day that nobody will ever know about.",
+"scene": "secret",
+"acc": "nobody will ever know",
+"data": null,
+"chap": 6,
+"at": 421.044,
+"len": 4.488
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "do one thing nobody will know",
+"at": 421.044,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cb46aa82190",
+"text": "An extra rep.",
+"scene": "secret",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 425.752,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "cf5d22c2f3a",
+"text": "A kind word to someone who can't repay it.",
+"scene": "secret",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 427.844,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c464d6f70cc",
+"text": "Ten minutes of work no one asked for.",
+"scene": "secret",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 430.896,
+"len": 2.52
+},
+{
+"kind": "line",
+"id": "c55e53bcfe4",
+"text": "Not for credit.",
+"scene": "secret",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 433.636,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c909d3b9fe5",
+"text": "Just to practise being the same man in the dark.",
+"scene": "secret",
+"acc": "same man in the dark",
+"data": null,
+"chap": 6,
+"at": 435.536,
+"len": 3.24
+},
+{
+"kind": "line",
+"id": "c381be8259a",
+"text": "Third, he stops announcing.",
+"scene": "announcing",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 439.326,
+"len": 1.968
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "stop announcing",
+"at": 439.326,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "caecf48e325",
+"text": "No more posting the plan before doing the work.",
+"scene": "announcing",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 441.514,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c703930030c",
+"text": "The applause was giving him the feeling of progress without the progress.",
+"scene": "announcing",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 444.998,
+"len": 4.992
+},
+{
+"kind": "line",
+"id": "c7166b1163b",
+"text": "Now he lets the results speak, if they ever need to speak at all.",
+"scene": "announcing",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 450.21,
+"len": 4.2
+},
+{
+"kind": "line",
+"id": "c42baf6f196",
+"text": "And fourth, he uses the camera test.",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 454.96,
+"len": 2.424
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "the camera test",
+"at": 454.96,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c89c91f38ae",
+"text": "When he's alone and tempted, he asks himself one question.",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 457.604,
+"len": 3.624
+},
+{
+"kind": "line",
+"id": "c865bd31f59",
+"text": "What would I do if this moment were being filmed?",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 461.448,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "cf415e6ab84",
+"text": "Then he does that.",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 465.004,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c81ff825500",
+"text": "Because it is being filmed.",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 467.168,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c5b2d398147",
+"text": "In his own mind.",
+"scene": "camera",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 469.476,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cb232494a3a",
+"text": "And he's the one who has to watch it back.",
+"scene": "camera",
+"acc": "has to watch it back",
+"data": null,
+"chap": 6,
+"at": 471.496,
+"len": 2.664
+},
+{
+"kind": "part",
+"num": 7,
+"title": "the same man",
+"at": 474.71,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c3e2ac3164f",
+"text": "A year later, it's dark and freezing at five in the morning, and he's out running.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 474.71,
+"len": 5.184
+},
+{
+"kind": "line",
+"id": "cf9c67fe42b",
+"text": "No photos.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 480.114,
+"len": 1.464
+},
+{
+"kind": "line",
+"id": "cb905df72a9",
+"text": "No posts.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 481.798,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c56243f3b53",
+"text": "Just him and the empty street.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 483.674,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c20fec27f92",
+"text": "He runs the marathon that autumn.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 486.528,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c2c2c96f1ad",
+"text": "He doesn't announce it.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 489.148,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cb289748e08",
+"text": "A few friends only find out weeks later, by accident.",
+"scene": "run",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 491.384,
+"len": 3.528
+},
+{
+"kind": "line",
+"id": "c6e8bf91fef",
+"text": "And one night, at the self-checkout, he notices an item that didn't scan.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 495.462,
+"len": 4.632
+},
+{
+"kind": "line",
+"id": "c687e78cac6",
+"text": "He stops.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 500.314,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "c6c351c9420",
+"text": "He turns around, walks back, and pays for it.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 502.238,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "c51f1bfc297",
+"text": "Nobody sees.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 505.716,
+"len": 1.776
+},
+{
+"kind": "line",
+"id": "c1696d443db",
+"text": "Nobody claps.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 507.712,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c1022352b92",
+"text": "It's pocket change.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 509.756,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cff0a5eaafe",
+"text": "But he sees.",
+"scene": "return",
+"acc": "but he sees",
+"data": null,
+"chap": 7,
+"at": 512.322,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "cf726070348",
+"text": "And that's the point.",
+"scene": "return",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 514.222,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c9fda66e989",
+"text": "The man you are when no one is watching isn't your hidden self.",
+"scene": "real",
+"acc": "when no one is watching",
+"data": null,
+"chap": 7,
+"at": 516.74,
+"len": 4.176
+},
+{
+"kind": "line",
+"id": "c0c58cbdbb4",
+"text": "He's your real self.",
+"scene": "real",
+"acc": "he's your real self",
+"data": null,
+"chap": 7,
+"at": 521.136,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "ce2bba8c831",
+"text": "And he's the only one who'll be there for every moment of your life.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 523.3,
+"len": 4.464
+},
+{
+"kind": "line",
+"id": "ca4ee2671cf",
+"text": "Write in the comments one thing you'll do this week that nobody will ever see.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 528.314,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "cf3a421c37c",
+"text": "Then under it, write \"I'll know\".",
+"scene": "real",
+"acc": "i'll know",
+"data": null,
+"chap": 8,
+"at": 533.43,
+"len": 2.328
+},
+{
+"kind": "graphic",
+"g": "eyes",
+"at": 176.726,
+"len": 4.8
+},
+{
+"kind": "graphic",
+"g": "dice",
+"at": 198.31,
+"len": 5.0
+}
+],
+"pics": [
+{
+"clip": "01",
+"at": 0.0,
+"len": 28.847,
+"off": 0.0
+},
+{
+"clip": "11",
+"at": 28.847,
+"len": 1.827,
+"off": 0.0
+},
+{
+"clip": "04",
+"at": 30.674,
+"len": 24.928,
+"off": 0.0
+},
+{
+"card": "Life 1.",
+"sub": "the one everyone sees",
+"at": 55.602,
+"len": 1.25
+},
+{
+"clip": "16",
+"at": 56.852,
+"len": 13.599,
+"off": 0.0
+},
+{
+"clip": "07",
+"at": 70.451,
+"len": 7.055,
+"off": 0.0
+},
+{
+"card": "Life 2.",
+"sub": "the one nobody sees",
+"at": 77.506,
+"len": 1.25
+},
+{
+"clip": "09",
+"at": 78.756,
+"len": 11.774,
+"off": 0.0
+},
+{
+"clip": "06",
+"at": 90.53,
+"len": 10.528,
+"off": 0.0
+},
+{
+"clip": "33",
+"at": 101.058,
+"len": 15.824,
+"off": 0.0
+},
+{
+"clip": "13",
+"at": 116.882,
+"len": 39.952,
+"off": 0.0
+},
+{
+"clip": "15",
+"at": 156.834,
+"len": 19.892,
+"off": 0.0
+},
+{
+"graphic": "eyes",
+"at": 176.726,
+"len": 4.8
+},
+{
+"clip": "15",
+"at": 181.526,
+"len": 5.712,
+"off": 19.892
+},
+{
+"clip": "24",
+"at": 187.238,
+"len": 11.072,
+"off": 0.0
+},
+{
+"graphic": "dice",
+"at": 198.31,
+"len": 5.0
+},
+{
+"clip": "24",
+"at": 203.31,
+"len": 16.204,
+"off": 11.072
+},
+{
+"clip": "18",
+"at": 219.514,
+"len": 8.851,
+"off": 0.0
+},
+{
+"clip": "28",
+"at": 228.365,
+"len": 17.933,
+"off": 0.0
+},
+{
+"clip": "19",
+"at": 246.298,
+"len": 11.262,
+"off": 0.0
+},
+{
+"clip": "40",
+"at": 257.56,
+"len": 11.012,
+"off": 0.0
+},
+{
+"clip": "21",
+"at": 268.572,
+"len": 10.849,
+"off": 0.0
+},
+{
+"clip": "29",
+"at": 279.421,
+"len": 9.285,
+"off": 0.0
+},
+{
+"clip": "22",
+"at": 288.706,
+"len": 3.723,
+"off": 0.0
+},
+{
+"clip": "36",
+"at": 292.429,
+"len": 16.741,
+"off": 0.0
+},
+{
+"clip": "32",
+"at": 309.17,
+"len": 5.306,
+"off": 0.0
+},
+{
+"clip": "20",
+"at": 314.476,
+"len": 40.034,
+"off": 0.0
+},
+{
+"clip": "23",
+"at": 354.51,
+"len": 19.046,
+"off": 0.0
+},
+{
+"clip": "26",
+"at": 373.556,
+"len": 9.381,
+"off": 0.0
+},
+{
+"clip": "27",
+"at": 382.937,
+"len": 6.577,
+"off": 0.0
+},
+{
+"clip": "02",
+"at": 389.513,
+"len": 7.895,
+"off": 0.0
+},
+{
+"clip": "30",
+"at": 397.408,
+"len": 4.726,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "keep the small promises",
+"at": 402.134,
+"len": 1.25
+},
+{
+"clip": "30",
+"at": 403.384,
+"len": 3.294,
+"off": 4.726
+},
+{
+"clip": "31",
+"at": 406.678,
+"len": 14.366,
+"off": 0.0
+},
+{
+"card": "Step 2.",
+"sub": "do one thing nobody will know",
+"at": 421.044,
+"len": 1.25
+},
+{
+"clip": "25",
+"at": 422.294,
+"len": 17.032,
+"off": 0.0
+},
+{
+"card": "Step 3.",
+"sub": "stop announcing",
+"at": 439.326,
+"len": 1.25
+},
+{
+"clip": "34",
+"at": 440.576,
+"len": 5.505,
+"off": 0.0
+},
+{
+"clip": "35",
+"at": 446.081,
+"len": 8.879,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "the camera test",
+"at": 454.96,
+"len": 1.25
+},
+{
+"clip": "12",
+"at": 456.21,
+"len": 18.5,
+"off": 0.0
+},
+{
+"clip": "37",
+"at": 474.71,
+"len": 14.62,
+"off": 0.0
+},
+{
+"clip": "39",
+"at": 489.33,
+"len": 6.132,
+"off": 0.0
+},
+{
+"clip": "03",
+"at": 495.462,
+"len": 7.879,
+"off": 0.0
+},
+{
+"clip": "41",
+"at": 503.341,
+"len": 13.399,
+"off": 0.0
+},
+{
+"clip": "38",
+"at": 516.74,
+"len": 20.768,
+"off": 0.0
+}
+],
+"uses": {
+"01": [
+0.05,
+28.897
+],
+"11": [
+0.05,
+1.877
+],
+"04": [
+0.05,
+24.978
+],
+"16": [
+0.054,
+13.653
+],
+"07": [
+0.054,
+7.109
+],
+"09": [
+0.05,
+11.824
+],
+"06": [
+0.05,
+10.578
+],
+"33": [
+0.05,
+15.874
+],
+"13": [
+0.05,
+40.002
+],
+"15": [
+0.053,
+25.657
+],
+"24": [
+0.05,
+27.326
+],
+"18": [
+0.05,
+8.901
+],
+"28": [
+0.05,
+17.983
+],
+"19": [
+0.81,
+12.072
+],
+"40": [
+0.05,
+11.062
+],
+"21": [
+0.05,
+10.899
+],
+"29": [
+0.05,
+9.335
+],
+"22": [
+0.05,
+3.773
+],
+"36": [
+0.38,
+17.121
+],
+"32": [
+0.05,
+5.356
+],
+"20": [
+0.05,
+40.084
+],
+"23": [
+0.05,
+19.096
+],
+"26": [
+0.05,
+9.431
+],
+"27": [
+0.05,
+6.627
+],
+"02": [
+0.05,
+7.945
+],
+"30": [
+0.05,
+8.07
+],
+"31": [
+0.05,
+14.416
+],
+"25": [
+36.45,
+53.482
+],
+"34": [
+0.05,
+5.555
+],
+"35": [
+0.05,
+8.929
+],
+"12": [
+18.98,
+37.48
+],
+"37": [
+0.05,
+14.67
+],
+"39": [
+0.05,
+6.182
+],
+"03": [
+0.05,
+7.929
+],
+"41": [
+0.05,
+13.449
+],
+"38": [
+0.05,
+20.818
+]
+},
+"slow": {
+"16": 0.92,
+"07": 0.92,
+"15": 0.951,
+"38": 0.991
+},
+"music": [
+{
+"name": "funky-chunk",
+"at": 0.0,
+"end": 117.882
+},
+{
+"name": "covert-affair",
+"at": 115.882,
+"end": 220.514
+},
+{
+"name": "smooth-lovin",
+"at": 218.514,
+"end": 398.408
+},
+{
+"name": "hackbeat",
+"at": 396.408,
+"end": 475.71
+},
+{
+"name": "bossa-antigua",
+"at": 473.71,
+"end": 537.508
+}
+]
+}
