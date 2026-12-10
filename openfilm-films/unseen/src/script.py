@@ -17,7 +17,7 @@ RULES = {
  3: [(r"exact question|Republic|Glaucon tells|Gyges|ring|invisible|No one can|what does he do|take everything", "ring"),
      (r"challenge|anyone with|afraid", "fear"),
      (r"Modern psychology|two thousand six|Newcastle|honesty box|flowers|eyes|three times|being watched", "eyes"),
-     (r"another study|die|sixes|twist|lie as much|never lied|same man in the dark|partly right", "dice")],
+     (r"another study|die|sixes|fives|twist|lie as much|never lied|same man in the dark|partly right", "dice")],
  4: [(r"never thought|steal|cheat|catches up|dinner|marathon|cheers|posts it|likes|halfway", "announce"),
      (r"private part|training runs|Cold mornings|Rain|alone|run tomorrow|weekend|one good run", "training"),
      (r"Race day|crowd|photos are there|kilometre|wasn't decided|hundred mornings|walks off", "race"),
@@ -39,7 +39,7 @@ RULES = {
  8: [(r".", "real")],
 }
 # [DATA] beats (script header): the line that starts the graphic -> graphic id (graphics/)
-DATA = [(r"^When the eyes were there, people paid nearly three times", "eyes"), (r"^Far too many people reported sixes", "dice")]
+DATA = [(r"^When the eyes were there, people paid nearly three times", "eyes"), (r"^Far too many people reported fives", "dice")]
 # [LIST] beats: numbered white cards (flow style) shown before the line that starts the item
 LIST = [(r"^From the outside, our man has a good life", "Life 1.", "the one everyone sees"),
         (r"^But there's a second life", "Life 2.", "the one nobody sees"),

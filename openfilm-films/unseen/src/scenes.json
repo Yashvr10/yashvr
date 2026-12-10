@@ -524,8 +524,8 @@
    "gap": 0.55
   },
   {
-   "id": "c3b51233f50",
-   "text": "In another study, people rolled a die in private and reported the number themselves, and higher numbers paid more money.",
+   "id": "c7fa7658e4d",
+   "text": "In another study, people rolled a die in private and reported the number themselves.",
    "scene": "dice",
    "data": null,
    "acc": null,
@@ -533,8 +533,17 @@
    "gap": 0.22
   },
   {
-   "id": "c34eb45bd28",
-   "text": "Far too many people reported sixes.",
+   "id": "c20af6aa4ed",
+   "text": "The higher the number, the more they were paid, except a six, which paid nothing.",
+   "scene": "dice",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c59668dd0b7",
+   "text": "Far too many people reported fives, the number that paid the most.",
    "scene": "dice",
    "data": "dice",
    "acc": null,
