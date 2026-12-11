@@ -1,0 +1,37 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "bigger",
+"start": 0.1,
+"end": 0.34
+},
+{
+"word": "salary",
+"start": 0.34,
+"end": 0.72
+},
+{
+"word": "becomes",
+"start": 0.72,
+"end": 1.14
+},
+{
+"word": "just",
+"start": 1.14,
+"end": 1.54
+},
+{
+"word": "the",
+"start": 1.54,
+"end": 1.76
+},
+{
+"word": "salary.",
+"start": 1.76,
+"end": 2.22
+}
+]

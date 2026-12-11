@@ -1,0 +1,57 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "psychologists",
+"start": 0.1,
+"end": 0.7
+},
+{
+"word": "Thomas",
+"start": 0.7,
+"end": 1.32
+},
+{
+"word": "Gilovich",
+"start": 1.32,
+"end": 2.04
+},
+{
+"word": "and",
+"start": 2.04,
+"end": 2.26
+},
+{
+"word": "Victoria",
+"start": 2.26,
+"end": 2.72
+},
+{
+"word": "Medvec",
+"start": 2.72,
+"end": 3.28
+},
+{
+"word": "spent",
+"start": 3.28,
+"end": 3.76
+},
+{
+"word": "years",
+"start": 3.76,
+"end": 4.18
+},
+{
+"word": "studying",
+"start": 4.18,
+"end": 4.64
+},
+{
+"word": "regret.",
+"start": 4.64,
+"end": 5.02
+}
+]
