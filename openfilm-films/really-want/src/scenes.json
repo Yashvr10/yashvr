@@ -1,0 +1,1576 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "sunday night",
+   "len": 0.0
+  },
+  {
+   "id": "c7e784ac08d",
+   "text": "Picture a man on a Sunday evening.",
+   "scene": "sunday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c16ee3a57e9",
+   "text": "The weekend is almost over, and a familiar weight settles on his chest.",
+   "scene": "sunday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c18d28e43c4",
+   "text": "Tomorrow is Monday.",
+   "scene": "monday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cdc93ef0bf2",
+   "text": "The commute.",
+   "scene": "monday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cbd4a5b8a8e",
+   "text": "The meetings.",
+   "scene": "monday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c99e7717209",
+   "text": "The same eight hours as last week, and the week before that.",
+   "scene": "monday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c81e4202602",
+   "text": "On paper, he's doing well.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c0f1b833935",
+   "text": "A steady job.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cf7a83f276e",
+   "text": "A good salary.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c86f05a30ad",
+   "text": "A nice apartment.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c19a153b480",
+   "text": "A car he's still paying off.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c508ac028a9",
+   "text": "People back home are proud of him.",
+   "scene": "paper",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c60eb6b54b7",
+   "text": "So why does every Sunday night feel like the end of a holiday he's not allowed to extend?",
+   "scene": "holiday",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cc72413c906",
+   "text": "He lies on the sofa, scrolling, and a question he's been dodging for years finally says itself out loud.",
+   "scene": "sofa",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cb9f0c906ae",
+   "text": "Is this the life I really want?",
+   "scene": "sofa",
+   "data": null,
+   "acc": "is this the life i really want",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cbd82e66c71",
+   "text": "And if it isn't, why can't I leave it?",
+   "scene": "sofa",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "borrowed wants",
+   "len": 0.0
+  },
+  {
+   "id": "c25f27d0c56",
+   "text": "To answer that, he has to go back and ask how he got here.",
+   "scene": "back",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Want 1.",
+   "card": "list",
+   "title": "Want 1.",
+   "sub": "the degree: his father's",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "c289eb9b8f4",
+   "text": "The degree?",
+   "scene": "degree",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c16b11d2a49",
+   "text": "His father wanted it.",
+   "scene": "degree",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cc0d5dec829",
+   "text": "It was safe.",
+   "scene": "degree",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7c919d85e9",
+   "text": "It was respectable.",
+   "scene": "degree",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Want 2.",
+   "card": "list",
+   "title": "Want 2.",
+   "sub": "the salary: his friends'",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "c394d2de125",
+   "text": "The job?",
+   "scene": "job",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c193cfb0a60",
+   "text": "It paid more than what his friends were getting, and for a while that felt like winning.",
+   "scene": "job",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Want 3.",
+   "card": "list",
+   "title": "Want 3.",
+   "sub": "the apartment: the internet's",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "cf17f3f2a01",
+   "text": "The apartment?",
+   "scene": "apartment",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cc5e33a0a50",
+   "text": "He'd seen ones just like it a thousand times online, and he wanted to be the kind of man who lived there.",
+   "scene": "apartment",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c38279ebe48",
+   "text": "He chose every part of this life.",
+   "scene": "chose",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c37f6134f33",
+   "text": "And yet, when he looks closely, almost none of the wants were his.",
+   "scene": "chose",
+   "data": null,
+   "acc": "none of the wants were his",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c523256185e",
+   "text": "The French thinker René Girard had a name for this.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5d50cc9acb",
+   "text": "He called it mimetic desire.",
+   "scene": "girard",
+   "data": null,
+   "acc": "mimetic desire",
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c496b69ca2d",
+   "text": "His idea was that we rarely want things on our own.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c128e88417f",
+   "text": "We want what the people around us want.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c98e5524c79",
+   "text": "We copy desire the way children copy words.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd8f7aae717",
+   "text": "We don't pick a goal and then go after it.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbdec7c2573",
+   "text": "We see someone else wanting it, and suddenly we want it too.",
+   "scene": "girard",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c3ec05ac098",
+   "text": "Our man didn't build the life he wanted.",
+   "scene": "inside",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd52f915ace",
+   "text": "He built the life everyone around him seemed to want.",
+   "scene": "inside",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c3213633ba3",
+   "text": "And now he's living inside it.",
+   "scene": "inside",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "the things you own",
+   "len": 0.0
+  },
+  {
+   "id": "c4f282311ab",
+   "text": "Every time the doubt crept in, he had a cure.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2291a961bb",
+   "text": "The next thing.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": "the next thing",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c03721537e0",
+   "text": "A raise.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1f626def95",
+   "text": "A new phone.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c7a82d0f230",
+   "text": "A better watch.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf8c79fc21f",
+   "text": "And each one worked, for a few weeks.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ceb7454c269",
+   "text": "Then the feeling faded, and he needed the next one.",
+   "scene": "nextthing",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c969f4cead4",
+   "text": "Psychologists have studied that pattern.",
+   "scene": "lottery",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cc90ea36165",
+   "text": "In nineteen seventy eight, Philip Brickman and his colleagues interviewed people who'd won big in the lottery.",
+   "scene": "lottery",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8e5ac832a5",
+   "text": "You'd expect them to be thrilled.",
+   "scene": "lottery",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c61046dc7ae",
+   "text": "But a while later, they weren't much happier than ordinary people.",
+   "scene": "lottery",
+   "data": "lottery",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c91e9af910d",
+   "text": "And they found less pleasure in everyday things than before.",
+   "scene": "lottery",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c48daab0eef",
+   "text": "We get used to almost anything.",
+   "scene": "used",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c3426568e91",
+   "text": "The new car becomes just the car.",
+   "scene": "used",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd12e549d51",
+   "text": "The bigger salary becomes just the salary.",
+   "scene": "used",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ccfba832946",
+   "text": "There's a line in Fight Club that hits him harder every year.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd190e712d5",
+   "text": "The things you own end up owning you.",
+   "scene": "owning",
+   "data": null,
+   "acc": "the things you own end up owning you",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c30421c04b8",
+   "text": "Because every upgrade came with a payment.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c02a5a6b900",
+   "text": "And every payment made it harder to leave.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c269fcc4751",
+   "text": "The car loan.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd7fd4a02d3",
+   "text": "The rent.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cafcac54dd4",
+   "text": "The lifestyle that everyone now expects.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c7deea0019f",
+   "text": "His job isn't something he chose anymore.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0c4b934672",
+   "text": "It's something he can't afford to lose.",
+   "scene": "owning",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c8d4855437e",
+   "text": "More than a hundred and fifty years ago, Henry David Thoreau looked at the men around him and wrote that the mass of men lead lives of quiet desperation.",
+   "scene": "thoreau",
+   "data": null,
+   "acc": "quiet desperation",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c8aa997eba5",
+   "text": "Quiet.",
+   "scene": "thoreau",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c11a1fdf917",
+   "text": "That's the word.",
+   "scene": "thoreau",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c043fc57223",
+   "text": "Nothing's on fire.",
+   "scene": "thoreau",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4a2b361a80",
+   "text": "It's just slowly going out.",
+   "scene": "thoreau",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "the promotion",
+   "len": 0.0
+  },
+  {
+   "id": "ce5f51075e1",
+   "text": "But he has a plan.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c695b848b17",
+   "text": "He tells himself it'll feel different at the next level.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c5854c0331c",
+   "text": "So he works harder than ever.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c53938cdc78",
+   "text": "Late nights.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c65fa96dbd6",
+   "text": "Weekends.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c510d9306dc",
+   "text": "He says yes to everything.",
+   "scene": "works",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ccca254afd6",
+   "text": "And after two years, it happens.",
+   "scene": "promotion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf929c63914",
+   "text": "The promotion.",
+   "scene": "promotion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc6c93e4dcf",
+   "text": "The bigger title.",
+   "scene": "promotion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf3d8a67965",
+   "text": "The bigger office.",
+   "scene": "promotion",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c5ff095bfb9",
+   "text": "He takes his parents to dinner to celebrate.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c618791ee59",
+   "text": "Everyone's proud.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cdab2581258",
+   "text": "And that night, he lies awake waiting for the feeling.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c9ec56d5535",
+   "text": "The one he was promised.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce98dede79a",
+   "text": "It never comes.",
+   "scene": "dinner",
+   "data": null,
+   "acc": "it never comes",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c4331496ae0",
+   "text": "Instead, there's just a new Sunday dread.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c78d690147a",
+   "text": "Bigger, because now there's more to lose.",
+   "scene": "dinner",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c005bbb3962",
+   "text": "A few months later, there's a retirement party at the office for a man who's been there thirty five years.",
+   "scene": "retirement",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c483ff351e2",
+   "text": "In his speech, he says, with a sad little laugh, that he always meant to open a small workshop.",
+   "scene": "retirement",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c478cdfeb15",
+   "text": "Maybe now.",
+   "scene": "retirement",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c74761012ba",
+   "text": "Our man looks at him and sees his own future.",
+   "scene": "retirement",
+   "data": null,
+   "acc": "sees his own future",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cc28d117c8b",
+   "text": "And here's the worst part.",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb2fcd0d772",
+   "text": "He still doesn't leave.",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c17a6840883",
+   "text": "That same week, he signs a longer lease on a bigger apartment.",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c1d24e095a8",
+   "text": "Because it's easier.",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c930661adec",
+   "text": "Because it's safe.",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ca555a5c71b",
+   "text": "Because what would people say?",
+   "scene": "lease",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cdbb187fb43",
+   "text": "Economists call this the status quo bias.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c64f7df9eef",
+   "text": "When we're unsure, we stick with whatever we already have, even when we know it isn't working.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8845371771",
+   "text": "Not because it's right.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c9d4bd5d6c7",
+   "text": "Because changing feels like risk, and staying feels like nothing.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c52962d3ddf",
+   "text": "But staying isn't nothing.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c91031bd493",
+   "text": "Staying is a choice too.",
+   "scene": "statusquo",
+   "data": null,
+   "acc": "staying is a choice too",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "what you'll regret",
+   "len": 0.0
+  },
+  {
+   "id": "c4aca9005f9",
+   "text": "So what's the real risk?",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c5a37d41d93",
+   "text": "The psychologists Thomas Gilovich and Victoria Medvec spent years studying regret.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c82eaf7ec48",
+   "text": "They found something surprising.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5c0e52accf",
+   "text": "In the short term, people regret the things they did.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0446ed950e",
+   "text": "The mistake.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c69275ddde3",
+   "text": "The bad decision.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c7a79ee3119",
+   "text": "But over a lifetime, it flips.",
+   "scene": "regret",
+   "data": "regret",
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c9e22f71922",
+   "text": "What people regret most is what they never did.",
+   "scene": "regret",
+   "data": null,
+   "acc": "what they never did",
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2cdb8c37ac",
+   "text": "The chances they didn't take.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca450722dca",
+   "text": "The life they didn't try.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cb16a635952",
+   "text": "The man at the retirement party wasn't regretting a mistake.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb66d79221c",
+   "text": "He was regretting a workshop that never existed.",
+   "scene": "regret",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cac765f40e1",
+   "text": "And there's an even stranger study.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c13d0119e69",
+   "text": "The economist Steven Levitt set up a website where people stuck on a big life decision, like whether to quit a job, could flip a coin.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ced9a375b9d",
+   "text": "About twenty thousand people did it.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c8554b58a6d",
+   "text": "Heads meant make the change.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb0e34df841",
+   "text": "Tails meant stay.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cc32d473a8a",
+   "text": "Six months later, he checked in.",
+   "scene": "coin",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca34447ed8a",
+   "text": "The people who'd made the change were, on average, happier than the people who'd stayed.",
+   "scene": "coin",
+   "data": "coin",
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c20f480a454",
+   "text": "It doesn't mean every leap works out.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce355a15356",
+   "text": "It means most people wait far too long, because staying feels safe.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1ac42c52c8",
+   "text": "And it isn't.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c196f54d531",
+   "text": "That's when it clicks for our man.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c522b441acd",
+   "text": "The question isn't whether leaving is risky.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cab1ad2c798",
+   "text": "It's whether staying is riskier.",
+   "scene": "clicks",
+   "data": null,
+   "acc": "whether staying is riskier",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "finding his own life",
+   "len": 0.0
+  },
+  {
+   "id": "c9a214bd2c1",
+   "text": "But he doesn't storm out and burn it all down.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c2aaa7c3682",
+   "text": "He's learned that's just another way of letting fear decide.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c4a8e03c01c",
+   "text": "Instead, he does four things.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 1.",
+   "card": "list",
+   "title": "Step 1.",
+   "sub": "trace every want",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cd336aab379",
+   "text": "First, he traces every want.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c799915f2a3",
+   "text": "He writes down the things he's chasing and asks one question about each.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce15e6759f8",
+   "text": "Where did I get this from?",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce20ac09571",
+   "text": "Some came from him.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cfa71e6aa15",
+   "text": "Most didn't.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c59711b086e",
+   "text": "He keeps the ones that are his and lets the rest go.",
+   "scene": "trace",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 2.",
+   "card": "list",
+   "title": "Step 2.",
+   "sub": "try the life before you jump",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c3ad08330c1",
+   "text": "Second, he tries the life before he jumps.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc4b47099e4",
+   "text": "He wonders about being a carpenter, so he spends his Saturdays in a friend's workshop.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c5c6fb4aa7d",
+   "text": "Some ideas die in a month.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c94d5be1bf5",
+   "text": "One of them makes Sunday nights feel shorter.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 3.",
+   "card": "list",
+   "title": "Step 3.",
+   "sub": "loosen the handcuffs",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c8897a06e05",
+   "text": "Third, he loosens the handcuffs.",
+   "scene": "loosen",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cf68bb5f59d",
+   "text": "He sells the car he didn't need.",
+   "scene": "loosen",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc0fe04ca18",
+   "text": "He cuts his costs.",
+   "scene": "loosen",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c62d6f94609",
+   "text": "Every month he saves is another month he could survive without the job.",
+   "scene": "loosen",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ceaec925375",
+   "text": "Freedom isn't a feeling.",
+   "scene": "loosen",
+   "data": null,
+   "acc": "freedom isn't a feeling",
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce8b72aa5ef",
+   "text": "It's a number in a bank account.",
+   "scene": "loosen",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 4.",
+   "card": "list",
+   "title": "Step 4.",
+   "sub": "set a date",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c897b07d282",
+   "text": "And fourth, he sets a date.",
+   "scene": "date",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cd073b2c9d4",
+   "text": "Without a deadline, the status quo always wins.",
+   "scene": "date",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9dea53a793",
+   "text": "So he picks a day, a year from now, when he'll decide for real.",
+   "scene": "date",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c52719693bf",
+   "text": "Not someday.",
+   "scene": "date",
+   "data": null,
+   "acc": "not someday",
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c86576392eb",
+   "text": "A date.",
+   "scene": "date",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "another sunday",
+   "len": 0.0
+  },
+  {
+   "id": "c45b4fc1626",
+   "text": "A year and a half later, it's Sunday evening again.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "ca79a44284b",
+   "text": "He's not rich.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc48e4238ac",
+   "text": "His parents still don't fully understand what he does.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ca11d0ad165",
+   "text": "He earns less than he used to, and he lives in a smaller place.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c488fc1ed77",
+   "text": "But the weight on his chest is gone.",
+   "scene": "ownshop",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc89cae2f8d",
+   "text": "Tomorrow he's in his own workshop, building things with his hands.",
+   "scene": "ownshop",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c5a10ba9a63",
+   "text": "Some weeks are hard.",
+   "scene": "ownshop",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e989a948d",
+   "text": "Some months are scary.",
+   "scene": "ownshop",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c522e588a8f",
+   "text": "But for the first time, the wants are his.",
+   "scene": "ownshop",
+   "data": null,
+   "acc": "the wants are his",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cce1f2b0d0b",
+   "text": "He thinks about the man at the retirement party, and the workshop that never existed.",
+   "scene": "hisdoes",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ce10451b999",
+   "text": "His does.",
+   "scene": "hisdoes",
+   "data": null,
+   "acc": "his does",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c810af4e5a3",
+   "text": "The life you really want isn't the one that looks best from the outside.",
+   "scene": "real",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ce4656d7d16",
+   "text": "It's the one you don't need to escape from on a Sunday night.",
+   "scene": "real",
+   "data": null,
+   "acc": "escape from on a sunday night",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c9f9cf9f00d",
+   "text": "Write in the comments one thing about your life you'd change if nobody could judge you.",
+   "scene": "real",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.22
+  },
+  {
+   "id": "c1fc7543d1c",
+   "text": "Then under it, write \"starting now\".",
+   "scene": "real",
+   "data": null,
+   "acc": "starting now",
+   "chap": 8,
+   "gap": 0.55
+  }
+ ]
+}
