@@ -16,7 +16,7 @@ TOP = "top"                                              # 16:9 crop from the to
 OVER = {
  "01": ("940:528:70:690", None),                         # meme caption along the top
  "02": (None, [(0, 10.5)]),                              # "|| THE ALARM ||" title card at the end
- "20": ("680:382:18:402", None),                         # meme caption along the top
+ "20": ("672:378:22:462", None),                         # meme caption along the top
  "28": (None, [(0, 19.5)]),                              # "video & edit by" end card
  "29": (None, [(0, 25.5)]),                              # Spanish text card and handle at the end
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
