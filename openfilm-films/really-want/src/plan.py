@@ -40,12 +40,13 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 GROUPS = [                                                   # (scenes, clips in order) - chosen from the contact sheets
- (["checkout", "unscanned"], ["01", "11"]), (["window", "question"], ["04"]), (["public"], ["16", "07"]),
- (["private"], ["09", "06"]), (["gap"], ["33"]), (["ring", "fear"], ["13"]), (["eyes"], ["15"]), (["dice"], ["24"]),
- (["announce"], ["18", "28"]), (["training"], ["19", "40"]), (["race"], ["21", "29"]), (["trainhome", "witness"], ["22", "36", "32"]),
- (["bem", "notes", "always"], ["20"]), (["aristotle"], ["23"]), (["wooden", "integrity"], ["26", "27", "02"]),
- (["promises"], ["30", "31"]), (["secret"], ["25"]), (["announcing"], ["34", "35"]),
- (["camera"], ["12"]), (["run"], ["37", "39"]), (["return"], ["03", "41"]), (["real"], ["38"]),
+ (["sunday"], ["01"]), (["monday"], ["02", "03"]), (["paper"], ["06"]), (["holiday"], ["30"]), (["sofa"], ["07"]),
+ (["back", "degree"], ["08"]), (["job"], ["10"]), (["apartment"], ["26"]), (["chose"], ["12"]), (["girard"], ["13"]),
+ (["inside"], ["15"]), (["nextthing"], ["16", "29"]), (["lottery"], ["33", "32", "34", "35"]), (["used"], ["18"]),
+ (["owning"], ["19", "05"]), (["thoreau"], ["20", "28"]), (["works"], ["21", "31"]), (["promotion", "dinner"], ["14"]),
+ (["retirement"], ["04"]), (["lease", "statusquo"], ["22", "27"]), (["regret"], ["09", "17"]), (["coin"], ["36", "37"]),
+ (["clicks"], ["24"]), (["trace"], ["23", "38"]), (["tries"], ["40", "41"]), (["loosen"], ["42", "43"]), (["date"], ["44"]),
+ (["again", "ownshop"], ["46", "48", "47"]), (["hisdoes", "real"], ["25"]),
 ]
 def longest(k):                                              # the clip's longest usable stretch
     return max(AV[k], key=lambda ab: ab[1] - ab[0])

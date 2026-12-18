@@ -1,0 +1,2488 @@
+{
+"fps": 30,
+"end": 529.908,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "sunday night",
+"at": 0.5,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c7e784ac08d",
+"text": "Picture a man on a Sunday evening.",
+"scene": "sunday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c16ee3a57e9",
+"text": "The weekend is almost over, and a familiar weight settles on his chest.",
+"scene": "sunday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 3.306,
+"len": 4.752
+},
+{
+"kind": "line",
+"id": "c18d28e43c4",
+"text": "Tomorrow is Monday.",
+"scene": "monday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 8.278,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cdc93ef0bf2",
+"text": "The commute.",
+"scene": "monday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.298,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "cbd4a5b8a8e",
+"text": "The meetings.",
+"scene": "monday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 12.39,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "c99e7717209",
+"text": "The same eight hours as last week, and the week before that.",
+"scene": "monday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 14.122,
+"len": 3.936
+},
+{
+"kind": "line",
+"id": "c81e4202602",
+"text": "On paper, he's doing well.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 18.608,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c0f1b833935",
+"text": "A steady job.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 21.084,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "cf7a83f276e",
+"text": "A good salary.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 22.984,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c86f05a30ad",
+"text": "A nice apartment.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 25.1,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "c19a153b480",
+"text": "A car he's still paying off.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 26.952,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c508ac028a9",
+"text": "People back home are proud of him.",
+"scene": "paper",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 29.26,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c60eb6b54b7",
+"text": "So why does every Sunday night feel like the end of a holiday he's not allowed to extend?",
+"scene": "holiday",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 32.138,
+"len": 5.808
+},
+{
+"kind": "line",
+"id": "cc72413c906",
+"text": "He lies on the sofa, scrolling, and a question he's been dodging for years finally says itself out loud.",
+"scene": "sofa",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 38.496,
+"len": 6.792
+},
+{
+"kind": "line",
+"id": "cb9f0c906ae",
+"text": "Is this the life I really want?",
+"scene": "sofa",
+"acc": "is this the life i really want",
+"data": null,
+"chap": 1,
+"at": 45.838,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "cbd82e66c71",
+"text": "And if it isn't, why can't I leave it?",
+"scene": "sofa",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.668,
+"len": 2.4
+},
+{
+"kind": "part",
+"num": 2,
+"title": "borrowed wants",
+"at": 51.618,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c25f27d0c56",
+"text": "To answer that, he has to go back and ask how he got here.",
+"scene": "back",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 51.618,
+"len": 3.648
+},
+{
+"kind": "line",
+"id": "c289eb9b8f4",
+"text": "The degree?",
+"scene": "degree",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 55.816,
+"len": 1.608
+},
+{
+"kind": "list",
+"title": "Want 1.",
+"sub": "the degree: his father's",
+"at": 55.816,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c16b11d2a49",
+"text": "His father wanted it.",
+"scene": "degree",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 57.644,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "cc0d5dec829",
+"text": "It was safe.",
+"scene": "degree",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 59.688,
+"len": 1.728
+},
+{
+"kind": "line",
+"id": "c7c919d85e9",
+"text": "It was respectable.",
+"scene": "degree",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 61.636,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c394d2de125",
+"text": "The job?",
+"scene": "job",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 64.154,
+"len": 1.56
+},
+{
+"kind": "list",
+"title": "Want 2.",
+"sub": "the salary: his friends'",
+"at": 64.154,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c193cfb0a60",
+"text": "It paid more than what his friends were getting, and for a while that felt like winning.",
+"scene": "job",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 65.934,
+"len": 5.52
+},
+{
+"kind": "line",
+"id": "cf17f3f2a01",
+"text": "The apartment?",
+"scene": "apartment",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 72.004,
+"len": 1.896
+},
+{
+"kind": "list",
+"title": "Want 3.",
+"sub": "the apartment: the internet's",
+"at": 72.004,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cc5e33a0a50",
+"text": "He'd seen ones just like it a thousand times online, and he wanted to be the kind of man who lived there.",
+"scene": "apartment",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 74.12,
+"len": 6.6
+},
+{
+"kind": "line",
+"id": "c38279ebe48",
+"text": "He chose every part of this life.",
+"scene": "chose",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 81.27,
+"len": 2.448
+},
+{
+"kind": "line",
+"id": "c37f6134f33",
+"text": "And yet, when he looks closely, almost none of the wants were his.",
+"scene": "chose",
+"acc": "none of the wants were his",
+"data": null,
+"chap": 2,
+"at": 83.938,
+"len": 4.224
+},
+{
+"kind": "line",
+"id": "c523256185e",
+"text": "The French thinker Ren\u00e9 Girard had a name for this.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 88.712,
+"len": 3.288
+},
+{
+"kind": "line",
+"id": "c5d50cc9acb",
+"text": "He called it mimetic desire.",
+"scene": "girard",
+"acc": "mimetic desire",
+"data": null,
+"chap": 2,
+"at": 92.22,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c496b69ca2d",
+"text": "His idea was that we rarely want things on our own.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 94.768,
+"len": 3.432
+},
+{
+"kind": "line",
+"id": "c128e88417f",
+"text": "We want what the people around us want.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 98.42,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c98e5524c79",
+"text": "We copy desire the way children copy words.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 101.376,
+"len": 3.0
+},
+{
+"kind": "line",
+"id": "cd8f7aae717",
+"text": "We don't pick a goal and then go after it.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 104.596,
+"len": 2.688
+},
+{
+"kind": "line",
+"id": "cbdec7c2573",
+"text": "We see someone else wanting it, and suddenly we want it too.",
+"scene": "girard",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 107.504,
+"len": 3.96
+},
+{
+"kind": "line",
+"id": "c3ec05ac098",
+"text": "Our man didn't build the life he wanted.",
+"scene": "inside",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 112.014,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "cd52f915ace",
+"text": "He built the life everyone around him seemed to want.",
+"scene": "inside",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 114.898,
+"len": 3.624
+},
+{
+"kind": "line",
+"id": "c3213633ba3",
+"text": "And now he's living inside it.",
+"scene": "inside",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 118.742,
+"len": 2.184
+},
+{
+"kind": "part",
+"num": 3,
+"title": "the things you own",
+"at": 121.476,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c4f282311ab",
+"text": "Every time the doubt crept in, he had a cure.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 121.476,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "c2291a961bb",
+"text": "The next thing.",
+"scene": "nextthing",
+"acc": "the next thing",
+"data": null,
+"chap": 3,
+"at": 124.624,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c03721537e0",
+"text": "A raise.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 127.046,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c1f626def95",
+"text": "A new phone.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 128.922,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c7a82d0f230",
+"text": "A better watch.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 130.966,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "cf8c79fc21f",
+"text": "And each one worked, for a few weeks.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 132.842,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "ceb7454c269",
+"text": "Then the feeling faded, and he needed the next one.",
+"scene": "nextthing",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 135.486,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "c969f4cead4",
+"text": "Psychologists have studied that pattern.",
+"scene": "lottery",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 139.372,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "cc90ea36165",
+"text": "In nineteen seventy eight, Philip Brickman and his colleagues interviewed people who'd won big in the lottery.",
+"scene": "lottery",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 142.52,
+"len": 7.344
+},
+{
+"kind": "line",
+"id": "c8e5ac832a5",
+"text": "You'd expect them to be thrilled.",
+"scene": "lottery",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 150.084,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c61046dc7ae",
+"text": "But a while later, they weren't much happier than ordinary people.",
+"scene": "lottery",
+"acc": null,
+"data": "lottery",
+"chap": 3,
+"at": 152.536,
+"len": 4.416
+},
+{
+"kind": "line",
+"id": "c91e9af910d",
+"text": "And they found less pleasure in everyday things than before.",
+"scene": "lottery",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 157.172,
+"len": 4.152
+},
+{
+"kind": "line",
+"id": "c48daab0eef",
+"text": "We get used to almost anything.",
+"scene": "used",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 161.874,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c3426568e91",
+"text": "The new car becomes just the car.",
+"scene": "used",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 164.278,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "cd12e549d51",
+"text": "The bigger salary becomes just the salary.",
+"scene": "used",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 166.826,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "ccfba832946",
+"text": "There's a line in Fight Club that hits him harder every year.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 170.112,
+"len": 3.984
+},
+{
+"kind": "line",
+"id": "cd190e712d5",
+"text": "The things you own end up owning you.",
+"scene": "owning",
+"acc": "the things you own end up owning you",
+"data": null,
+"chap": 3,
+"at": 174.316,
+"len": 2.568
+},
+{
+"kind": "line",
+"id": "c30421c04b8",
+"text": "Because every upgrade came with a payment.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 177.434,
+"len": 2.952
+},
+{
+"kind": "line",
+"id": "c02a5a6b900",
+"text": "And every payment made it harder to leave.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 180.606,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c269fcc4751",
+"text": "The car loan.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 183.562,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "cd7fd4a02d3",
+"text": "The rent.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 185.63,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "cafcac54dd4",
+"text": "The lifestyle that everyone now expects.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 187.41,
+"len": 2.784
+},
+{
+"kind": "line",
+"id": "c7deea0019f",
+"text": "His job isn't something he chose anymore.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 190.414,
+"len": 2.712
+},
+{
+"kind": "line",
+"id": "c0c4b934672",
+"text": "It's something he can't afford to lose.",
+"scene": "owning",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 193.346,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "c8d4855437e",
+"text": "More than a hundred and fifty years ago, Henry David Thoreau looked at the men around him and wrote that the mass of men lead lives of quiet desperation.",
+"scene": "thoreau",
+"acc": "quiet desperation",
+"data": null,
+"chap": 3,
+"at": 196.56,
+"len": 9.384
+},
+{
+"kind": "line",
+"id": "c8aa997eba5",
+"text": "Quiet.",
+"scene": "thoreau",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 206.494,
+"len": 1.44
+},
+{
+"kind": "line",
+"id": "c11a1fdf917",
+"text": "That's the word.",
+"scene": "thoreau",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 208.154,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c043fc57223",
+"text": "Nothing's on fire.",
+"scene": "thoreau",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 210.318,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c4a2b361a80",
+"text": "It's just slowly going out.",
+"scene": "thoreau",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 212.434,
+"len": 2.208
+},
+{
+"kind": "part",
+"num": 4,
+"title": "the promotion",
+"at": 215.192,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "ce5f51075e1",
+"text": "But he has a plan.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 215.192,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c695b848b17",
+"text": "He tells himself it'll feel different at the next level.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 217.26,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "c5854c0331c",
+"text": "So he works harder than ever.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 221.65,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c53938cdc78",
+"text": "Late nights.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 224.054,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c65fa96dbd6",
+"text": "Weekends.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 226.074,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c510d9306dc",
+"text": "He says yes to everything.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 227.902,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "ccca254afd6",
+"text": "And after two years, it happens.",
+"scene": "promotion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 230.282,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cf929c63914",
+"text": "The promotion.",
+"scene": "promotion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 232.758,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cc6c93e4dcf",
+"text": "The bigger title.",
+"scene": "promotion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 234.778,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "cf3d8a67965",
+"text": "The bigger office.",
+"scene": "promotion",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 236.822,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c5ff095bfb9",
+"text": "He takes his parents to dinner to celebrate.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 239.268,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c618791ee59",
+"text": "Everyone's proud.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 242.56,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cdab2581258",
+"text": "And that night, he lies awake waiting for the feeling.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 244.796,
+"len": 3.6
+},
+{
+"kind": "line",
+"id": "c9ec56d5535",
+"text": "The one he was promised.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 248.616,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "ce98dede79a",
+"text": "It never comes.",
+"scene": "dinner",
+"acc": "it never comes",
+"data": null,
+"chap": 4,
+"at": 251.374,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c4331496ae0",
+"text": "Instead, there's just a new Sunday dread.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 253.58,
+"len": 2.76
+},
+{
+"kind": "line",
+"id": "c78d690147a",
+"text": "Bigger, because now there's more to lose.",
+"scene": "dinner",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 256.56,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c005bbb3962",
+"text": "A few months later, there's a retirement party at the office for a man who's been there thirty five years.",
+"scene": "retirement",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 259.846,
+"len": 6.84
+},
+{
+"kind": "line",
+"id": "c483ff351e2",
+"text": "In his speech, he says, with a sad little laugh, that he always meant to open a small workshop.",
+"scene": "retirement",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 266.906,
+"len": 6.048
+},
+{
+"kind": "line",
+"id": "c478cdfeb15",
+"text": "Maybe now.",
+"scene": "retirement",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 273.174,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c74761012ba",
+"text": "Our man looks at him and sees his own future.",
+"scene": "retirement",
+"acc": "sees his own future",
+"data": null,
+"chap": 4,
+"at": 275.404,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "cc28d117c8b",
+"text": "And here's the worst part.",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 278.882,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "cb2fcd0d772",
+"text": "He still doesn't leave.",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 281.262,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c17a6840883",
+"text": "That same week, he signs a longer lease on a bigger apartment.",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 283.45,
+"len": 4.128
+},
+{
+"kind": "line",
+"id": "c1d24e095a8",
+"text": "Because it's easier.",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 287.798,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c930661adec",
+"text": "Because it's safe.",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 289.962,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "ca555a5c71b",
+"text": "Because what would people say?",
+"scene": "lease",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 292.15,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "cdbb187fb43",
+"text": "Economists call this the status quo bias.",
+"scene": "statusquo",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 294.74,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c64f7df9eef",
+"text": "When we're unsure, we stick with whatever we already have, even when we know it isn't working.",
+"scene": "statusquo",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 297.768,
+"len": 6.072
+},
+{
+"kind": "line",
+"id": "c8845371771",
+"text": "Not because it's right.",
+"scene": "statusquo",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 304.06,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c9d4bd5d6c7",
+"text": "Because changing feels like risk, and staying feels like nothing.",
+"scene": "statusquo",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 306.464,
+"len": 4.488
+},
+{
+"kind": "line",
+"id": "c52962d3ddf",
+"text": "But staying isn't nothing.",
+"scene": "statusquo",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 311.502,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c91031bd493",
+"text": "Staying is a choice too.",
+"scene": "statusquo",
+"acc": "staying is a choice too",
+"data": null,
+"chap": 4,
+"at": 313.954,
+"len": 2.088
+},
+{
+"kind": "part",
+"num": 5,
+"title": "what you'll regret",
+"at": 316.592,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c4aca9005f9",
+"text": "So what's the real risk?",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 316.592,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c5a37d41d93",
+"text": "The psychologists Thomas Gilovich and Victoria Medvec spent years studying regret.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 319.35,
+"len": 5.64
+},
+{
+"kind": "line",
+"id": "c82eaf7ec48",
+"text": "They found something surprising.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 325.21,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c5c0e52accf",
+"text": "In the short term, people regret the things they did.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 327.686,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c0446ed950e",
+"text": "The mistake.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 331.29,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c69275ddde3",
+"text": "The bad decision.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 333.262,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c7a79ee3119",
+"text": "But over a lifetime, it flips.",
+"scene": "regret",
+"acc": null,
+"data": "regret",
+"chap": 5,
+"at": 335.378,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c9e22f71922",
+"text": "What people regret most is what they never did.",
+"scene": "regret",
+"acc": "what they never did",
+"data": null,
+"chap": 5,
+"at": 337.878,
+"len": 3.192
+},
+{
+"kind": "line",
+"id": "c2cdb8c37ac",
+"text": "The chances they didn't take.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 341.29,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "ca450722dca",
+"text": "The life they didn't try.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 343.838,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "cb16a635952",
+"text": "The man at the retirement party wasn't regretting a mistake.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 346.596,
+"len": 3.984
+},
+{
+"kind": "line",
+"id": "cb66d79221c",
+"text": "He was regretting a workshop that never existed.",
+"scene": "regret",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 350.8,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "cac765f40e1",
+"text": "And there's an even stranger study.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 354.734,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c13d0119e69",
+"text": "The economist Steven Levitt set up a website where people stuck on a big life decision, like whether to quit a job, could flip a coin.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 357.354,
+"len": 8.592
+},
+{
+"kind": "line",
+"id": "ced9a375b9d",
+"text": "About twenty thousand people did it.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 366.166,
+"len": 2.448
+},
+{
+"kind": "line",
+"id": "c8554b58a6d",
+"text": "Heads meant make the change.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 368.834,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "cb0e34df841",
+"text": "Tails meant stay.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 371.286,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cc32d473a8a",
+"text": "Six months later, he checked in.",
+"scene": "coin",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 373.636,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "ca34447ed8a",
+"text": "The people who'd made the change were, on average, happier than the people who'd stayed.",
+"scene": "coin",
+"acc": null,
+"data": "coin",
+"chap": 5,
+"at": 376.064,
+"len": 5.736
+},
+{
+"kind": "line",
+"id": "c20f480a454",
+"text": "It doesn't mean every leap works out.",
+"scene": "clicks",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 382.35,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "ce355a15356",
+"text": "It means most people wait far too long, because staying feels safe.",
+"scene": "clicks",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 384.97,
+"len": 4.344
+},
+{
+"kind": "line",
+"id": "c1ac42c52c8",
+"text": "And it isn't.",
+"scene": "clicks",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 389.534,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c196f54d531",
+"text": "That's when it clicks for our man.",
+"scene": "clicks",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 391.908,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c522b441acd",
+"text": "The question isn't whether leaving is risky.",
+"scene": "clicks",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 394.264,
+"len": 3.048
+},
+{
+"kind": "line",
+"id": "cab1ad2c798",
+"text": "It's whether staying is riskier.",
+"scene": "clicks",
+"acc": "whether staying is riskier",
+"data": null,
+"chap": 5,
+"at": 397.532,
+"len": 2.376
+},
+{
+"kind": "part",
+"num": 6,
+"title": "finding his own life",
+"at": 400.458,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c9a214bd2c1",
+"text": "But he doesn't storm out and burn it all down.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 400.458,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c2aaa7c3682",
+"text": "He's learned that's just another way of letting fear decide.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 403.702,
+"len": 3.984
+},
+{
+"kind": "line",
+"id": "c4a8e03c01c",
+"text": "Instead, he does four things.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 407.906,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "cd336aab379",
+"text": "First, he traces every want.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 410.592,
+"len": 2.256
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "trace every want",
+"at": 410.592,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c799915f2a3",
+"text": "He writes down the things he's chasing and asks one question about each.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 413.068,
+"len": 4.656
+},
+{
+"kind": "line",
+"id": "ce15e6759f8",
+"text": "Where did I get this from?",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 417.944,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "ce20ac09571",
+"text": "Some came from him.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 419.772,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cfa71e6aa15",
+"text": "Most didn't.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 422.008,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c59711b086e",
+"text": "He keeps the ones that are his and lets the rest go.",
+"scene": "trace",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 424.052,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c3ad08330c1",
+"text": "Second, he tries the life before he jumps.",
+"scene": "tries",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 427.986,
+"len": 2.88
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "try the life before you jump",
+"at": 427.986,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cc4b47099e4",
+"text": "He wonders about being a carpenter, so he spends his Saturdays in a friend's workshop.",
+"scene": "tries",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 431.086,
+"len": 5.712
+},
+{
+"kind": "line",
+"id": "c5c6fb4aa7d",
+"text": "Some ideas die in a month.",
+"scene": "tries",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 437.018,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c94d5be1bf5",
+"text": "One of them makes Sunday nights feel shorter.",
+"scene": "tries",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 439.326,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "c8897a06e05",
+"text": "Third, he loosens the handcuffs.",
+"scene": "loosen",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 442.996,
+"len": 2.328
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "loosen the handcuffs",
+"at": 442.996,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cf68bb5f59d",
+"text": "He sells the car he didn't need.",
+"scene": "loosen",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 445.544,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "cc0fe04ca18",
+"text": "He cuts his costs.",
+"scene": "loosen",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 448.044,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c62d6f94609",
+"text": "Every month he saves is another month he could survive without the job.",
+"scene": "loosen",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 450.232,
+"len": 4.728
+},
+{
+"kind": "line",
+"id": "ceaec925375",
+"text": "Freedom isn't a feeling.",
+"scene": "loosen",
+"acc": "freedom isn't a feeling",
+"data": null,
+"chap": 6,
+"at": 455.18,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "ce8b72aa5ef",
+"text": "It's a number in a bank account.",
+"scene": "loosen",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 457.44,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c897b07d282",
+"text": "And fourth, he sets a date.",
+"scene": "date",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 460.342,
+"len": 2.184
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "set a date",
+"at": 460.342,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cd073b2c9d4",
+"text": "Without a deadline, the status quo always wins.",
+"scene": "date",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 462.746,
+"len": 3.288
+},
+{
+"kind": "line",
+"id": "c9dea53a793",
+"text": "So he picks a day, a year from now, when he'll decide for real.",
+"scene": "date",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 466.254,
+"len": 4.008
+},
+{
+"kind": "line",
+"id": "c52719693bf",
+"text": "Not someday.",
+"scene": "date",
+"acc": "not someday",
+"data": null,
+"chap": 6,
+"at": 470.482,
+"len": 1.776
+},
+{
+"kind": "line",
+"id": "c86576392eb",
+"text": "A date.",
+"scene": "date",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 472.478,
+"len": 1.392
+},
+{
+"kind": "part",
+"num": 7,
+"title": "another sunday",
+"at": 474.42,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c45b4fc1626",
+"text": "A year and a half later, it's Sunday evening again.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 474.42,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "ca79a44284b",
+"text": "He's not rich.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 478.306,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "cc48e4238ac",
+"text": "His parents still don't fully understand what he does.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 480.206,
+"len": 3.672
+},
+{
+"kind": "line",
+"id": "ca11d0ad165",
+"text": "He earns less than he used to, and he lives in a smaller place.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 484.098,
+"len": 3.96
+},
+{
+"kind": "line",
+"id": "c488fc1ed77",
+"text": "But the weight on his chest is gone.",
+"scene": "ownshop",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 488.608,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "cc89cae2f8d",
+"text": "Tomorrow he's in his own workshop, building things with his hands.",
+"scene": "ownshop",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 491.156,
+"len": 4.104
+},
+{
+"kind": "line",
+"id": "c5a10ba9a63",
+"text": "Some weeks are hard.",
+"scene": "ownshop",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 495.48,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c0e989a948d",
+"text": "Some months are scary.",
+"scene": "ownshop",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 497.692,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c522e588a8f",
+"text": "But for the first time, the wants are his.",
+"scene": "ownshop",
+"acc": "the wants are his",
+"data": null,
+"chap": 7,
+"at": 499.928,
+"len": 2.784
+},
+{
+"kind": "line",
+"id": "cce1f2b0d0b",
+"text": "He thinks about the man at the retirement party, and the workshop that never existed.",
+"scene": "hisdoes",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 503.262,
+"len": 5.64
+},
+{
+"kind": "line",
+"id": "ce10451b999",
+"text": "His does.",
+"scene": "hisdoes",
+"acc": "his does",
+"data": null,
+"chap": 7,
+"at": 509.122,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "c810af4e5a3",
+"text": "The life you really want isn't the one that looks best from the outside.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 511.232,
+"len": 4.584
+},
+{
+"kind": "line",
+"id": "ce4656d7d16",
+"text": "It's the one you don't need to escape from on a Sunday night.",
+"scene": "real",
+"acc": "escape from on a sunday night",
+"data": null,
+"chap": 7,
+"at": 516.036,
+"len": 4.008
+},
+{
+"kind": "line",
+"id": "c9f9cf9f00d",
+"text": "Write in the comments one thing about your life you'd change if nobody could judge you.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 520.594,
+"len": 4.92
+},
+{
+"kind": "line",
+"id": "c1fc7543d1c",
+"text": "Then under it, write \"starting now\".",
+"scene": "real",
+"acc": "starting now",
+"data": null,
+"chap": 8,
+"at": 525.734,
+"len": 2.424
+},
+{
+"kind": "graphic",
+"g": "lottery",
+"at": 152.536,
+"len": 4.8
+},
+{
+"kind": "graphic",
+"g": "regret",
+"at": 335.378,
+"len": 5.0
+},
+{
+"kind": "graphic",
+"g": "coin",
+"at": 376.064,
+"len": 4.8
+}
+],
+"pics": [
+{
+"clip": "01",
+"at": 0.0,
+"len": 8.278,
+"off": 0.0
+},
+{
+"clip": "02",
+"at": 8.278,
+"len": 1.528,
+"off": 0.0
+},
+{
+"clip": "03",
+"at": 9.806,
+"len": 8.802,
+"off": 0.0
+},
+{
+"clip": "06",
+"at": 18.608,
+"len": 13.53,
+"off": 0.0
+},
+{
+"clip": "30",
+"at": 32.138,
+"len": 6.358,
+"off": 0.0
+},
+{
+"clip": "07",
+"at": 38.496,
+"len": 13.122,
+"off": 0.0
+},
+{
+"clip": "08",
+"at": 51.618,
+"len": 4.198,
+"off": 0.0
+},
+{
+"card": "Want 1.",
+"sub": "the degree: his father's",
+"at": 55.816,
+"len": 1.25
+},
+{
+"clip": "08",
+"at": 57.066,
+"len": 7.088,
+"off": 4.198
+},
+{
+"card": "Want 2.",
+"sub": "the salary: his friends'",
+"at": 64.154,
+"len": 1.25
+},
+{
+"clip": "10",
+"at": 65.404,
+"len": 6.6,
+"off": 0.0
+},
+{
+"card": "Want 3.",
+"sub": "the apartment: the internet's",
+"at": 72.004,
+"len": 1.25
+},
+{
+"clip": "26",
+"at": 73.254,
+"len": 8.016,
+"off": 0.0
+},
+{
+"clip": "12",
+"at": 81.27,
+"len": 7.442,
+"off": 0.0
+},
+{
+"clip": "13",
+"at": 88.712,
+"len": 23.302,
+"off": 0.0
+},
+{
+"clip": "15",
+"at": 112.014,
+"len": 9.462,
+"off": 0.0
+},
+{
+"clip": "16",
+"at": 121.476,
+"len": 5.353,
+"off": 0.0
+},
+{
+"clip": "29",
+"at": 126.829,
+"len": 12.543,
+"off": 0.0
+},
+{
+"clip": "33",
+"at": 139.372,
+"len": 7.753,
+"off": 0.0
+},
+{
+"clip": "32",
+"at": 147.125,
+"len": 3.386,
+"off": 0.0
+},
+{
+"clip": "34",
+"at": 150.51,
+"len": 2.026,
+"off": 0.0
+},
+{
+"graphic": "lottery",
+"at": 152.536,
+"len": 4.8
+},
+{
+"clip": "34",
+"at": 157.336,
+"len": 1.298,
+"off": 2.026
+},
+{
+"clip": "35",
+"at": 158.634,
+"len": 3.24,
+"off": 0.0
+},
+{
+"clip": "18",
+"at": 161.874,
+"len": 8.238,
+"off": 0.0
+},
+{
+"clip": "19",
+"at": 170.112,
+"len": 5.041,
+"off": 0.0
+},
+{
+"clip": "05",
+"at": 175.153,
+"len": 21.407,
+"off": 0.0
+},
+{
+"clip": "20",
+"at": 196.56,
+"len": 5.958,
+"off": 0.0
+},
+{
+"clip": "28",
+"at": 202.518,
+"len": 12.674,
+"off": 0.0
+},
+{
+"clip": "21",
+"at": 215.192,
+"len": 5.176,
+"off": 0.0
+},
+{
+"clip": "31",
+"at": 220.368,
+"len": 9.914,
+"off": 0.0
+},
+{
+"clip": "14",
+"at": 230.282,
+"len": 29.564,
+"off": 0.0
+},
+{
+"clip": "04",
+"at": 259.846,
+"len": 19.036,
+"off": 0.0
+},
+{
+"clip": "22",
+"at": 278.882,
+"len": 16.478,
+"off": 0.0
+},
+{
+"clip": "27",
+"at": 295.36,
+"len": 21.232,
+"off": 0.0
+},
+{
+"clip": "09",
+"at": 316.592,
+"len": 18.786,
+"off": 0.0
+},
+{
+"graphic": "regret",
+"at": 335.378,
+"len": 5.0
+},
+{
+"clip": "09",
+"at": 340.378,
+"len": 0.729,
+"off": 18.786
+},
+{
+"clip": "17",
+"at": 341.107,
+"len": 13.627,
+"off": 0.0
+},
+{
+"clip": "36",
+"at": 354.734,
+"len": 2.628,
+"off": 0.0
+},
+{
+"clip": "37",
+"at": 357.362,
+"len": 18.702,
+"off": 0.0
+},
+{
+"graphic": "coin",
+"at": 376.064,
+"len": 4.8
+},
+{
+"clip": "37",
+"at": 380.864,
+"len": 1.486,
+"off": 18.702
+},
+{
+"clip": "24",
+"at": 382.35,
+"len": 18.108,
+"off": 0.0
+},
+{
+"clip": "23",
+"at": 400.458,
+"len": 10.134,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "trace every want",
+"at": 410.592,
+"len": 1.25
+},
+{
+"clip": "23",
+"at": 411.842,
+"len": 4.179,
+"off": 10.134
+},
+{
+"clip": "38",
+"at": 416.021,
+"len": 11.965,
+"off": 0.0
+},
+{
+"card": "Step 2.",
+"sub": "try the life before you jump",
+"at": 427.986,
+"len": 1.25
+},
+{
+"clip": "40",
+"at": 429.236,
+"len": 6.01,
+"off": 0.0
+},
+{
+"clip": "41",
+"at": 435.246,
+"len": 7.75,
+"off": 0.0
+},
+{
+"card": "Step 3.",
+"sub": "loosen the handcuffs",
+"at": 442.996,
+"len": 1.25
+},
+{
+"clip": "42",
+"at": 444.246,
+"len": 7.23,
+"off": 0.0
+},
+{
+"clip": "43",
+"at": 451.476,
+"len": 8.866,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "set a date",
+"at": 460.342,
+"len": 1.25
+},
+{
+"clip": "44",
+"at": 461.592,
+"len": 12.828,
+"off": 0.0
+},
+{
+"clip": "46",
+"at": 474.42,
+"len": 13.9,
+"off": 0.0
+},
+{
+"clip": "48",
+"at": 488.32,
+"len": 9.468,
+"off": 0.0
+},
+{
+"clip": "47",
+"at": 497.788,
+"len": 5.474,
+"off": 0.0
+},
+{
+"clip": "25",
+"at": 503.262,
+"len": 26.646,
+"off": 0.0
+}
+],
+"uses": {
+"01": [
+0.05,
+8.328
+],
+"02": [
+0.05,
+1.578
+],
+"03": [
+0.05,
+8.852
+],
+"06": [
+0.052,
+13.582
+],
+"30": [
+0.05,
+6.408
+],
+"07": [
+0.05,
+13.172
+],
+"08": [
+0.05,
+11.336
+],
+"10": [
+0.05,
+6.65
+],
+"26": [
+0.28,
+8.296
+],
+"12": [
+0.05,
+7.492
+],
+"13": [
+0.05,
+23.352
+],
+"15": [
+0.05,
+9.512
+],
+"16": [
+0.05,
+5.403
+],
+"29": [
+0.05,
+12.593
+],
+"33": [
+0.05,
+7.803
+],
+"32": [
+0.05,
+3.436
+],
+"34": [
+0.05,
+3.374
+],
+"35": [
+0.05,
+3.29
+],
+"18": [
+0.05,
+8.288
+],
+"19": [
+0.05,
+5.091
+],
+"05": [
+0.05,
+21.457
+],
+"20": [
+0.05,
+6.008
+],
+"28": [
+0.05,
+12.724
+],
+"21": [
+0.05,
+5.226
+],
+"31": [
+0.05,
+9.964
+],
+"14": [
+0.05,
+29.614
+],
+"04": [
+0.05,
+19.086
+],
+"22": [
+0.05,
+16.528
+],
+"27": [
+0.28,
+21.512
+],
+"09": [
+0.055,
+19.569
+],
+"17": [
+0.055,
+13.682
+],
+"36": [
+0.05,
+2.678
+],
+"37": [
+0.05,
+20.238
+],
+"24": [
+0.05,
+18.158
+],
+"23": [
+0.25,
+14.563
+],
+"38": [
+0.05,
+12.015
+],
+"40": [
+0.05,
+6.06
+],
+"41": [
+0.05,
+7.8
+],
+"42": [
+0.05,
+7.28
+],
+"43": [
+0.05,
+8.916
+],
+"44": [
+0.05,
+12.878
+],
+"46": [
+0.05,
+13.95
+],
+"48": [
+0.05,
+9.518
+],
+"47": [
+0.05,
+5.524
+],
+"25": [
+0.52,
+27.166
+]
+},
+"slow": {
+"06": 0.969,
+"09": 0.912,
+"17": 0.912
+},
+"music": [
+{
+"name": "funky-chunk",
+"at": 0.0,
+"end": 122.476
+},
+{
+"name": "covert-affair",
+"at": 120.476,
+"end": 216.192
+},
+{
+"name": "smooth-lovin",
+"at": 214.192,
+"end": 401.458
+},
+{
+"name": "hackbeat",
+"at": 399.458,
+"end": 475.42
+},
+{
+"name": "bossa-antigua",
+"at": 473.42,
+"end": 529.908
+}
+]
+}

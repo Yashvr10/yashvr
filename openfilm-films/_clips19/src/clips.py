@@ -1,6 +1,8 @@
 # The owner's clips for video 19 "Is This the Life You Really Want?" (sent 2026-12-18, numbered in the order of
 # src/reels.txt; 11 (DZMTdIKR3GD) needs a login and is not downloadable; 32-35 are Mixkit stock for the lottery scene:
-# 32 a man in a suit celebrating (33031), 33 a man celebrating on the phone (6164), 34 counting bills (18296), 35 a pile of cash (47005)). No speech clips (owner rule from video 17 on).
+# 32 a man in a suit celebrating (33031), 33 a man celebrating on the phone (6164), 34 counting bills (18296), 35 a pile of cash (47005); 36-48 Mixkit stock for chapters 5-7: 36 a coin tossed (18307), 37 a spinning coin (31100),
+# 38 writing in a notebook (46768), 40-41 a carpenter's workshop (771, 776), 42 coins and a calculator (46994), 43 counting coins
+# (14006), 44 marking a calendar (17412), 46-48 a carpenter at work (44861, 39684, 39502); 39 and 45 are unused). No speech clips (owner rule from video 17 on).
 # Each clip: its picture area (cropdetect, area.json), cropped to 16:9 (centred, or top-aligned where captions sit low),
 # and the stretches to keep. Burned-in captions, watermarks and titles are cropped away or cut out (owner rules,
 # 2026-12-01). Every clip is shown with rounded corners, inset in the frame on a dark ground (as on videos 15 and 16).
