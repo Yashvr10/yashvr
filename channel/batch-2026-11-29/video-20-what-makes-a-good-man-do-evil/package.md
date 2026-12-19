@@ -5,14 +5,19 @@
 - B: What Makes a Good Man Do Evil?
 - C: Why Nice Guys Do Terrible Things
 
-## Description (OpenFilm fills in the chapter times and credits on delivery)
+## Description (final)
 He has the emails. One sentence would save a colleague's job. And he says nothing. How does a good man end up doing something so wrong?
 
 This video follows one "nice guy" who discovered what he was capable of. With Carl Jung's shadow, Milgram's obedience experiment, Hannah Arendt's "banality of evil", and the part of Milgram's research almost nobody talks about.
 
 In this video:
 0:00 The meeting
-(remaining chapter times from OpenFilm)
+0:59 The nice guy
+2:08 Ordinary men
+3:54 What he's capable of
+5:15 The line through every heart
+6:34 Making the darkness conscious
+7:42 The next meeting
 
 Referenced: Carl Jung, the shadow, and Alchemical Studies (CW 13); Stanley Milgram (1963), "Behavioral study of obedience", Journal of Abnormal and Social Psychology; Stanley Milgram, Obedience to Authority (1974); Hannah Arendt, Eichmann in Jerusalem (1963); Aleksandr Solzhenitsyn, The Gulag Archipelago (1973).
 
@@ -20,9 +25,9 @@ Write one moment when you stayed silent and wish you hadn't. Then write "never a
 
 #CarlJung #Psychology #SelfImprovement
 
-Music: (Kevin MacLeod tracks from OpenFilm on delivery, CC BY 4.0)
+Music: "Funky Chunk", "Covert Affair", "Smooth Lovin", "Hackbeat" and "Bossa Antigua" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
 Sound effects: Pixabay.
-Film and series excerpts: (from OpenFilm on delivery)
+Film and series excerpts: Margin Call, The Godfather, The Boys, Attack on Titan, and Ryan Gosling and silhouette footage. Stock clips: Mixkit (mixkit.co). Data graphics made for this video.
 
 Narration: the creator's own voice, generated with a voice model.
 
@@ -35,4 +40,5 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 ## Status
 - Script APPROVED by the owner 19 Dec ("start making it") and sent to OpenFilm. Narration only, flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
 - Thumbnail: waiting for the owner's images/instructions.
-- Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.
+- Delivered by OpenFilm 19 Dec (8:48, halftone style). 720p: https://raw.githubusercontent.com/Yashvr10/yashvr/467ffc98ed5618aeb152e2208392a9337c7a96c4/openfilm-films/good-man/video/the-shadow-what-makes-a-good-man-do-evil-720p.mp4
+- Waiting for: the owner's thumbnail, then upload (AI box OFF).
