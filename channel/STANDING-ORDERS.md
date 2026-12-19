@@ -51,3 +51,9 @@
   The owner gives the text; if they don't, propose 2-4 words.
   CLARIFIED (owner, 9 Dec: "Just copy text and lighting keep the image same"): copy ONLY the reference's lighting (dim, muted, warm, light grain, soft dark edges) and its glowing white serif text. Keep the picture layout the owner asks for (e.g. edge-to-edge triple split). No inset and no top bar. Use make_thumb.py --plain. Text goes in the MIDDLE of the screen (default --y=0.5; owner, 9 Dec: "Make the text in the middle of screen").
 - AI-CONTENT BOX OFF (owner, 10 Dec 2026: "Don't tick the ai box from now on"). Metricool YouTube uploads use isAiGeneratedContent: false from now on. This replaces the earlier "isAiGeneratedContent true" setting. All other upload settings are unchanged (public, EDUCATION, madeForKids false).
+
+## NEW EDITING STYLE (owner, 19 Dec)
+"Analyse this reel and copy it's style in making video. Captioning, colour grading, transitions (keep the BGM same as the earlier videos)". Reference: https://www.instagram.com/reel/DhBwrr3tqGv/
+- OpenFilm analyses the reel and writes a new style file; it applies from video 20 ("The Shadow") on.
+- BGM unchanged: the Kevin MacLeod funk/jazz bed at 18-22 dB under the voice.
+- Other rules unchanged unless the owner says so: 16:9, narration only, no on-screen chapter labels.
