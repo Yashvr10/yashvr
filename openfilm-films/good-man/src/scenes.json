@@ -1,0 +1,1449 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "the meeting",
+   "len": 0.0
+  },
+  {
+   "id": "c86f031a6f0",
+   "text": "Picture a man sitting in a meeting room.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c655db4e9fd",
+   "text": "The project failed.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cea91d14dce",
+   "text": "Millions lost.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cd38f4f336e",
+   "text": "And everyone around the table knows whose decision it really was.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb33691b2db",
+   "text": "It was the boss's.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ca6e465bd4f",
+   "text": "But the boss is looking at the youngest person in the room.",
+   "scene": "blame",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc105f4faf2",
+   "text": "A junior colleague, two years into the job.",
+   "scene": "blame",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cbc191dc6b7",
+   "text": "And slowly, carefully, the story is being rewritten so that the mistake was his.",
+   "scene": "blame",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c84b0254112",
+   "text": "Our man knows the truth.",
+   "scene": "emails",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c1fcd01d6e2",
+   "text": "He has the emails.",
+   "scene": "emails",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c1865a18489",
+   "text": "All he has to do is say one sentence.",
+   "scene": "emails",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c869a372f00",
+   "text": "He looks down at his notes.",
+   "scene": "silence",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c38679436d3",
+   "text": "The silence stretches.",
+   "scene": "silence",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c481722aed4",
+   "text": "Somebody coughs.",
+   "scene": "silence",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c2c60c8512b",
+   "text": "And he says nothing.",
+   "scene": "silence",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cfd875a776c",
+   "text": "A week later, the junior colleague is gone.",
+   "scene": "gone",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cfd67ea3a36",
+   "text": "And our man, who has always thought of himself as a good person, can't stop asking a question that frightens him.",
+   "scene": "gone",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c68e85d0e3f",
+   "text": "How did a good man just do something so wrong?",
+   "scene": "gone",
+   "data": null,
+   "acc": "how did a good man just do something so wrong",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "the nice guy",
+   "len": 0.0
+  },
+  {
+   "id": "c6657090ce1",
+   "text": "If you asked anyone who knew him, they'd say he was the nicest guy they'd ever met.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c9d5ecd78a1",
+   "text": "He never raised his voice.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c34729eede4",
+   "text": "He never argued.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c387be18c83",
+   "text": "He said yes to every favour.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce0521f0aa8",
+   "text": "When he was angry, he smiled.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c41aab749e3",
+   "text": "When he was jealous, he congratulated.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6cf66f3422",
+   "text": "He'd spent his whole life being good.",
+   "scene": "niceguy",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c16b0d9bad9",
+   "text": "But being good, for him, meant pushing away everything that didn't look good.",
+   "scene": "bury",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Shadow 1.",
+   "card": "list",
+   "title": "Shadow 1.",
+   "sub": "anger",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "cbab53ee7a8",
+   "text": "The anger.",
+   "scene": "bury",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Shadow 2.",
+   "card": "list",
+   "title": "Shadow 2.",
+   "sub": "envy",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "c3c0197b03d",
+   "text": "The envy.",
+   "scene": "bury",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Shadow 3.",
+   "card": "list",
+   "title": "Shadow 3.",
+   "sub": "selfishness",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "cfe780ce63c",
+   "text": "The selfishness.",
+   "scene": "bury",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "list-Shadow 4.",
+   "card": "list",
+   "title": "Shadow 4.",
+   "sub": "the urge to fight back",
+   "chap": 2,
+   "len": 1.4
+  },
+  {
+   "id": "c70e9784ba3",
+   "text": "The urge to fight back.",
+   "scene": "bury",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c6f26e45d3e",
+   "text": "The Swiss psychiatrist Carl Jung had a name for the place where all of that goes.",
+   "scene": "jung",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbf74a60441",
+   "text": "He called it the shadow.",
+   "scene": "jung",
+   "data": null,
+   "acc": "he called it the shadow",
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cedf6d21313",
+   "text": "It's every part of yourself you've decided is unacceptable, so you bury it and pretend it isn't there.",
+   "scene": "jung",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c4096ceb626",
+   "text": "And here's what Jung understood.",
+   "scene": "acting",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c3e957bc085",
+   "text": "Burying something doesn't make it disappear.",
+   "scene": "acting",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c704bc189a6",
+   "text": "It just means it starts acting without you.",
+   "scene": "acting",
+   "data": null,
+   "acc": "it starts acting without you",
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7502021f5c",
+   "text": "In ways you don't see coming.",
+   "scene": "acting",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c3e8a3ffbb8",
+   "text": "Our man thought he didn't have a dark side.",
+   "scene": "control",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cf41ae9505d",
+   "text": "That's exactly why it was so easy for it to take control.",
+   "scene": "control",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "ordinary men",
+   "len": 0.0
+  },
+  {
+   "id": "c0ecb0329dc",
+   "text": "In nineteen sixty one, a psychologist at Yale named Stanley Milgram wanted to understand something that had haunted the world since the war.",
+   "scene": "yale",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c131dc29520",
+   "text": "How had so many ordinary people taken part in such terrible things?",
+   "scene": "yale",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ccd9f5c1585",
+   "text": "So he ran an experiment.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cdbf5831678",
+   "text": "Volunteers were told it was a study about learning.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1ee9e9d37d",
+   "text": "Their job was to give electric shocks to a man in another room every time he got an answer wrong.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c503ad046ba",
+   "text": "With each mistake, the voltage went up.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c30c3b112df",
+   "text": "Fifteen volts.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c27f95186e0",
+   "text": "Then a hundred.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1e3ec92e35",
+   "text": "Then three hundred.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c358f57df4c",
+   "text": "The man in the other room screamed, begged, and then went silent.",
+   "scene": "shocks",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c435f44985b",
+   "text": "The shocks weren't real.",
+   "scene": "actor",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c415a0ceb08",
+   "text": "The man was an actor.",
+   "scene": "actor",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4ee1a1288a",
+   "text": "But the volunteers didn't know that.",
+   "scene": "actor",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c1e4a7bd76c",
+   "text": "Before the study, experts predicted almost nobody would go all the way.",
+   "scene": "dial",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8c9f3c271a",
+   "text": "Instead, twenty six out of forty men, sixty five percent, kept pressing until the very last switch.",
+   "scene": "dial",
+   "data": "dial",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce275ac9cbf",
+   "text": "Four hundred and fifty volts.",
+   "scene": "dial",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c79b53f9152",
+   "text": "Just because a man in a grey coat calmly told them to continue.",
+   "scene": "dial",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c076693ae0b",
+   "text": "They weren't monsters.",
+   "scene": "sweating",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf4a0e795ab",
+   "text": "Many of them were sweating, shaking, protesting.",
+   "scene": "sweating",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c66222e4f72",
+   "text": "And they kept going anyway.",
+   "scene": "sweating",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cbbf2b42c10",
+   "text": "Around the same time, the philosopher Hannah Arendt watched the trial of a Nazi official and expected to see a devil.",
+   "scene": "arendt",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c955cd47c1a",
+   "text": "Instead she saw a dull, ordinary man who said he was just doing his job.",
+   "scene": "arendt",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c44cc926d80",
+   "text": "She called it the banality of evil.",
+   "scene": "arendt",
+   "data": null,
+   "acc": "the banality of evil",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cc649d56800",
+   "text": "Evil, it turns out, doesn't usually look like a villain.",
+   "scene": "orders",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c858cde56c0",
+   "text": "It looks like someone following orders.",
+   "scene": "orders",
+   "data": null,
+   "acc": "following orders",
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf6f307afd5",
+   "text": "Someone staying quiet.",
+   "scene": "orders",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e724d63d4",
+   "text": "Someone who just wants to keep his job.",
+   "scene": "orders",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "what he's capable of",
+   "len": 0.0
+  },
+  {
+   "id": "c7e54f4863a",
+   "text": "Our man tells himself it wasn't his fault.",
+   "scene": "excuse",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c883f45e0c5",
+   "text": "He didn't fire anyone.",
+   "scene": "excuse",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6aa26979a9",
+   "text": "He just didn't speak.",
+   "scene": "excuse",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c20c331ff2d",
+   "text": "But the shadow doesn't stay in one room.",
+   "scene": "excuse",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cfb1e83321f",
+   "text": "A few weeks later, he's at home.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3db74925ed",
+   "text": "His partner asks a simple question about money, and something inside him snaps.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c83e24b9cf3",
+   "text": "He shouts.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cdc77d5abd5",
+   "text": "He slams a door.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c9e64301e36",
+   "text": "He says something cruel, something he's never said to anyone.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ca0f09b0d5b",
+   "text": "And then he stands in the hallway, shaking, staring at his own hands.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c0d59a87cd7",
+   "text": "Who was that?",
+   "scene": "snap",
+   "data": null,
+   "acc": "who was that",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c42319f0e51",
+   "text": "Every bit of anger he'd swallowed for years.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfff461a863",
+   "text": "Every time he smiled when he wanted to scream.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5160068092",
+   "text": "Every time he stayed silent.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cbe29acbb24",
+   "text": "It had all been building up in the dark.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c2df87c5d15",
+   "text": "And when it finally came out, it didn't come out at the person who deserved it.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cab3c11d1ab",
+   "text": "It came out at the person who loved him.",
+   "scene": "building",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c81cc4bfbcf",
+   "text": "That night he realises something worse than the outburst.",
+   "scene": "realise",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cea2718a91f",
+   "text": "The silence in the meeting room and the cruelty at home came from the same place.",
+   "scene": "realise",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd659451d14",
+   "text": "A man who never looked at his own darkness, so it decided for him.",
+   "scene": "realise",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c36f724b4d1",
+   "text": "He always thought he was a good man because he'd never done anything bad.",
+   "scene": "tested",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc7825cd0c2",
+   "text": "Now he knows the truth.",
+   "scene": "tested",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce2d3899871",
+   "text": "He'd just never been tested.",
+   "scene": "tested",
+   "data": null,
+   "acc": "he'd just never been tested",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "the line through every heart",
+   "len": 0.0
+  },
+  {
+   "id": "c7477246295",
+   "text": "The writer Aleksandr Solzhenitsyn spent eight years in Soviet labour camps.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce782dde967",
+   "text": "He saw cruelty most people can't imagine.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c79fcb50b6e",
+   "text": "And he came out with a conclusion that's even harder to accept than the idea of monsters.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ca688f68a74",
+   "text": "The line dividing good and evil, he wrote, doesn't run between groups of people.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd9334d7002",
+   "text": "It cuts through the heart of every human being.",
+   "scene": "solzh",
+   "data": null,
+   "acc": "cuts through the heart of every human being",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cdec5e29ec9",
+   "text": "Including yours.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c493706e390",
+   "text": "Including his.",
+   "scene": "solzh",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c0656653be7",
+   "text": "But there's a part of Milgram's research that almost nobody talks about.",
+   "scene": "refuse",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1637a151df",
+   "text": "In one version of the study, the volunteer sat beside two other \"teachers\", actors too, who refused to go on.",
+   "scene": "refuse",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc7b7260212",
+   "text": "They stood up and said no.",
+   "scene": "refuse",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cdf4fa2369d",
+   "text": "When that happened, obedience collapsed.",
+   "scene": "collapse",
+   "data": "peers",
+   "acc": "obedience collapsed",
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0f6b2ea4dd",
+   "text": "Instead of sixty five percent, only about one in ten went all the way.",
+   "scene": "collapse",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c036205dfa0",
+   "text": "One or two people saying no changed what everyone else was willing to do.",
+   "scene": "collapse",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ca44600e2ff",
+   "text": "And that's when it clicks for our man.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c261d22a9e8",
+   "text": "Being good isn't about having no darkness.",
+   "scene": "clicks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c73fec72b6f",
+   "text": "It's about knowing exactly what you're capable of, and choosing, out loud, not to do it.",
+   "scene": "clicks",
+   "data": null,
+   "acc": "choosing, out loud, not to do it",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c0c257d7722",
+   "text": "Jung put it this way.",
+   "scene": "light",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfecd056b1f",
+   "text": "One does not become enlightened by imagining figures of light, but by making the darkness conscious.",
+   "scene": "light",
+   "data": null,
+   "acc": "making the darkness conscious",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "making the darkness conscious",
+   "len": 0.0
+  },
+  {
+   "id": "ca64f4a950e",
+   "text": "So he does four things.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 1.",
+   "card": "list",
+   "title": "Step 1.",
+   "sub": "meet your shadow",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c4661038d39",
+   "text": "First, he meets his shadow.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cea8f913042",
+   "text": "Every time someone irritates him far more than they should, he writes it down and asks why.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c6c065066d5",
+   "text": "Usually, the thing he hates in them is something he refuses to see in himself.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ca793dafcf1",
+   "text": "Slowly, his anger stops being a stranger.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 2.",
+   "card": "list",
+   "title": "Step 2.",
+   "sub": "know your breaking point",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cee5e34a193",
+   "text": "Second, he finds his breaking point before it finds him.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cce0dffbfde",
+   "text": "He asks himself honestly.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c5234d3c8ec",
+   "text": "What would make me stay quiet?",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c5a7ab5086f",
+   "text": "A promotion?",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c8a951c5da1",
+   "text": "Fear of losing my job?",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cf7f64732cd",
+   "text": "Wanting to be liked?",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9057fedcd8",
+   "text": "Once he knows his price, it's much harder for anyone to pay it.",
+   "scene": "step2",
+   "data": null,
+   "acc": "once he knows his price",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 3.",
+   "card": "list",
+   "title": "Step 3.",
+   "sub": "practise small refusals",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cb1a6d7a5c7",
+   "text": "Third, he practises small refusals.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ccca7982fb0",
+   "text": "Saying no to a favour he doesn't want to do.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e7d40f83f",
+   "text": "Disagreeing politely in a meeting.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c25931235df",
+   "text": "Each one feels terrifying at first.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c954826f2ca",
+   "text": "But courage is a muscle, and he's never used it.",
+   "scene": "step3",
+   "data": null,
+   "acc": "courage is a muscle",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 4.",
+   "card": "list",
+   "title": "Step 4.",
+   "sub": "be the first no",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "ca2331fe37a",
+   "text": "And fourth, he decides to be the first no.",
+   "scene": "step4",
+   "data": null,
+   "acc": "be the first no",
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cee02f039d3",
+   "text": "Because Milgram showed that most people are waiting for someone else to go first.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ca496e8edbe",
+   "text": "He decides that next time, that someone will be him.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "the next meeting",
+   "len": 0.0
+  },
+  {
+   "id": "c36f4952142",
+   "text": "Months later, he's in another meeting room.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c56307f09aa",
+   "text": "Different project.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc7896f7631",
+   "text": "Same story.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c3da92efd7c",
+   "text": "A mistake made at the top, and a quiet effort to pin it on someone who can't fight back.",
+   "scene": "again",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cc1e7294c4c",
+   "text": "His heart is pounding.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c46655c9ece",
+   "text": "The old silence is right there, easy and familiar.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cee22021de5",
+   "text": "And then he says it.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cbd71321ad3",
+   "text": "Calmly.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c8c59557f42",
+   "text": "\"That's not what happened. I have the emails.\"",
+   "scene": "speaks",
+   "data": null,
+   "acc": "that's not what happened",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c8fb02cc629",
+   "text": "The room goes still.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ce2749f660d",
+   "text": "Then, from across the table, someone else speaks.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c7eb541ea68",
+   "text": "\"He's right.\"",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c1b87675d09",
+   "text": "Nobody is fired that day.",
+   "scene": "speaks",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c7b25c35c7e",
+   "text": "He's not a nicer man than before.",
+   "scene": "charge",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc02845491d",
+   "text": "He still gets angry.",
+   "scene": "charge",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cbbd617ef35",
+   "text": "He still has a dark side.",
+   "scene": "charge",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc2e7e4a757",
+   "text": "But now he knows it, and he's the one in charge of it.",
+   "scene": "charge",
+   "data": null,
+   "acc": "he's the one in charge of it",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c7b42ad09a8",
+   "text": "The most dangerous man isn't the one who knows his darkness.",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c35be4b5b71",
+   "text": "It's the one who's sure he doesn't have any.",
+   "scene": "end",
+   "data": null,
+   "acc": "sure he doesn't have any",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c3290513baa",
+   "text": "Write in the comments one moment when you stayed silent and wish you hadn't.",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.22
+  },
+  {
+   "id": "c0f5a1d1e2a",
+   "text": "Then under it, write \"never again\".",
+   "scene": "end",
+   "data": null,
+   "acc": "never again",
+   "chap": 8,
+   "gap": 0.55
+  }
+ ]
+}
