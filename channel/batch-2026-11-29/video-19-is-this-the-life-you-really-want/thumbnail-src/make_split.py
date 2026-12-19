@@ -1,4 +1,4 @@
-# Owner's 3 images (19 Dec) -> each kept WHOLE in a 1/3 panel over a blurred, dimmed copy of itself,
+# Owner's 3 images (19 Dec) -> each kept WHOLE in a 1/3 panel on plain black,
 # then the house lighting via make_thumb.py --plain (no added text: the images carry their own).
 from PIL import Image, ImageOps, ImageFilter, ImageEnhance
 import subprocess, os
@@ -7,8 +7,7 @@ PW,PH=427,720
 out=[]
 for n in ['chess','fightclub','pawn']:
     im=Image.open(os.path.join(d,n+'.jpg')).convert('RGB')
-    bg=ImageOps.fit(im,(PW,PH)).filter(ImageFilter.GaussianBlur(30))
-    bg=ImageEnhance.Brightness(bg).enhance(0.35)
+    bg=Image.new('RGB',(PW,PH),(0,0,0))  # owner 19 Dec: "Make the rest space black"
     fg=ImageOps.contain(im,(PW,PH),Image.LANCZOS)
     bg.paste(fg,((PW-fg.width)//2,(PH-fg.height)//2))
     p=os.path.join(d,n+'-panel.jpg'); bg.save(p,quality=95); out.append(p)
