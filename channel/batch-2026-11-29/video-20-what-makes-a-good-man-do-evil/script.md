@@ -97,7 +97,7 @@ The line dividing good and evil, he wrote, doesn't run between groups of people.
 
 Including yours. Including his.
 
-But there's a part of Milgram's research that almost nobody talks about. He ran other versions of the study. This time, the volunteer sat beside two other "teachers", actors too, who refused to go on. They stood up and said no.
+But there's a part of Milgram's research that almost nobody talks about. In one version of the study, the volunteer sat beside two other "teachers", actors too, who refused to go on. They stood up and said no.
 
 When that happened, obedience collapsed. Instead of sixty five percent, only about one in ten went all the way.
 
