@@ -41,4 +41,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Script APPROVED by the owner 11 Dec ("Start making #19") and sent to OpenFilm. Narration only, flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
 - Thumbnail: the owner's own (Fight Club, "is this the life you really want?"), fitted to 16:9: thumbnail.jpg.
 - Delivered by OpenFilm 18 Dec (8:50). One owner link (DZMTdIKR3GD) needed a login and wasn't used; lottery scene and ch 6-7 use Mixkit stock.
-- SCHEDULED via Metricool for 19 Dec 11:05 IST (post 475498719), AI box OFF.
+- 11:05 IST upload FAILED (YouTube API "Video Uploads per day" quota on Metricool). RESCHEDULED to 19 Dec 14:05 IST (post 475520690, uuid 2655452899332998498), AI box OFF.
