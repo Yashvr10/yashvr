@@ -1,0 +1,27 @@
+[
+{
+"word": "Four",
+"start": 0.0,
+"end": 0.255
+},
+{
+"word": "hundred",
+"start": 0.255,
+"end": 0.51
+},
+{
+"word": "and",
+"start": 0.51,
+"end": 0.765
+},
+{
+"word": "fifty",
+"start": 0.765,
+"end": 1.02
+},
+{
+"word": "volts.",
+"start": 1.02,
+"end": 1.7
+}
+]

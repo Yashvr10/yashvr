@@ -1,0 +1,82 @@
+[
+{
+"word": "The",
+"start": 0.11,
+"end": 0.49
+},
+{
+"word": "silence",
+"start": 0.49,
+"end": 0.87
+},
+{
+"word": "in",
+"start": 0.87,
+"end": 1.11
+},
+{
+"word": "the",
+"start": 1.11,
+"end": 1.21
+},
+{
+"word": "meeting",
+"start": 1.21,
+"end": 1.49
+},
+{
+"word": "room",
+"start": 1.49,
+"end": 1.89
+},
+{
+"word": "and",
+"start": 1.89,
+"end": 2.11
+},
+{
+"word": "the",
+"start": 2.11,
+"end": 2.27
+},
+{
+"word": "cruelty",
+"start": 2.27,
+"end": 2.69
+},
+{
+"word": "at",
+"start": 2.69,
+"end": 2.93
+},
+{
+"word": "home",
+"start": 2.93,
+"end": 3.31
+},
+{
+"word": "came",
+"start": 3.31,
+"end": 3.85
+},
+{
+"word": "from",
+"start": 3.85,
+"end": 4.03
+},
+{
+"word": "the",
+"start": 4.03,
+"end": 4.17
+},
+{
+"word": "same",
+"start": 4.17,
+"end": 4.47
+},
+{
+"word": "place.",
+"start": 4.47,
+"end": 4.85
+}
+]

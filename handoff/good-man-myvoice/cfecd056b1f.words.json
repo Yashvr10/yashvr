@@ -1,0 +1,82 @@
+[
+{
+"word": "One",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "does",
+"start": 0.5,
+"end": 0.68
+},
+{
+"word": "not",
+"start": 0.68,
+"end": 0.8
+},
+{
+"word": "become",
+"start": 0.8,
+"end": 1.12
+},
+{
+"word": "enlightened",
+"start": 1.12,
+"end": 1.68
+},
+{
+"word": "by",
+"start": 1.68,
+"end": 2.0
+},
+{
+"word": "imagining",
+"start": 2.0,
+"end": 2.78
+},
+{
+"word": "figures",
+"start": 2.78,
+"end": 3.3
+},
+{
+"word": "of",
+"start": 3.3,
+"end": 3.56
+},
+{
+"word": "light,",
+"start": 3.56,
+"end": 3.92
+},
+{
+"word": "but",
+"start": 4.28,
+"end": 4.58
+},
+{
+"word": "by",
+"start": 4.58,
+"end": 4.76
+},
+{
+"word": "making",
+"start": 4.76,
+"end": 5.1
+},
+{
+"word": "the",
+"start": 5.1,
+"end": 5.3
+},
+{
+"word": "darkness",
+"start": 5.3,
+"end": 5.68
+},
+{
+"word": "conscious.",
+"start": 5.68,
+"end": 6.22
+}
+]
