@@ -1,0 +1,82 @@
+[
+{
+"word": "It's",
+"start": 0.0,
+"end": 0.34
+},
+{
+"word": "about",
+"start": 0.34,
+"end": 0.5
+},
+{
+"word": "knowing",
+"start": 0.5,
+"end": 0.88
+},
+{
+"word": "exactly",
+"start": 0.88,
+"end": 1.48
+},
+{
+"word": "what",
+"start": 1.48,
+"end": 1.78
+},
+{
+"word": "you're",
+"start": 1.78,
+"end": 1.94
+},
+{
+"word": "capable",
+"start": 1.94,
+"end": 2.28
+},
+{
+"word": "of,",
+"start": 2.28,
+"end": 2.68
+},
+{
+"word": "and",
+"start": 3.16,
+"end": 3.22
+},
+{
+"word": "choosing,",
+"start": 3.22,
+"end": 3.64
+},
+{
+"word": "out",
+"start": 3.64,
+"end": 4.12
+},
+{
+"word": "loud,",
+"start": 4.12,
+"end": 4.36
+},
+{
+"word": "not",
+"start": 4.36,
+"end": 4.74
+},
+{
+"word": "to",
+"start": 4.74,
+"end": 4.94
+},
+{
+"word": "do",
+"start": 4.94,
+"end": 5.08
+},
+{
+"word": "it.",
+"start": 5.08,
+"end": 5.28
+}
+]
