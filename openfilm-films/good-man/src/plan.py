@@ -1,12 +1,12 @@
-# Plans video 19 "Is This the Life You Really Want?" (flow style, _styles/flow/STYLE.md) from src/scenes.json and the
+# Plans video 20 "The Shadow: What Makes a Good Man Do Evil" (halftone style, _styles/halftone/STYLE.md) from src/scenes.json and the
 # narration (assets/vo/<id>.mp3 + .words.json). Writes src/plan.json: the timeline (lines, speech clips, chapter labels,
 # list cards, data graphics), the picture track (the owner's clip stretches, each clip once as one unbroken stretch),
-# the music bed and the clip uses for _clips19/src/clips.py export.
+# the music bed and the clip uses for _clips20/src/clips.py export.
 #   python3 src/plan.py
 import json, os, re, subprocess
 FPS = 30
 S = json.load(open("src/scenes.json"))["scenes"]
-AV = json.load(open("../_clips19/src/avail.json"))
+AV = json.load(open("../_clips20/src/avail.json"))
 SPEECH_LEN = {}
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 # --- the timeline ------------------------------------------------------------------------------------------------
@@ -35,18 +35,19 @@ for x in S:
     t += L + x["gap"]
 END = round(t + 1.2, 3)
 # --- data graphics: over their line, as long as the graphic runs ----------------------------------------------------
-GLEN = {"lottery": 4.8, "regret": 5.0, "coin": 4.8}
+GLEN = {"dial": 5.2, "peers": 4.8}
 for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
-GROUPS = [                                                   # (scenes, clips in order) - chosen from the contact sheets
- (["sunday"], ["01"]), (["monday"], ["02", "03"]), (["paper"], ["06"]), (["holiday"], ["30"]), (["sofa"], ["07"]),
- (["back", "degree"], ["08"]), (["job"], ["10"]), (["apartment"], ["26"]), (["chose"], ["12"]), (["girard"], ["13"]),
- (["inside"], ["15"]), (["nextthing"], ["16", "29"]), (["lottery"], ["33", "32", "34", "35"]), (["used"], ["18"]),
- (["owning"], ["19", "05"]), (["thoreau"], ["20", "28"]), (["works"], ["21", "31"]), (["promotion", "dinner"], ["14"]),
- (["retirement"], ["04"]), (["lease", "statusquo"], ["22", "27"]), (["regret"], ["09", "17"]), (["coin"], ["36", "37"]),
- (["clicks"], ["24"]), (["trace"], ["23", "38"]), (["tries"], ["40", "41"]), (["loosen"], ["42", "43"]), (["date"], ["44"]),
- (["again", "ownshop"], ["46", "48", "47"]), (["hisdoes", "real"], ["25"]),
+GROUPS = [                                                   # (scenes, clips in order) - owner's scene list (2026-12-19) + stock
+ (["room", "blame"], ["01"]), (["emails"], ["07", "08"]), (["silence", "gone"], ["02"]), (["niceguy", "bury"], ["03", "04", "72"]),
+ (["jung"], ["05"]), (["acting", "control"], ["06"]), (["yale"], ["09", "10"]), (["shocks"], ["11", "12", "13"]),
+ (["actor"], ["14"]), (["dial"], ["15", "16", "17"]), (["sweating"], ["18"]), (["arendt"], ["19", "20", "21"]),
+ (["orders"], ["22", "23"]), (["excuse"], ["24", "25"]), (["snap"], ["26", "27", "28"]), (["building"], ["29", "30", "31", "32"]),
+ (["realise"], ["33", "34"]), (["tested"], ["35", "36"]), (["solzh"], ["37", "38", "39", "40"]), (["refuse"], ["41", "42", "43"]),
+ (["collapse"], ["44", "45"]), (["clicks"], ["46", "47"]), (["light"], ["48", "49"]), (["step1"], ["50", "51", "52"]),
+ (["step2"], ["53", "54", "55"]), (["step3"], ["56", "57", "58"]), (["step4"], ["59", "60"]), (["again"], ["61", "62"]),
+ (["speaks"], ["63", "64", "65"]), (["charge"], ["66", "67", "68"]), (["end"], ["69", "70", "71"]),
 ]
 def longest(k):                                              # the clip's longest usable stretch
     return max(AV[k], key=lambda ab: ab[1] - ab[0])

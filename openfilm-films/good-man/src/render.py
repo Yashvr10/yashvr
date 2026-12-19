@@ -1,46 +1,42 @@
-# Renders video 19 "Is This the Life You Really Want?" locally from src/plan.json (flow style, _styles/flow/STYLE.md).
+# Renders video 20 "The Shadow: What Makes a Good Man Do Evil" locally from src/plan.json (halftone style,
+# _styles/halftone/STYLE.md).
 #   python3 src/render.py RAW_DIR [steps]   steps: clips cards subs audio video (default: all, in order)
-# clips  : the owner's clip stretches and the speech clips (_clips19/src/clips.py export) -> .render/clips/<k>-b.mp4;
-#          the data graphics, rounded like the clips -> .render/clips/g-<id>.mp4
-# cards  : the numbered list cards (white rounded card, italic number + bold title) -> .render/clips/card-<n>.mp4
-# subs   : .render/subs.ass: captions on every line building word by word (heavy lower-case Inter, white / near-black /
-#          acid yellow #F6FD00 accents, placed around the frame); no underlines and no chapter labels (owner, 2026-12-09)
-# audio  : .render/mix.wav: narration, speech clips (own sound), the music bed (continuous, crossfades, about 20 dB
-#          under the voice, low under the speech clips), soft whooshes on the graphics; -15 LUFS
-# video  : .render/master.mp4 (1080p) and video/<slug>-720p.mp4
+# clips  : the clip stretches (_clips20/src/clips.py export: full frame, warm soft grade, push-in) -> .render/clips/<k>-b.mp4;
+#          the data graphics, full frame -> .render/clips/g-<id>.mp4
+# cards  : the numbered list cards (near-black, serif italic number + plain lower-case title) -> .render/clips/card-<n>.mp4
+# subs   : .render/subs.ass: every word, one at a time, small and dead centre (Inter), key words in a large serif
+#          (Liberation Serif), the last strong word of a sentence in semibold italic sans; white, soft shadow; hard switches;
+#          no underlines and no chapter labels (owner, 2026-12-09)
+# audio  : .render/mix.wav: narration, the music bed (continuous, crossfades, about 20 dB under the voice), soft whooshes
+#          on the graphics; -15 LUFS
+# video  : .render/master.mp4: the halftone dot screen over the whole film, 2-frame negative flashes on every other clip
+#          change, then the captions
 import json, os, re, subprocess, sys, hashlib
 import numpy as np
 RAW = sys.argv[1]; STEPS = sys.argv[2:] or ["clips", "cards", "subs", "audio", "video"]
 UPTO = float(os.environ.get("UPTO", "0"))                # test renders: only the first UPTO seconds
 P = json.load(open("src/plan.json")); END = P["end"]; FPS = P["fps"]
 R = ".render"; C = f"{R}/clips"; os.makedirs(C, exist_ok=True)
-CL = os.path.abspath("../_clips19/src/clips.py")
+CL = os.path.abspath("../_clips20/src/clips.py")
 def sh(*a, **k): return subprocess.run(list(a), check=True, **k)
 # ---------------------------------------------------------------- clips
 if "clips" in STEPS:
     uses = dict(P["uses"]); uses.update({i["clip"]: [i["a"], i["b"]] for i in P["items"] if i["kind"] == "speech"})
     json.dump(uses, open(f"{R}/uses.json", "w")); json.dump(dict(slow=P["slow"]), open(f"{R}/slow.json", "w"))
     sh("python3", CL, "export", RAW, f"{R}/uses.json", C, f"{R}/slow.json")
-    mk = f"{C}/.mask-1792x1008.png"
     for g in sorted(set(i["g"] for i in P["items"] if i["kind"] == "graphic")):
-        sh("ffmpeg", "-v", "error", "-y", "-i", f"assets/graphics/{g}.mp4", "-i", mk, "-filter_complex",
-           "[0:v]scale=1792:1008:flags=lanczos,setsar=1,fps=30,pad=1920:1080:(ow-iw)/2:(oh-ih)/2[p];[p][1:v]overlay=0:0,format=yuv420p",
+        sh("ffmpeg", "-v", "error", "-y", "-i", f"assets/graphics/{g}.mp4", "-vf", "scale=1920:1080:flags=lanczos,setsar=1,fps=30,format=yuv420p",
            "-c:v", "libx264", "-crf", "18", "-preset", "medium", f"{C}/g-{g}.mp4")
     print("clips done")
 # ---------------------------------------------------------------- cards
 def card_name(t): return "card-" + re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 if "cards" in STEPS:
     from PIL import Image, ImageDraw, ImageFont
-    It = ImageFont.truetype("fonts/InterDisplay-MediumItalic.otf", 76); Bd = ImageFont.truetype("fonts/Inter-ExtraBold.otf", 66)
+    Se = ImageFont.truetype("fonts/LiberationSerif-Italic.ttf", 96); Rg = ImageFont.truetype("fonts/Inter-Regular.otf", 58)
     for i in [i for i in P["items"] if i["kind"] == "list"]:
-        im = Image.new("RGB", (1920, 1080), (11, 11, 12)); d = ImageDraw.Draw(im)
-        S4 = Image.new("L", (1920 * 4, 1080 * 4), 0)
-        ImageDraw.Draw(S4).rounded_rectangle([64 * 4, 36 * 4, (64 + 1792) * 4 - 1, (36 + 1008) * 4 - 1], 40 * 4, fill=255)
-        im.paste((255, 255, 255), (0, 0), S4.resize((1920, 1080), Image.LANCZOS))
-        def tight(txt, font, y):                               # tracked tight, like the caption font (-3 %)
-            ws = [font.getlength(ch) for ch in txt]; sp = -0.03 * font.size; w = sum(ws) + sp * (len(txt) - 1); x = 960 - w / 2
-            for ch, cw in zip(txt, ws): d.text((x, y), ch, font=font, fill=(17, 17, 17), anchor="ls"); x += cw + sp
-        tight(i["title"], It, 520); tight(i["sub"], Bd, 610)
+        im = Image.new("RGB", (1920, 1080), (14, 12, 11)); d = ImageDraw.Draw(im)
+        d.text((960, 500), i["title"], font=Se, fill=(242, 236, 228), anchor="ms")
+        d.text((960, 600), i["sub"].lower(), font=Rg, fill=(242, 236, 228), anchor="ms")
         png = f"{C}/{card_name(i['title'])}.png"; im.save(png)
         sh("ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", str(i["len"] + 0.1), "-i", png, "-vf", "format=yuv420p",
            "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-tune", "stillimage", f"{C}/{card_name(i['title'])}.mp4")
@@ -86,46 +82,29 @@ def lum_at(t, al, x, y):
     y0, y1 = {8: (cy, cy + 6), 2: (cy - 6, cy)}.get(al, (cy - 3, cy + 3)) if al in (2, 5, 8) else ((cy, cy + 6) if al == 7 else (cy - 3, cy + 3))
     x0, x1 = (cx - 25, cx + 25) if al in (2, 5, 8) else (cx, cx + 45)
     return float(a[max(0, y0):max(1, y1), max(0, x0):max(1, x1)].mean())
+NUMW = re.compile(r"^(one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|forty|fifty|sixty|hundred|thousand|million|millions|percent|volts|nineteen)$", re.I)
 if "subs" in STEPS:
     ev = []
-    items = P["items"]; pics = P["pics"]
-    gfx = [(g["at"], g["at"] + g["len"], g["g"]) for g in items if g["kind"] == "graphic"]
-    cards = [(c["at"], c["at"] + c["len"]) for c in items if c["kind"] == "list"]
-    parts = [(p["at"], p["at"] + p["len"]) for p in items if p["kind"] == "part"]
-    n = 0; last = None
+    items = P["items"]
+    holes = [(g["at"] - 0.05, g["at"] + g["len"]) for g in items if g["kind"] in ("graphic", "list")]   # the graphic / card says it
     for it in [i for i in items if i["kind"] == "line"]:
-        if not os.path.exists(f"assets/vo/{it['id']}.words.json"): print("no words yet:", it["id"]); continue
         W = json.load(open(f"assets/vo/{it['id']}.words.json"))
-        words = [dict(w=w["word"], s=it["at"] + w["start"], e=it["at"] + w["end"]) for w in W]
-        ph = phrases(words)
-        for k, p in enumerate(ph):
-            a = p[0]["s"]; b = ph[k + 1][0]["s"] if k + 1 < len(ph) else p[-1]["e"] + 0.25
-            if any(c0 - 0.05 <= a < c1 for c0, c1 in cards): continue            # the list card says it
-            text = clean(" ".join(w["w"] for w in p)); n += 1
-            accp = clean(it["acc"]) if it.get("acc") else ""
-            is_acc = bool(accp) and (accp in text or text in accp)
-            g = next((g for g0, g1, g in gfx if g0 - 0.05 <= a < g1), None)
-            h = int(hashlib.md5((it["id"] + str(k)).encode()).hexdigest(), 16)
-            size = 100 if len(p) <= 3 else (92 if len(text) <= 26 else 82)
-            if g:                                                               # over a graphic: low centre, dark text
-                al, x, y = 2, 960, 1000; size = 64
-            else:
-                al, x, y = POS[h % len(POS)]
-                if (al, x, y) == last: al, x, y = POS[(h + 3) % len(POS)]
-            last = (al, x, y)
-            if len(text) > 18 and h % 23 == 0 and not g: size = 64                # now and then a small aside line
-            light = lum_at((a + b) / 2, al, x, y) > 150
-            red = bool(REDW.search(text)) and h % 4 == 0 and not is_acc
-            col = YEL if is_acc or (n % 5 == 0 and len(p) >= 2 and not light) else (RED if red else (BLK if light else WHT))
-            if col == YEL and light: col = BLK
-            # no underlines (owner, 2026-12-09)
-            for i, w in enumerate(p):                                           # build word by word, hard cuts
-                s0 = w["s"]; e0 = p[i + 1]["s"] if i + 1 < len(p) else b
-                ws = [clean(v["w"]) for v in p[:i + 1]]
-                if not "".join(ws): continue
-                shown = wrap(" ".join(x_ for x_ in ws if x_), size)
-                ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},Cap,,0,0,0,,{{\\an{al}\\pos({x},{y})\\fs{size}\\c{col}}}{shown}")
-    # no chapter labels on screen (owner, 2026-12-09): chapters live only in the YouTube timestamps; the film runs on in one flow
+        acc = set(clean(it["acc"]).split()) if it.get("acc") else set()
+        for j, w in enumerate(W):
+            s0 = it["at"] + w["start"]
+            nxt = it["at"] + W[j + 1]["start"] if j + 1 < len(W) else it["at"] + w["end"] + 0.25
+            e0 = nxt if nxt - s0 < 1.2 else s0 + 1.0
+            if any(h0 <= s0 < h1 for h0, h1 in holes): continue
+            raw = w["word"]; t = re.sub(r"[^\w'%-]", "", raw)
+            if not t: continue
+            prev = W[j - 1]["word"] if j else "."
+            h = int(hashlib.md5((it["id"] + str(j)).encode()).hexdigest(), 16)
+            proper = t[:1].isupper() and not re.search(r"[.?!\"]$", prev) and t != "I"
+            key = (t.lower() in acc and len(t) >= 4) or proper or bool(NUMW.match(t)) or t.isdigit() or (len(t) >= 7 and h % 3 == 0)
+            last = j + 1 == len(W) or re.search(r"[.?!]$", raw)
+            st = "Key" if key else ("Ital" if last and len(t) >= 5 else "Word")
+            txt = t if st == "Key" and (proper or t.isdigit()) else t.lower()
+            ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},{st},,0,0,0,,{{\\blur4}}{txt}")
     head = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920
@@ -135,8 +114,9 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Inter Display,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,-4,0,1,0,0,5,0,0,0,1
-Style: Part,Inter Display,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,-3,0,1,0,0,5,0,0,0,1
+Style: Word,Inter,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+Style: Ital,Inter SemiBold,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,-1,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+Style: Key,Liberation Serif,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -224,7 +204,7 @@ if "video" in STEPS:
     if FR(END) > cur: segs.append(("bg", 0, FR(END) - cur))
     parts = []
     for n, (f, off, L) in enumerate(segs):
-        if f == "bg": fl.append(f"color=c=0x0b0b0c:s=1920x1080:r=30:d={L / FPS:.4f},format=yuv420p,trim=end_frame={L}[s{n}]")
+        if f == "bg": fl.append(f"color=c=0x0e0c0b:s=1920x1080:r=30:d={L / FPS:.4f},format=yuv420p,trim=end_frame={L}[s{n}]")
         else:
             i = inp(f)
             fl.append(f"[{i}:v]fps=30,trim=start_frame={off}:end_frame={off + L},setpts=PTS-STARTPTS,format=yuv420p,setsar=1,"
@@ -243,11 +223,21 @@ if "video" in STEPS:
         m = re.match(r"\[(\d+):v\]", fl[k])
         if m and cnt[m.group(1)] > 1:
             q = used.get(m.group(1), 0); used[m.group(1)] = q + 1; fl[k] = f"[i{m.group(1)}_{q}]" + fl[k][len(m.group(0)):]
-    graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0[v0];[v0]subtitles={R}/subs.ass:fontsdir=fonts[v]"
+    # 2-frame negative flash on every other change of clip (halftone style); never into or out of a graphic or card
+    chg = [p for k, p in enumerate(pics) if k and "clip" in p and "clip" in pics[k - 1] and p["clip"] != pics[k - 1]["clip"]]
+    flash = "+".join(f"between(t,{FR(p['at']) / FPS - 0.034:.3f},{FR(p['at']) / FPS + 0.033:.3f})" for p in chg[1::2]) or "0"
+    HT = os.path.abspath("../_styles/halftone/halftone.png")
+    if not os.path.exists(HT):
+        from PIL import Image, ImageDraw
+        im = Image.new("L", (2800, 2800), 255); d = ImageDraw.Draw(im)
+        for y in range(0, 2800, 6):
+            for x in range(0, 2800, 6): d.ellipse([x + 1, y + 1, x + 4, y + 4], fill=150)
+        im.rotate(45).crop((440, 860, 2360, 1940)).save(HT)
+    graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0[v0];[{len(ins)}:v]format=gbrp,fps=30[ht];[v0]format=gbrp[vg];[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,negate=enable='{flash}',subtitles={R}/subs.ass:fontsdir=fonts,format=yuv420p[v]"
     open(f"{R}/graph.txt", "w").write(graph)
     args = ["ffmpeg", "-v", "error", "-y"]
     for f in ins: args += ["-i", f]
-    args += ["-i", f"{R}/mix.wav", "-filter_complex_script", f"{R}/graph.txt", "-map", "[v]", "-map", f"{len(ins)}:a",
+    args += ["-loop", "1", "-framerate", "30", "-i", HT, "-i", f"{R}/mix.wav", "-filter_complex_script", f"{R}/graph.txt", "-map", "[v]", "-map", f"{len(ins) + 1}:a",
              "-t", f"{UPTO or END:.3f}", "-c:v", "libx264", "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
              "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", f"{R}/test.mp4" if UPTO else f"{R}/master.mp4"]
     sh(*args); print("master done")
