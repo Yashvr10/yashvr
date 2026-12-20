@@ -6,32 +6,18 @@ import subprocess, os, random
 d=os.path.dirname(os.path.abspath(__file__))
 W,H=1280,720; PW=W//3
 random.seed(21)
-# night sky: deep blue gradient, a faint milky-way band, stars of varied size with glow
-sky=Image.new('RGB',(W,H))
-px=sky.load()
-for y in range(H):
-    t=y/H
-    c=(int(6+10*t),int(10+14*t),int(28+22*t))
-    for x in range(W): px[x,y]=c
-band=Image.new('L',(W,H),0); bd=ImageDraw.Draw(band)
-for i in range(900):
-    x=random.uniform(0,W); y=H*0.85-x*0.55+random.gauss(0,70)
-    r=random.uniform(8,30); bd.ellipse((x-r,y-r,x+r,y+r),fill=random.randint(6,18))
-band=band.filter(ImageFilter.GaussianBlur(40))
-sky=Image.composite(Image.new('RGB',(W,H),(70,80,120)),sky,band)
-glow=Image.new('RGB',(W,H)); gd=ImageDraw.Draw(glow)
-st=Image.new('RGB',(W,H)); sd=ImageDraw.Draw(st)
-for i in range(2600):
-    x,y=random.uniform(0,W),random.uniform(0,H)
-    b=random.random()**3
-    v=int(110+145*b); r=0.4+1.3*b
-    tint=random.choice([(1,1,1),(0.85,0.9,1),(1,0.95,0.85)])
-    col=tuple(int(v*k) for k in tint)
-    sd.ellipse((x-r,y-r,x+r,y+r),fill=col)
-    if b>0.75: gd.ellipse((x-3*r,y-3*r,x+3*r,y+3*r),fill=tuple(int(c*0.35) for c in col))
-from PIL import ImageChops
-sky=ImageChops.add(sky,glow.filter(ImageFilter.GaussianBlur(2.5)))
-sky=ImageChops.lighter(sky,st.filter(ImageFilter.GaussianBlur(0.3)))
+# night sky like the owner's reference (Silver Surfer "I can't lose, I'm CHOSEN", 20 Dec):
+# near-black, monochrome, a dense dust of tiny white specks, a few slightly bigger ones, no glow.
+import numpy as np
+arr=np.full((H,W),8,np.float32)
+rng=np.random.default_rng(21)
+n=16000
+ys=rng.integers(0,H,n); xs=rng.integers(0,W,n)
+arr[ys,xs]+=rng.uniform(70,255,n)
+for _ in range(420):
+    x,y=rng.integers(1,W-1),rng.integers(1,H-1); v=rng.uniform(170,255)
+    arr[y,x]+=v; arr[y-1:y+2,x]+=v*0.45; arr[y,x-1:x+2]+=v*0.45
+sky=Image.fromarray(np.clip(arr,0,255).astype('uint8')).convert('RGB').filter(ImageFilter.GaussianBlur(0.35))
 sky.save(os.path.join(d,'stars.jpg'),quality=95)
 out=[]
 for i,n in enumerate(['split-face','fit-in','phone']):
