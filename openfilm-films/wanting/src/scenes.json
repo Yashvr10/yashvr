@@ -1,0 +1,1471 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "two minutes",
+   "len": 0.0
+  },
+  {
+   "id": "ce2a93ba548",
+   "text": "Picture a man sitting in a glass lobby, two minutes before the interview for his dream job.",
+   "scene": "lobby",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c2473ea9379",
+   "text": "He's wanted to work here for five years.",
+   "scene": "lobby",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c0420aa2fb0",
+   "text": "He's read every article about the company.",
+   "scene": "lobby",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ccfa17aba83",
+   "text": "He's rehearsed his answers so many times he can recite them in his sleep.",
+   "scene": "lobby",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c18920ce962",
+   "text": "He bought a new shirt for today.",
+   "scene": "lobby",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c6ec147f441",
+   "text": "His palms are wet.",
+   "scene": "nerves",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc1e7294c4c",
+   "text": "His heart is pounding.",
+   "scene": "nerves",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cdb50aa0243",
+   "text": "He keeps repeating one thought, over and over.",
+   "scene": "nerves",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c1245ce8e7b",
+   "text": "Please.",
+   "scene": "nerves",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cef1bb568eb",
+   "text": "Please don't mess this up.",
+   "scene": "nerves",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8c40430b08",
+   "text": "The door opens.",
+   "scene": "door",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c5c16e25bad",
+   "text": "Someone calls his name.",
+   "scene": "door",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c1f68e21b9d",
+   "text": "And twenty minutes later, he walks out knowing he's just given the worst interview of his life.",
+   "scene": "worst",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c7c26ce493e",
+   "text": "Stiff.",
+   "scene": "worst",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c7fd0d21b28",
+   "text": "Rehearsed.",
+   "scene": "worst",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c9c1e691837",
+   "text": "His mind going blank on questions he knew the answers to.",
+   "scene": "worst",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cd8ece0bded",
+   "text": "How can wanting something so much make you so bad at getting it?",
+   "scene": "question",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "all in",
+   "len": 0.0
+  },
+  {
+   "id": "c227311a640",
+   "text": "It's not just interviews.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c8e6ac37528",
+   "text": "He's always been like this.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cef721f5466",
+   "text": "The more something matters, the worse he gets.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c86e9fa5250",
+   "text": "Talking to someone he likes, he says nothing interesting.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c1e8237f992",
+   "text": "The penalty in the five-a-side final, he hits the post.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cf5058c72c2",
+   "text": "The one presentation his boss will see, his voice shakes.",
+   "scene": "everywhere",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ce9ae4c96fe",
+   "text": "When something doesn't matter, he's relaxed, funny, sharp.",
+   "scene": "relaxed",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd6637178b8",
+   "text": "When it matters, he turns into someone else.",
+   "scene": "relaxed",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c9952107400",
+   "text": "And he's always thought the answer was to want it more.",
+   "scene": "harder",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c1bb6fb25e0",
+   "text": "Push harder.",
+   "scene": "harder",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ca3959f63cb",
+   "text": "Care more.",
+   "scene": "harder",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c952c86f514",
+   "text": "Prepare more.",
+   "scene": "harder",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc8f61da1e9",
+   "text": "More than two thousand years ago, the Chinese philosopher Zhuangzi described exactly what was happening to him.",
+   "scene": "zhuangzi",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cf0eecd4128",
+   "text": "When an archer is shooting for nothing, he wrote, he has all his skill.",
+   "scene": "archer",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ccec590e002",
+   "text": "If he shoots for a brass buckle, he's already nervous.",
+   "scene": "archer",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cfef1d72166",
+   "text": "If he shoots for a prize of gold, he goes blind.",
+   "scene": "archer",
+   "data": null,
+   "acc": "he goes blind",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c41913df415",
+   "text": "His skill hasn't changed.",
+   "scene": "divided",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7aa4b39f24",
+   "text": "But the prize divides him.",
+   "scene": "divided",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6a28f471c2",
+   "text": "He thinks more about winning than about shooting.",
+   "scene": "divided",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4aec745925",
+   "text": "And the need to win drains him of his power.",
+   "scene": "divided",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "the curve",
+   "len": 0.0
+  },
+  {
+   "id": "cffdd06367c",
+   "text": "Modern psychology found the same thing.",
+   "scene": "curve",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cc086832f4b",
+   "text": "In nineteen-oh-eight, two researchers, Robert Yerkes and John Dodson, described a pattern that's been studied ever since.",
+   "scene": "curve",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c48b6426dda",
+   "text": "As pressure rises, performance gets better, but only up to a point.",
+   "scene": "curve",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c062b61ded1",
+   "text": "A little pressure sharpens you.",
+   "scene": "curve",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5ae851f660",
+   "text": "Past that point, more pressure makes you worse.",
+   "scene": "curve",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c138d16cee0",
+   "text": "Picture it as a hill.",
+   "scene": "hill",
+   "data": "curve",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cdfce5131ee",
+   "text": "At the bottom on the left, you don't care at all, and you're sloppy.",
+   "scene": "hill",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf70f1d0a20",
+   "text": "At the top, you care enough to focus.",
+   "scene": "hill",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e521769b3",
+   "text": "And on the far right, sliding back down the other side, is desperate.",
+   "scene": "hill",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c2bfb5c6435",
+   "text": "That's where our man lives.",
+   "scene": "overtop",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cc6d3721bab",
+   "text": "Every time something matters, he pushes himself straight over the top of the hill.",
+   "scene": "overtop",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c407b5c09d7",
+   "text": "Because when you want something too badly, your body treats it like a threat.",
+   "scene": "threat",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cc56a3ccddb",
+   "text": "Your heart races.",
+   "scene": "threat",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4475545142",
+   "text": "Your muscles tighten.",
+   "scene": "threat",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8cff086b59",
+   "text": "Your attention shrinks until all you can think about is what happens if you fail.",
+   "scene": "threat",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cc31a417b53",
+   "text": "And a mind busy picturing failure has very little room left for the actual task.",
+   "scene": "busy",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cdb66cb28ed",
+   "text": "Try walking down a flight of stairs while thinking carefully about every step.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2cd86b8077",
+   "text": "Where your foot goes.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce37f307b3b",
+   "text": "How your knee bends.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cb9c193f5ca",
+   "text": "You'll stumble on something you've done ten thousand times without a thought.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf4232f6629",
+   "text": "That's what desperation does.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c83760f2378",
+   "text": "It makes you think about the things that should happen on their own.",
+   "scene": "stairs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "again",
+   "len": 0.0
+  },
+  {
+   "id": "cc726a83b76",
+   "text": "So he does what he's always done.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce011f2c997",
+   "text": "He tries harder.",
+   "scene": "tries",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c6a09303812",
+   "text": "Three months later, he gets a second chance.",
+   "scene": "second",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7ffd833a2a",
+   "text": "A different team at the same company.",
+   "scene": "second",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf1cf3f5bd1",
+   "text": "Another interview.",
+   "scene": "second",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cd38eba69ab",
+   "text": "This time he prepares twice as much.",
+   "scene": "prepares",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c429730125f",
+   "text": "He writes out every answer word for word.",
+   "scene": "prepares",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c9fd8cd7610",
+   "text": "He practises in the mirror every night.",
+   "scene": "prepares",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5acd1851c1",
+   "text": "He tells everyone he knows how much this one means.",
+   "scene": "prepares",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c11c6989b4f",
+   "text": "He tells himself it's his last shot.",
+   "scene": "prepares",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c0b1203bf3f",
+   "text": "He walks in.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cef7e56886a",
+   "text": "He sits down.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6332a1c417",
+   "text": "And within two minutes, he can feel it happening again.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c90c80df900",
+   "text": "He's not listening to the questions.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3dcc48a455",
+   "text": "He's listening to himself.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ccc57f6c92c",
+   "text": "Checking every word.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c934dbd57dd",
+   "text": "Watching his hands.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c79a2f5baee",
+   "text": "Wondering what they think of him.",
+   "scene": "slipping",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c3dc217508a",
+   "text": "He chokes.",
+   "scene": "chokes",
+   "data": null,
+   "acc": "he chokes",
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c79bc08e753",
+   "text": "Again.",
+   "scene": "chokes",
+   "data": null,
+   "acc": "again",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cc09954af87",
+   "text": "The email arrives two days later.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf99122476b",
+   "text": "Thank you for your time.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0d2abc0f45",
+   "text": "We've decided to move forward with other candidates.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cbf73b15115",
+   "text": "He reads it five times, as if the words might change.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cee11d0b494",
+   "text": "On the train home, he stares out of the window, and for the first time he wonders if the problem isn't that he doesn't want it enough.",
+   "scene": "train",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c033276a968",
+   "text": "Maybe the problem is that he wants it far too much.",
+   "scene": "train",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "trying to float",
+   "len": 0.0
+  },
+  {
+   "id": "ccbd643a209",
+   "text": "The philosopher Alan Watts called it the law of reversed effort.",
+   "scene": "watts",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c67ce1a7f54",
+   "text": "When you try to stay on the surface of the water, he wrote, you sink.",
+   "scene": "watts",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca3c35773ff",
+   "text": "But when you try to sink, you float.",
+   "scene": "watts",
+   "data": null,
+   "acc": "when you try to sink, you float",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c46fd4c57ce",
+   "text": "Anyone who's learned to swim knows it's true.",
+   "scene": "swim",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc149c57528",
+   "text": "Panic and thrash, and you go under.",
+   "scene": "swim",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cae08a906c8",
+   "text": "Relax, lie back, and the water holds you up.",
+   "scene": "swim",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cb541670812",
+   "text": "And the research backs him up.",
+   "scene": "golf",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc8b5bf2413",
+   "text": "The psychologist Sian Beilock studied skilled golfers.",
+   "scene": "golf",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c749367b04f",
+   "text": "When they simply putted, they were accurate.",
+   "scene": "golf",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c50bc6a24fa",
+   "text": "But when she asked them to pay close attention to the mechanics of their stroke, they got worse.",
+   "scene": "golf",
+   "data": "golf",
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c65f14ecfca",
+   "text": "Their skill was still there.",
+   "scene": "skill",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c79e1b8e2d1",
+   "text": "They just wouldn't get out of its way.",
+   "scene": "skill",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c55f948135f",
+   "text": "That's exactly what happened to our man in that interview room.",
+   "scene": "watching",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2ee6b47ccf",
+   "text": "He wasn't having a conversation.",
+   "scene": "watching",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c47230ad1fc",
+   "text": "He was watching himself have one.",
+   "scene": "watching",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e32327be5",
+   "text": "And the more he tried to control every word, the worse every word came out.",
+   "scene": "watching",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c333b2e292a",
+   "text": "Zhuangzi has another story about this.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4e7f996503",
+   "text": "A cook named Ding could carve an entire ox without ever sharpening his knife.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c743c0d5ec4",
+   "text": "When the king asked how, he said that at first he saw only the ox.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c14b91b9713",
+   "text": "Now he didn't force his blade through bone.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1413094e26",
+   "text": "He let it find the spaces that were already there.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4f6305185e",
+   "text": "Nineteen years, and the knife was as sharp as new.",
+   "scene": "cook",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cb086cd71d2",
+   "text": "The best work doesn't come from forcing.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c152c8e3749",
+   "text": "It comes from skill you trust enough to let go of.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "shoot for nothing",
+   "len": 0.0
+  },
+  {
+   "id": "c1bf62df0ed",
+   "text": "So he stops trying harder.",
+   "scene": "differently",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c7b65fb94b4",
+   "text": "And starts trying differently.",
+   "scene": "differently",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c8527b9a184",
+   "text": "Four things.",
+   "scene": "differently",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 1.",
+   "card": "list",
+   "title": "Step 1.",
+   "sub": "shoot for nothing",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "ca10ee251da",
+   "text": "First, he shoots for nothing.",
+   "scene": "step1",
+   "data": null,
+   "acc": "he shoots for nothing",
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce1447112d1",
+   "text": "He stops making the job the point, and makes the work the point.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c53ba3aecd5",
+   "text": "He starts building small projects in his field, just because they interest him.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c67d97ad5fe",
+   "text": "Getting better becomes the prize, and the job becomes just one place he could take that skill.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 2.",
+   "card": "list",
+   "title": "Step 2.",
+   "sub": "build a second door",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cf1c3522697",
+   "text": "Second, he builds a second door.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c76ebad6510",
+   "text": "Desperation comes from having only one option.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cd421b3300d",
+   "text": "Researchers studying sugarcane farmers in India found that the same farmers did worse on reasoning tests before the harvest, when money was tight, than after it.",
+   "scene": "step2",
+   "data": "farmers",
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c8a395687bc",
+   "text": "Scarcity eats up your mind.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cda1cc6b626",
+   "text": "So he applies to other places too.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ccc29253d01",
+   "text": "Not because he's given up, but because a man with options can think.",
+   "scene": "step2",
+   "data": null,
+   "acc": "a man with options can think",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 3.",
+   "card": "list",
+   "title": "Step 3.",
+   "sub": "practise under pressure",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c6660c08802",
+   "text": "Third, he practises under pressure.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ca18a596885",
+   "text": "He takes every mock interview he can get, until sitting in that chair feels ordinary.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce0096bc825",
+   "text": "Pressure you've felt a hundred times stops feeling like a threat.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 4.",
+   "card": "list",
+   "title": "Step 4.",
+   "sub": "look outward",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c4a7834e216",
+   "text": "And fourth, he looks outward.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c3f3799160a",
+   "text": "In the room, he stops watching himself and starts watching them.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c91dfd41ae6",
+   "text": "What are they really asking?",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c92f046829f",
+   "text": "What do they actually need?",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc0460f1cf3",
+   "text": "He stops trying to sound impressive and starts trying to be useful.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "he didn't care",
+   "len": 0.0
+  },
+  {
+   "id": "c899f0a275f",
+   "text": "A year later, he's in another glass lobby.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c3f53f777df",
+   "text": "Same company.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cf0b1924cac",
+   "text": "A different job, a better one.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c2acd23eb0d",
+   "text": "And this time something is strange.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c1cd1ba60b3",
+   "text": "He still wants it.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c2cd19e5fb4",
+   "text": "But he has two other offers on the table, and a portfolio of work he's proud of.",
+   "scene": "lobby2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c8c40430b08",
+   "text": "The door opens.",
+   "scene": "breathe",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c5c16e25bad",
+   "text": "Someone calls his name.",
+   "scene": "breathe",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cfa7b1198f3",
+   "text": "He breathes.",
+   "scene": "breathe",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c66fe20a9f9",
+   "text": "In the room, he forgets to perform.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc4bdaf9b4c",
+   "text": "He asks them questions.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c1544d367de",
+   "text": "He disagrees with one of them, politely.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c0ac1c7fc71",
+   "text": "At one point, they all laugh.",
+   "scene": "room",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cb3a8be8adb",
+   "text": "He gets the job.",
+   "scene": "yes",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c7ee8d6d2f3",
+   "text": "And walking out into the street, he realises something.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e41bacd23",
+   "text": "Even if they'd said no, he'd have been fine.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c0e825ba518",
+   "text": "That's exactly why they said yes.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c72ce6ba86b",
+   "text": "Not because he wanted it more than last time.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ca2901e8cf6",
+   "text": "Because he wanted it less.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cad96e52c90",
+   "text": "Or rather, because he finally wanted the right thing.",
+   "scene": "street",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cefc206908e",
+   "text": "Want it with your whole heart.",
+   "scene": "heart",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c918575b46a",
+   "text": "Then hold it with an open hand.",
+   "scene": "heart",
+   "data": null,
+   "acc": "hold it with an open hand",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c996e5a083b",
+   "text": "Write in the comments the one thing you want so badly that it's making you worse at it.",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.22
+  },
+  {
+   "id": "c606cb09644",
+   "text": "Then under it, write \"open hand\".",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.55
+  }
+ ]
+}
