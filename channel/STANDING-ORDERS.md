@@ -57,3 +57,11 @@
 - OpenFilm analyses the reel and writes a new style file; it applies from video 20 ("The Shadow") on.
 - BGM unchanged: the Kevin MacLeod funk/jazz bed at 18-22 dB under the voice.
 - Other rules unchanged unless the owner says so: 16:9, narration only, no on-screen chapter labels.
+
+## STYLE UPDATES (owner to OpenFilm, 20 Dec), from video 21 on
+- SOUND EFFECTS (reel Dg1JFLrqPym, openfilm-films/_styles/sfx/SFX.md): wind under the opening, whooshes on flash cuts, crunchy texture on some flashes, riser into impact on graphics and cards, boom on big reveals, sparkles on key words (sparingly), splash only when water is on screen. The music bed stays continuous.
+- "MIXTYPE" typography and transitions (reel DeXiEGyI25t, openfilm-films/_styles/mixtype/STYLE.md). This REPLACES the halftone captions and negative flashes; the halftone grade, full frame and Kevin MacLeod bed stay.
+  - Captions: one piece at a time at eye level. Bold sans lower case; ALL-CAPS punch lines; huge numbers; thin serif italic for soft words.
+  - Short punch lines become full-screen white or black text cards.
+  - Transitions: white-flash and bleach cuts, fades from black, still montages under one held word.
+- Script help: in the script header, list SHORT PUNCH LINES (3 words or fewer) and SOFT or EMOTIONAL words for OpenFilm to style.
