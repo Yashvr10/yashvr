@@ -5,14 +5,19 @@
 - B: The More You Want It, the Worse You Get
 - C: Stop Wanting It So Badly (and Watch What Happens)
 
-## Description (OpenFilm fills in the chapter times and credits on delivery)
+## Description (final)
 Two minutes before the interview for his dream job, he has one thought: please don't mess this up. Twenty minutes later, he has. Why does wanting something so much make you worse at getting it?
 
 This video follows one man who kept choking on the things that mattered most, until he learned to hold them loosely. With Zhuangzi's archer, Alan Watts's law of reversed effort, the pressure curve, and why skilled golfers miss when they think too hard.
 
 In this video:
 0:00 Two minutes
-(remaining chapter times from OpenFilm)
+0:57 All in
+2:06 The curve
+3:36 Again
+4:53 Trying to float
+6:22 Shoot for nothing
+7:45 He didn't care
 
 Referenced: Zhuangzi, ch. 3 (Cook Ding) and ch. 19 (the archer; as rendered by Thomas Merton, The Way of Chuang Tzu, 1965); Alan Watts, The Wisdom of Insecurity (1951); Yerkes & Dodson (1908); Beilock et al. (2002), "When paying attention becomes counterproductive", Journal of Experimental Psychology: Applied; Mani, Mullainathan, Shafir & Zhao (2013), "Poverty impedes cognitive function", Science.
 
@@ -20,9 +25,9 @@ Write the one thing you want so badly that it's making you worse at it. Then wri
 
 #Mindset #SelfImprovement #Philosophy
 
-Music: (Kevin MacLeod tracks from OpenFilm on delivery, CC BY 4.0)
-Sound effects: Pixabay.
-Film and series excerpts: (from OpenFilm on delivery)
+Music: "Covert Affair", "Smooth Lovin", "Hackbeat", "Funky Chunk" and "Bossa Antigua" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/).
+Sound effects: Pixabay, Freesound (CC0).
+Film and series excerpts: The Pursuit of Happyness, Key & Peele, Spider-Man: No Way Home, Oppenheimer, Mr. Robot, a parody of The Office, and animation, sports and city footage. Stock clips: Mixkit (mixkit.co). Data graphics made for this video.
 
 Narration: the creator's own voice, generated with a voice model.
 
@@ -35,4 +40,5 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 ## Status
 - Script APPROVED by the owner 20 Dec ("start making it") and sent to OpenFilm. Narration only; dusk captions (replaces mixtype) + halftone grade + SFX palette (owner, 20 Dec); continuous MacLeod bed; no on-screen chapters.
 - Thumbnail APPROVED 20 Dec ("Use it"): thumbnail.jpg, two Fight Club images side by side (split face, wider left; phone scene), full frame, no gap, no added text (thumbnail-src/make.py).
-- Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.
+- Delivered by OpenFilm 20 Dec (8:57). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/wanting/video/why-wanting-it-too-badly-ruins-everything-720p.mp4
+- SCHEDULED via Metricool for 20 Dec 22:40 IST (post 477202651), AI box OFF.
