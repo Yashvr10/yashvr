@@ -43,4 +43,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Delivered by OpenFilm 19 Dec (8:48, halftone style). 720p: https://raw.githubusercontent.com/Yashvr10/yashvr/176c213c054998402085d0a8c50e8d2cdc42c2df/openfilm-films/good-man/video/the-shadow-what-makes-a-good-man-do-evil-720p.mp4
 - 20 Dec: captions fixed by OpenFilm (crisp, matching the reel); the 720p link above is the CORRECTED render (176c213c).
 - Thumbnail APPROVED 20 Dec ("Use it and upload"): thumbnail.jpg, triple split Naruto / Eren (middle) / Obito, "The Shadow" centred.
-- SCHEDULED via Metricool for 20 Dec 13:45 IST (post 476684540), AI box OFF.
+- PUBLISHED 20 Dec 13:45 IST: https://youtu.be/8LCUOrHgJxQ (Metricool post 476684540, AI box OFF).
