@@ -4,8 +4,10 @@
 # clips  : the clip stretches (_clips20/src/clips.py export: full frame, warm soft grade, push-in) -> .render/clips/<k>-b.mp4;
 #          the data graphics, full frame -> .render/clips/g-<id>.mp4
 # cards  : the numbered list cards (near-black, serif italic number + plain lower-case title) -> .render/clips/card-<n>.mp4
-# subs   : .render/subs.ass: every word, one at a time, small and dead centre (Inter), key words in a large serif
-#          (Liberation Serif), the last strong word of a sentence in semibold italic sans; white, soft shadow; hard switches;
+# subs   : .render/subs.ass: every word, one at a time, small and dead centre, crisp (no blur): plain words in a Times-like
+#          serif (Liberation Serif), key words in the same serif twice the size, some words in bold sans, the last strong word of a
+#          sentence in semibold italic sans; white with a slight hard shadow; hard switches; the dot screen and a 2 px colour
+#          fringe lie over the captions too (as in the reel);
 #          no underlines and no chapter labels (owner, 2026-12-09)
 # audio  : .render/mix.wav: narration, the music bed (continuous, crossfades, about 20 dB under the voice), soft whooshes
 #          on the graphics; -15 LUFS
@@ -100,11 +102,11 @@ if "subs" in STEPS:
             prev = W[j - 1]["word"] if j else "."
             h = int(hashlib.md5((it["id"] + str(j)).encode()).hexdigest(), 16)
             proper = t[:1].isupper() and not re.search(r"[.?!\"]$", prev) and t != "I"
-            key = (t.lower() in acc and len(t) >= 4) or proper or bool(NUMW.match(t)) or t.isdigit() or (len(t) >= 7 and h % 3 == 0)
+            key = (t.lower() in acc and len(t) >= 4) or proper or bool(NUMW.match(t)) or t.isdigit() or (len(t) >= 8 and h % 4 == 0)
             last = j + 1 == len(W) or re.search(r"[.?!]$", raw)
-            st = "Key" if key else ("Ital" if last and len(t) >= 5 else "Word")
+            st = "Key" if key else ("Ital" if last and len(t) >= 5 else ("Bold" if len(t) >= 5 and h % 4 == 1 else "Word"))
             txt = t if st == "Key" and (proper or t.isdigit()) else t.lower()
-            ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},{st},,0,0,0,,{{\\blur4}}{txt}")
+            ev.append(f"Dialogue: 0,{ts(s0)},{ts(e0)},{st},,0,0,0,,{txt}")
     head = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920
@@ -114,9 +116,10 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Word,Inter,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
-Style: Ital,Inter SemiBold,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,-1,0,0,100,100,0,0,1,0,2,5,0,0,0,1
-Style: Key,Liberation Serif,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+Style: Word,Liberation Serif,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,0,1.5,5,0,0,0,1
+Style: Bold,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,-1,0,1,0,1.5,5,0,0,0,1
+Style: Ital,Inter SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,-1,0,0,100,100,0,0,1,0,1.5,5,0,0,0,1
+Style: Key,Liberation Serif,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -233,7 +236,7 @@ if "video" in STEPS:
         for y in range(0, 2800, 6):
             for x in range(0, 2800, 6): d.ellipse([x + 1, y + 1, x + 4, y + 4], fill=150)
         im.rotate(45).crop((440, 860, 2360, 1940)).save(HT)
-    graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0[v0];[{len(ins)}:v]format=gbrp,fps=30[ht];[v0]format=gbrp[vg];[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,negate=enable='{flash}',subtitles={R}/subs.ass:fontsdir=fonts,format=yuv420p[v]"
+    graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0[v0];[v0]subtitles={R}/subs.ass:fontsdir=fonts,rgbashift=rh=2:bh=-2[vs];[{len(ins)}:v]format=gbrp,fps=30[ht];[vs]format=gbrp[vg];[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,negate=enable='{flash}',format=yuv420p[v]"
     open(f"{R}/graph.txt", "w").write(graph)
     args = ["ffmpeg", "-v", "error", "-y"]
     for f in ins: args += ["-i", f]

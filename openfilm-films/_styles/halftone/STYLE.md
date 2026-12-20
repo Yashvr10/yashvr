@@ -12,12 +12,14 @@ Antigua, Covert Affair, Hackbeat) 18-22 dB under the voice, data graphics and nu
   "roll your eyes", "15 gaming stations", "the undisputed"). The word switches on the spoken word with a hard cut: no fade,
   pop, slide or build-up. Nothing stays on screen between sentences.
 - Exactly in the centre of the frame (horizontally and vertically), always the same place, over the picture.
-- Small. Plain words: a Helvetica-like sans (we use Inter Regular), lower case, about 52 px on 1080.
-- Key words (names, numbers, nouns that carry the line): a Times-like serif (Liberation Serif), about twice the size
-  (92 px), in their own case ("Gabe Newell", "364ft", "Valve"). Some words in serif italic.
+- Small and CRISP (no blur on the letters; owner, 2026-12-20: "the captions are blurry, it should be exactly like the reel").
+  Plain words: a Times-like serif (Liberation Serif), lower case, about 60 px on 1080.
+- Key words (names, numbers, some long nouns): the same serif about 104 px, in their own case ("Gabe Newell", "364ft").
+- Some words in a bold Helvetica-like sans (Inter Bold, ~58 px: "gaming", "billions", "employees").
 - Some words in a semibold italic sans ("the *fuel*", "*floating*", "*lab*"): we use it for the last strong word of a
   sentence.
-- White, no outline, a soft dark shadow/glow (blur 4) so it reads on bright shots. No boxes, no underline, no yellow.
+- White, no outline, a slight hard dark shadow. No boxes, no underline, no yellow. The film's dot screen and a 2 px
+  red/blue colour fringe lie OVER the captions too, as in the reel (captions are burned in before the texture pass).
   (The reel has one coloured serif gag, a blue "Lord Gaben": not used.)
 
 ## Colour grade
