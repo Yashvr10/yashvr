@@ -20,11 +20,12 @@ for _ in range(420):
 sky=Image.fromarray(np.clip(arr,0,255).astype('uint8')).convert('RGB').filter(ImageFilter.GaussianBlur(0.35))
 sky.save(os.path.join(d,'stars.jpg'),quality=95)
 out=[]
-for i,n in enumerate(['split-face','fit-in','phone']):
-    xs=round(W*i/3); xe=round(W*(i+1)/3)
+NAMES=['split-face','phone']  # owner 20 Dec: "Make it using these two"
+for i,n in enumerate(NAMES):
+    xs=round(W*i/len(NAMES)); xe=round(W*(i+1)/len(NAMES))
     im=Image.open(os.path.join(d,n+'.jpg')).convert('RGB')
     bg=sky.crop((xs,0,xe,H))
-    fg=ImageOps.contain(im,(xe-xs-24,H),Image.LANCZOS)
+    fg=ImageOps.contain(im,(xe-xs-48,H-60),Image.LANCZOS)
     bg.paste(fg,((bg.width-fg.width)//2,(H-fg.height)//2))
     p=os.path.join(d,n+'-panel.jpg'); bg.save(p,quality=95); out.append(p)
 subprocess.run(['python3',os.path.join(d,'../../../thumbnails/inset-glow/make_thumb.py'),
