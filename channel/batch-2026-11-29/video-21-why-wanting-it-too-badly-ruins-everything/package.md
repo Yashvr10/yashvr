@@ -41,4 +41,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Script APPROVED by the owner 20 Dec ("start making it") and sent to OpenFilm. Narration only; dusk captions (replaces mixtype) + halftone grade + SFX palette (owner, 20 Dec); continuous MacLeod bed; no on-screen chapters.
 - Thumbnail APPROVED 20 Dec ("Use it"): thumbnail.jpg, two Fight Club images side by side (split face, wider left; phone scene), full frame, no gap, no added text (thumbnail-src/make.py).
 - Delivered by OpenFilm 20 Dec (8:57). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/wanting/video/why-wanting-it-too-badly-ruins-everything-720p.mp4
-- SCHEDULED via Metricool for 20 Dec 22:40 IST (post 477202651), AI box OFF.
+- PUBLISHED 20 Dec 22:40 IST: https://youtu.be/Y-FAhoTI4Ew (Metricool post 477202651, AI box OFF).
