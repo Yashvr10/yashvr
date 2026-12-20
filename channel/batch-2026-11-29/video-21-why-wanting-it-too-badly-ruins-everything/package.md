@@ -33,6 +33,6 @@ why wanting it too badly ruins everything, law of reversed effort, alan watts, z
 public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 
 ## Status
-- Script APPROVED by the owner 20 Dec ("start making it") and sent to OpenFilm. Narration only; mixtype captions and transitions + halftone grade + SFX palette (owner, 20 Dec); continuous MacLeod bed; no on-screen chapters.
+- Script APPROVED by the owner 20 Dec ("start making it") and sent to OpenFilm. Narration only; dusk captions (replaces mixtype) + halftone grade + SFX palette (owner, 20 Dec); continuous MacLeod bed; no on-screen chapters.
 - Thumbnail: waiting for the owner.
 - Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.

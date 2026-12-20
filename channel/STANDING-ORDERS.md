@@ -65,3 +65,11 @@
   - Short punch lines become full-screen white or black text cards.
   - Transitions: white-flash and bleach cuts, fades from black, still montages under one held word.
 - Script help: in the script header, list SHORT PUNCH LINES (3 words or fewer) and SOFT or EMOTIONAL words for OpenFilm to style.
+
+## CAPTION STYLE "DUSK" (owner to OpenFilm, 20 Dec), from video 21 on. REPLACES "mixtype".
+Reel DhJy8GnCk-O; spec openfilm-films/_styles/dusk/STYLE.md.
+- Phrases build word by word, left-anchored beside the subject, with each word fading in.
+- Lower-case Inter Display Bold in warm white; a sunset-amber gradient on accent lines; pale blush on some last words.
+- Large thin Bodoni italic for soft or key words.
+- Unchanged: the halftone grade, cuts, the MacLeod bed and the SFX layer.
+- In the script header, mark ACCENT LINES (go amber) and SOFT/KEY WORDS (go italic).

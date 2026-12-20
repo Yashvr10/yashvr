@@ -5,7 +5,7 @@ Topic: next in the plan (NEXT-VIDEOS.md), proven at 547K views (5x).
 Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). The protagonist is a composite man, always introduced as "picture a man" and never presented as a real case.
 Hook: a new opening, two minutes before the interview for his dream job. It doesn't reuse the meeting room, the Sunday night, the self-checkout, the mirror, the 1 a.m./3 a.m. scene, or the voice-in-your-head opening.
 Editing (from video 21 on, owner 20 Dec):
-- The "mixtype" captions and transitions (openfilm-films/_styles/mixtype/STYLE.md) with the halftone grade and full frame.
+- The "dusk" captions (openfilm-films/_styles/dusk/STYLE.md, owner 20 Dec; replaces mixtype) with the halftone grade, cuts and full frame.
 - The SFX palette (openfilm-films/_styles/sfx/SFX.md).
 - The continuous Kevin MacLeod funk/jazz bed.
 - NO on-screen chapter labels; the chapters appear only as YouTube timestamps.
@@ -23,8 +23,8 @@ Data points and lists for charts and numbered cards:
 - [DATA] Ch 5, Beilock 2002: skilled golfers putting normally vs thinking about their stroke (accuracy drops).
 - [DATA] Ch 6, Mani et al. 2013: the same farmers, before vs after harvest (reasoning scores lower before).
 - [LIST] Ch 6: the four steps. 1 shoot for nothing, 2 build a second door, 3 practise under pressure, 4 look outward.
-Punch lines (3 words or fewer) for full-screen cards: "He goes blind." / "He chokes." / "Again." / "You float." / "Shoot for nothing." / "He didn't care."
-Soft or emotional words (thin italic): "desperate", "please", "breathe", "loosely", "free", "open hand".
+Accent lines (amber): "he goes blind" / "he chokes. again." / "when you try to sink, you float" / "shoot for nothing" / "a man with options can think" / "hold it with an open hand".
+Soft or key words (Bodoni italic): "desperate", "please", "breathe", "float", "loosely", "free", "open hand".
 
 ---
 
