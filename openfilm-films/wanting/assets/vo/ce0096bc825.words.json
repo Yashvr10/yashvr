@@ -1,0 +1,57 @@
+[
+{
+"word": "Pressure",
+"start": 0.0,
+"end": 0.5
+},
+{
+"word": "you've",
+"start": 0.5,
+"end": 0.64
+},
+{
+"word": "felt",
+"start": 0.64,
+"end": 0.92
+},
+{
+"word": "a",
+"start": 0.92,
+"end": 1.12
+},
+{
+"word": "hundred",
+"start": 1.12,
+"end": 1.42
+},
+{
+"word": "times",
+"start": 1.42,
+"end": 2.0
+},
+{
+"word": "stops",
+"start": 2.3,
+"end": 2.56
+},
+{
+"word": "feeling",
+"start": 2.56,
+"end": 2.9
+},
+{
+"word": "like",
+"start": 2.9,
+"end": 3.16
+},
+{
+"word": "a",
+"start": 3.16,
+"end": 3.34
+},
+{
+"word": "threat.",
+"start": 3.34,
+"end": 3.62
+}
+]

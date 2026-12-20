@@ -1,0 +1,72 @@
+[
+{
+"word": "At",
+"start": 0.05,
+"end": 0.25
+},
+{
+"word": "the",
+"start": 0.25,
+"end": 0.35
+},
+{
+"word": "bottom",
+"start": 0.35,
+"end": 0.61
+},
+{
+"word": "on",
+"start": 0.61,
+"end": 0.75
+},
+{
+"word": "the",
+"start": 0.75,
+"end": 0.87
+},
+{
+"word": "left,",
+"start": 0.87,
+"end": 1.21
+},
+{
+"word": "you",
+"start": 1.47,
+"end": 1.53
+},
+{
+"word": "don't",
+"start": 1.53,
+"end": 1.75
+},
+{
+"word": "care",
+"start": 1.75,
+"end": 1.99
+},
+{
+"word": "at",
+"start": 1.99,
+"end": 2.21
+},
+{
+"word": "all,",
+"start": 2.21,
+"end": 2.45
+},
+{
+"word": "and",
+"start": 2.93,
+"end": 3.03
+},
+{
+"word": "you're",
+"start": 3.03,
+"end": 3.21
+},
+{
+"word": "sloppy.",
+"start": 3.21,
+"end": 3.61
+}
+]
