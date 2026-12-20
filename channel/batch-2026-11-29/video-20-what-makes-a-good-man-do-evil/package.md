@@ -40,6 +40,6 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 ## Status
 - Script APPROVED by the owner 19 Dec ("start making it") and sent to OpenFilm. Narration only, flow style, funk/jazz bed, no on-screen chapters, no underlined captions.
 - Thumbnail: waiting for the owner's images/instructions.
-- Delivered by OpenFilm 19 Dec (8:48, halftone style). 720p: https://raw.githubusercontent.com/Yashvr10/yashvr/467ffc98ed5618aeb152e2208392a9337c7a96c4/openfilm-films/good-man/video/the-shadow-what-makes-a-good-man-do-evil-720p.mp4
-- 20 Dec: HOLD. The owner told OpenFilm the captions are blurry and must match the reel exactly; OpenFilm is re-rendering. Do NOT upload 467ffc98; wait for the corrected 720p link.
-- Waiting for: the corrected render + the owner's thumbnail, then upload (AI box OFF).
+- Delivered by OpenFilm 19 Dec (8:48, halftone style). 720p: https://raw.githubusercontent.com/Yashvr10/yashvr/176c213c054998402085d0a8c50e8d2cdc42c2df/openfilm-films/good-man/video/the-shadow-what-makes-a-good-man-do-evil-720p.mp4
+- 20 Dec: captions fixed by OpenFilm (crisp, matching the reel); the 720p link above is the CORRECTED render (176c213c).
+- Waiting for: the owner's thumbnail, then upload (AI box OFF).
