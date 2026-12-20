@@ -34,5 +34,5 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 
 ## Status
 - Script APPROVED by the owner 20 Dec ("start making it") and sent to OpenFilm. Narration only; dusk captions (replaces mixtype) + halftone grade + SFX palette (owner, 20 Dec); continuous MacLeod bed; no on-screen chapters.
-- Thumbnail: waiting for the owner.
+- Thumbnail APPROVED 20 Dec ("Use it"): thumbnail.jpg, two Fight Club images side by side (split face, wider left; phone scene), full frame, no gap, no added text (thumbnail-src/make.py).
 - Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.
