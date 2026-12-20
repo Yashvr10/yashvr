@@ -1,11 +1,11 @@
-# Owner's 3 images (20 Dec, video 21) -> each kept WHOLE in a 1/3 panel on plain black,
+# Owner's 3 images (20 Dec, video 21, second set) -> each kept WHOLE in a 1/3 panel on plain black,
 # then the house lighting via make_thumb.py --plain (no added text: the images carry their own).
 from PIL import Image, ImageOps, ImageFilter, ImageEnhance
 import subprocess, os
 d=os.path.dirname(os.path.abspath(__file__))
 PW,PH=427,720
 out=[]
-for n in ['work','beyou','opinion']:
+for n in ['split-face','fit-in','phone']:
     im=Image.open(os.path.join(d,n+'.jpg')).convert('RGB')
     bg=Image.new('RGB',(PW,PH),(0,0,0))  # owner 19 Dec: "Make the rest space black"
     fg=ImageOps.contain(im,(PW,PH),Image.LANCZOS)
