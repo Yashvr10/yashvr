@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "s01": ("540:304:33:372", None),                         # below the phone-alarm overlay and its dark band
  "x11": ("1120:630:78:0", None),                        # burned-in subtitles along the bottom
  "x13": ("912:513:84:0", None),                         # burned-in subtitles along the bottom
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)

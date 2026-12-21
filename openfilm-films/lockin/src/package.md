@@ -1,6 +1,6 @@
 # Package: video 22 "How to Lock In When You Feel Nothing" (dusk captions, halftone grade, SFX layer; footage: the owner's clips sent 2026-12-21 plus Mixkit stock; thumbnail: from the owner)
 
-Length 9:04. 1920x1080, -15 LUFS, music bed about 20 dB under the voice. Narration only (no speech clips).
+Length 9:04. 1920x1080, rounded corners (picture inset on a dark ground, owner 2026-12-21), -15 LUFS, music bed about 20 dB under the voice. Narration only (no speech clips).
 
 ## Chapters (YouTube timestamps only; no chapter labels in the video)
 0:00 6 a.m.

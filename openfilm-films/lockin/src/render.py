@@ -6,7 +6,8 @@
 # cards : the four step cards, dusk style (Bodoni italic "step n." over an amber Inter Display line) -> card-*.mp4
 # subs  : .render/subs.ass (dusk.ass): phrases build word by word, left-anchored on the free side of each shot
 # audio : .render/mix.wav: narration, bed, sound effects; -15 LUFS
-# video : .render/master.mp4: halftone dot screen over the picture, then the captions (crisp, no blur); no flashes
+# video : .render/master.mp4: halftone dot screen over the picture, the picture inset with rounded corners on a dark ground
+#         (owner, 2026-12-21), then the captions (crisp, no blur); no flashes
 import json, os, re, subprocess, sys
 import numpy as np
 RAW = sys.argv[1]; STEPS = sys.argv[2:] or ["clips", "cards", "subs", "audio", "video"]
@@ -163,12 +164,23 @@ if "video" in STEPS:
         if m and cnt[m.group(1)] > 1:
             q = used.get(m.group(1), 0); used[m.group(1)] = q + 1; fl[k] = f"[i{m.group(1)}_{q}]" + fl[k][len(m.group(0)):]
     HT = f"{STY}/halftone/halftone.png"
+    # rounded corners (owner, 2026-12-21): the picture inset slightly in the frame, rounded, on a dark ground; captions on top
+    RW, RH, RR, BG = 1792, 1008, 40, (11, 11, 12)
+    MK = f"{R}/round-mask.png"
+    if not os.path.exists(MK):
+        from PIL import Image, ImageDraw
+        m = Image.new("RGBA", (1920, 1080), BG + (255,)); hole = Image.new("L", (1920 * 4, 1080 * 4), 0)
+        x0, y0 = (1920 - RW) // 2 * 4, (1080 - RH) // 2 * 4
+        ImageDraw.Draw(hole).rounded_rectangle([x0, y0, x0 + RW * 4 - 1, y0 + RH * 4 - 1], RR * 4, fill=255)
+        hole = hole.resize((1920, 1080), Image.LANCZOS); m.putalpha(Image.eval(hole, lambda v: 255 - v)); m.save(MK)
     graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0,format=gbrp[vg];[{len(ins)}:v]format=gbrp,fps=30[ht];" \
-            f"[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,format=yuv420p,subtitles={R}/subs.ass:fontsdir={FONTS}[v]"
+            f"[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,format=yuv420p,scale={RW}:{RH}:flags=lanczos," \
+            f"pad=1920:1080:{(1920 - RW) // 2}:{(1080 - RH) // 2}:color=0x0b0b0c[pp];[{len(ins) + 2}:v]format=rgba[mk];[pp][mk]overlay=0:0:format=auto," \
+            f"format=yuv420p,subtitles={R}/subs.ass:fontsdir={FONTS}[v]"
     open(f"{R}/graph.txt", "w").write(graph)
     args = ["ffmpeg", "-v", "error", "-y"]
     for f in ins: args += ["-i", f]
-    args += ["-loop", "1", "-framerate", "30", "-i", HT, "-i", f"{R}/mix.wav", "-filter_complex_script", f"{R}/graph.txt", "-map", "[v]", "-map", f"{len(ins) + 1}:a",
+    args += ["-loop", "1", "-framerate", "30", "-i", HT, "-i", f"{R}/mix.wav", "-loop", "1", "-framerate", "30", "-i", MK, "-filter_complex_script", f"{R}/graph.txt", "-map", "[v]", "-map", f"{len(ins) + 1}:a",
              "-t", f"{UPTO or END:.3f}", "-c:v", "libx264", "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
              "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", f"{R}/test.mp4" if UPTO else f"{R}/master.mp4"]
     sh(*args); print("master done")
