@@ -1,0 +1,2582 @@
+{
+"fps": 30,
+"end": 544.024,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "6 a.m.",
+"at": 0.5,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "caa3267c799",
+"text": "Picture a man whose alarm goes off at six in the morning.",
+"scene": "alarm",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "caebeefe28a",
+"text": "His gym bag is packed by the door.",
+"scene": "ready",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 4.89,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c77f81706cc",
+"text": "His plan for the week is written on the wall.",
+"scene": "ready",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.438,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "c4d3055f3fb",
+"text": "His goals are clear.",
+"scene": "ready",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.778,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c913e8298e8",
+"text": "He knows exactly what he needs to do today.",
+"scene": "ready",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 12.99,
+"len": 3.0
+},
+{
+"kind": "line",
+"id": "c15d89d0b02",
+"text": "And he feels nothing.",
+"scene": "flat",
+"acc": "he feels nothing",
+"data": null,
+"chap": 1,
+"at": 16.54,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c8cb1dffa2e",
+"text": "No fire.",
+"scene": "flat",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 19.322,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "c127761069e",
+"text": "No hunger.",
+"scene": "flat",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 21.054,
+"len": 1.128
+},
+{
+"kind": "line",
+"id": "c231668563e",
+"text": "No spark.",
+"scene": "flat",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 22.402,
+"len": 1.728
+},
+{
+"kind": "line",
+"id": "ce568c3537f",
+"text": "Just a heavy, grey flatness, like someone turned the volume of his life all the way down.",
+"scene": "flat",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 24.35,
+"len": 5.976
+},
+{
+"kind": "line",
+"id": "cce473f5a2a",
+"text": "So he lies there and waits.",
+"scene": "waits",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 30.876,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c9bad771582",
+"text": "For the feeling.",
+"scene": "waits",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 33.4,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c1e901c8fad",
+"text": "For the motivation that's supposed to show up and drag him out of bed.",
+"scene": "waits",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 35.564,
+"len": 4.728
+},
+{
+"kind": "line",
+"id": "c7edacdfdbc",
+"text": "It doesn't come.",
+"scene": "waits",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 40.842,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "ca8d9651180",
+"text": "He turns the alarm off, picks up his phone, and the morning disappears.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 43.384,
+"len": 4.8
+},
+{
+"kind": "line",
+"id": "cef6a69db4c",
+"text": "So how do you lock in when you feel nothing at all?",
+"scene": "question",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.734,
+"len": 3.456
+},
+{
+"kind": "part",
+"num": 2,
+"title": "waiting for the spark",
+"at": 52.74,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c2337133708",
+"text": "He's been like this for months.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 52.74,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "cc57348da3f",
+"text": "It's not that he doesn't care.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 55.618,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c06b75780df",
+"text": "He does.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 58.094,
+"len": 1.488
+},
+{
+"kind": "line",
+"id": "cd669bef350",
+"text": "He wants the body, the business, the better life.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 59.802,
+"len": 3.288
+},
+{
+"kind": "line",
+"id": "c42244540f9",
+"text": "He's watched a hundred videos about discipline.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 63.31,
+"len": 3.192
+},
+{
+"kind": "line",
+"id": "c46b2e8857f",
+"text": "He knows what to do.",
+"scene": "months",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 66.722,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c50082ba562",
+"text": "But every day, he waits to feel ready.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 69.168,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "c2c2508e7a0",
+"text": "And every day, the feeling doesn't arrive.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 71.86,
+"len": 2.712
+},
+{
+"kind": "line",
+"id": "c7329570673",
+"text": "He tells himself he'll start when he feels motivated.",
+"scene": "someday",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 75.122,
+"len": 3.576
+},
+{
+"kind": "line",
+"id": "c4a40d495bc",
+"text": "When the energy comes back.",
+"scene": "someday",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 78.918,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c248ccc0a1e",
+"text": "When life calms down.",
+"scene": "someday",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 81.322,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c2c8ed63529",
+"text": "Someday.",
+"scene": "someday",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 83.654,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "c8d2f4d872f",
+"text": "And somewhere along the way, someday became never.",
+"scene": "someday",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 85.548,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "cca48fa3454",
+"text": "One quick, honest note.",
+"scene": "care",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 89.554,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "cd3df7a890d",
+"text": "If the nothing lasts for weeks, colours everything, and won't lift, that can be depression, and the bravest move is talking to a doctor.",
+"scene": "care",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 91.862,
+"len": 8.976
+},
+{
+"kind": "line",
+"id": "c96ba263e97",
+"text": "This video is about the everyday flatness.",
+"scene": "care",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 101.058,
+"len": 2.88
+},
+{
+"kind": "line",
+"id": "c899dcd3d90",
+"text": "The kind that keeps a capable man stuck in bed.",
+"scene": "care",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 104.158,
+"len": 3.216
+},
+{
+"kind": "line",
+"id": "cfbefaecff8",
+"text": "Because there's a lie hiding inside his plan.",
+"scene": "lie",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 107.924,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "cad038ecc7a",
+"text": "He believes motivation comes first and action follows.",
+"scene": "lie",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 111.216,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "c2148bb4d9f",
+"text": "He's got it exactly backwards.",
+"scene": "lie",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 115.276,
+"len": 2.28
+},
+{
+"kind": "part",
+"num": 3,
+"title": "cheap hits",
+"at": 118.106,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c035b61229f",
+"text": "Look at what fills his days.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 118.106,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c46d050069d",
+"text": "He wakes up and scrolls.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 120.84,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c363713b41d",
+"text": "He eats lunch and scrolls.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 123.244,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c9f96744b59",
+"text": "He watches videos while he cooks.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 125.648,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "ca1ca5f1d02",
+"text": "He falls asleep with the phone on his chest.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 128.148,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c78c7d8fa74",
+"text": "Endless little rewards.",
+"scene": "maybes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 131.506,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c9e8c6d47c8",
+"text": "Every swipe, a tiny maybe.",
+"scene": "maybes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 133.982,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c48eec6f630",
+"text": "Maybe something funny.",
+"scene": "maybes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 136.41,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c391a687725",
+"text": "Maybe something new.",
+"scene": "maybes",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 138.814,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c6e1e2a391c",
+"text": "In the nineteen-nineties, the neuroscientist Wolfram Schultz and his colleagues found that dopamine, the chemical we link with motivation, fires strongly for the expectation of a reward.",
+"scene": "dopamine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 141.38,
+"len": 11.976
+},
+{
+"kind": "line",
+"id": "c7f79429dce",
+"text": "Not just the reward itself.",
+"scene": "dopamine",
+"acc": null,
+"data": "dopamine",
+"chap": 3,
+"at": 153.576,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c13f0cf0219",
+"text": "The maybe.",
+"scene": "dopamine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 156.004,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "cbceb231a13",
+"text": "And another researcher, Kent Berridge, showed that the brain's wanting and its liking are separate systems.",
+"scene": "berridge",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 158.306,
+"len": 7.128
+},
+{
+"kind": "line",
+"id": "c9b22dea7e8",
+"text": "You can want something badly and barely enjoy it.",
+"scene": "berridge",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 165.654,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "cbb099e0a6a",
+"text": "That's his phone.",
+"scene": "machine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 169.588,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c3385a24511",
+"text": "A machine built out of maybes.",
+"scene": "machine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 171.776,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c1d51d90784",
+"text": "He gets a constant drip of anticipation with almost no effort.",
+"scene": "machine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 174.252,
+"len": 4.176
+},
+{
+"kind": "line",
+"id": "c96f1e324d4",
+"text": "So when it's time for something slow and hard, like a workout or a page of real work, his brain shrugs.",
+"scene": "machine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 178.648,
+"len": 6.552
+},
+{
+"kind": "line",
+"id": "cce91100e55",
+"text": "Why chase a distant reward when there's an easy one in your pocket?",
+"scene": "machine",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 185.42,
+"len": 4.368
+},
+{
+"kind": "line",
+"id": "c3d12a1d412",
+"text": "His real goals aren't any less important.",
+"scene": "slower",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 190.338,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c1059db5023",
+"text": "They're just slower.",
+"scene": "slower",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 193.39,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c9084f53389",
+"text": "A stronger body takes months.",
+"scene": "slower",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 195.674,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "ca70e8224ab",
+"text": "A business takes years.",
+"scene": "slower",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 198.174,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c5dc2c4b214",
+"text": "And a brain soaked in instant maybes has forgotten how to wait for anything.",
+"scene": "slower",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 200.386,
+"len": 5.04
+},
+{
+"kind": "line",
+"id": "c8a6e7fbd8e",
+"text": "He doesn't feel nothing because he's broken.",
+"scene": "spent",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 205.976,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c77e2600ac8",
+"text": "He feels nothing because every spark gets spent before he's even out of bed.",
+"scene": "spent",
+"acc": "he feels nothing",
+"data": null,
+"chap": 3,
+"at": 209.22,
+"len": 4.968
+},
+{
+"kind": "part",
+"num": 4,
+"title": "the fresh start",
+"at": 214.738,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "cea465d8448",
+"text": "So he makes a plan.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 214.738,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "cdbfb442598",
+"text": "A big one.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 216.902,
+"len": 1.584
+},
+{
+"kind": "line",
+"id": "ccb7bfd085e",
+"text": "Monday, everything changes.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 219.036,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c923a67a83e",
+"text": "He'll wake at five.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 221.512,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "cdf952c769c",
+"text": "Cold shower.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 223.772,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c6cbb69e4d3",
+"text": "Gym.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 225.6,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "c7f00bcd719",
+"text": "Two hours of deep work.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 227.164,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c3ac81e2f05",
+"text": "No sugar.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 229.448,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c9374b2ab99",
+"text": "No phone.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 231.348,
+"len": 1.584
+},
+{
+"kind": "line",
+"id": "c9fa59df44a",
+"text": "He buys a new notebook and writes it all out.",
+"scene": "bigplan",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 233.152,
+"len": 2.976
+},
+{
+"kind": "line",
+"id": "c798ce68035",
+"text": "Monday comes, and for three days, it works.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 236.678,
+"len": 2.856
+},
+{
+"kind": "line",
+"id": "c77b7ea71d1",
+"text": "He feels unstoppable.",
+"scene": "works",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 239.754,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c6f5dca07b3",
+"text": "Then on Thursday he sleeps badly.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 242.392,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "cc16905cd7a",
+"text": "He misses the five o'clock alarm.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 245.036,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c5af5b0b57f",
+"text": "And because he's missed one thing, the whole plan feels ruined.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 247.68,
+"len": 4.32
+},
+{
+"kind": "line",
+"id": "c35376762ea",
+"text": "He skips the gym.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 252.22,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "cb85647fc6a",
+"text": "He picks up the phone.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 254.36,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c0c8d482c97",
+"text": "By Sunday, he's worse than before he started.",
+"scene": "crash",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 256.572,
+"len": 3.048
+},
+{
+"kind": "line",
+"id": "cfd8fca5c9c",
+"text": "So he waits for the next fresh start.",
+"scene": "calendar",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 260.17,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "c900a1835df",
+"text": "The first of the month.",
+"scene": "calendar",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 262.862,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "cb959d1ba97",
+"text": "The new year.",
+"scene": "calendar",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 265.074,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "cc588adfe68",
+"text": "His birthday.",
+"scene": "calendar",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 266.926,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c72455af6d6",
+"text": "Every time, the same story.",
+"scene": "cycle",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 269.372,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "cc3af912b40",
+"text": "A burst of motivation, a crash, and a little more proof that he just isn't the kind of man who can do this.",
+"scene": "cycle",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 271.728,
+"len": 6.624
+},
+{
+"kind": "line",
+"id": "c0138085dc4",
+"text": "And each failed restart costs him more than time.",
+"scene": "trust",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 278.902,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "c12ee01934d",
+"text": "It costs him trust.",
+"scene": "trust",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 282.458,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c480a36738a",
+"text": "Every broken promise to himself teaches him that his own word means nothing.",
+"scene": "trust",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 284.694,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "cc9478bb34c",
+"text": "So the next plan starts with less belief than the last one.",
+"scene": "trust",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 289.81,
+"len": 3.96
+},
+{
+"kind": "line",
+"id": "cc3ff27ad52",
+"text": "That's the trap.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 294.32,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c2c1508d409",
+"text": "If your discipline runs on motivation, it lasts exactly as long as the motivation does.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 296.388,
+"len": 5.784
+},
+{
+"kind": "line",
+"id": "ce6b9500deb",
+"text": "Which is about three days.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 302.392,
+"len": 2.232
+},
+{
+"kind": "part",
+"num": 5,
+"title": "action first",
+"at": 305.174,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c2b3872615b",
+"text": "Here's what changes everything for him.",
+"scene": "therapy",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 305.174,
+"len": 2.592
+},
+{
+"kind": "line",
+"id": "c2931eb1cca",
+"text": "Psychologists who treat depression found something that sounds backwards.",
+"scene": "therapy",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 308.316,
+"len": 4.968
+},
+{
+"kind": "line",
+"id": "ce87e7b1f23",
+"text": "One of the most effective approaches, called behavioural activation, doesn't wait for people to feel better before they act.",
+"scene": "therapy",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 313.504,
+"len": 7.704
+},
+{
+"kind": "line",
+"id": "c2a923d1149",
+"text": "It asks them to act first, in small, planned steps, and lets the feeling follow.",
+"scene": "therapy",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 321.428,
+"len": 5.064
+},
+{
+"kind": "line",
+"id": "c41f265ab47",
+"text": "In one major trial, it did as well as medication for people who were more severely depressed.",
+"scene": "therapy",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 326.712,
+"len": 5.904
+},
+{
+"kind": "line",
+"id": "c4ac1c71451",
+"text": "Action first.",
+"scene": "actionfirst",
+"acc": "action first",
+"data": null,
+"chap": 5,
+"at": 333.166,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "ce7ca34519a",
+"text": "Feeling later.",
+"scene": "actionfirst",
+"acc": "feeling later",
+"data": null,
+"chap": 5,
+"at": 335.234,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c2e04466d1e",
+"text": "In the nineteen-twenties, a young psychologist named Bluma Zeigarnik noticed something related.",
+"scene": "zeigarnik",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 337.752,
+"len": 6.696
+},
+{
+"kind": "line",
+"id": "ca73c8b57c0",
+"text": "Unfinished tasks stick in the mind far more than finished ones.",
+"scene": "zeigarnik",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 344.668,
+"len": 4.056
+},
+{
+"kind": "line",
+"id": "c6fbf3d5f1e",
+"text": "Once you start something, your brain wants to complete it.",
+"scene": "zeigarnik",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 348.944,
+"len": 3.816
+},
+{
+"kind": "line",
+"id": "c38d7c2d17b",
+"text": "The start creates its own pull.",
+"scene": "zeigarnik",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 352.98,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c83dc7df752",
+"text": "And researchers in Britain tested what actually gets people moving.",
+"scene": "britain",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 355.738,
+"len": 4.512
+},
+{
+"kind": "line",
+"id": "cb7ef6b2d11",
+"text": "One group was given information about exercise.",
+"scene": "britain",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 360.47,
+"len": 3.192
+},
+{
+"kind": "line",
+"id": "cd93b0be256",
+"text": "Another was also given a motivational boost.",
+"scene": "britain",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 363.882,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "cef56f45a2d",
+"text": "A third got the same boost, and also wrote down exactly when and where they'd exercise.",
+"scene": "britain",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 367.03,
+"len": 5.568
+},
+{
+"kind": "line",
+"id": "cf1f282bb4c",
+"text": "Thirty five percent of the first group exercised the next week.",
+"scene": "milne",
+"acc": null,
+"data": "milne",
+"chap": 5,
+"at": 373.148,
+"len": 4.08
+},
+{
+"kind": "line",
+"id": "cdb166c5068",
+"text": "Thirty eight percent of the motivated group.",
+"scene": "milne",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 377.448,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "cd61c1f4b05",
+"text": "And ninety one percent of the group that also decided when and where.",
+"scene": "milne",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 380.596,
+"len": 4.512
+},
+{
+"kind": "line",
+"id": "c2063b2a78f",
+"text": "Motivation barely moved the needle.",
+"scene": "decision",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 385.658,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c2748a8114a",
+"text": "A decision did.",
+"scene": "decision",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 388.302,
+"len": 1.728
+},
+{
+"kind": "part",
+"num": 6,
+"title": "locking in",
+"at": 390.58,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c1e4a0d6a3e",
+"text": "So he stops waiting to feel ready.",
+"scene": "stops",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 390.58,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c8527b9a184",
+"text": "Four things.",
+"scene": "stops",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 393.2,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c86b9b99160",
+"text": "First, he starves the cheap hits.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 395.502,
+"len": 2.28
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "starve the cheap hits",
+"at": 395.502,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c1eb11b5c47",
+"text": "The phone sleeps in the kitchen.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 398.002,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cfca2f2e193",
+"text": "No scrolling before he's done the first real thing of the day.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 400.478,
+"len": 3.84
+},
+{
+"kind": "line",
+"id": "cf23cc4a048",
+"text": "Within a couple of weeks, slow rewards start to feel like rewards again.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 404.538,
+"len": 4.68
+},
+{
+"kind": "line",
+"id": "ca2f0c82166",
+"text": "Second, he makes the start tiny.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 409.768,
+"len": 2.352
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "make the start tiny",
+"at": 409.768,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c0984ccad94",
+"text": "Not an hour in the gym.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 412.34,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c6fcf382b03",
+"text": "Just put on the shoes and walk to the door.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 414.624,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c49bfd6ce60",
+"text": "Not a whole chapter.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 417.58,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c0464d9d982",
+"text": "Just open the document and write one line.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 419.768,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c789d1b2119",
+"text": "Once he starts, he usually keeps going.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 422.724,
+"len": 2.712
+},
+{
+"kind": "line",
+"id": "ca194a79150",
+"text": "Third, he decides when and where, the night before.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 425.986,
+"len": 3.432
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "decide when and where",
+"at": 425.986,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "ccca475a6ed",
+"text": "\"At six fifteen, I'll be at the gym on Park Street.\"",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 429.638,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c52719693bf",
+"text": "Not someday.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 433.122,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "ca8aff56ea8",
+"text": "Not when he feels like it.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 435.166,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "c20fa5643e8",
+"text": "The decision is made before the feeling gets a vote.",
+"scene": "step3",
+"acc": "the feeling gets a vote",
+"data": null,
+"chap": 6,
+"at": 437.066,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c544cc11757",
+"text": "And fourth, he does it badly.",
+"scene": "step4",
+"acc": "he does it badly",
+"data": null,
+"chap": 6,
+"at": 441.024,
+"len": 2.232
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "do it badly",
+"at": 441.024,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c2b2a1ce4a6",
+"text": "On flat days, he still shows up, even if it's a terrible workout or a messy page.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 443.476,
+"len": 5.064
+},
+{
+"kind": "line",
+"id": "cf54bb6a743",
+"text": "A bad session keeps the promise alive.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 448.76,
+"len": 2.712
+},
+{
+"kind": "line",
+"id": "cdc068c0897",
+"text": "A skipped one breaks it.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 451.692,
+"len": 2.016
+},
+{
+"kind": "part",
+"num": 7,
+"title": "six months later",
+"at": 454.258,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c3f8da7047b",
+"text": "Six months later, his alarm goes off at six in the morning.",
+"scene": "alarm2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 454.258,
+"len": 3.648
+},
+{
+"kind": "line",
+"id": "c0b1cb50a34",
+"text": "And here's the honest part.",
+"scene": "alarm2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 458.456,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c8868b227b5",
+"text": "Most mornings, he still doesn't feel like it.",
+"scene": "alarm2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 460.884,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c6dd8edbcdc",
+"text": "But now it doesn't matter.",
+"scene": "moving",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 464.458,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c9905116011",
+"text": "The shoes are by the bed.",
+"scene": "moving",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 466.742,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "cb6ef1513d5",
+"text": "The plan was made last night.",
+"scene": "moving",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 469.026,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "ca0c5ade71b",
+"text": "He's moving before his feelings have even woken up.",
+"scene": "moving",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 471.502,
+"len": 3.312
+},
+{
+"kind": "line",
+"id": "c89113d0abe",
+"text": "And somewhere in the middle of the workout, something strange happens.",
+"scene": "workout",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 475.364,
+"len": 4.584
+},
+{
+"kind": "line",
+"id": "c4fa59b3e18",
+"text": "The spark shows up.",
+"scene": "workout",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 480.168,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c4b525f3090",
+"text": "Not before.",
+"scene": "workout",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 482.26,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "cc83bb8675a",
+"text": "During.",
+"scene": "workout",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 484.184,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "c3e065372e5",
+"text": "There's a documentary about a sushi chef in Tokyo named Jiro Ono.",
+"scene": "jiro",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 486.39,
+"len": 4.104
+},
+{
+"kind": "line",
+"id": "c99d0cec72d",
+"text": "For decades, he did the same work, day after day, getting a little better each time.",
+"scene": "jiro",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 490.714,
+"len": 5.184
+},
+{
+"kind": "line",
+"id": "c8a4af62fb8",
+"text": "He didn't wait to feel inspired.",
+"scene": "jiro",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 496.118,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "ce1b9599907",
+"text": "The work was the inspiration.",
+"scene": "jiro",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 498.426,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c1d42d22448",
+"text": "He thinks about all those mornings he spent lying in bed, waiting to feel like a different man before he'd act like one.",
+"scene": "reflect",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 501.208,
+"len": 7.56
+},
+{
+"kind": "line",
+"id": "c570f49d82e",
+"text": "He had it backwards the whole time.",
+"scene": "reflect",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 508.988,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c833947a7c1",
+"text": "He had to act like that man first.",
+"scene": "reflect",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 511.56,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c5f1e4a53fe",
+"text": "The feeling followed, slowly, like a dog that finally trusts you.",
+"scene": "reflect",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 514.18,
+"len": 4.248
+},
+{
+"kind": "line",
+"id": "c93e360acef",
+"text": "Our man isn't fired up every day.",
+"scene": "reliable",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 518.978,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c26e97805e3",
+"text": "He's something better.",
+"scene": "reliable",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 521.478,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c7961e93f30",
+"text": "He's reliable.",
+"scene": "reliable",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 523.81,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "cb730d0d36d",
+"text": "To himself.",
+"scene": "reliable",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 525.926,
+"len": 1.32
+},
+{
+"kind": "line",
+"id": "c2af52e9048",
+"text": "Locking in isn't a feeling.",
+"scene": "final",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 527.796,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "cc2c11b1f00",
+"text": "It's a decision you make before your feelings get a vote.",
+"scene": "final",
+"acc": "before your feelings get a vote",
+"data": null,
+"chap": 7,
+"at": 529.96,
+"len": 3.96
+},
+{
+"kind": "line",
+"id": "c22d574c1c2",
+"text": "Write in the comments the one thing you'll do tomorrow, even if you feel nothing.",
+"scene": "end",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 534.47,
+"len": 5.304
+},
+{
+"kind": "line",
+"id": "ca8f71f1d7c",
+"text": "Then write the time you'll do it.",
+"scene": "end",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 539.994,
+"len": 2.28
+},
+{
+"kind": "graphic",
+"g": "dopamine",
+"at": 153.576,
+"len": 6.0
+},
+{
+"kind": "graphic",
+"g": "milne",
+"at": 373.148,
+"len": 6.0
+}
+],
+"pics": [
+{
+"clip": "s01",
+"at": 0.0,
+"len": 4.89,
+"off": 0.0
+},
+{
+"clip": "m8932",
+"at": 4.89,
+"len": 5.952,
+"off": 0.0
+},
+{
+"clip": "m28902",
+"at": 10.842,
+"len": 5.698,
+"off": 0.0
+},
+{
+"clip": "x12",
+"at": 16.54,
+"len": 14.336,
+"off": 0.0
+},
+{
+"clip": "s04",
+"at": 30.876,
+"len": 12.508,
+"off": 0.0
+},
+{
+"clip": "m50753",
+"at": 43.384,
+"len": 5.35,
+"off": 0.0
+},
+{
+"clip": "s06",
+"at": 48.734,
+"len": 4.006,
+"off": 0.0
+},
+{
+"clip": "s07",
+"at": 52.74,
+"len": 12.14,
+"off": 0.0
+},
+{
+"clip": "m20425",
+"at": 64.88,
+"len": 4.288,
+"off": 0.0
+},
+{
+"clip": "m11599",
+"at": 69.168,
+"len": 5.954,
+"off": 0.0
+},
+{
+"clip": "m28886",
+"at": 75.122,
+"len": 7.112,
+"off": 0.0
+},
+{
+"clip": "m4079",
+"at": 82.234,
+"len": 7.32,
+"off": 0.0
+},
+{
+"clip": "m15766",
+"at": 89.554,
+"len": 2.322,
+"off": 0.0
+},
+{
+"clip": "m8986",
+"at": 91.876,
+"len": 3.727,
+"off": 0.0
+},
+{
+"clip": "m2120",
+"at": 95.604,
+"len": 12.32,
+"off": 0.0
+},
+{
+"clip": "s11",
+"at": 107.924,
+"len": 10.182,
+"off": 0.0
+},
+{
+"clip": "s12",
+"at": 118.106,
+"len": 13.4,
+"off": 0.0
+},
+{
+"clip": "m47986",
+"at": 131.506,
+"len": 9.874,
+"off": 0.0
+},
+{
+"clip": "m23618",
+"at": 141.38,
+"len": 6.862,
+"off": 0.0
+},
+{
+"clip": "m5644",
+"at": 148.242,
+"len": 4.064,
+"off": 0.0
+},
+{
+"graphic": "dopamine",
+"at": 153.576,
+"len": 6.0
+},
+{
+"clip": "s15",
+"at": 158.306,
+"len": 5.94,
+"off": 0.0
+},
+{
+"clip": "m1330",
+"at": 164.246,
+"len": 5.342,
+"off": 0.0
+},
+{
+"clip": "m36888",
+"at": 169.588,
+"len": 10.101,
+"off": 0.0
+},
+{
+"clip": "m8757",
+"at": 179.689,
+"len": 6.243,
+"off": 0.0
+},
+{
+"clip": "m39852",
+"at": 185.932,
+"len": 4.406,
+"off": 0.0
+},
+{
+"clip": "m52094",
+"at": 190.338,
+"len": 7.552,
+"off": 0.0
+},
+{
+"clip": "m31629",
+"at": 197.89,
+"len": 8.086,
+"off": 0.0
+},
+{
+"clip": "s18",
+"at": 205.976,
+"len": 8.762,
+"off": 0.0
+},
+{
+"clip": "m39834",
+"at": 214.738,
+"len": 12.474,
+"off": 0.0
+},
+{
+"clip": "m4953",
+"at": 227.212,
+"len": 9.466,
+"off": 0.0
+},
+{
+"clip": "m52079",
+"at": 236.678,
+"len": 5.714,
+"off": 0.0
+},
+{
+"clip": "m51394",
+"at": 242.392,
+"len": 12.578,
+"off": 0.0
+},
+{
+"clip": "m48610",
+"at": 254.97,
+"len": 5.2,
+"off": 0.0
+},
+{
+"clip": "x16",
+"at": 260.17,
+"len": 4.652,
+"off": 0.0
+},
+{
+"clip": "m5109",
+"at": 264.822,
+"len": 4.55,
+"off": 0.0
+},
+{
+"clip": "x14",
+"at": 269.372,
+"len": 9.53,
+"off": 0.0
+},
+{
+"clip": "x06",
+"at": 278.902,
+"len": 8.604,
+"off": 0.0
+},
+{
+"clip": "m33379",
+"at": 287.506,
+"len": 6.814,
+"off": 0.0
+},
+{
+"clip": "x17",
+"at": 294.32,
+"len": 10.854,
+"off": 0.0
+},
+{
+"clip": "m4834",
+"at": 305.174,
+"len": 9.925,
+"off": 0.0
+},
+{
+"clip": "m15777",
+"at": 315.099,
+"len": 8.308,
+"off": 0.0
+},
+{
+"clip": "m21358",
+"at": 323.407,
+"len": 9.759,
+"off": 0.0
+},
+{
+"clip": "m52097",
+"at": 333.166,
+"len": 4.586,
+"off": 0.0
+},
+{
+"clip": "x21",
+"at": 337.752,
+"len": 15.27,
+"off": 0.0
+},
+{
+"clip": "x15",
+"at": 353.022,
+"len": 2.716,
+"off": 0.0
+},
+{
+"clip": "x08",
+"at": 355.738,
+"len": 6.513,
+"off": 0.0
+},
+{
+"clip": "m52110",
+"at": 362.251,
+"len": 10.897,
+"off": 0.0
+},
+{
+"graphic": "milne",
+"at": 373.148,
+"len": 6.0
+},
+{
+"clip": "m21778",
+"at": 379.148,
+"len": 6.51,
+"off": 0.0
+},
+{
+"clip": "m45370",
+"at": 385.658,
+"len": 4.922,
+"off": 0.0
+},
+{
+"clip": "x11",
+"at": 390.58,
+"len": 4.922,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "starve the cheap hits",
+"at": 395.502,
+"len": 1.25
+},
+{
+"clip": "x01",
+"at": 396.752,
+"len": 13.016,
+"off": 0.0
+},
+{
+"card": "Step 2.",
+"sub": "make the start tiny",
+"at": 409.768,
+"len": 1.25
+},
+{
+"clip": "x05",
+"at": 411.018,
+"len": 14.968,
+"off": 0.0
+},
+{
+"card": "Step 3.",
+"sub": "decide when and where",
+"at": 425.986,
+"len": 1.25
+},
+{
+"clip": "x19",
+"at": 427.236,
+"len": 3.478,
+"off": 0.0
+},
+{
+"clip": "x10",
+"at": 430.714,
+"len": 10.31,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "do it badly",
+"at": 441.024,
+"len": 1.25
+},
+{
+"clip": "x20",
+"at": 442.274,
+"len": 11.984,
+"off": 0.0
+},
+{
+"clip": "m50752",
+"at": 454.258,
+"len": 10.2,
+"off": 0.0
+},
+{
+"clip": "x18",
+"at": 464.458,
+"len": 10.906,
+"off": 0.0
+},
+{
+"clip": "x09",
+"at": 475.364,
+"len": 11.026,
+"off": 0.0
+},
+{
+"clip": "m46012",
+"at": 486.39,
+"len": 11.852,
+"off": 0.0
+},
+{
+"clip": "m46014",
+"at": 498.242,
+"len": 2.966,
+"off": 0.0
+},
+{
+"clip": "x13",
+"at": 501.208,
+"len": 8.832,
+"off": 0.0
+},
+{
+"clip": "m4839",
+"at": 510.04,
+"len": 8.938,
+"off": 0.0
+},
+{
+"clip": "x07",
+"at": 518.978,
+"len": 8.818,
+"off": 0.0
+},
+{
+"clip": "x04",
+"at": 527.796,
+"len": 6.674,
+"off": 0.0
+},
+{
+"clip": "x02",
+"at": 534.47,
+"len": 9.554,
+"off": 0.0
+}
+],
+"uses": {
+"s01": [
+0.05,
+4.94
+],
+"m8932": [
+0.05,
+6.002
+],
+"m28902": [
+0.05,
+5.748
+],
+"x12": [
+0.05,
+14.386
+],
+"s04": [
+0.05,
+12.558
+],
+"m50753": [
+0.05,
+5.4
+],
+"s06": [
+0.05,
+4.056
+],
+"s07": [
+0.05,
+12.19
+],
+"m20425": [
+0.05,
+4.338
+],
+"m11599": [
+0.05,
+6.004
+],
+"m28886": [
+0.05,
+7.162
+],
+"m4079": [
+0.05,
+7.37
+],
+"m15766": [
+0.05,
+2.372
+],
+"m8986": [
+0.05,
+3.777
+],
+"m2120": [
+0.05,
+12.37
+],
+"s11": [
+0.05,
+10.232
+],
+"s12": [
+0.05,
+13.45
+],
+"m47986": [
+0.05,
+9.924
+],
+"m23618": [
+0.05,
+6.912
+],
+"m5644": [
+0.05,
+4.114
+],
+"s15": [
+0.05,
+5.99
+],
+"m1330": [
+0.05,
+5.392
+],
+"m36888": [
+0.05,
+10.151
+],
+"m8757": [
+0.05,
+6.293
+],
+"m39852": [
+0.05,
+4.456
+],
+"m52094": [
+0.05,
+7.602
+],
+"m31629": [
+0.05,
+8.136
+],
+"s18": [
+0.05,
+8.812
+],
+"m39834": [
+0.05,
+12.524
+],
+"m4953": [
+0.05,
+9.516
+],
+"m52079": [
+0.05,
+5.764
+],
+"m51394": [
+0.05,
+12.628
+],
+"m48610": [
+0.05,
+5.25
+],
+"x16": [
+0.05,
+4.702
+],
+"m5109": [
+0.05,
+4.6
+],
+"x14": [
+0.37,
+9.9
+],
+"x06": [
+0.05,
+8.654
+],
+"m33379": [
+0.05,
+6.864
+],
+"x17": [
+0.05,
+10.904
+],
+"m4834": [
+0.05,
+9.975
+],
+"m15777": [
+0.05,
+8.358
+],
+"m21358": [
+0.05,
+9.809
+],
+"m52097": [
+0.05,
+4.636
+],
+"x21": [
+0.05,
+15.32
+],
+"x15": [
+0.05,
+2.766
+],
+"x08": [
+0.05,
+6.563
+],
+"m52110": [
+0.05,
+10.947
+],
+"m21778": [
+0.05,
+6.56
+],
+"m45370": [
+0.05,
+4.972
+],
+"x11": [
+0.05,
+4.972
+],
+"x01": [
+0.05,
+13.066
+],
+"x05": [
+0.05,
+15.018
+],
+"x19": [
+0.05,
+3.528
+],
+"x10": [
+0.05,
+10.36
+],
+"x20": [
+0.05,
+12.034
+],
+"m50752": [
+0.05,
+10.25
+],
+"x18": [
+0.05,
+10.956
+],
+"x09": [
+0.05,
+11.076
+],
+"m46012": [
+0.05,
+11.902
+],
+"m46014": [
+0.05,
+3.016
+],
+"x13": [
+0.05,
+8.882
+],
+"m4839": [
+0.05,
+8.988
+],
+"x07": [
+0.05,
+8.868
+],
+"x04": [
+0.05,
+6.724
+],
+"x02": [
+0.05,
+9.604
+]
+},
+"slow": {},
+"music": [
+{
+"name": "smooth-lovin",
+"at": 0.0,
+"end": 119.106
+},
+{
+"name": "covert-affair",
+"at": 117.106,
+"end": 306.174
+},
+{
+"name": "funky-chunk",
+"at": 304.174,
+"end": 391.58
+},
+{
+"name": "hackbeat",
+"at": 389.58,
+"end": 455.258
+},
+{
+"name": "bossa-antigua",
+"at": 453.258,
+"end": 544.024
+}
+]
+}
