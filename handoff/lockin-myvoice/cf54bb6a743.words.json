@@ -1,0 +1,37 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "bad",
+"start": 0.16,
+"end": 0.38
+},
+{
+"word": "session",
+"start": 0.38,
+"end": 0.9
+},
+{
+"word": "keeps",
+"start": 0.9,
+"end": 1.2
+},
+{
+"word": "the",
+"start": 1.2,
+"end": 1.42
+},
+{
+"word": "promise",
+"start": 1.42,
+"end": 1.72
+},
+{
+"word": "alive.",
+"start": 1.72,
+"end": 2.14
+}
+]
