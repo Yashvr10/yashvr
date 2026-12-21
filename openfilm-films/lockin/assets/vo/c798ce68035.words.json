@@ -1,0 +1,42 @@
+[
+{
+"word": "Monday",
+"start": 0.0,
+"end": 0.62
+},
+{
+"word": "comes,",
+"start": 0.62,
+"end": 0.9
+},
+{
+"word": "and",
+"start": 0.9,
+"end": 1.16
+},
+{
+"word": "for",
+"start": 1.16,
+"end": 1.32
+},
+{
+"word": "three",
+"start": 1.32,
+"end": 1.6
+},
+{
+"word": "days,",
+"start": 1.6,
+"end": 1.76
+},
+{
+"word": "it",
+"start": 1.76,
+"end": 1.96
+},
+{
+"word": "works.",
+"start": 1.96,
+"end": 2.24
+}
+]

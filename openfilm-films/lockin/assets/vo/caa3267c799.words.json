@@ -1,0 +1,62 @@
+[
+{
+"word": "Picture",
+"start": 0.14,
+"end": 0.7
+},
+{
+"word": "a",
+"start": 0.7,
+"end": 0.9
+},
+{
+"word": "man",
+"start": 0.9,
+"end": 1.06
+},
+{
+"word": "whose",
+"start": 1.06,
+"end": 1.28
+},
+{
+"word": "alarm",
+"start": 1.28,
+"end": 1.64
+},
+{
+"word": "goes",
+"start": 1.64,
+"end": 1.98
+},
+{
+"word": "off",
+"start": 1.98,
+"end": 2.32
+},
+{
+"word": "at",
+"start": 2.32,
+"end": 2.48
+},
+{
+"word": "six",
+"start": 2.48,
+"end": 2.76
+},
+{
+"word": "in",
+"start": 2.76,
+"end": 2.94
+},
+{
+"word": "the",
+"start": 2.94,
+"end": 3.04
+},
+{
+"word": "morning.",
+"start": 3.04,
+"end": 3.32
+}
+]

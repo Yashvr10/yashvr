@@ -1,0 +1,82 @@
+[
+{
+"word": "A",
+"start": 0.02,
+"end": 0.26
+},
+{
+"word": "third",
+"start": 0.26,
+"end": 0.54
+},
+{
+"word": "got",
+"start": 0.54,
+"end": 0.72
+},
+{
+"word": "the",
+"start": 0.72,
+"end": 0.88
+},
+{
+"word": "same",
+"start": 0.88,
+"end": 1.18
+},
+{
+"word": "boost,",
+"start": 1.18,
+"end": 1.58
+},
+{
+"word": "and",
+"start": 1.58,
+"end": 2.0
+},
+{
+"word": "also",
+"start": 2.0,
+"end": 2.38
+},
+{
+"word": "wrote",
+"start": 2.38,
+"end": 2.7
+},
+{
+"word": "down",
+"start": 2.7,
+"end": 3.0
+},
+{
+"word": "exactly",
+"start": 3.0,
+"end": 3.36
+},
+{
+"word": "when",
+"start": 3.36,
+"end": 3.78
+},
+{
+"word": "and",
+"start": 3.78,
+"end": 3.92
+},
+{
+"word": "where",
+"start": 3.92,
+"end": 4.14
+},
+{
+"word": "they'd",
+"start": 4.14,
+"end": 4.42
+},
+{
+"word": "exercise.",
+"start": 4.42,
+"end": 4.86
+}
+]

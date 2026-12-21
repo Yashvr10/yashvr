@@ -1,0 +1,82 @@
+[
+{
+"word": "And",
+"start": 0.0,
+"end": 0.22
+},
+{
+"word": "another",
+"start": 0.22,
+"end": 0.52
+},
+{
+"word": "researcher,",
+"start": 0.52,
+"end": 1.18
+},
+{
+"word": "Kent",
+"start": 1.7,
+"end": 1.82
+},
+{
+"word": "Berridge,",
+"start": 1.82,
+"end": 2.84
+},
+{
+"word": "showed",
+"start": 2.84,
+"end": 3.0
+},
+{
+"word": "that",
+"start": 3.0,
+"end": 3.2
+},
+{
+"word": "the",
+"start": 3.2,
+"end": 3.32
+},
+{
+"word": "brain's",
+"start": 3.32,
+"end": 3.78
+},
+{
+"word": "wanting",
+"start": 3.78,
+"end": 4.14
+},
+{
+"word": "and",
+"start": 4.14,
+"end": 4.68
+},
+{
+"word": "its",
+"start": 4.68,
+"end": 4.86
+},
+{
+"word": "liking",
+"start": 4.86,
+"end": 5.28
+},
+{
+"word": "are",
+"start": 5.28,
+"end": 5.6
+},
+{
+"word": "separate",
+"start": 5.6,
+"end": 6.02
+},
+{
+"word": "systems.",
+"start": 6.02,
+"end": 6.5
+}
+]
