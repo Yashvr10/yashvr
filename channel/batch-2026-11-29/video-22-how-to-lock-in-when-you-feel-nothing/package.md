@@ -43,4 +43,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Script APPROVED by the owner 21 Dec ("Approved") and sent to OpenFilm. Narration only; dusk captions + halftone grade + SFX palette; continuous MacLeod bed; no on-screen chapters.
 - Thumbnail: APPROVED "Use it" 21 Dec (they sleep / do it tired / do what must be done; md5 b327ead7…).
 - DELIVERED by OpenFilm 21 Dec (9:04); re-delivered same URL with rounded corners inset on dark ground (owner request). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/lockin/video/how-to-lock-in-when-you-feel-nothing-720p.mp4
-- SCHEDULED 21 Dec 20:45 IST via Metricool (post 478722680, uuid 1846244302737195080). Live check pending.
+- PUBLISHED 21 Dec 20:45 IST: https://youtu.be/0COGuOy8Fgg (Metricool post 478722680).
