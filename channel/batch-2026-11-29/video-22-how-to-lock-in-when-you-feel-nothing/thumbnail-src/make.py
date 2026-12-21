@@ -3,7 +3,11 @@
 from PIL import Image, ImageOps, ImageFilter, ImageEnhance
 W,H=1280,720; PW=[427,426,427]
 # (file, visible x-span in source px that must stay in frame, vertical centering)
-spec=[('ambition.jpg',(40,710),0.45),('mytime.jpg',(30,715),0.45),('allin.jpg',(95,665),0.5)]
+import sys
+if len(sys.argv)>1 and sys.argv[1]=='set2':
+    spec=[('sleep.jpg',(110,630),0.5),('tired.jpg',(150,610),0.5),('done.jpg',(0,736),0.5)]
+else:
+    spec=[('ambition.jpg',(40,710),0.45),('mytime.jpg',(30,715),0.45),('allin.jpg',(95,665),0.5)]
 out=Image.new('RGB',(W,H)); x=0
 for (f,(a,b),cy),pw in zip(spec,PW):
     im=Image.open(f).convert('RGB')
