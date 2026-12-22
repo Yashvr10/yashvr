@@ -1,0 +1,52 @@
+[
+{
+"word": "And",
+"start": 0.0,
+"end": 0.26
+},
+{
+"word": "another",
+"start": 0.26,
+"end": 0.52
+},
+{
+"word": "part",
+"start": 0.52,
+"end": 0.86
+},
+{
+"word": "knows",
+"start": 0.86,
+"end": 1.1
+},
+{
+"word": "he",
+"start": 1.1,
+"end": 1.6
+},
+{
+"word": "can't",
+"start": 1.6,
+"end": 1.98
+},
+{
+"word": "sit",
+"start": 1.98,
+"end": 2.22
+},
+{
+"word": "at",
+"start": 2.22,
+"end": 2.42
+},
+{
+"word": "it",
+"start": 2.42,
+"end": 2.56
+},
+{
+"word": "anymore.",
+"start": 2.56,
+"end": 2.94
+}
+]

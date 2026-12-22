@@ -1,0 +1,62 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "lobster",
+"start": 0.12,
+"end": 0.48
+},
+{
+"word": "is",
+"start": 0.48,
+"end": 0.72
+},
+{
+"word": "a",
+"start": 0.72,
+"end": 0.82
+},
+{
+"word": "soft",
+"start": 0.82,
+"end": 1.1
+},
+{
+"word": "animal",
+"start": 1.1,
+"end": 1.5
+},
+{
+"word": "that",
+"start": 1.5,
+"end": 1.74
+},
+{
+"word": "lives",
+"start": 1.74,
+"end": 1.92
+},
+{
+"word": "inside",
+"start": 1.92,
+"end": 2.26
+},
+{
+"word": "a",
+"start": 2.26,
+"end": 2.42
+},
+{
+"word": "hard",
+"start": 2.42,
+"end": 2.68
+},
+{
+"word": "shell.",
+"start": 2.68,
+"end": 3.02
+}
+]

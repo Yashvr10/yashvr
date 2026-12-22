@@ -1,0 +1,32 @@
+[
+{
+"word": "The",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "thing",
+"start": 0.12,
+"end": 0.42
+},
+{
+"word": "that",
+"start": 0.42,
+"end": 0.6
+},
+{
+"word": "goes",
+"start": 0.6,
+"end": 0.74
+},
+{
+"word": "so",
+"start": 0.74,
+"end": 1.08
+},
+{
+"word": "quietly.",
+"start": 1.08,
+"end": 1.64
+}
+]
