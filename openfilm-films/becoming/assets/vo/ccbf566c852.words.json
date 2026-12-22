@@ -1,0 +1,72 @@
+[
+{
+"word": "A",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "loss",
+"start": 0.12,
+"end": 0.4
+},
+{
+"word": "feels",
+"start": 0.4,
+"end": 0.7
+},
+{
+"word": "roughly",
+"start": 0.7,
+"end": 1.12
+},
+{
+"word": "twice",
+"start": 1.12,
+"end": 1.54
+},
+{
+"word": "as",
+"start": 1.54,
+"end": 1.74
+},
+{
+"word": "big",
+"start": 1.74,
+"end": 1.92
+},
+{
+"word": "as",
+"start": 1.92,
+"end": 2.06
+},
+{
+"word": "a",
+"start": 2.06,
+"end": 2.19
+},
+{
+"word": "gain",
+"start": 2.19,
+"end": 2.32
+},
+{
+"word": "of",
+"start": 2.32,
+"end": 2.48
+},
+{
+"word": "the",
+"start": 2.48,
+"end": 2.58
+},
+{
+"word": "same",
+"start": 2.58,
+"end": 2.78
+},
+{
+"word": "size.",
+"start": 2.78,
+"end": 3.2
+}
+]

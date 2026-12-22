@@ -1,0 +1,82 @@
+[
+{
+"word": "So",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "the",
+"start": 0.2,
+"end": 0.34
+},
+{
+"word": "lobster",
+"start": 0.34,
+"end": 0.7
+},
+{
+"word": "hides",
+"start": 0.7,
+"end": 1.1
+},
+{
+"word": "under",
+"start": 1.1,
+"end": 1.42
+},
+{
+"word": "a",
+"start": 1.42,
+"end": 1.56
+},
+{
+"word": "rock,",
+"start": 1.56,
+"end": 1.78
+},
+{
+"word": "sheds",
+"start": 1.78,
+"end": 2.56
+},
+{
+"word": "the",
+"start": 2.56,
+"end": 2.8
+},
+{
+"word": "old",
+"start": 2.8,
+"end": 2.96
+},
+{
+"word": "shell,",
+"start": 2.96,
+"end": 3.24
+},
+{
+"word": "and",
+"start": 3.24,
+"end": 3.72
+},
+{
+"word": "grows",
+"start": 3.72,
+"end": 3.96
+},
+{
+"word": "a",
+"start": 3.96,
+"end": 4.1
+},
+{
+"word": "new",
+"start": 4.1,
+"end": 4.3
+},
+{
+"word": "one.",
+"start": 4.3,
+"end": 4.52
+}
+]
