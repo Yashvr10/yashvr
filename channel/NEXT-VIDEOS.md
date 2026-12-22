@@ -51,7 +51,7 @@ Each: 8-10 min, 5-step story script, previous editing style + continuous BGM, on
 | 18→video 21 (PUBLISHED 20 Dec, youtu.be/Y-FAhoTI4Ew) | Why Wanting It Too Badly Ruins Everything | 547K (5x) | He wants it so badly he chokes every time. Stoic control, wu wei, the law of reversed effort | S027 Bill Nighy (supposed to be scared), S016 Shi Heng Yi |
 | 19→video 20 (PUBLISHED 20 Dec, youtu.be/8LCUOrHgJxQ) | The Shadow: What Makes a Good Man Do Evil | What makes someone evil 2.6M (130x) | A good man does something he never thought he could. Jung's shadow, Milgram, Zimbardo | S004 Limitless (only if it fits), else none |
 | 20→video 22 (PUBLISHED 21 Dec, youtu.be/0COGuOy8Fgg) | How to Lock In When You Feel Nothing | the secret to actually lock in 1.5M (14x) | He has the plan, the goals, and zero drive. Discipline without motivation | S026 Brian Tracy (invest in yourself) |
-| 21→video 23 (SCRIPT drafted 21 Dec, awaiting approval) | The Cost of Becoming Who You're Meant to Be | cost of greatness 425K, fear of becoming yourself 542K | What he had to lose (friends, comfort, the old self) to become someone | S025 Uchtdorf, S008 Alfred (if not used in #14) |
+| 21→video 23 (APPROVED 22 Dec, at OpenFilm) | The Cost of Becoming Who You're Meant to Be | cost of greatness 425K, fear of becoming yourself 542K | What he had to lose (friends, comfort, the old self) to become someone | S025 Uchtdorf, S008 Alfred (if not used in #14) |
 
 ## NEW TOPIC IDEAS (8 Dec, owner: "Find other topics")
 Taken from competitor outliers we haven't used yet and from our own best performers. Nothing is scheduled until the owner picks.
