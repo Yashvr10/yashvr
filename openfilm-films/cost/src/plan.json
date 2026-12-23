@@ -1,0 +1,2670 @@
+{
+"fps": 30,
+"end": 545.144,
+"items": [
+{
+"kind": "part",
+"num": 1,
+"title": "the group chat",
+"at": 0.5,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c5648b83f27",
+"text": "Picture a man looking at his phone at eleven at night.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 3.744
+},
+{
+"kind": "line",
+"id": "c8347465583",
+"text": "The group chat is full of photos.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 4.794,
+"len": 2.376
+},
+{
+"kind": "line",
+"id": "c39c9983cf0",
+"text": "His old friends, at the same bar they always go to.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.39,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "c67324b1252",
+"text": "Laughing, arms around each other, the table covered in glasses.",
+"scene": "photos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 11.066,
+"len": 4.344
+},
+{
+"kind": "line",
+"id": "c160e5419e9",
+"text": "He wasn't there.",
+"scene": "noagain",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 15.96,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cda894db936",
+"text": "He said no.",
+"scene": "noagain",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 17.98,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "c79bc08e753",
+"text": "Again.",
+"scene": "noagain",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 19.832,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "c33bf79c53b",
+"text": "That's the third weekend in a row.",
+"scene": "noagain",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 21.396,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c490fc78ae5",
+"text": "He's been in, working on the thing he's building.",
+"scene": "building",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 24.01,
+"len": 3.216
+},
+{
+"kind": "line",
+"id": "cca440809ab",
+"text": "Going to bed early.",
+"scene": "building",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 27.446,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c2f9b96bfe8",
+"text": "Getting up before the sun.",
+"scene": "building",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 29.274,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c1f758a89bf",
+"text": "Saving money he used to spend without thinking.",
+"scene": "building",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 31.726,
+"len": 3.36
+},
+{
+"kind": "line",
+"id": "cfb7875531a",
+"text": "Under the photos, someone has typed one line.",
+"scene": "comment",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 35.636,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "c526f4c627f",
+"text": "\"Remember when he used to be fun?\"",
+"scene": "comment",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 38.976,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c41e757527c",
+"text": "Nobody means it cruelly.",
+"scene": "lands",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 41.926,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "cd0198db857",
+"text": "But it lands.",
+"scene": "lands",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 44.306,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c278ec17767",
+"text": "Because a part of him misses that table.",
+"scene": "table",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 46.728,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c4227444392",
+"text": "And another part knows he can't sit at it anymore.",
+"scene": "table",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 49.756,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "cbb3d09be38",
+"text": "So what does it actually cost to become who you're meant to be?",
+"scene": "question",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 53.762,
+"len": 4.224
+},
+{
+"kind": "line",
+"id": "cd3577e301e",
+"text": "And is it worth the price?",
+"scene": "question",
+"acc": "worth the price",
+"data": null,
+"chap": 1,
+"at": 58.206,
+"len": 2.184
+},
+{
+"kind": "part",
+"num": 2,
+"title": "what it takes",
+"at": 60.94,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "ce6592b2d64",
+"text": "Nobody tells you about this part.",
+"scene": "reward",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 60.94,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c991aba13a0",
+"text": "They tell you about the reward.",
+"scene": "reward",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 63.794,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "cea88bb5739",
+"text": "The better body, the business, the calm, the respect.",
+"scene": "reward",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 66.366,
+"len": 3.504
+},
+{
+"kind": "line",
+"id": "c69412a9f6a",
+"text": "They don't tell you what you have to put down to get there.",
+"scene": "reward",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 70.09,
+"len": 3.696
+},
+{
+"kind": "line",
+"id": "cced2434d1c",
+"text": "For him, it started small.",
+"scene": "small",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 74.336,
+"len": 2.184
+},
+{
+"kind": "line",
+"id": "c165f42ee83",
+"text": "He stopped drinking on weeknights.",
+"scene": "small",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 76.74,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "c4cccf1bfb7",
+"text": "He stopped joining the jokes about people who try too hard.",
+"scene": "small",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 79.432,
+"len": 4.056
+},
+{
+"kind": "line",
+"id": "c224bb6f5c8",
+"text": "He started reading on the train instead of scrolling.",
+"scene": "small",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 83.708,
+"len": 3.696
+},
+{
+"kind": "line",
+"id": "c99884878ad",
+"text": "And slowly, the people around him started to notice.",
+"scene": "notice",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 87.954,
+"len": 3.552
+},
+{
+"kind": "line",
+"id": "c5355e55c3f",
+"text": "His cousin said he'd got serious.",
+"scene": "cousin",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 92.056,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "ceb52531ccb",
+"text": "His friends started leaving him out of plans, assuming he'd say no.",
+"scene": "cousin",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 94.628,
+"len": 4.488
+},
+{
+"kind": "line",
+"id": "ce6cd58b289",
+"text": "His family asked when he'd stop chasing things and settle down.",
+"scene": "cousin",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 99.336,
+"len": 4.344
+},
+{
+"kind": "line",
+"id": "c5c2309684a",
+"text": "Every one of them was really saying the same thing.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 104.23,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c0f2cfe9e97",
+"text": "You've changed.",
+"scene": "changed",
+"acc": "you've changed",
+"data": null,
+"chap": 2,
+"at": 107.858,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "c54c213304a",
+"text": "And they were right.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 110.352,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c9deb16b843",
+"text": "That's the point.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 112.468,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "ce4085eb16d",
+"text": "But nobody warned him that changing would feel so much like losing.",
+"scene": "changed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 114.44,
+"len": 4.536
+},
+{
+"kind": "line",
+"id": "cd831362ebf",
+"text": "The comfort goes first.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 119.526,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c8a2fb03bd1",
+"text": "Then some of the people.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 121.738,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "cb5de4f43b7",
+"text": "And last, the hardest one.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 124.118,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "c32bb34352a",
+"text": "The old version of himself.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 126.258,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "ce56aee661c",
+"text": "The easy, familiar guy he'd been for years.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 128.71,
+"len": 2.952
+},
+{
+"kind": "line",
+"id": "c2801f3f891",
+"text": "He's not sure he even likes the new one yet.",
+"scene": "comfort",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 131.882,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c9a2126b48f",
+"text": "That's the price of becoming.",
+"scene": "price",
+"acc": "the price of becoming",
+"data": null,
+"chap": 2,
+"at": 135.264,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "cbce46820a0",
+"text": "And almost nobody talks about it.",
+"scene": "price",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 137.884,
+"len": 2.352
+},
+{
+"kind": "part",
+"num": 3,
+"title": "why it hurts so much",
+"at": 140.786,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c373ed8fa27",
+"text": "Here's why the cost feels so heavy.",
+"scene": "kahneman",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 140.786,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c365393b1bd",
+"text": "In nineteen seventy nine, the psychologists Daniel Kahneman and Amos Tversky published research that changed how we understand decisions.",
+"scene": "kahneman",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 143.736,
+"len": 8.904
+},
+{
+"kind": "line",
+"id": "c5af7beb7c1",
+"text": "They found that losses hit us harder than gains.",
+"scene": "kahneman",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 152.86,
+"len": 3.216
+},
+{
+"kind": "line",
+"id": "c9040f5a527",
+"text": "Later work put a number on it.",
+"scene": "kahneman",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 156.296,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "ccbf566c852",
+"text": "A loss feels roughly twice as big as a gain of the same size.",
+"scene": "kahneman",
+"acc": null,
+"data": "scale",
+"chap": 3,
+"at": 158.748,
+"len": 3.768
+},
+{
+"kind": "line",
+"id": "cbd5c79b143",
+"text": "So when he trades a night out for an evening of work, he doesn't feel it as a fair swap.",
+"scene": "swap",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 163.066,
+"len": 5.568
+},
+{
+"kind": "line",
+"id": "c182800d2aa",
+"text": "He feels the loss far more sharply than the progress.",
+"scene": "swap",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 168.854,
+"len": 3.6
+},
+{
+"kind": "line",
+"id": "ce99d82212d",
+"text": "And there's something else.",
+"scene": "hall",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 173.004,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "c1c207bbfb3",
+"text": "In twenty eighteen, the communication researcher Jeffrey Hall tried to measure how friendships are built.",
+"scene": "hall",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 174.928,
+"len": 7.104
+},
+{
+"kind": "line",
+"id": "c46ec85ba3b",
+"text": "His answer was time.",
+"scene": "hall",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 182.252,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "cd4053072ed",
+"text": "Around fifty hours together to go from acquaintance to casual friend.",
+"scene": "hall",
+"acc": null,
+"data": "hall",
+"chap": 3,
+"at": 184.44,
+"len": 4.584
+},
+{
+"kind": "line",
+"id": "c48d1d6853d",
+"text": "Around ninety to become real friends.",
+"scene": "hall",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 189.244,
+"len": 2.544
+},
+{
+"kind": "line",
+"id": "c73e6827e4a",
+"text": "And more than two hundred hours to become close friends.",
+"scene": "hall",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 192.008,
+"len": 3.888
+},
+{
+"kind": "line",
+"id": "c99ac3235e4",
+"text": "Friendships are made of hours.",
+"scene": "hours",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 196.446,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "cf8c199bc19",
+"text": "And he's spending his hours somewhere else now.",
+"scene": "hours",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 199.018,
+"len": 3.144
+},
+{
+"kind": "line",
+"id": "c59f30434d0",
+"text": "So of course some of those friendships are fading.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 202.712,
+"len": 3.48
+},
+{
+"kind": "line",
+"id": "cd2aee3ba7d",
+"text": "He isn't a bad friend.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 206.412,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c27c9ed30b8",
+"text": "He's just paying in the only currency friendship accepts.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 208.6,
+"len": 3.864
+},
+{
+"kind": "line",
+"id": "cdb29c167fe",
+"text": "Time.",
+"scene": "fading",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 212.684,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "cd6ef1db18d",
+"text": "The cost is real.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 214.578,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "cd54ca49a9d",
+"text": "He isn't imagining it.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 216.55,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c6053145f7c",
+"text": "But what he doesn't see yet is that his brain is only counting one side of the scale.",
+"scene": "scale",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 219.26,
+"len": 5.376
+},
+{
+"kind": "line",
+"id": "c5fec7eb7d0",
+"text": "It counts every empty seat at the table.",
+"scene": "scale",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 224.856,
+"len": 2.616
+},
+{
+"kind": "line",
+"id": "c80edd38ae2",
+"text": "It doesn't count the man he's quietly turning into.",
+"scene": "scale",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 227.692,
+"len": 3.456
+},
+{
+"kind": "part",
+"num": 4,
+"title": "going back",
+"at": 231.698,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "cc8112ca3a8",
+"text": "So one Friday, he gives in.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 231.698,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c443efabe53",
+"text": "He goes to the bar.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 234.552,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c77af87eaec",
+"text": "Orders the drinks.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 236.764,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "cbe927ef7c3",
+"text": "Laughs at the old jokes.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 238.976,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c7e4cf02a54",
+"text": "For a couple of hours, it's like nothing changed.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 241.428,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c50563a5532",
+"text": "They cheer when he walks in.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 245.056,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c3003efbd2e",
+"text": "The old guy is back.",
+"scene": "givesin",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 247.532,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c8987ab30ef",
+"text": "He does it again the next weekend.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 250.098,
+"len": 2.544
+},
+{
+"kind": "line",
+"id": "c52a6c0520b",
+"text": "And the one after.",
+"scene": "again",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 252.862,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c3384f1a3a8",
+"text": "The work slows.",
+"scene": "slip",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 255.5,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cfa74288679",
+"text": "The early mornings slip.",
+"scene": "slip",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 257.52,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c23a02df3c8",
+"text": "The savings start to shrink.",
+"scene": "slip",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 259.756,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c71878f0e75",
+"text": "But at least he isn't lonely.",
+"scene": "slip",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 262.112,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "cbe36f4ba3f",
+"text": "Except he is.",
+"scene": "lonely",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 264.966,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "c0c88d6ec6f",
+"text": "Because sitting at that table, he realises he doesn't fit anymore.",
+"scene": "lonely",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 267.436,
+"len": 4.416
+},
+{
+"kind": "line",
+"id": "cda22fdd972",
+"text": "The stories are the same ones from five years ago.",
+"scene": "stories",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 272.072,
+"len": 3.504
+},
+{
+"kind": "line",
+"id": "c8d21350347",
+"text": "The complaints are the same.",
+"scene": "stories",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 275.796,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "ce6644968b5",
+"text": "When he mentions what he's building, the table goes quiet, and someone changes the subject.",
+"scene": "stories",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 278.224,
+"len": 6.216
+},
+{
+"kind": "line",
+"id": "c81406e2f57",
+"text": "He's trying to squeeze back into a life he's already outgrown.",
+"scene": "squeeze",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 284.99,
+"len": 4.32
+},
+{
+"kind": "line",
+"id": "c490d9651d8",
+"text": "And it doesn't just feel uncomfortable.",
+"scene": "squeeze",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 289.53,
+"len": 2.784
+},
+{
+"kind": "line",
+"id": "cee1cf710ac",
+"text": "It feels wrong.",
+"scene": "squeeze",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 292.534,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c05bf8a389d",
+"text": "By the end of the month, he's lost both.",
+"scene": "both",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 294.884,
+"len": 2.568
+},
+{
+"kind": "line",
+"id": "cb16b8e635a",
+"text": "He isn't really part of the old life anymore, and he's walked away from the new one.",
+"scene": "both",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 297.672,
+"len": 5.568
+},
+{
+"kind": "line",
+"id": "cc3ff27ad52",
+"text": "That's the trap.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 303.79,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c73ab1373ad",
+"text": "Going back doesn't remove the cost.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 305.81,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "c81ee698dfb",
+"text": "It just means paying it for nothing.",
+"scene": "trap",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 308.502,
+"len": 2.616
+},
+{
+"kind": "part",
+"num": 5,
+"title": "the shell",
+"at": 311.668,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c5f31d7d25f",
+"text": "There's a story the rabbi and psychiatrist Abraham Twerski used to tell about lobsters.",
+"scene": "twerski",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 311.668,
+"len": 5.784
+},
+{
+"kind": "line",
+"id": "c18371fe908",
+"text": "A lobster is a soft animal that lives inside a hard shell.",
+"scene": "lobster",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 318.002,
+"len": 3.528
+},
+{
+"kind": "line",
+"id": "cd874f2c207",
+"text": "And the shell doesn't grow.",
+"scene": "lobster",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 321.75,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c49c3af8e85",
+"text": "So as the lobster grows, the shell gets tight.",
+"scene": "lobster",
+"acc": "the shell gets tight",
+"data": null,
+"chap": 5,
+"at": 324.058,
+"len": 3.096
+},
+{
+"kind": "line",
+"id": "c9ed851aa3c",
+"text": "It starts to press.",
+"scene": "lobster",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 327.374,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "caf85c09aeb",
+"text": "It hurts.",
+"scene": "lobster",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 329.394,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "cae3dcf6107",
+"text": "So the lobster hides under a rock, sheds the old shell, and grows a new one.",
+"scene": "shed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 331.576,
+"len": 4.944
+},
+{
+"kind": "line",
+"id": "c614a767323",
+"text": "For a while, it's soft and exposed.",
+"scene": "shed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 336.74,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c156e05753f",
+"text": "Vulnerable.",
+"scene": "shed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 339.312,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cf497e35efe",
+"text": "Then the new shell hardens, and eventually that one gets tight too.",
+"scene": "shed",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 341.332,
+"len": 4.536
+},
+{
+"kind": "line",
+"id": "c1a7ddd5a90",
+"text": "The signal to grow, Twerski said, is the discomfort.",
+"scene": "signal",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 346.418,
+"len": 3.696
+},
+{
+"kind": "line",
+"id": "c5281cf16b5",
+"text": "That's what our man felt at the bar.",
+"scene": "bar2",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 350.664,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c99543bf554",
+"text": "Not a sign that he'd chosen wrong.",
+"scene": "bar2",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 353.188,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c1d4616fbe1",
+"text": "The shell was tight.",
+"scene": "bar2",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 355.76,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "cc2c9dd9038",
+"text": "That's all.",
+"scene": "bar2",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 357.972,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c5b95bd88b2",
+"text": "And there's a cost on the other side that's much easier to miss.",
+"scene": "kierkegaard",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 360.274,
+"len": 4.128
+},
+{
+"kind": "line",
+"id": "cc65a9b8120",
+"text": "In eighteen forty nine, the Danish philosopher S\u00f8ren Kierkegaard wrote that the greatest danger of all, losing the self, can happen very quietly, as if it were nothing at all.",
+"scene": "kierkegaard",
+"acc": "losing the self",
+"data": null,
+"chap": 5,
+"at": 364.952,
+"len": 11.4
+},
+{
+"kind": "line",
+"id": "cef3c8035f6",
+"text": "Lose an arm, a leg, five dollars, and everyone notices.",
+"scene": "kierkegaard",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 376.572,
+"len": 3.6
+},
+{
+"kind": "line",
+"id": "cfdb776bf86",
+"text": "Lose yourself, and nobody does.",
+"scene": "kierkegaard",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 380.392,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "cf3af557725",
+"text": "The cost of becoming is loud.",
+"scene": "loud",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 383.294,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c34edfe58a3",
+"text": "Empty seats, awkward silences, raised eyebrows.",
+"scene": "loud",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 385.794,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "cb650d790b4",
+"text": "The cost of not becoming is silent.",
+"scene": "silent",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 389.512,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c769f649a77",
+"text": "And it's far bigger.",
+"scene": "silent",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 392.156,
+"len": 1.968
+},
+{
+"kind": "part",
+"num": 6,
+"title": "paying on purpose",
+"at": 394.674,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c6e1808e1a4",
+"text": "So he stops trying to avoid the cost.",
+"scene": "stops",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 394.674,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "cf59068d945",
+"text": "He decides to pay it on purpose.",
+"scene": "stops",
+"acc": "pay it on purpose",
+"data": null,
+"chap": 6,
+"at": 397.366,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c8527b9a184",
+"text": "Four things.",
+"scene": "stops",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 399.674,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c58a5e14805",
+"text": "First, he names the price.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 402.024,
+"len": 2.16
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "name the price",
+"at": 402.024,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c2cf6b292a7",
+"text": "He writes down what this path will really cost him.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 404.404,
+"len": 3.48
+},
+{
+"kind": "line",
+"id": "c95ddca3c89",
+"text": "Some nights out.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 408.104,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "cc970361e4d",
+"text": "Some friendships.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 410.172,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "cf0333572a1",
+"text": "Some comfort.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 412.144,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c75743b89a8",
+"text": "Seeing it on paper takes away its power to ambush him.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 414.164,
+"len": 3.552
+},
+{
+"kind": "line",
+"id": "c97e6a9341f",
+"text": "Second, he keeps the few.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 418.266,
+"len": 2.136
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "keep the few",
+"at": 418.266,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c1e7dc646cc",
+"text": "Not every friendship has to go.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 420.622,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c3269d4f90b",
+"text": "He picks the two or three people who really matter, and he protects those hours.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 423.194,
+"len": 5.232
+},
+{
+"kind": "line",
+"id": "c1c64252e30",
+"text": "A call every Sunday.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 428.646,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "cb9dac211f4",
+"text": "Breakfast once a month.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 430.81,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c03d8c6758f",
+"text": "Third, he tells them the truth.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 433.472,
+"len": 2.352
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "tell them the truth",
+"at": 433.472,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c4aff638420",
+"text": "Instead of disappearing, he says it plainly.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 436.044,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c7d25891aa2",
+"text": "\"I'm building something, and I'm going to be around less. It's not about you.\"",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 439.288,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "cdc6efd0c29",
+"text": "Most people can live with honesty.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 444.404,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "cf47f222db5",
+"text": "What hurts them is silence.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 447.048,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "c3ac7eea009",
+"text": "And fourth, he finds new rooms.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 449.734,
+"len": 2.28
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "find new rooms",
+"at": 449.734,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c17a2585a83",
+"text": "People who are building things too.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 452.234,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c8d73678526",
+"text": "A gym at six in the morning.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 454.878,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c74404cd0f6",
+"text": "A class.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 457.33,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "ca8371d0c0b",
+"text": "Somewhere he doesn't have to explain himself.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 459.062,
+"len": 3.24
+},
+{
+"kind": "line",
+"id": "cd51e5bfe7f",
+"text": "None of it makes the cost disappear.",
+"scene": "choose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 462.852,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c81270bf257",
+"text": "But now he's paying it for something.",
+"scene": "choose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 465.496,
+"len": 2.52
+},
+{
+"kind": "line",
+"id": "c3afa90d146",
+"text": "And that changes how it feels.",
+"scene": "choose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 468.236,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "cb2bf6e6d5e",
+"text": "A loss you choose feels very different from a loss that just happens to you.",
+"scene": "choose",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 470.784,
+"len": 4.944
+},
+{
+"kind": "part",
+"num": 7,
+"title": "a year later",
+"at": 476.278,
+"len": 0.0
+},
+{
+"kind": "line",
+"id": "c47d0531a9e",
+"text": "A year later, his phone buzzes at eleven at night.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 476.278,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c43b20cac96",
+"text": "It's one of the old friends.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 479.996,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c1090e3e239",
+"text": "Not the group chat.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 482.256,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c36bf0b1eac",
+"text": "Just him.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 484.492,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "c7562c3b886",
+"text": "\"Hey. I've been thinking about doing what you did. Can we talk?\"",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 486.602,
+"len": 4.056
+},
+{
+"kind": "line",
+"id": "c080952ce43",
+"text": "Our man smiles.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 491.208,
+"len": 1.536
+},
+{
+"kind": "line",
+"id": "cb570c578ee",
+"text": "The same friend who typed that line under the photos.",
+"scene": "buzz",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 492.964,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "c64a7a132d7",
+"text": "His life is smaller in some ways.",
+"scene": "smaller",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 496.97,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c1208d1d77a",
+"text": "Fewer nights out.",
+"scene": "smaller",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 499.422,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c2930cc71ef",
+"text": "Fewer people.",
+"scene": "smaller",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 501.61,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c97f6cedf42",
+"text": "But the ones who are left are real.",
+"scene": "smaller",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 503.63,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "cf2edd91dc3",
+"text": "And the man looking back at him in the window of the train is finally someone he recognises.",
+"scene": "smaller",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 506.25,
+"len": 5.904
+},
+{
+"kind": "line",
+"id": "c0035519f8e",
+"text": "He paid.",
+"scene": "paid",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 512.704,
+"len": 1.632
+},
+{
+"kind": "line",
+"id": "cc2624bf90d",
+"text": "He lost things he'll miss.",
+"scene": "paid",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 514.556,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "c9097d3b1c3",
+"text": "The table, the jokes, the easy version of himself.",
+"scene": "paid",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 516.624,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "c46ec7e3bba",
+"text": "But he didn't lose the thing Kierkegaard warned about.",
+"scene": "kierk2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 520.51,
+"len": 3.672
+},
+{
+"kind": "line",
+"id": "c168c944bd7",
+"text": "The thing that goes so quietly.",
+"scene": "kierk2",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 524.402,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "cea0eb14878",
+"text": "Becoming who you're meant to be costs something.",
+"scene": "final",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 527.16,
+"len": 3.504
+},
+{
+"kind": "line",
+"id": "ca6aa748694",
+"text": "Not becoming costs everything.",
+"scene": "final",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 530.884,
+"len": 2.496
+},
+{
+"kind": "line",
+"id": "c9c1e5385d1",
+"text": "It just never sends a bill.",
+"scene": "final",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 533.6,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c0a0513ee13",
+"text": "Write in the comments one thing becoming has already cost you.",
+"scene": "end",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 536.55,
+"len": 4.224
+},
+{
+"kind": "line",
+"id": "c2fc6f4266a",
+"text": "And whether it was worth the price.",
+"scene": "end",
+"acc": "worth the price",
+"data": null,
+"chap": 8,
+"at": 540.994,
+"len": 2.4
+},
+{
+"kind": "graphic",
+"g": "scale",
+"at": 158.748,
+"len": 6.0
+},
+{
+"kind": "graphic",
+"g": "hall",
+"at": 184.44,
+"len": 6.0
+}
+],
+"pics": [
+{
+"clip": "m3925",
+"at": 0.0,
+"len": 4.794,
+"off": 0.0
+},
+{
+"clip": "s02",
+"at": 4.794,
+"len": 11.166,
+"off": 0.0
+},
+{
+"clip": "m23319",
+"at": 15.96,
+"len": 8.05,
+"off": 0.0
+},
+{
+"clip": "s04",
+"at": 24.01,
+"len": 11.578,
+"off": 0.0
+},
+{
+"clip": "m1787",
+"at": 35.636,
+"len": 6.29,
+"off": 0.0
+},
+{
+"clip": "m8744",
+"at": 41.926,
+"len": 4.802,
+"off": 0.0
+},
+{
+"clip": "m28096",
+"at": 46.728,
+"len": 7.034,
+"off": 0.0
+},
+{
+"clip": "s08",
+"at": 53.762,
+"len": 7.178,
+"off": 0.0
+},
+{
+"clip": "x04",
+"at": 60.94,
+"len": 10.24,
+"off": 0.0
+},
+{
+"clip": "m5442",
+"at": 71.18,
+"len": 3.156,
+"off": 0.0
+},
+{
+"clip": "s10",
+"at": 74.336,
+"len": 13.618,
+"off": 0.0
+},
+{
+"clip": "x11",
+"at": 87.954,
+"len": 4.102,
+"off": 0.0
+},
+{
+"clip": "s12",
+"at": 92.056,
+"len": 12.174,
+"off": 0.0
+},
+{
+"clip": "s13",
+"at": 104.23,
+"len": 15.296,
+"off": 0.0
+},
+{
+"clip": "s14",
+"at": 119.526,
+"len": 8.61,
+"off": 0.0
+},
+{
+"clip": "m28085",
+"at": 128.136,
+"len": 7.128,
+"off": 0.0
+},
+{
+"clip": "s15",
+"at": 135.264,
+"len": 5.522,
+"off": 0.0
+},
+{
+"clip": "m49896",
+"at": 140.786,
+"len": 16.28,
+"off": 0.0
+},
+{
+"graphic": "scale",
+"at": 158.748,
+"len": 6.0
+},
+{
+"clip": "m39839",
+"at": 163.066,
+"len": 9.938,
+"off": 0.0
+},
+{
+"clip": "m4709",
+"at": 173.004,
+"len": 8.944,
+"off": 0.0
+},
+{
+"clip": "x13",
+"at": 181.948,
+"len": 2.492,
+"off": 0.0
+},
+{
+"graphic": "hall",
+"at": 184.44,
+"len": 6.0
+},
+{
+"clip": "x13",
+"at": 190.44,
+"len": 6.006,
+"off": 2.492
+},
+{
+"clip": "m28889",
+"at": 196.446,
+"len": 6.266,
+"off": 0.0
+},
+{
+"clip": "x14",
+"at": 202.712,
+"len": 7.2,
+"off": 0.0
+},
+{
+"clip": "m28893",
+"at": 209.912,
+"len": 4.666,
+"off": 0.0
+},
+{
+"clip": "x05",
+"at": 214.578,
+"len": 4.682,
+"off": 0.0
+},
+{
+"clip": "x16",
+"at": 219.26,
+"len": 9.91,
+"off": 0.0
+},
+{
+"clip": "m5572",
+"at": 229.17,
+"len": 2.528,
+"off": 0.0
+},
+{
+"clip": "m51531",
+"at": 231.698,
+"len": 7.519,
+"off": 0.0
+},
+{
+"clip": "m8845",
+"at": 239.217,
+"len": 10.881,
+"off": 0.0
+},
+{
+"clip": "m4390",
+"at": 250.098,
+"len": 5.402,
+"off": 0.0
+},
+{
+"clip": "x03",
+"at": 255.5,
+"len": 9.466,
+"off": 0.0
+},
+{
+"clip": "x10",
+"at": 264.966,
+"len": 7.106,
+"off": 0.0
+},
+{
+"clip": "x12",
+"at": 272.072,
+"len": 12.918,
+"off": 0.0
+},
+{
+"clip": "m4708",
+"at": 284.99,
+"len": 9.894,
+"off": 0.0
+},
+{
+"clip": "x06",
+"at": 294.884,
+"len": 8.906,
+"off": 0.0
+},
+{
+"clip": "m42261",
+"at": 303.79,
+"len": 7.878,
+"off": 0.0
+},
+{
+"clip": "x09",
+"at": 311.668,
+"len": 6.334,
+"off": 0.0
+},
+{
+"clip": "x18",
+"at": 318.002,
+"len": 7.87,
+"off": 0.0
+},
+{
+"clip": "m229",
+"at": 325.872,
+"len": 5.704,
+"off": 0.0
+},
+{
+"clip": "m4133",
+"at": 331.576,
+"len": 11.2,
+"off": 0.0
+},
+{
+"clip": "m47356",
+"at": 342.776,
+"len": 3.642,
+"off": 0.0
+},
+{
+"clip": "x21",
+"at": 346.418,
+"len": 4.246,
+"off": 0.0
+},
+{
+"clip": "m3428",
+"at": 350.664,
+"len": 9.61,
+"off": 0.0
+},
+{
+"clip": "x17",
+"at": 360.274,
+"len": 15.13,
+"off": 0.0
+},
+{
+"clip": "m4437",
+"at": 375.404,
+"len": 7.89,
+"off": 0.0
+},
+{
+"clip": "x20",
+"at": 383.294,
+"len": 6.218,
+"off": 0.0
+},
+{
+"clip": "x22",
+"at": 389.512,
+"len": 5.162,
+"off": 0.0
+},
+{
+"clip": "m4855",
+"at": 394.674,
+"len": 7.35,
+"off": 0.0
+},
+{
+"card": "Step 1.",
+"sub": "name the price",
+"at": 402.024,
+"len": 1.25
+},
+{
+"clip": "m42655",
+"at": 403.274,
+"len": 6.475,
+"off": 0.0
+},
+{
+"clip": "m16139",
+"at": 409.749,
+"len": 8.517,
+"off": 0.0
+},
+{
+"card": "Step 2.",
+"sub": "keep the few",
+"at": 418.266,
+"len": 1.25
+},
+{
+"clip": "m45683",
+"at": 419.516,
+"len": 13.956,
+"off": 0.0
+},
+{
+"card": "Step 3.",
+"sub": "tell them the truth",
+"at": 433.472,
+"len": 1.25
+},
+{
+"clip": "m43067",
+"at": 434.722,
+"len": 8.24,
+"off": 0.0
+},
+{
+"clip": "m12593",
+"at": 442.962,
+"len": 6.772,
+"off": 0.0
+},
+{
+"card": "Step 4.",
+"sub": "find new rooms",
+"at": 449.734,
+"len": 1.25
+},
+{
+"clip": "m52317",
+"at": 450.984,
+"len": 4.576,
+"off": 0.0
+},
+{
+"clip": "m23231",
+"at": 455.56,
+"len": 7.292,
+"off": 0.0
+},
+{
+"clip": "m4629",
+"at": 462.852,
+"len": 6.98,
+"off": 0.0
+},
+{
+"clip": "m521",
+"at": 469.832,
+"len": 6.446,
+"off": 0.0
+},
+{
+"clip": "m8886",
+"at": 476.278,
+"len": 13.03,
+"off": 0.0
+},
+{
+"clip": "m10440",
+"at": 489.308,
+"len": 7.662,
+"off": 0.0
+},
+{
+"clip": "m23089",
+"at": 496.97,
+"len": 15.54,
+"off": 0.0
+},
+{
+"clip": "m9211",
+"at": 512.51,
+"len": 0.194,
+"off": 0.0
+},
+{
+"clip": "m2966",
+"at": 512.704,
+"len": 7.806,
+"off": 0.0
+},
+{
+"clip": "x07",
+"at": 520.51,
+"len": 6.65,
+"off": 0.0
+},
+{
+"clip": "m21168",
+"at": 527.16,
+"len": 9.39,
+"off": 0.0
+},
+{
+"clip": "m50267",
+"at": 536.55,
+"len": 8.594,
+"off": 0.0
+}
+],
+"uses": {
+"m3925": [
+0.05,
+4.844
+],
+"s02": [
+0.05,
+11.216
+],
+"m23319": [
+0.05,
+8.1
+],
+"s04": [
+0.056,
+11.633
+],
+"m1787": [
+0.05,
+6.34
+],
+"m8744": [
+0.05,
+4.852
+],
+"m28096": [
+0.05,
+7.084
+],
+"s08": [
+0.25,
+7.428
+],
+"x04": [
+1.18,
+11.42
+],
+"m5442": [
+0.05,
+3.206
+],
+"s10": [
+0.05,
+13.668
+],
+"x11": [
+0.05,
+4.152
+],
+"s12": [
+0.05,
+12.224
+],
+"s13": [
+0.05,
+15.346
+],
+"s14": [
+0.05,
+8.66
+],
+"m28085": [
+0.05,
+7.178
+],
+"s15": [
+0.05,
+5.572
+],
+"m49896": [
+0.05,
+16.33
+],
+"m39839": [
+0.05,
+9.988
+],
+"m4709": [
+0.051,
+8.994
+],
+"x13": [
+11.179,
+19.678
+],
+"m28889": [
+0.05,
+6.316
+],
+"x14": [
+2.52,
+9.72
+],
+"m28893": [
+0.05,
+4.716
+],
+"x05": [
+0.05,
+4.732
+],
+"x16": [
+0.05,
+9.96
+],
+"m5572": [
+0.05,
+2.578
+],
+"m51531": [
+0.05,
+7.569
+],
+"m8845": [
+0.05,
+10.931
+],
+"m4390": [
+0.055,
+5.457
+],
+"x03": [
+0.05,
+9.516
+],
+"x10": [
+0.05,
+7.156
+],
+"x12": [
+0.05,
+12.968
+],
+"m4708": [
+0.05,
+9.944
+],
+"x06": [
+0.05,
+8.956
+],
+"m42261": [
+0.05,
+7.928
+],
+"x09": [
+0.05,
+6.384
+],
+"x18": [
+0.05,
+7.92
+],
+"m229": [
+0.05,
+5.754
+],
+"m4133": [
+0.05,
+11.25
+],
+"m47356": [
+0.05,
+3.692
+],
+"x21": [
+0.05,
+4.296
+],
+"m3428": [
+0.05,
+9.66
+],
+"x17": [
+0.05,
+15.18
+],
+"m4437": [
+0.05,
+7.94
+],
+"x20": [
+0.05,
+6.268
+],
+"x22": [
+0.05,
+5.212
+],
+"m4855": [
+0.05,
+7.4
+],
+"m42655": [
+0.05,
+6.525
+],
+"m16139": [
+0.05,
+8.567
+],
+"m45683": [
+0.05,
+14.006
+],
+"m43067": [
+0.05,
+8.29
+],
+"m12593": [
+0.05,
+6.822
+],
+"m52317": [
+0.05,
+4.626
+],
+"m23231": [
+0.05,
+7.342
+],
+"m4629": [
+0.05,
+7.03
+],
+"m521": [
+0.05,
+6.496
+],
+"m8886": [
+0.05,
+13.08
+],
+"m10440": [
+0.05,
+7.712
+],
+"m23089": [
+0.05,
+15.59
+],
+"m9211": [
+0.05,
+0.244
+],
+"m2966": [
+0.05,
+7.856
+],
+"x07": [
+0.45,
+7.1
+],
+"m21168": [
+0.05,
+9.44
+],
+"m50267": [
+0.05,
+8.644
+]
+},
+"slow": {
+"s04": 0.9,
+"m4709": 0.988,
+"x13": 0.988,
+"m4390": 0.907
+},
+"music": [
+{
+"name": "smooth-lovin",
+"at": 0.0,
+"end": 141.786
+},
+{
+"name": "covert-affair",
+"at": 139.786,
+"end": 312.668
+},
+{
+"name": "hackbeat",
+"at": 310.668,
+"end": 395.674
+},
+{
+"name": "funky-chunk",
+"at": 393.674,
+"end": 477.278
+},
+{
+"name": "bossa-antigua",
+"at": 475.278,
+"end": 545.144
+}
+]
+}

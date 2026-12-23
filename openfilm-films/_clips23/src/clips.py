@@ -14,6 +14,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "s08": ("960:540:0:40", None),                           # dark shot: cropdetect misread the frame; keep the head in
+ "x11": (None, [(0.0, 7.4)]),                            # ends on a name card
+ "x13": (None, [(11.0, 19.5)]),                          # VHS date/time stamp burned in from 6 s to 10.9 s
+ "x14": (None, [(0.0, 10.6)]),                           # ends on a name card
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
