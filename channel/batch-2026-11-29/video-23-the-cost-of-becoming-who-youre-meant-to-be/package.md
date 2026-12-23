@@ -35,4 +35,5 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 ## Status
 - Script APPROVED by the owner 22 Dec ("Approved") and sent to OpenFilm. Narration only; dusk captions + halftone grade + SFX palette; continuous MacLeod bed; no on-screen chapters.
 - Thumbnail: APPROVED "Use it" 22 Dec (Spider-Man mask, "You've Changed"; md5 81401049…).
-- Waiting for: the owner's clips (OpenFilm's 50-scene list) → delivery → upload.
+- Owner's clips sent to OpenFilm 23 Dec (17 scenes + 22 extra reels). OpenFilm folder is openfilm-films/cost/ (NOT becoming/, which holds the old 25:04 Nov film). 720p will be at openfilm-films/cost/video/.
+- Waiting for: delivery → upload.
