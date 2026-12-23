@@ -15,6 +15,7 @@ AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y]
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
  "s08": ("960:540:0:40", None),                           # dark shot: cropdetect misread the frame; keep the head in
+ "x02": (None, [(0.0, 12.0)]),                           # ends on "The Matrix has..." text
  "x11": (None, [(0.0, 7.4)]),                            # ends on a name card
  "x13": (None, [(11.0, 19.5)]),                          # VHS date/time stamp burned in from 6 s to 10.9 s
  "x14": (None, [(0.0, 10.6)]),                           # ends on a name card

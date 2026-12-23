@@ -46,16 +46,16 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 GROUPS = [                                                   # (scenes, clips in order) - owner's scene list (2026-12-23) + stock
- (["phone"], ["m3925"]), (["photos"], ["s02"]), (["noagain"], ["m23319"]), (["building"], ["s04"]), (["comment"], ["m1787"]),
+ (["phone"], ["x02"]), (["photos"], ["s02"]), (["noagain"], ["m23319"]), (["building"], ["s04"]), (["comment"], ["m1787"]),
  (["lands"], ["m8744"]), (["table"], ["m28096"]), (["question"], ["s08"]), (["reward"], ["x04", "m5442"]), (["small"], ["s10"]),
  (["notice"], ["x11"]), (["cousin"], ["s12"]), (["changed"], ["s13"]), (["comfort"], ["s14", "m28085"]), (["price"], ["s15"]),
  (["kahneman"], ["m49896"]), (["swap"], ["m39839"]), (["hall"], ["m4709", "x13"]), (["hours"], ["m28889"]),
  (["fading"], ["x14", "m28893"]), (["real"], ["x05"]), (["scale"], ["x16", "m5572"]), (["givesin"], ["m51531", "m8845"]),
  (["again"], ["m4390"]), (["slip"], ["x03"]), (["lonely"], ["x10"]), (["stories"], ["x12"]), (["squeeze"], ["m4708"]),
  (["both"], ["x06"]), (["trap"], ["m42261"]), (["twerski"], ["x09"]), (["lobster"], ["x18", "m229"]), (["shed"], ["m4133", "m47356"]),
- (["signal"], ["x21"]), (["bar2"], ["m3428"]), (["kierkegaard"], ["x17", "m4437"]), (["loud"], ["x20"]), (["silent"], ["x22"]),
+ (["signal"], ["x21"]), (["bar2"], ["x08"]), (["kierkegaard"], ["x17", "m4437"]), (["loud"], ["x20"]), (["silent"], ["x22"]),
  (["stops"], ["m4855"]), (["step1"], ["m42655", "m16139"]), (["step2"], ["m45683"]), (["step3"], ["m43067", "m12593"]),
- (["step4"], ["m52317", "m23231"]), (["choose"], ["m4629", "m521"]), (["buzz"], ["m8886", "m10440"]), (["smaller"], ["m23089", "m9211"]),
+ (["step4"], ["x15", "m23231"]), (["choose"], ["m4629", "m521"]), (["buzz"], ["m8886", "m10440"]), (["smaller"], ["m23089", "m9211"]),
  (["paid"], ["m2966"]), (["kierk2"], ["x07"]), (["final"], ["m21168"]), (["end"], ["m50267"]),
 ]
 START = {}                                                   # where in a clip to begin
