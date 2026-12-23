@@ -1,2 +1,6 @@
-.render/
-graphics/node_modules
+assets/photos/
+*.mp4
+!video/*.mp4
+assets/photos169/
+assets/cutouts/
+.film/

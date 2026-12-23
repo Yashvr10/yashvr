@@ -1,1597 +1,2602 @@
 {
+ "voice": "bm_lewis",
+ "speed": 0.84,
+ "pitch": 0.93,
  "scenes": [
   {
+   "id": "s299552364f",
+   "text": "There is a very old idea, older than any of our religions, that every living thing already carries inside it the shape of what it is going to be.",
+   "th": [
+    "oak",
+    "seed"
+   ],
+   "big": "shape",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "se59321ac4b",
+   "text": "The acorn does not know it is an oak.",
+   "th": [
+    "seed"
+   ],
+   "big": "acorn",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "se101d69cfa",
+   "text": "It does not lie awake in the soil, worrying about whether it has the talent for it.",
+   "th": [
+    "seed",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s15d9293c42",
+   "text": "It does not read books about how to become a tree.",
+   "th": [
+    "seed",
+    "oak"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s068825bd33",
+   "text": "It simply becomes one, because that is what it is.",
+   "th": [
+    "oak"
+   ],
+   "big": "becomes",
+   "red": false,
+   "gap": 1.49
+  },
+  {
+   "id": "s97b111f679",
+   "text": "Now, you and I are a little more complicated than an acorn.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s2abc47acf1",
+   "text": "We are the only creatures, so far as we know, who can look at ourselves and ask, what am I supposed to be?",
+   "th": [
+    "mirror",
+    "face"
+   ],
+   "big": "supposed",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s94b8ca23d2",
+   "text": "And that question is both our great gift and our great trouble.",
+   "th": [
+    "face",
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "se811ed4704",
+   "text": "Because the moment we ask it, we usually go looking for the answer in the wrong place.",
+   "th": [
+    "crowd",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "safe4f231cb",
+   "text": "We look outside.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.57
+  },
+  {
+   "id": "s53aaf1958a",
+   "text": "We look at what our parents wanted, what our teachers praised, what the neighbours seem to admire.",
+   "th": [
+    "family",
+    "school"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s6adcbf7ccf",
+   "text": "We look at the people on the screens, the ones who seem to have arrived somewhere.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s0fc6ef1f59",
+   "text": "And we try to build ourselves out of borrowed pieces, like a house made from other people's furniture.",
+   "th": [
+    "interior",
+    "face"
+   ],
+   "big": "borrowed",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s508d7b82ac",
+   "text": "Then we wonder why we never quite feel at home in it.",
+   "th": [
+    "interior",
+    "night"
+   ],
+   "big": "home",
+   "red": false,
+   "gap": 1.49
+  },
+  {
+   "id": "s945c0f582a",
+   "text": "The ancient Greek poet Pindar left behind a line that has echoed down for two and a half thousand years.",
+   "th": [
+    "greek",
+    "thinker"
+   ],
+   "big": "Pindar",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s5c8310b201",
+   "text": "Become what you are.",
+   "th": [
+    "greek",
+    "warrior"
+   ],
+   "big": "become",
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "s03f26883f3",
+   "text": "Not become what you are told. Not become what you are afraid of. Become what you are.",
+   "th": [
+    "warrior",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s40532d3ea1",
+   "text": "It sounds simple. It is perhaps the hardest thing a human being can do.",
+   "th": [
+    "warrior",
+    "mountain"
+   ],
+   "big": "hardest",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s8e7206be94",
+   "text": "And this is a talk about how it might be done.",
+   "th": [
+    "road",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.84
+  },
+  {
    "id": "ch1",
-   "card": "part",
-   "num": 1,
-   "title": "the group chat",
-   "len": 0.0
+   "card": "chapter",
+   "num": "I",
+   "title": "The seed and the soil",
+   "len": 4.4
   },
   {
-   "id": "c5648b83f27",
-   "text": "Picture a man looking at his phone at eleven at night.",
-   "scene": "phone",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sf89a529c2b",
+   "text": "Let us go back to the acorn for a moment, because it has more to teach us than we think.",
+   "th": [
+    "seed",
+    "oak"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c8347465583",
-   "text": "The group chat is full of photos.",
-   "scene": "photos",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sd3e976d764",
+   "text": "Inside that small brown shell there is no tiny tree waiting to be unfolded, like a paper flower in water.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c39c9983cf0",
-   "text": "His old friends, at the same bar they always go to.",
-   "scene": "photos",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "s8673b79e76",
+   "text": "There is only a pattern, a tendency, a direction.",
+   "th": [
+    "seed",
+    "forest"
+   ],
+   "big": "direction",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c67324b1252",
-   "text": "Laughing, arms around each other, the table covered in glasses.",
-   "scene": "photos",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "s3c7f00cefa",
+   "text": "Whether it becomes a great oak depends on where it falls.",
+   "th": [
+    "oak",
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c160e5419e9",
-   "text": "He wasn't there.",
-   "scene": "noagain",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "s0399aa19bb",
+   "text": "On rock, it withers. In shade, it waits. In good earth, with rain and light, it rises.",
+   "th": [
+    "rock",
+    "forest",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cda894db936",
-   "text": "He said no.",
-   "scene": "noagain",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "s1520b06a56",
+   "text": "So becoming is never something you do alone.",
+   "th": [
+    "oak"
+   ],
+   "big": "alone",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c79bc08e753",
-   "text": "Again.",
-   "scene": "noagain",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sdbe5224512",
+   "text": "It is a conversation between what is inside you and the world that surrounds you.",
+   "th": [
+    "landscape",
+    "face"
+   ],
+   "big": "conversation",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c33bf79c53b",
-   "text": "That's the third weekend in a row.",
-   "scene": "noagain",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sc4e1c9c108",
+   "text": "And here is the first thing most of us get wrong.",
+   "th": [
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.69
   },
   {
-   "id": "c490fc78ae5",
-   "text": "He's been in, working on the thing he's building.",
-   "scene": "building",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sa881d47db2",
+   "text": "We think the seed must fight the soil.",
+   "th": [
+    "seed",
+    "rock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cca440809ab",
-   "text": "Going to bed early.",
-   "scene": "building",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sa937850b59",
+   "text": "We think that to become ourselves we must stand against everything, push, strain, grit our teeth and force our way upward.",
+   "th": [
+    "warrior",
+    "storm"
+   ],
+   "big": "force",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c2f9b96bfe8",
-   "text": "Getting up before the sun.",
-   "scene": "building",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "s12a8726ff3",
+   "text": "But watch a tree grow, and you will see no strain in it at all.",
+   "th": [
+    "oak",
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1f758a89bf",
-   "text": "Saving money he used to spend without thinking.",
-   "scene": "building",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sb05dc91cb4",
+   "text": "Its roots go down exactly as far as they need to go. Its branches reach for the light that is actually there.",
+   "th": [
+    "oak",
+    "sunrise"
+   ],
+   "big": "light",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cfb7875531a",
-   "text": "Under the photos, someone has typed one line.",
-   "scene": "comment",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sd2746785e1",
+   "text": "It does not grow toward the light it wishes it had.",
+   "th": [
+    "oak"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.38
   },
   {
-   "id": "c526f4c627f",
-   "text": "\"Remember when he used to be fun?\"",
-   "scene": "comment",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sc4ad7e371b",
+   "text": "There is a kind of intelligence in that.",
+   "th": [
+    "forest"
+   ],
+   "big": "intelligence",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c41e757527c",
-   "text": "Nobody means it cruelly.",
-   "scene": "lands",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sbc2a0e7d66",
+   "text": "Not the intelligence of planning, but the intelligence of response.",
+   "th": [
+    "forest",
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd0198db857",
-   "text": "But it lands.",
-   "scene": "lands",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sbc3e1f38e9",
+   "text": "The tree listens to its world, and answers it, season after season.",
+   "th": [
+    "oak",
+    "seasons"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c278ec17767",
-   "text": "Because a part of him misses that table.",
-   "scene": "table",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "sbed2aa37ba",
+   "text": "And most of us have forgotten how to listen.",
+   "th": [
+    "face",
+    "crowd"
+   ],
+   "big": "listen",
+   "red": false,
+   "gap": 1.38
   },
   {
-   "id": "c4227444392",
-   "text": "And another part knows he can't sit at it anymore.",
-   "scene": "table",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
+   "id": "sb8f323fe25",
+   "text": "We were born listening.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cbb3d09be38",
-   "text": "So what does it actually cost to become who you're meant to be?",
-   "scene": "question",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
+   "id": "s2cc03f4ee8",
+   "text": "A small child does not need to be told what is interesting to it.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd3577e301e",
-   "text": "And is it worth the price?",
-   "scene": "question",
-   "data": null,
-   "acc": "worth the price",
-   "chap": 1,
-   "gap": 0.55
+   "id": "sb57f9fa482",
+   "text": "It goes straight to the thing, the beetle, the puddle, the box of buttons, and it is completely absorbed.",
+   "th": [
+    "child",
+    "garden"
+   ],
+   "big": "absorbed",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s15784e75f4",
+   "text": "Nobody has taught it to care about these things. It just does.",
+   "th": [
+    "child"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s9c47c82868",
+   "text": "That absorption is the seed showing itself.",
+   "th": [
+    "child",
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.38
+  },
+  {
+   "id": "s76881b9cab",
+   "text": "And then, slowly, the world begins to correct us.",
+   "th": [
+    "school"
+   ],
+   "big": "correct",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s480c2cb882",
+   "text": "Sit still. Be sensible. That is not a real job. People like us do not do that.",
+   "th": [
+    "school",
+    "family"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s2b2607dd77",
+   "text": "Every correction is a little fence put around the seedling.",
+   "th": [
+    "garden",
+    "school"
+   ],
+   "big": "fence",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s86d455e663",
+   "text": "Some fences are kind, and keep the young plant from being trampled.",
+   "th": [
+    "garden"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s44cc01ca85",
+   "text": "But some of them are built by other people's fears, and they stay up long after the danger has passed.",
+   "th": [
+    "family",
+    "night"
+   ],
+   "big": "fears",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s640e61bf44",
+   "text": "By the time we are grown, many of us are living inside a garden of fences, and we call it our personality.",
+   "th": [
+    "garden",
+    "face"
+   ],
+   "big": "personality",
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "s60a0e939b1",
+   "text": "So the first step in becoming what you are is not to add anything.",
+   "th": [
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s06f8fbf7a5",
+   "text": "It is to notice the fences.",
+   "th": [
+    "garden"
+   ],
+   "big": "notice",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s43d892f471",
+   "text": "To ask, gently, of each belief you hold about yourself, who put this here?",
+   "th": [
+    "face",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "sa5587d7207",
+   "text": "Did I choose it, or was it simply handed to me, the way you are handed a coat at the door?",
+   "th": [
+    "interior",
+    "face"
+   ],
+   "big": "handed",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s9a12a030cf",
+   "text": "You will be surprised how many of the walls in your life you never actually built.",
+   "th": [
+    "ruins",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch2",
-   "card": "part",
-   "num": 2,
-   "title": "what it takes",
-   "len": 0.0
+   "card": "chapter",
+   "num": "II",
+   "title": "The masks we wear",
+   "len": 4.4
   },
   {
-   "id": "ce6592b2d64",
-   "text": "Nobody tells you about this part.",
-   "scene": "reward",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "se0c6c78c30",
+   "text": "The word person comes from an old Latin word, persona.",
+   "th": [
+    "theatre"
+   ],
+   "big": "persona",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c991aba13a0",
-   "text": "They tell you about the reward.",
-   "scene": "reward",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s391c2ff606",
+   "text": "And a persona was the mask that an actor wore on the stage.",
+   "th": [
+    "theatre",
+    "mask"
+   ],
+   "big": "mask",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cea88bb5739",
-   "text": "The better body, the business, the calm, the respect.",
-   "scene": "reward",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s5e0b8391fa",
+   "text": "Think about that for a moment. The very word we use for who we are originally meant a mask.",
+   "th": [
+    "mask",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c69412a9f6a",
-   "text": "They don't tell you what you have to put down to get there.",
-   "scene": "reward",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "sa70e99fad1",
+   "text": "Through the mouth of it, the sound of the actor's voice came out. Per sona. Through the sound.",
+   "th": [
+    "theatre"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.38
   },
   {
-   "id": "cced2434d1c",
-   "text": "For him, it started small.",
-   "scene": "small",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s700c115048",
+   "text": "Now, there is nothing wrong with masks.",
+   "th": [
+    "mask"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c165f42ee83",
-   "text": "He stopped drinking on weeknights.",
-   "scene": "small",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s3e3ac641f6",
+   "text": "You need a face for the office, a face for your family, a face for strangers on the train.",
+   "th": [
+    "crowd",
+    "family",
+    "train"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c4cccf1bfb7",
-   "text": "He stopped joining the jokes about people who try too hard.",
-   "scene": "small",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "see4ea87f0c",
+   "text": "Society is a great play, and we all have parts in it.",
+   "th": [
+    "theatre",
+    "crowd"
+   ],
+   "big": "play",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c224bb6f5c8",
-   "text": "He started reading on the train instead of scrolling.",
-   "scene": "small",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "s8b890ee0b1",
+   "text": "The trouble begins when you forget that you are acting.",
+   "th": [
+    "mask",
+    "mirror"
+   ],
+   "big": "forget",
+   "red": false,
+   "gap": 1.38
   },
   {
-   "id": "c99884878ad",
-   "text": "And slowly, the people around him started to notice.",
-   "scene": "notice",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "sc118ea264d",
+   "text": "When the mask has been worn so long that it has grown into the skin.",
+   "th": [
+    "mask",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c5355e55c3f",
-   "text": "His cousin said he'd got serious.",
-   "scene": "cousin",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s3136fdee92",
+   "text": "When you go home at night, take off your shoes, sit alone in the quiet, and the mask is still on.",
+   "th": [
+    "night",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "ceb52531ccb",
-   "text": "His friends started leaving him out of plans, assuming he'd say no.",
-   "scene": "cousin",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s0325c11d72",
+   "text": "When you cannot remember what your own face looked like.",
+   "th": [
+    "mirror",
+    "face"
+   ],
+   "big": "face",
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "ce6cd58b289",
-   "text": "His family asked when he'd stop chasing things and settle down.",
-   "scene": "cousin",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "s5888bf3a43",
+   "text": "You can tell when this has happened, because life starts to feel like a performance with no interval.",
+   "th": [
+    "theatre",
+    "crowd"
+   ],
+   "big": "performance",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c5c2309684a",
-   "text": "Every one of them was really saying the same thing.",
-   "scene": "changed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "sfe3f7059cb",
+   "text": "You are tired, but not from work. You are tired from keeping the act going.",
+   "th": [
+    "face",
+    "night"
+   ],
+   "big": "tired",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c0f2cfe9e97",
-   "text": "You've changed.",
-   "scene": "changed",
-   "data": null,
-   "acc": "you've changed",
-   "chap": 2,
-   "gap": 0.55
+   "id": "s70f82f93f3",
+   "text": "Every conversation becomes a small audition.",
+   "th": [
+    "crowd",
+    "salon"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c54c213304a",
-   "text": "And they were right.",
-   "scene": "changed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s499af34ea0",
+   "text": "Every success feels like it belongs to someone else, because, in a sense, it does.",
+   "th": [
+    "crowd",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9deb16b843",
-   "text": "That's the point.",
-   "scene": "changed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s1698f53598",
+   "text": "It belongs to the character you have been playing.",
+   "th": [
+    "theatre",
+    "mask"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "ce4085eb16d",
-   "text": "But nobody warned him that changing would feel so much like losing.",
-   "scene": "changed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "sf16e25f595",
+   "text": "Here is the strange thing about all this.",
+   "th": [
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.69
   },
   {
-   "id": "cd831362ebf",
-   "text": "The comfort goes first.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s8e6ab36f32",
+   "text": "We wear the mask because we are afraid that, without it, we would not be loved.",
+   "th": [
+    "mask",
+    "family"
+   ],
+   "big": "loved",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c8a2fb03bd1",
-   "text": "Then some of the people.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s151d907dc3",
+   "text": "And yet the mask is exactly what keeps us from ever being loved.",
+   "th": [
+    "mask",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cb5de4f43b7",
-   "text": "And last, the hardest one.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s059f1da1d3",
+   "text": "Because when someone admires the mask, it is the mask they admire, not you.",
+   "th": [
+    "salon",
+    "mask"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c32bb34352a",
-   "text": "The old version of himself.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "s80dec2422d",
+   "text": "So the more successful the performance, the lonelier the performer.",
+   "th": [
+    "theatre",
+    "night"
+   ],
+   "big": "lonelier",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "ce56aee661c",
-   "text": "The easy, familiar guy he'd been for years.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
+   "id": "sd17438bf19",
+   "text": "You see this in the lives of people who seem to have everything.",
+   "th": [
+    "salon",
+    "feast"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c2801f3f891",
-   "text": "He's not sure he even likes the new one yet.",
-   "scene": "comfort",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "s003c881eaa",
+   "text": "The great house, the reputation, the good marriage, all the outward signs of a life well built.",
+   "th": [
+    "feast",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9a2126b48f",
-   "text": "That's the price of becoming.",
-   "scene": "price",
-   "data": null,
-   "acc": "the price of becoming",
-   "chap": 2,
-   "gap": 0.22
+   "id": "s7f02c50dba",
+   "text": "And inside it, a person quietly wondering when the real life is going to begin.",
+   "th": [
+    "face",
+    "window"
+   ],
+   "big": "real",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cbce46820a0",
-   "text": "And almost nobody talks about it.",
-   "scene": "price",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
+   "id": "s3a1a5ee598",
+   "text": "Waiting for permission to be the one they actually are.",
+   "th": [
+    "window",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "s6c32449e64",
+   "text": "Nobody is going to give you that permission.",
+   "th": [
+    "face"
+   ],
+   "big": "permission",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s88829fe36d",
+   "text": "Not because they are cruel, but because they cannot.",
+   "th": [
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s184dbc2221",
+   "text": "The only one who knows where the mask ends and the face begins is you.",
+   "th": [
+    "mirror",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s8deb6c07ab",
+   "text": "And you find out the way an actor finds out, by stepping off the stage, now and then, and standing in the dark wings, where nobody is watching.",
+   "th": [
+    "theatre",
+    "night"
+   ],
+   "big": "watching",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s8c3e900670",
+   "text": "Just to feel what it is like to be no one in particular.",
+   "th": [
+    "night",
+    "landscape"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch3",
-   "card": "part",
-   "num": 3,
-   "title": "why it hurts so much",
-   "len": 0.0
+   "card": "chapter",
+   "num": "III",
+   "title": "You cannot force a flower",
+   "len": 4.4
   },
   {
-   "id": "c373ed8fa27",
-   "text": "Here's why the cost feels so heavy.",
-   "scene": "kahneman",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "s470ca1df5a",
+   "text": "In ancient China, there is a story about a farmer who was worried that his rice was growing too slowly.",
+   "th": [
+    "china",
+    "field"
+   ],
+   "big": "farmer",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c365393b1bd",
-   "text": "In nineteen seventy nine, the psychologists Daniel Kahneman and Amos Tversky published research that changed how we understand decisions.",
-   "scene": "kahneman",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s621fc29bae",
+   "text": "Every morning he went out and looked at the young shoots, and every morning they seemed exactly the same.",
+   "th": [
+    "field",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c5af7beb7c1",
-   "text": "They found that losses hit us harder than gains.",
-   "scene": "kahneman",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s11cd221c0e",
+   "text": "So one day, out of impatience, he went along the rows and pulled each shoot up a little, to help it grow.",
+   "th": [
+    "field",
+    "china"
+   ],
+   "big": "pulled",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9040f5a527",
-   "text": "Later work put a number on it.",
-   "scene": "kahneman",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "sa4c25d5c85",
+   "text": "He came home exhausted, and very pleased with himself. I have helped the rice to grow, he said.",
+   "th": [
+    "china",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "ccbf566c852",
-   "text": "A loss feels roughly twice as big as a gain of the same size.",
-   "scene": "kahneman",
-   "data": "scale",
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "sd88a2c8958",
+   "text": "His son ran out to the field to see. And every shoot was dead.",
+   "th": [
+    "field"
+   ],
+   "big": "dead",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "cbd5c79b143",
-   "text": "So when he trades a night out for an evening of work, he doesn't feel it as a fair swap.",
-   "scene": "swap",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "sb906c8d8c7",
+   "text": "We do this to ourselves all the time.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c182800d2aa",
-   "text": "He feels the loss far more sharply than the progress.",
-   "scene": "swap",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "sa2ddcd9c71",
+   "text": "We decide what we ought to be, and then we pull at ourselves to get there faster.",
+   "th": [
+    "face",
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "ce99d82212d",
-   "text": "And there's something else.",
-   "scene": "hall",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s548d66df5a",
+   "text": "We read a book about discipline and wake at five o'clock for a week and then collapse.",
+   "th": [
+    "window",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1c207bbfb3",
-   "text": "In twenty eighteen, the communication researcher Jeffrey Hall tried to measure how friendships are built.",
-   "scene": "hall",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s4023c21804",
+   "text": "We force ourselves into a career because it looks right on paper, and wonder why something in us goes quiet and grey.",
+   "th": [
+    "clerk",
+    "face"
+   ],
+   "big": "grey",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c46ec85ba3b",
-   "text": "His answer was time.",
-   "scene": "hall",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s7957ec8b79",
+   "text": "We are trying to help the rice to grow.",
+   "th": [
+    "field"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "cd4053072ed",
-   "text": "Around fifty hours together to go from acquaintance to casual friend.",
-   "scene": "hall",
-   "data": "hall",
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s24c7e45c2f",
+   "text": "The old Chinese sages had a word for the opposite of this. They called it wu wei.",
+   "th": [
+    "china",
+    "sage"
+   ],
+   "big": "wu wei",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c48d1d6853d",
-   "text": "Around ninety to become real friends.",
-   "scene": "hall",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "sa5c167a746",
+   "text": "It is usually translated as not doing, but that is not quite right.",
+   "th": [
+    "sage"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c73e6827e4a",
-   "text": "And more than two hundred hours to become close friends.",
-   "scene": "hall",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "s597d1b941e",
+   "text": "It means not forcing. Acting in such a way that you go with the grain of things instead of against it.",
+   "th": [
+    "river",
+    "sage"
+   ],
+   "big": "grain",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c99ac3235e4",
-   "text": "Friendships are made of hours.",
-   "scene": "hours",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s447561e967",
+   "text": "A good carpenter does not hack at the wood. He feels where it wants to split, and he follows it.",
+   "th": [
+    "workshop"
+   ],
+   "big": "carpenter",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf8c199bc19",
-   "text": "And he's spending his hours somewhere else now.",
-   "scene": "hours",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "s9af00673ef",
+   "text": "A good sailor does not fight the wind. He uses it, even when it blows against him.",
+   "th": [
+    "sail"
+   ],
+   "big": "sailor",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c59f30434d0",
-   "text": "So of course some of those friendships are fading.",
-   "scene": "fading",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s33f4e64c6f",
+   "text": "And a person who is becoming themselves does not fight their own nature.",
+   "th": [
+    "face",
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd2aee3ba7d",
-   "text": "He isn't a bad friend.",
-   "scene": "fading",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s75521983ab",
+   "text": "They find where it is already moving, and they help it along.",
+   "th": [
+    "river",
+    "landscape"
+   ],
+   "big": "moving",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c27c9ed30b8",
-   "text": "He's just paying in the only currency friendship accepts.",
-   "scene": "fading",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "se24740d3db",
+   "text": "So how do you find the grain of your own wood?",
+   "th": [
+    "workshop",
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cdb29c167fe",
-   "text": "Time.",
-   "scene": "fading",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "sec1b0c47d9",
+   "text": "You look at where your attention goes when nobody is directing it.",
+   "th": [
+    "window",
+    "face"
+   ],
+   "big": "attention",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd6ef1db18d",
-   "text": "The cost is real.",
-   "scene": "real",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "sd054048c0a",
+   "text": "What do you find yourself doing when you have an empty afternoon and nothing that must be done?",
+   "th": [
+    "garden",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd54ca49a9d",
-   "text": "He isn't imagining it.",
-   "scene": "real",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "sdf923513c1",
+   "text": "What could you talk about for hours, until you look up and the tea has gone cold?",
+   "th": [
+    "salon",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c6053145f7c",
-   "text": "But what he doesn't see yet is that his brain is only counting one side of the scale.",
-   "scene": "scale",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s517880f95f",
+   "text": "What kind of difficulty do you not mind?",
+   "th": [
+    "workshop",
+    "mountain"
+   ],
+   "big": "difficulty",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c5fec7eb7d0",
-   "text": "It counts every empty seat at the table.",
-   "scene": "scale",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
+   "id": "s5212902aa7",
+   "text": "Because every life worth living has difficulty in it. The question is only which difficulty is yours.",
+   "th": [
+    "mountain",
+    "climber"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c80edd38ae2",
-   "text": "It doesn't count the man he's quietly turning into.",
-   "scene": "scale",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.55
+   "id": "s3ef3bf00f2",
+   "text": "Some people love the slow puzzle of numbers. Some love the mess of a kitchen. Some love standing in front of a room and making people laugh.",
+   "th": [
+    "writer",
+    "kitchen",
+    "theatre"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s33872d2944",
+   "text": "None of these is better than the others. They are simply different grains in different woods.",
+   "th": [
+    "workshop",
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "sfe739e853d",
+   "text": "And here is the thing about the flower.",
+   "th": [
+    "flower"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.57
+  },
+  {
+   "id": "sabfe517fd2",
+   "text": "A rose does not try to be a lily.",
+   "th": [
+    "flower"
+   ],
+   "big": "rose",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s46410ca8e6",
+   "text": "It does not compare its petals with the tulip's and feel ashamed.",
+   "th": [
+    "flower",
+    "garden"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s7d5d7e19a4",
+   "text": "It has no idea that it is supposed to be beautiful. It just opens.",
+   "th": [
+    "flower"
+   ],
+   "big": "opens",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s538946de03",
+   "text": "And the opening happens at its own speed, and no amount of shouting at it will make it open faster.",
+   "th": [
+    "flower",
+    "garden"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s119a858b72",
+   "text": "You cannot force a flower. You can only give it the light.",
+   "th": [
+    "flower",
+    "sunrise"
+   ],
+   "big": "light",
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch4",
-   "card": "part",
-   "num": 4,
-   "title": "going back",
-   "len": 0.0
+   "card": "chapter",
+   "num": "IV",
+   "title": "The unlived life",
+   "len": 4.4
   },
   {
-   "id": "cc8112ca3a8",
-   "text": "So one Friday, he gives in.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "sf83107d573",
+   "text": "There is a woman who spent many years working as a nurse with people in the last weeks of their lives.",
+   "th": [
+    "nurse",
+    "interior"
+   ],
+   "big": "nurse",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c443efabe53",
-   "text": "He goes to the bar.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s011c3ff469",
+   "text": "She sat with them, and listened, and over time she noticed that they kept saying the same things.",
+   "th": [
+    "nurse",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c77af87eaec",
-   "text": "Orders the drinks.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s2b5e48170d",
+   "text": "And the regret she heard more than any other was this.",
+   "th": [
+    "nurse"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 0.69
   },
   {
-   "id": "cbe927ef7c3",
-   "text": "Laughs at the old jokes.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "sd239ce91ca",
+   "text": "I wish I had had the courage to live a life true to myself, and not the life others expected of me.",
+   "th": [
+    "face",
+    "window"
+   ],
+   "big": "true",
+   "red": false,
+   "gap": 1.72
   },
   {
-   "id": "c7e4cf02a54",
-   "text": "For a couple of hours, it's like nothing changed.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "sa801ae1be2",
+   "text": "Not, I wish I had been richer. Not, I wish I had been more famous.",
+   "th": [
+    "feast",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c50563a5532",
-   "text": "They cheer when he walks in.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s2455307b83",
+   "text": "I wish I had been myself.",
+   "th": [
+    "face",
+    "mirror"
+   ],
+   "big": "myself",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c3003efbd2e",
-   "text": "The old guy is back.",
-   "scene": "givesin",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "sac7500a5c7",
+   "text": "That is a terrible thing to discover at the end.",
+   "th": [
+    "night",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c8987ab30ef",
-   "text": "He does it again the next weekend.",
-   "scene": "again",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s3106889c66",
+   "text": "And the strange thing is that almost nobody who says it was ever forbidden to be themselves.",
+   "th": [
+    "family",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c52a6c0520b",
-   "text": "And the one after.",
-   "scene": "again",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s0757d59fbc",
+   "text": "There was no law against it. No one locked the door.",
+   "th": [
+    "interior",
+    "window"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c3384f1a3a8",
-   "text": "The work slows.",
-   "scene": "slip",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "sc7b7fda6d9",
+   "text": "They simply kept postponing it.",
+   "th": [
+    "clerk",
+    "face"
+   ],
+   "big": "postponing",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cfa74288679",
-   "text": "The early mornings slip.",
-   "scene": "slip",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s9effa7bf60",
+   "text": "First, I will get settled. Then, when the children are grown. Then, when I retire.",
+   "th": [
+    "family",
+    "clerk",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c23a02df3c8",
-   "text": "The savings start to shrink.",
-   "scene": "slip",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s6f90e11660",
+   "text": "And the years go by like a train you keep meaning to catch.",
+   "th": [
+    "train"
+   ],
+   "big": "train",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c71878f0e75",
-   "text": "But at least he isn't lonely.",
-   "scene": "slip",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s9a03b2b723",
+   "text": "We do this because we imagine that life is a kind of rehearsal.",
+   "th": [
+    "theatre"
+   ],
+   "big": "rehearsal",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cbe36f4ba3f",
-   "text": "Except he is.",
-   "scene": "lonely",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "sfdd54463f9",
+   "text": "That the real performance is coming later, once everything is ready.",
+   "th": [
+    "theatre",
+    "mask"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c0c88d6ec6f",
-   "text": "Because sitting at that table, he realises he doesn't fit anymore.",
-   "scene": "lonely",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s9ecf99ec11",
+   "text": "But there is no later. There is only this, now, happening.",
+   "th": [
+    "sunrise",
+    "face"
+   ],
+   "big": "now",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cda22fdd972",
-   "text": "The stories are the same ones from five years ago.",
-   "scene": "stories",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "sabe4449761",
+   "text": "This is the performance. The curtain has been up the whole time.",
+   "th": [
+    "theatre"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c8d21350347",
-   "text": "The complaints are the same.",
-   "scene": "stories",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s823838a6b6",
+   "text": "Now, I am not saying you should throw away your job tomorrow and run off to paint in the mountains.",
+   "th": [
+    "mountain",
+    "painter"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "ce6644968b5",
-   "text": "When he mentions what he's building, the table goes quiet, and someone changes the subject.",
-   "scene": "stories",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s65ec13de49",
+   "text": "Becoming yourself is rarely so dramatic.",
+   "th": [
+    "painter",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c81406e2f57",
-   "text": "He's trying to squeeze back into a life he's already outgrown.",
-   "scene": "squeeze",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s06a640396a",
+   "text": "More often it happens in small, almost invisible choices.",
+   "th": [
+    "road",
+    "window"
+   ],
+   "big": "small",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c490d9651d8",
-   "text": "And it doesn't just feel uncomfortable.",
-   "scene": "squeeze",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s2a6fec70d7",
+   "text": "Saying no to the thing you do not want, even when it would be easier to say yes.",
+   "th": [
+    "salon",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cee1cf710ac",
-   "text": "It feels wrong.",
-   "scene": "squeeze",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s80230daa21",
+   "text": "Saying yes to the thing that frightens you a little, but calls to you anyway.",
+   "th": [
+    "road",
+    "mountain"
+   ],
+   "big": "yes",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c05bf8a389d",
-   "text": "By the end of the month, he's lost both.",
-   "scene": "both",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s39a38f8e0b",
+   "text": "Taking one evening a week for the work you love, even if nobody pays you for it.",
+   "th": [
+    "painter",
+    "writer"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cb16b8e635a",
-   "text": "He isn't really part of the old life anymore, and he's walked away from the new one.",
-   "scene": "both",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s304a17eac1",
+   "text": "Telling one person the truth about what you feel.",
+   "th": [
+    "family",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "cc3ff27ad52",
-   "text": "That's the trap.",
-   "scene": "trap",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s459a65348f",
+   "text": "These small choices are like the first drops of rain on a dry hillside.",
+   "th": [
+    "storm",
+    "landscape"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c73ab1373ad",
-   "text": "Going back doesn't remove the cost.",
-   "scene": "trap",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
+   "id": "s52bf7522c5",
+   "text": "One drop does nothing. But they find each other, and gather into little streams.",
+   "th": [
+    "river",
+    "landscape"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c81ee698dfb",
-   "text": "It just means paying it for nothing.",
-   "scene": "trap",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
+   "id": "s3cd0159d36",
+   "text": "And one day, without anyone noticing quite when, there is a river.",
+   "th": [
+    "river"
+   ],
+   "big": "river",
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "s2818de25f7",
+   "text": "So do not wait until you are lying in a quiet room at the end of your days to discover who you were.",
+   "th": [
+    "night",
+    "interior"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s7c16d41c1e",
+   "text": "Find out now, while there is still time to live it.",
+   "th": [
+    "sunrise",
+    "road"
+   ],
+   "big": "now",
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch5",
-   "card": "part",
-   "num": 5,
-   "title": "the shell",
-   "len": 0.0
+   "card": "chapter",
+   "num": "V",
+   "title": "The pain of becoming",
+   "len": 4.4
   },
   {
-   "id": "c5f31d7d25f",
-   "text": "There's a story the rabbi and psychiatrist Abraham Twerski used to tell about lobsters.",
-   "scene": "twerski",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "sd6ad9dd500",
+   "text": "Now, I do not want to make this sound easy, as if becoming yourself is just a matter of relaxing in the garden.",
+   "th": [
+    "garden",
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c18371fe908",
-   "text": "A lobster is a soft animal that lives inside a hard shell.",
-   "scene": "lobster",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s6f6d52d444",
+   "text": "Because there is a part of it that hurts.",
+   "th": [
+    "storm",
+    "face"
+   ],
+   "big": "hurts",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cd874f2c207",
-   "text": "And the shell doesn't grow.",
-   "scene": "lobster",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s22d6e2b25b",
+   "text": "Think of the caterpillar.",
+   "th": [
+    "insect",
+    "garden"
+   ],
+   "big": "caterpillar",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c49c3af8e85",
-   "text": "So as the lobster grows, the shell gets tight.",
-   "scene": "lobster",
-   "data": null,
-   "acc": "the shell gets tight",
-   "chap": 5,
-   "gap": 0.22
+   "id": "sb10233f0f1",
+   "text": "At a certain point in its life, it stops eating, hangs itself from a branch, and wraps itself in a case of its own making.",
+   "th": [
+    "insect",
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9ed851aa3c",
-   "text": "It starts to press.",
-   "scene": "lobster",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "scae6724b65",
+   "text": "And inside that case, something extraordinary happens.",
+   "th": [
+    "insect"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "caf85c09aeb",
-   "text": "It hurts.",
-   "scene": "lobster",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "sdf8d27c730",
+   "text": "It does not simply grow wings. It dissolves.",
+   "th": [
+    "insect",
+    "night"
+   ],
+   "big": "dissolves",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cae3dcf6107",
-   "text": "So the lobster hides under a rock, sheds the old shell, and grows a new one.",
-   "scene": "shed",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "sb06492f87d",
+   "text": "Almost the whole body of the caterpillar breaks down into a kind of soup.",
+   "th": [
+    "insect"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c614a767323",
-   "text": "For a while, it's soft and exposed.",
-   "scene": "shed",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "sb79cc740c5",
+   "text": "And out of that soup, the butterfly is built.",
+   "th": [
+    "insect",
+    "flower"
+   ],
+   "big": "butterfly",
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "c156e05753f",
-   "text": "Vulnerable.",
-   "scene": "shed",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s20b815d17e",
+   "text": "If the caterpillar could think, I imagine it would be terrified.",
+   "th": [
+    "insect",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf497e35efe",
-   "text": "Then the new shell hardens, and eventually that one gets tight too.",
-   "scene": "shed",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "s8d86ea76a2",
+   "text": "Everything it knew itself to be is coming apart.",
+   "th": [
+    "storm",
+    "ruins"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1a7ddd5a90",
-   "text": "The signal to grow, Twerski said, is the discomfort.",
-   "scene": "signal",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "s9dc28d3ecb",
+   "text": "It would have no way of knowing that this was not death, but transformation.",
+   "th": [
+    "night",
+    "sunrise"
+   ],
+   "big": "transformation",
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "c5281cf16b5",
-   "text": "That's what our man felt at the bar.",
-   "scene": "bar2",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "sab99303947",
+   "text": "Many of the most painful times in a human life are like this.",
+   "th": [
+    "face",
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c99543bf554",
-   "text": "Not a sign that he'd chosen wrong.",
-   "scene": "bar2",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s337fb0ad6d",
+   "text": "The end of a relationship. The loss of a job you thought defined you. A move to a strange city. An illness. A grief.",
+   "th": [
+    "road",
+    "night",
+    "funeral"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1d4616fbe1",
-   "text": "The shell was tight.",
-   "scene": "bar2",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s9ce88328a1",
+   "text": "At the time, they feel like everything is falling apart. And in a sense, it is.",
+   "th": [
+    "ruins",
+    "storm"
+   ],
+   "big": "apart",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cc2c9dd9038",
-   "text": "That's all.",
-   "scene": "bar2",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "sfcdd8fd55e",
+   "text": "The old shape of you is dissolving.",
+   "th": [
+    "ruins",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c5b95bd88b2",
-   "text": "And there's a cost on the other side that's much easier to miss.",
-   "scene": "kierkegaard",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "se7495c2546",
+   "text": "But it is very often in exactly these moments that the new shape begins to form.",
+   "th": [
+    "sunrise",
+    "insect"
+   ],
+   "big": "form",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "cc65a9b8120",
-   "text": "In eighteen forty nine, the Danish philosopher Søren Kierkegaard wrote that the greatest danger of all, losing the self, can happen very quietly, as if it were nothing at all.",
-   "scene": "kierkegaard",
-   "data": null,
-   "acc": "losing the self",
-   "chap": 5,
-   "gap": 0.22
+   "id": "s334070b325",
+   "text": "The sculptor Michelangelo is said to have described his work in a very simple way.",
+   "th": [
+    "sculptor"
+   ],
+   "big": "Michelangelo",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cef3c8035f6",
-   "text": "Lose an arm, a leg, five dollars, and everyone notices.",
-   "scene": "kierkegaard",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s2d49bd1414",
+   "text": "The statue is already inside the block of marble. I only take away what is not the statue.",
+   "th": [
+    "sculptor",
+    "statue"
+   ],
+   "big": "marble",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cfdb776bf86",
-   "text": "Lose yourself, and nobody does.",
-   "scene": "kierkegaard",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "s37e92e918b",
+   "text": "Every blow of the chisel is a loss. A piece of stone, which was once part of the block, falls to the floor and is swept away.",
+   "th": [
+    "sculptor",
+    "workshop"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf3af557725",
-   "text": "The cost of becoming is loud.",
-   "scene": "loud",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s9e6d6e99ad",
+   "text": "If the stone could feel, it might grieve for every chip.",
+   "th": [
+    "sculptor"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c34edfe58a3",
-   "text": "Empty seats, awkward silences, raised eyebrows.",
-   "scene": "loud",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "s086cd4a1a4",
+   "text": "But without those losses, there would only ever be a block. Never a figure.",
+   "th": [
+    "statue"
+   ],
+   "big": "figure",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "cb650d790b4",
-   "text": "The cost of not becoming is silent.",
-   "scene": "silent",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
+   "id": "s0a411c692c",
+   "text": "So when life takes something from you, it is worth asking a strange question.",
+   "th": [
+    "thinker",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c769f649a77",
-   "text": "And it's far bigger.",
-   "scene": "silent",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
+   "id": "s0f378602af",
+   "text": "Not only, why is this happening to me, but, what is being uncovered?",
+   "th": [
+    "statue",
+    "face"
+   ],
+   "big": "uncovered",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "sad13cda127",
+   "text": "What part of me was hidden under the thing I have just lost?",
+   "th": [
+    "mirror",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s1643900282",
+   "text": "This is not to say that suffering is good, or that you should go looking for it.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s145a52c77f",
+   "text": "Only that, when it comes, as it comes to everyone, it does not have to be wasted.",
+   "th": [
+    "storm",
+    "sunrise"
+   ],
+   "big": "wasted",
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "sfc4b4da520",
+   "text": "There is a phrase from the German poet Rilke that I have always loved.",
+   "th": [
+    "writer"
+   ],
+   "big": "Rilke",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "sa60f36f07c",
+   "text": "He wrote to a young poet who was in despair, and he told him, be patient toward all that is unsolved in your heart.",
+   "th": [
+    "writer",
+    "letter"
+   ],
+   "big": "patient",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s76dfe284c0",
+   "text": "Try to love the questions themselves.",
+   "th": [
+    "writer",
+    "window"
+   ],
+   "big": "questions",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s2bb5e3fa7a",
+   "text": "Live the questions now, and perhaps, without noticing it, you will gradually live along some distant day into the answer.",
+   "th": [
+    "road",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch6",
-   "card": "part",
-   "num": 6,
-   "title": "paying on purpose",
-   "len": 0.0
+   "card": "chapter",
+   "num": "VI",
+   "title": "The way of water",
+   "len": 4.4
   },
   {
-   "id": "c6e1808e1a4",
-   "text": "So he stops trying to avoid the cost.",
-   "scene": "stops",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "saefa827317",
+   "text": "Lao Tzu, the old master of the Tao, said that the highest good is like water.",
+   "th": [
+    "sage",
+    "river"
+   ],
+   "big": "water",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf59068d945",
-   "text": "He decides to pay it on purpose.",
-   "scene": "stops",
-   "data": null,
-   "acc": "pay it on purpose",
-   "chap": 6,
-   "gap": 0.22
+   "id": "s46f1f08a0b",
+   "text": "Water does not argue with anything.",
+   "th": [
+    "river"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c8527b9a184",
-   "text": "Four things.",
-   "scene": "stops",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
+   "id": "sa46967c9f0",
+   "text": "It does not push against the rock in its path. It goes around it, or under it, or it waits until it has risen high enough to go over it.",
+   "th": [
+    "river",
+    "rock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "list-Step 1.",
-   "card": "list",
-   "title": "Step 1.",
-   "sub": "name the price",
-   "chap": 6,
-   "len": 1.4
+   "id": "s0baf152c0b",
+   "text": "And yet, given enough time, it wears the rock away.",
+   "th": [
+    "river",
+    "rock"
+   ],
+   "big": "time",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c58a5e14805",
-   "text": "First, he names the price.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s04ecb07eb8",
+   "text": "Nothing in the world is softer than water, Lao Tzu said, and yet nothing is better at overcoming the hard and the strong.",
+   "th": [
+    "river",
+    "sea"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c2cf6b292a7",
-   "text": "He writes down what this path will really cost him.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "sf34b689b4f",
+   "text": "There is a great lesson in this for anyone who wants to become something.",
+   "th": [
+    "river",
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c95ddca3c89",
-   "text": "Some nights out.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s45bf83d42f",
+   "text": "We imagine that becoming great requires a kind of violence. Hard work, hard discipline, a hard heart.",
+   "th": [
+    "warrior",
+    "storm"
+   ],
+   "big": "violence",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cc970361e4d",
-   "text": "Some friendships.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "sa3ebd52057",
+   "text": "And there is a place for effort, of course. Water flows a long way.",
+   "th": [
+    "river",
+    "landscape"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf0333572a1",
-   "text": "Some comfort.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s8c2a2d4fbc",
+   "text": "But notice that it never stops being water.",
+   "th": [
+    "river"
+   ],
+   "big": "water",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c75743b89a8",
-   "text": "Seeing it on paper takes away its power to ambush him.",
-   "scene": "step1",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
+   "id": "s2392eedcef",
+   "text": "It never tries to become stone in order to beat the stone.",
+   "th": [
+    "river",
+    "rock"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "list-Step 2.",
-   "card": "list",
-   "title": "Step 2.",
-   "sub": "keep the few",
-   "chap": 6,
-   "len": 1.4
+   "id": "sf9a0163f75",
+   "text": "When you try to become yourself by becoming hard, you usually become someone else.",
+   "th": [
+    "warrior",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c97e6a9341f",
-   "text": "Second, he keeps the few.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s021b685c54",
+   "text": "You become the hardened version of yourself, the one who has no time, no softness, no play.",
+   "th": [
+    "clerk",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1e7dc646cc",
-   "text": "Not every friendship has to go.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s2e79a6fcee",
+   "text": "And then, when you arrive at the top of the mountain, you find you have lost the very person who wanted to climb it.",
+   "th": [
+    "mountain",
+    "climber"
+   ],
+   "big": "lost",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "c3269d4f90b",
-   "text": "He picks the two or three people who really matter, and he protects those hours.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s7dbab279c1",
+   "text": "Water also teaches us something about stillness.",
+   "th": [
+    "lake"
+   ],
+   "big": "stillness",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1c64252e30",
-   "text": "A call every Sunday.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s7e2a6f0c52",
+   "text": "When a pond is churned up, you cannot see the bottom. The mud swirls everywhere.",
+   "th": [
+    "lake",
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cb9dac211f4",
-   "text": "Breakfast once a month.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
+   "id": "s030bb7135e",
+   "text": "But if you leave it alone, and do nothing at all, the mud settles by itself.",
+   "th": [
+    "lake"
+   ],
+   "big": "settles",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "list-Step 3.",
-   "card": "list",
-   "title": "Step 3.",
-   "sub": "tell them the truth",
-   "chap": 6,
-   "len": 1.4
+   "id": "s7ed0bc0329",
+   "text": "And the water becomes clear.",
+   "th": [
+    "lake",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "c03d8c6758f",
-   "text": "Third, he tells them the truth.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s555942c4af",
+   "text": "Most of us are trying to see who we are while constantly stirring the water.",
+   "th": [
+    "crowd",
+    "lake"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c4aff638420",
-   "text": "Instead of disappearing, he says it plainly.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s4402565836",
+   "text": "We fill every quiet moment with noise, with news, with the endless chatter of other people's lives.",
+   "th": [
+    "crowd",
+    "train"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c7d25891aa2",
-   "text": "\"I'm building something, and I'm going to be around less. It's not about you.\"",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s849279820e",
+   "text": "And then we complain that we do not know what we want.",
+   "th": [
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cdc6efd0c29",
-   "text": "Most people can live with honesty.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s764798b8dd",
+   "text": "Of course we don't. The water never gets the chance to settle.",
+   "th": [
+    "lake",
+    "night"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "cf47f222db5",
-   "text": "What hurts them is silence.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
+   "id": "s7a68a0a90b",
+   "text": "So sit, sometimes, and do nothing at all.",
+   "th": [
+    "monk",
+    "sage"
+   ],
+   "big": "nothing",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "list-Step 4.",
-   "card": "list",
-   "title": "Step 4.",
-   "sub": "find new rooms",
-   "chap": 6,
-   "len": 1.4
+   "id": "s9dbd0dadc5",
+   "text": "Not as a technique, not to become more productive, but simply to let the mud fall.",
+   "th": [
+    "monk",
+    "lake"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c3ac7eea009",
-   "text": "And fourth, he finds new rooms.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "scd66a31a1f",
+   "text": "Walk without headphones. Look out of a window for a long time.",
+   "th": [
+    "window",
+    "road"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c17a2585a83",
-   "text": "People who are building things too.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "sc90db14a36",
+   "text": "And in that stillness, quietly, like a fish rising to the surface, something will come up.",
+   "th": [
+    "lake",
+    "monk"
+   ],
+   "big": "stillness",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c8d73678526",
-   "text": "A gym at six in the morning.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
+   "id": "s1d3c1f549f",
+   "text": "A memory, a longing, a small and obvious truth you have been too busy to hear.",
+   "th": [
+    "window",
+    "face"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c74404cd0f6",
-   "text": "A class.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "ca8371d0c0b",
-   "text": "Somewhere he doesn't have to explain himself.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
-  },
-  {
-   "id": "cd51e5bfe7f",
-   "text": "None of it makes the cost disappear.",
-   "scene": "choose",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c81270bf257",
-   "text": "But now he's paying it for something.",
-   "scene": "choose",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c3afa90d146",
-   "text": "And that changes how it feels.",
-   "scene": "choose",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "cb2bf6e6d5e",
-   "text": "A loss you choose feels very different from a loss that just happens to you.",
-   "scene": "choose",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
+   "id": "s4f6fffa36c",
+   "text": "That is your nature, speaking. It has been speaking all along.",
+   "th": [
+    "landscape",
+    "face"
+   ],
+   "big": "nature",
+   "red": false,
+   "gap": 1.84
   },
   {
    "id": "ch7",
-   "card": "part",
-   "num": 7,
-   "title": "a year later",
-   "len": 0.0
+   "card": "chapter",
+   "num": "VII",
+   "title": "Become what you are",
+   "len": 4.4
   },
   {
-   "id": "c47d0531a9e",
-   "text": "A year later, his phone buzzes at eleven at night.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "s085de5612f",
+   "text": "There is an old Indian story about a tiger cub who was raised by goats.",
+   "th": [
+    "india",
+    "tiger"
+   ],
+   "big": "tiger",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c43b20cac96",
-   "text": "It's one of the old friends.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sc3e7bb067c",
+   "text": "His mother had died, and the goats took him in, and so he grew up eating grass and bleating like them.",
+   "th": [
+    "goats",
+    "field"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1090e3e239",
-   "text": "Not the group chat.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sad04833229",
+   "text": "He was a rather poor goat. The grass made him thin, and his bleat came out strange.",
+   "th": [
+    "goats",
+    "tiger"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c36bf0b1eac",
-   "text": "Just him.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "se0f490384b",
+   "text": "One day an old tiger came out of the jungle, and the goats scattered, but the young one stood there, confused.",
+   "th": [
+    "tiger",
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c7562c3b886",
-   "text": "\"Hey. I've been thinking about doing what you did. Can we talk?\"",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "s67fd4f75e5",
+   "text": "The old tiger looked at him in disgust and said, what are you doing, living among the goats?",
+   "th": [
+    "tiger"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c080952ce43",
-   "text": "Our man smiles.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "s91ea85a2a0",
+   "text": "And he took the cub by the scruff of the neck down to a still pool, and said, look.",
+   "th": [
+    "tiger",
+    "lake"
+   ],
+   "big": "look",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cb570c578ee",
-   "text": "The same friend who typed that line under the photos.",
-   "scene": "buzz",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "scc23ffc1b7",
+   "text": "And for the first time, the cub saw his own face in the water.",
+   "th": [
+    "lake",
+    "tiger"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c64a7a132d7",
-   "text": "His life is smaller in some ways.",
-   "scene": "smaller",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sa6517282f6",
+   "text": "Then the old tiger gave him a piece of meat. The cub choked on it at first. And then something woke in him.",
+   "th": [
+    "tiger"
+   ],
+   "big": "woke",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c1208d1d77a",
-   "text": "Fewer nights out.",
-   "scene": "smaller",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sb217dff9e2",
+   "text": "He opened his mouth, and out came, not a bleat, but a roar.",
+   "th": [
+    "tiger"
+   ],
+   "big": "roar",
+   "red": false,
+   "gap": 1.84
   },
   {
-   "id": "c2930cc71ef",
-   "text": "Fewer people.",
-   "scene": "smaller",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sd507c8b886",
+   "text": "We are all, in some way, tigers who have been raised by goats.",
+   "th": [
+    "tiger",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c97f6cedf42",
-   "text": "But the ones who are left are real.",
-   "scene": "smaller",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sdf6a37afd5",
+   "text": "Not because the goats were bad. They were only doing what goats do.",
+   "th": [
+    "goats",
+    "family"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "cf2edd91dc3",
-   "text": "And the man looking back at him in the window of the train is finally someone he recognises.",
-   "scene": "smaller",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "s4484cc3f90",
+   "text": "They taught us to be careful, to eat the grass, to stay with the herd.",
+   "th": [
+    "goats",
+    "crowd"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c0035519f8e",
-   "text": "He paid.",
-   "scene": "paid",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "sdff2a32b18",
+   "text": "And there is nothing wrong with any of that, if you are a goat.",
+   "th": [
+    "goats"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.49
   },
   {
-   "id": "cc2624bf90d",
-   "text": "He lost things he'll miss.",
-   "scene": "paid",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "s1466056ebb",
+   "text": "But somewhere in you there may be a roar you have never let out.",
+   "th": [
+    "tiger",
+    "face"
+   ],
+   "big": "roar",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9097d3b1c3",
-   "text": "The table, the jokes, the easy version of himself.",
-   "scene": "paid",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "s0327199c0a",
+   "text": "A thing you have always wanted to make. A place you have always wanted to go. A way of living you have never dared to try.",
+   "th": [
+    "road",
+    "sail",
+    "mountain"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c46ec7e3bba",
-   "text": "But he didn't lose the thing Kierkegaard warned about.",
-   "scene": "kierk2",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "s6ebc4af9c0",
+   "text": "And the strange thing is that it will not feel like becoming someone new.",
+   "th": [
+    "face",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c168c944bd7",
-   "text": "The thing that goes so quietly.",
-   "scene": "kierk2",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "sf526dedc29",
+   "text": "It will feel like coming home.",
+   "th": [
+    "interior",
+    "sunrise"
+   ],
+   "big": "home",
+   "red": false,
+   "gap": 1.61
   },
   {
-   "id": "cea0eb14878",
-   "text": "Becoming who you're meant to be costs something.",
-   "scene": "final",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "scbf9b8e82e",
+   "text": "This is what Pindar meant, and what Nietzsche meant when he took up the same words, become who you are.",
+   "th": [
+    "greek",
+    "thinker"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "ca6aa748694",
-   "text": "Not becoming costs everything.",
-   "scene": "final",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
+   "id": "s5dea3239ae",
+   "text": "You are not a project to be completed.",
+   "th": [
+    "face"
+   ],
+   "big": "project",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c9c1e5385d1",
-   "text": "It just never sends a bill.",
-   "scene": "final",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "id": "s34aea76861",
+   "text": "You are not a problem to be fixed.",
+   "th": [
+    "face",
+    "mirror"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c0a0513ee13",
-   "text": "Write in the comments one thing becoming has already cost you.",
-   "scene": "end",
-   "data": null,
-   "acc": null,
-   "chap": 8,
-   "gap": 0.22
+   "id": "s17920afac7",
+   "text": "You are more like a piece of music that is still being played.",
+   "th": [
+    "music",
+    "landscape"
+   ],
+   "big": "music",
+   "red": false,
+   "gap": 1.15
   },
   {
-   "id": "c2fc6f4266a",
-   "text": "And whether it was worth the price.",
-   "scene": "end",
-   "data": null,
-   "acc": "worth the price",
-   "chap": 8,
-   "gap": 0.55
+   "id": "s9150ec74a9",
+   "text": "And the point of music is not to get to the end of it. Otherwise the best composers would write only finales.",
+   "th": [
+    "music",
+    "salon"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "scf46e255a7",
+   "text": "The point is the playing.",
+   "th": [
+    "music"
+   ],
+   "big": "playing",
+   "red": false,
+   "gap": 1.61
+  },
+  {
+   "id": "s146e8b63c4",
+   "text": "So, if you want to become what you are meant to become, here is perhaps all the advice there is.",
+   "th": [
+    "road",
+    "sunrise"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s0e3fbb4804",
+   "text": "Notice the fences that other people built in you, and take down the ones you do not need.",
+   "th": [
+    "garden",
+    "ruins"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s3d658410d3",
+   "text": "Wear your masks lightly, and never forget the face beneath them.",
+   "th": [
+    "mask",
+    "mirror"
+   ],
+   "big": "lightly",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s25e8ba77de",
+   "text": "Do not pull at the rice. Find the grain of your own wood, and go with it.",
+   "th": [
+    "field",
+    "workshop"
+   ],
+   "big": "grain",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "se534c68fb8",
+   "text": "When life breaks you open, ask what is being uncovered.",
+   "th": [
+    "statue",
+    "sculptor"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s148bf20a97",
+   "text": "Be like water. Soft, patient, and impossible to stop.",
+   "th": [
+    "river",
+    "sea"
+   ],
+   "big": "water",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s49d28bbbaa",
+   "text": "Let the mud settle, and listen.",
+   "th": [
+    "lake",
+    "monk"
+   ],
+   "big": "listen",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "sfb74ba3644",
+   "text": "And when you finally see your own face in the pool, do not be afraid of the roar.",
+   "th": [
+    "lake",
+    "tiger"
+   ],
+   "big": "roar",
+   "red": false,
+   "gap": 1.72
+  },
+  {
+   "id": "s639a3a3e23",
+   "text": "The acorn does not try to become an oak.",
+   "th": [
+    "seed"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "sfa28817e12",
+   "text": "It only stops pretending to be anything else.",
+   "th": [
+    "oak",
+    "forest"
+   ],
+   "big": "pretending",
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s6183af6d7e",
+   "text": "And in the end, after all the seasons, all the storms and all the patient years, there it stands.",
+   "th": [
+    "oak",
+    "seasons",
+    "storm"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s053e484ac1",
+   "text": "Not a copy of any other tree in the forest.",
+   "th": [
+    "forest"
+   ],
+   "big": null,
+   "red": false,
+   "gap": 1.15
+  },
+  {
+   "id": "s7ea61d923f",
+   "text": "Exactly what it was always meant to be.",
+   "th": [
+    "oak",
+    "sunrise"
+   ],
+   "big": "meant",
+   "red": false,
+   "gap": 2.07
+  },
+  {
+   "id": "s5c326c9dad",
+   "text": "You are already that.",
+   "th": [
+    "warrior",
+    "sunrise"
+   ],
+   "big": "already",
+   "red": false,
+   "gap": 0.69
+  },
+  {
+   "id": "sf87da116f0",
+   "text": "Now become it.",
+   "th": [
+    "warrior",
+    "landscape"
+   ],
+   "big": "become",
+   "red": false,
+   "gap": 2.88
   }
  ]
 }
