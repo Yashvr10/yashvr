@@ -43,4 +43,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Owner's clips sent to OpenFilm 23 Dec (17 scenes + 22 extra reels). OpenFilm folder is openfilm-films/cost/ (NOT becoming/, which holds the old 25:04 Nov film). 720p will be at openfilm-films/cost/video/.
 - DELIVERED by OpenFilm 23 Dec (9:05). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/cost/video/the-cost-of-becoming-who-youre-meant-to-be-720p.mp4
 - Owner said "Upload" 23 Dec.
-- SCHEDULED 24 Dec 07:20 IST via Metricool (post 483508463, uuid -6569362948470846704). Live check pending.
+- PUBLISHED 24 Dec 07:20 IST: https://youtu.be/mFgT_hYi1n0 (Metricool post 483508463).
