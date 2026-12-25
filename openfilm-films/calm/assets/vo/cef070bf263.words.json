@@ -1,0 +1,82 @@
+[
+{
+"word": "When",
+"start": 0.263,
+"end": 0.403
+},
+{
+"word": "the",
+"start": 0.403,
+"end": 0.523
+},
+{
+"word": "light",
+"start": 0.523,
+"end": 0.804
+},
+{
+"word": "turns",
+"start": 0.804,
+"end": 1.125
+},
+{
+"word": "green,",
+"start": 1.125,
+"end": 1.465
+},
+{
+"word": "he",
+"start": 1.465,
+"end": 1.625
+},
+{
+"word": "follows",
+"start": 1.625,
+"end": 2.006
+},
+{
+"word": "the",
+"start": 2.006,
+"end": 2.146
+},
+{
+"word": "car",
+"start": 2.146,
+"end": 2.447
+},
+{
+"word": "for",
+"start": 2.447,
+"end": 2.707
+},
+{
+"word": "three",
+"start": 2.707,
+"end": 3.048
+},
+{
+"word": "streets,",
+"start": 3.048,
+"end": 3.449
+},
+{
+"word": "tailgating,",
+"start": 3.849,
+"end": 4.631
+},
+{
+"word": "flashing",
+"start": 4.631,
+"end": 5.072
+},
+{
+"word": "his",
+"start": 5.072,
+"end": 5.272
+},
+{
+"word": "lights.",
+"start": 5.272,
+"end": 5.592
+}
+]

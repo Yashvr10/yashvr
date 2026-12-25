@@ -1,0 +1,52 @@
+[
+{
+"word": "Captain",
+"start": 0.25,
+"end": 0.612
+},
+{
+"word": "Chesley",
+"start": 0.612,
+"end": 0.975
+},
+{
+"word": "Sullenberger",
+"start": 0.975,
+"end": 1.84
+},
+{
+"word": "had",
+"start": 1.84,
+"end": 2.001
+},
+{
+"word": "about",
+"start": 2.001,
+"end": 2.323
+},
+{
+"word": "three",
+"start": 2.323,
+"end": 2.524
+},
+{
+"word": "and",
+"start": 2.524,
+"end": 2.645
+},
+{
+"word": "a",
+"start": 2.645,
+"end": 2.726
+},
+{
+"word": "half",
+"start": 2.726,
+"end": 2.987
+},
+{
+"word": "minutes.",
+"start": 2.987,
+"end": 3.249
+}
+]
