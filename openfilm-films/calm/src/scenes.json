@@ -1,0 +1,1507 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "the red light",
+   "len": 0.0
+  },
+  {
+   "id": "cf7529f3219",
+   "text": "Picture a man stopped at a red light.",
+   "scene": "redlight",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c00e33f59ae",
+   "text": "Out of nowhere, a car swerves in front of him, missing his bumper by inches.",
+   "scene": "swerve",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c5bf3c521ec",
+   "text": "The driver doesn't even look back.",
+   "scene": "swerve",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c22aeb30247",
+   "text": "And something in him snaps.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cb94a13faf0",
+   "text": "His hands grip the wheel.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ca0896d17df",
+   "text": "His face goes hot.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c55134f0984",
+   "text": "He's leaning on the horn, shouting at a windscreen that can't hear him.",
+   "scene": "snap",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cef070bf263",
+   "text": "When the light turns green, he follows the car for three streets, tailgating, flashing his lights.",
+   "scene": "chase",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c25f38d12ba",
+   "text": "Then the car turns off.",
+   "scene": "alone",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb2e1d7416c",
+   "text": "And he's left alone, heart pounding, late for work, shaking with rage at someone he'll never see again.",
+   "scene": "alone",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8dc7d6d366",
+   "text": "He lost it.",
+   "scene": "lostit",
+   "data": null,
+   "acc": "he lost it",
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c79bc08e753",
+   "text": "Again.",
+   "scene": "lostit",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c5dd74a84dc",
+   "text": "Ten minutes later, he can't even remember why it mattered.",
+   "scene": "lostit",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c9bb491e625",
+   "text": "So why do some men stay calm when everything goes wrong?",
+   "scene": "question",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cfde9b59927",
+   "text": "And why do those men always seem to win?",
+   "scene": "question",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "the man who reacts",
+   "len": 0.0
+  },
+  {
+   "id": "c7bd4700cba",
+   "text": "This isn't just about traffic.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cb5d24ca655",
+   "text": "At work, a rude email lands, and he fires back a reply in thirty seconds.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cf648bd1d61",
+   "text": "Then spends the afternoon cleaning up the mess.",
+   "scene": "email",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c5c2e75a01c",
+   "text": "In an argument with his girlfriend, his voice rises first.",
+   "scene": "argue",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cabacd184de",
+   "text": "Every time.",
+   "scene": "argue",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c010784f179",
+   "text": "He says things he doesn't mean, and the apology takes three days.",
+   "scene": "argue",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cd51846d4ca",
+   "text": "When a deal goes wrong, he's the one pacing, swearing, calling everyone at once.",
+   "scene": "pacing",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c783ac3cb87",
+   "text": "He thinks it shows he cares.",
+   "scene": "pacing",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c428ae6d82a",
+   "text": "But look at the people around him.",
+   "scene": "faces",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cef8107d2f9",
+   "text": "Watch their faces when he walks into a room upset.",
+   "scene": "faces",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c95ce385848",
+   "text": "They go tense.",
+   "scene": "faces",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8aa997eba5",
+   "text": "Quiet.",
+   "scene": "faces",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c16a5ab3ee0",
+   "text": "Careful.",
+   "scene": "faces",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c14e51022b3",
+   "text": "And look at who they turn to instead.",
+   "scene": "calmman",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8e986ca185",
+   "text": "There's always one man who doesn't flinch.",
+   "scene": "calmman",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cb61b12cfcd",
+   "text": "Same problem, same pressure.",
+   "scene": "calmman",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6713b93692",
+   "text": "But he listens, asks one question, and says, \"Okay. Here's what we do.\"",
+   "scene": "calmman",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c60b58a92f5",
+   "text": "That's the man people follow.",
+   "scene": "follow",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c2e7bc5e826",
+   "text": "Not the loudest.",
+   "scene": "follow",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c842bce29f7",
+   "text": "The steadiest.",
+   "scene": "follow",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ca5562007ff",
+   "text": "Our man wants to be him.",
+   "scene": "wants",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c07129323a2",
+   "text": "He just has no idea how.",
+   "scene": "wants",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "hijacked",
+   "len": 0.0
+  },
+  {
+   "id": "c65a12b2a29",
+   "text": "Here's what's happening inside him.",
+   "scene": "goleman",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cea8d6806e8",
+   "text": "In nineteen ninety five, the psychologist and writer Daniel Goleman gave it a name.",
+   "scene": "goleman",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4d9081ac9a",
+   "text": "The amygdala hijack.",
+   "scene": "goleman",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c384c3d8457",
+   "text": "Deep in the brain sits a small alarm system, the amygdala.",
+   "scene": "alarm",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c062ae88d3c",
+   "text": "Its job is to spot danger and react fast.",
+   "scene": "alarm",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5cc769a724",
+   "text": "Faster than thinking.",
+   "scene": "alarm",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8aaf1663b4",
+   "text": "When a car swerves at you, that speed can save your life.",
+   "scene": "alarm",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c177091d69d",
+   "text": "But the alarm can't tell the difference between a real threat and an insult.",
+   "scene": "fires",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8edd171c4c",
+   "text": "A rude email.",
+   "scene": "fires",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd05bed0594",
+   "text": "A raised voice.",
+   "scene": "fires",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8292f9778c",
+   "text": "A car that cuts in.",
+   "scene": "fires",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce9084d0cea",
+   "text": "It fires anyway, floods the body with stress, and for a few minutes the thinking part of the brain is pushed to the back seat.",
+   "scene": "fires",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ceab620482c",
+   "text": "That's why he can't remember why it mattered.",
+   "scene": "driving",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce5ac404369",
+   "text": "In that moment, he wasn't really the one driving.",
+   "scene": "driving",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ced5294ddaa",
+   "text": "And it doesn't stay inside him.",
+   "scene": "contagion",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8a071af81a",
+   "text": "Researchers Elaine Hatfield, John Cacioppo and Richard Rapson studied what they called emotional contagion.",
+   "scene": "contagion",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce0abdfca6f",
+   "text": "We automatically pick up the emotions of the people around us.",
+   "scene": "contagion",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c99d5135b37",
+   "text": "Their faces, their voices, their tension.",
+   "scene": "contagion",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cb51e201b6e",
+   "text": "So when he panics, the room catches it.",
+   "scene": "panic",
+   "data": null,
+   "acc": "the room catches it",
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cfc198e8e27",
+   "text": "His panic becomes everyone's panic.",
+   "scene": "panic",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c769b029cd7",
+   "text": "And the calm man?",
+   "scene": "calmroom",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c99e2a3fd39",
+   "text": "The room catches that too.",
+   "scene": "calmroom",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "bottling it",
+   "len": 0.0
+  },
+  {
+   "id": "ca281ba8ea0",
+   "text": "So he decides to fix it.",
+   "scene": "fix",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cbe935e5615",
+   "text": "From now on, he'll stay calm.",
+   "scene": "fix",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0c083f41fa",
+   "text": "Whatever happens, he won't show a thing.",
+   "scene": "fix",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9ad03285ce",
+   "text": "The next time his boss criticises his work in front of everyone, he clenches his jaw and says nothing.",
+   "scene": "boss",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c104d8bd64f",
+   "text": "Inside, he's burning.",
+   "scene": "boss",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ccb9f08a4e9",
+   "text": "Outside, he's a wall.",
+   "scene": "boss",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cf191b6824c",
+   "text": "At home, he stops arguing.",
+   "scene": "quiet",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf2527a47fb",
+   "text": "He just goes quiet.",
+   "scene": "quiet",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c489220e200",
+   "text": "Cold.",
+   "scene": "quiet",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c438269e024",
+   "text": "Shut down.",
+   "scene": "quiet",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9b15727a8d",
+   "text": "He thinks it's working.",
+   "scene": "working",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd2ec14741c",
+   "text": "Nobody sees him lose it anymore.",
+   "scene": "working",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c61d4a16394",
+   "text": "But in two thousand three, a team including the psychologists Emily Butler and James Gross tested what hiding your feelings does to a conversation.",
+   "scene": "butler",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c23afd21f1b",
+   "text": "When one person suppressed their emotions, the other person's blood pressure went up.",
+   "scene": "butler",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3d1a743bfd",
+   "text": "And they felt less connected.",
+   "scene": "butler",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cd6e4b70dac",
+   "text": "That's exactly what happens to him.",
+   "scene": "door",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0776f21dc4",
+   "text": "His girlfriend says talking to him feels like talking to a locked door.",
+   "scene": "door",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc3550186c7",
+   "text": "His team can feel something is wrong, they just can't tell what.",
+   "scene": "door",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cc3501cab49",
+   "text": "And all that pressure has to go somewhere.",
+   "scene": "pressure",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce8eb4582fa",
+   "text": "One Friday, a small thing, a colleague's careless joke, and he explodes.",
+   "scene": "explode",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb133b5bf5b",
+   "text": "Worse than ever.",
+   "scene": "explode",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c150713df61",
+   "text": "In front of everyone.",
+   "scene": "explode",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cb2e37e31bb",
+   "text": "Bottling isn't calm.",
+   "scene": "lid",
+   "data": null,
+   "acc": "bottling isn't calm",
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cae66c6e2c5",
+   "text": "It's a storm with the lid on.",
+   "scene": "lid",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8201f9bd55",
+   "text": "And sooner or later, the lid comes off.",
+   "scene": "lid",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "what calm really is",
+   "len": 0.0
+  },
+  {
+   "id": "c1ba80b555f",
+   "text": "On the fifteenth of January, two thousand nine, a plane took off from New York with a hundred and fifty five people on board.",
+   "scene": "takeoff",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c30c09dd321",
+   "text": "A few minutes later, it flew into a flock of geese.",
+   "scene": "geese",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4f11e29326",
+   "text": "Both engines failed.",
+   "scene": "geese",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c2cef8b3c1c",
+   "text": "Captain Chesley Sullenberger had about three and a half minutes.",
+   "scene": "sully",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ccd95bced97",
+   "text": "No engines, too low and too far to make it back to an airport.",
+   "scene": "sully",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c159c2431d9",
+   "text": "Listen to the recording of his voice on the radio, and it's steady.",
+   "scene": "radio",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb9b6b0e7a0",
+   "text": "Almost quiet.",
+   "scene": "radio",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c07df759191",
+   "text": "\"We're gonna be in the Hudson.\"",
+   "scene": "radio",
+   "data": null,
+   "acc": "we're gonna be in the hudson",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cd441771dc1",
+   "text": "He landed the plane on the river.",
+   "scene": "hudson",
+   "data": "flight",
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf4317d95c5",
+   "text": "Every single person on board survived.",
+   "scene": "hudson",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c7ef488df49",
+   "text": "Later, he described it as a sickening, falling feeling in the pit of his stomach.",
+   "scene": "felt",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c06f3eb280c",
+   "text": "His body reacted like anyone's would.",
+   "scene": "felt",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cbfaff3ff74",
+   "text": "His pulse shot up.",
+   "scene": "felt",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb54b2a46b8",
+   "text": "He felt all of it.",
+   "scene": "felt",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c33f181cb13",
+   "text": "But he didn't let it fly the plane.",
+   "scene": "felt",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c450e95c510",
+   "text": "While he flew, his first officer worked through the emergency checklist beside him.",
+   "scene": "checklist",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc155f81e7f",
+   "text": "Two men, one problem, no shouting.",
+   "scene": "checklist",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c6db54d9641",
+   "text": "Just the next step, and then the next.",
+   "scene": "checklist",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cd802a3e312",
+   "text": "That's what calm actually is.",
+   "scene": "calmis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce3cebb3310",
+   "text": "Not feeling nothing.",
+   "scene": "calmis",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c40e9dd88b2",
+   "text": "Feeling everything, and still choosing the next move.",
+   "scene": "calmis",
+   "data": null,
+   "acc": "feeling everything",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ce059334043",
+   "text": "And here's the surprising part.",
+   "scene": "brooks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c11ec75f330",
+   "text": "In twenty fourteen, Alison Wood Brooks at Harvard asked nervous people to say one sentence before a stressful task.",
+   "scene": "brooks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4445f3af81",
+   "text": "Some said \"I am calm.\"",
+   "scene": "brooks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce0dd4afd98",
+   "text": "Others said \"I am excited.\"",
+   "scene": "brooks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1d3ac81b86",
+   "text": "The excited group performed better.",
+   "scene": "brooks",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cc942586b4f",
+   "text": "You can't force your body to stop.",
+   "scene": "energy",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cde1586a089",
+   "text": "But you can point that energy somewhere useful.",
+   "scene": "energy",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "learning calm",
+   "len": 0.0
+  },
+  {
+   "id": "c507785af26",
+   "text": "So he stops trying to feel nothing.",
+   "scene": "skill",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cad20be817a",
+   "text": "He learns calm, like a skill.",
+   "scene": "skill",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c8527b9a184",
+   "text": "Four things.",
+   "scene": "skill",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 1.",
+   "card": "list",
+   "title": "Step 1.",
+   "sub": "name it",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c0216fa0522",
+   "text": "First, he names it.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c25b8fc0d17",
+   "text": "When the heat rises, he says it in his head.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c712c3b8631",
+   "text": "\"That's anger.\"",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cecd082f2db",
+   "text": "\"That's fear.\"",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc40df171c4",
+   "text": "Researchers at UCLA found that just putting a feeling into words calms the brain's alarm.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 2.",
+   "card": "list",
+   "title": "Step 2.",
+   "sub": "breathe it down",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "cea0b4fc520",
+   "text": "Second, he breathes it down.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c00e3bbb4a9",
+   "text": "Two breaths in through the nose, then one long breath out.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cf25337e4c8",
+   "text": "A study at Stanford found that five minutes of this a day improved people's mood more than meditation.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cab7ed30d6c",
+   "text": "The long breath out tells the body the danger has passed.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 3.",
+   "card": "list",
+   "title": "Step 3.",
+   "sub": "buy a pause",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "ccaef346b11",
+   "text": "Third, he buys a pause.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c961f3b6c49",
+   "text": "He doesn't answer the email for an hour.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce5dd4fbbc0",
+   "text": "In an argument, he says, \"Give me a minute.\"",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c3a03ce2898",
+   "text": "The alarm burns out fast if you don't feed it.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Step 4.",
+   "card": "list",
+   "title": "Step 4.",
+   "sub": "aim the energy",
+   "chap": 6,
+   "len": 1.4
+  },
+  {
+   "id": "c79859c42cc",
+   "text": "And fourth, he aims the energy.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c7121c69ecf",
+   "text": "Instead of \"calm down\", he asks, \"What's the next right move?\"",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c03f76b0155",
+   "text": "The storm becomes fuel.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "a year later",
+   "len": 0.0
+  },
+  {
+   "id": "ce6e5b4a3e5",
+   "text": "A year later, he's stopped at the same red light.",
+   "scene": "redlight2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c2a44f5dda3",
+   "text": "A car swerves in front of him.",
+   "scene": "redlight2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ceb3eaff5aa",
+   "text": "Inches from his bumper.",
+   "scene": "redlight2",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cfcafd98b19",
+   "text": "He feels it.",
+   "scene": "jolt",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c72cde29923",
+   "text": "The jolt.",
+   "scene": "jolt",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c7378d1b96e",
+   "text": "The heat in his chest.",
+   "scene": "jolt",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cf12d6c7921",
+   "text": "He breathes out slowly.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c1b28e8d5c4",
+   "text": "Lets the car go.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c6581c7d1b4",
+   "text": "And by the next street, it's gone from his mind.",
+   "scene": "letgo",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cce8c0a47db",
+   "text": "At work, a project falls apart two days before the deadline.",
+   "scene": "project",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ce169bbb339",
+   "text": "Everyone starts talking at once.",
+   "scene": "project",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c2589241b73",
+   "text": "Then they look at him.",
+   "scene": "project",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c27fb2eb227",
+   "text": "He listens.",
+   "scene": "leads",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c67fa922f5f",
+   "text": "Asks one question.",
+   "scene": "leads",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cc4ab6028cb",
+   "text": "And says, \"Okay. Here's what we do.\"",
+   "scene": "leads",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c65f39f50c5",
+   "text": "That night, an argument starts at home.",
+   "scene": "home",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c1eb351d2bf",
+   "text": "Same old topic.",
+   "scene": "home",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c9899f4b141",
+   "text": "He feels his voice wanting to rise.",
+   "scene": "home",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "cdcfb7128f1",
+   "text": "He names it, breathes out, and says, \"Give me a minute. I want to get this right.\"",
+   "scene": "home",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c3110dd28f8",
+   "text": "For the first time in years, the argument ends in a conversation instead of a door slamming.",
+   "scene": "home",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cb643a580b1",
+   "text": "He didn't become someone who feels nothing.",
+   "scene": "wheel",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c4f04547c05",
+   "text": "He became someone who feels the storm and stays at the wheel.",
+   "scene": "wheel",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cda0753890e",
+   "text": "That's why calm men win.",
+   "scene": "final",
+   "data": null,
+   "acc": "calm men win",
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c7b64021bc6",
+   "text": "Not because nothing touches them.",
+   "scene": "final",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "ce59eb56ebe",
+   "text": "Because when everything does, they still choose.",
+   "scene": "final",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cc8a77ae281",
+   "text": "Write in the comments the one situation that makes you lose your calm.",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.22
+  },
+  {
+   "id": "ccafd1bc926",
+   "text": "And which of the four skills you'll use next time.",
+   "scene": "end",
+   "data": null,
+   "acc": null,
+   "chap": 8,
+   "gap": 0.55
+  }
+ ]
+}
