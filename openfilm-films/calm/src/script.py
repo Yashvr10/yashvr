@@ -61,7 +61,7 @@ RULES = {
  8: [(r".", "end")],
 }
 # [DATA] beats: the line that starts the graphic -> graphic id (graphics/)
-DATA = [(r"^He landed the plane on the river", "flight")]
+DATA = [(r"^Captain Chesley Sullenberger", "flight")]   # moved off scene 35: the owner wants the real footage there
 # [LIST] beats: numbered cards shown before the line that starts the item
 LIST = [(r"^First, he names it", "Step 1.", "name it"),
         (r"^Second, he breathes it down", "Step 2.", "breathe it down"),

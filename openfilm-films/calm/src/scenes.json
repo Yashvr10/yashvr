@@ -822,7 +822,7 @@
    "id": "c2cef8b3c1c",
    "text": "Captain Chesley Sullenberger had about three and a half minutes.",
    "scene": "sully",
-   "data": null,
+   "data": "flight",
    "acc": null,
    "chap": 5,
    "gap": 0.22
@@ -867,7 +867,7 @@
    "id": "cd441771dc1",
    "text": "He landed the plane on the river.",
    "scene": "hudson",
-   "data": "flight",
+   "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
