@@ -52,19 +52,19 @@ ALT = {"s09": "m20876", "s12": "m46676", "s32": "m17969", "s49": "m46513"}    # 
 GROUPS = [                                                   # (scenes, clips in order) - owner's scene list (2026-12-25) + stock
  (["redlight"], ["s01"]), (["swerve"], ["s02", "m31035"]), (["snap"], ["m16314", "m404"]), (["chase"], ["s04"]), (["alone"], ["s05"]),
  (["lostit"], ["m33464"]), (["question"], ["s07"]), (["email"], ["m41287", "m39858"]), (["argue"], ["s09", "m46513"]),
- (["pacing"], ["m6094", "m16206"]), (["faces"], ["m46442", "m4607"]), (["calmman"], ["s12"]), (["follow", "wants", "goleman"], ["s13", "m51605"]),
+ (["pacing"], ["m6094", "m16206"]), (["faces"], ["m46442", "m4607"]), (["calmman"], ["s12", "m46676"]), (["follow", "wants", "goleman"], ["s13", "m51605"]),
  (["alarm"], ["m47698", "m51093"]), (["fires"], ["s17"]), (["driving"], ["s18"]), (["contagion"], ["m4139", "m981"]),
  (["panic"], ["m24352"]), (["calmroom"], ["m17000"]), (["fix"], ["m9188"]), (["boss"], ["m46678"]), (["quiet"], ["s24"]),
  (["working"], ["s25"]), (["butler"], ["s26", "m5934", "m4748"]), (["door"], ["m35896", "m16293"]), (["pressure"], ["s28"]), (["explode"], ["s29"]),
  (["lid"], ["m9681", "m2778"]), (["takeoff"], ["r31"]), (["geese"], ["s32"]), (["sully", "radio"], ["s33"]), (["hudson"], ["r35"]),
  (["felt"], ["s36"]), (["checklist"], ["m46521"]), (["calmis"], ["s38"]), (["brooks"], ["s39", "m50972"]), (["energy"], ["m52084"]),
  (["skill"], ["s41"]), (["step1"], ["s42"]), (["step2"], ["s43", "m3404", "m17913"]), (["step3"], ["m23717", "m5683"]),
- (["step4"], ["m9069", "m46559"]), (["redlight2"], ["s01b"]), (["jolt"], ["m20311"]), (["letgo"], ["s48"]), (["project"], ["s49"]),
+ (["step4"], ["m9069", "m46559"]), (["redlight2"], ["s01b"]), (["jolt"], ["m20311"]), (["letgo"], ["s48"]), (["project"], ["s49", "m42666"]),
  (["leads"], ["s50"]), (["home"], ["m45730", "m46095"]), (["wheel"], ["s52"]), (["final", "end"], ["s53", "m4202"]),
 ]
 GROUPS = [(sc, [k if k in AV else ALT[k] for k in cl]) for sc, cl in GROUPS]
 START = {}                                                   # where in a clip to begin
-FILL = {"m46513", "m51605", "m5934", "m4748", "m50972", "m31035", "m404", "m3404", "m17913", "m4202"}                                              # stock added where a scene's own clip runs short
+FILL = {"m46676", "m42666", "m46513", "m51605", "m5934", "m4748", "m50972", "m31035", "m404", "m3404", "m17913", "m4202"}                                              # stock added where a scene's own clip runs short
 def longest(k):                                              # the clip's longest usable stretch (from START if given)
     a, b = max(AV[k], key=lambda ab: ab[1] - ab[0])
     return (max(a, START.get(k, a)), b)
