@@ -28,7 +28,7 @@ Alison Wood Brooks, Journal of Experimental Psychology: General (2014); US Airwa
 ## Art credit
 Film, series and anime excerpts from the owner's clips (sent 2026-12-25), among them Drive, Taxi Driver, Revolutionary Road,
 Captain America: Civil War, Attack on Titan, Iron Man 3, Blade Runner 2049, Fight Club, The Boys, Sully, Demon Slayer,
-Spider-Man: Homecoming and Baby Driver, and other film and anime footage.
+Spider-Man: Homecoming, The Punisher and Baby Driver, and other film and anime footage.
 Flight 1549 on the Hudson: US Coast Guard camera footage, 15 January 2009 (public domain). Takeoff: "An Airplane Trip by Jet"
 (Encyclopaedia Britannica Films, public domain, via the Internet Archive). Stock clips from Mixkit (mixkit.co, Mixkit Stock Video Free License).
 Data graphic made for this video.
