@@ -15,6 +15,10 @@ AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y]
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
  "r35": ("376:212:4:24", [(222.0, 229.0)]),             # Coast Guard camera: its text lines (top, bottom) cropped off; plane, passengers on the wings
+ "s02": ("1080:608:0:620", [(0.0, 7.8)]),               # owner: only the 16:9 part (the dashcam band); the vertical crash footage after it is cut
+ "s28": (None, [(0.0, 3.8)]),                            # ends in a white-out
+ "s01b": (None, [(3.4, 14.2)]),                          # scene 46: the same reel as scene 1 (owner), its later stretch
+ "s42": ("1824:1026:46:0", None),                         # an editor's "DREN" watermark along the bottom
  "r31": (None, [(295.0, 313.0)]),                        # the takeoff: runway roll, engines, lift-off
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
