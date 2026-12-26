@@ -35,5 +35,5 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 ## Status
 - Owner's topic (Instagram carousel DhYV5gQH0mB). Script v3 in the new Nextcore style APPROVED 26 Dec (replaces v2, which was also APPROVED by the owner 26 Dec ("Approved") and sent to OpenFilm. ). Nextcore house style: halftone + rounded corners + Nextcore captions and cards + chapter cards + 2-4 s cuts; slower narration.
 - Timing: should go out before 31 Dec (the script is a year-end piece).
-- Thumbnail: waiting for the owner.
+- Thumbnail: APPROVED 26 Dec ("Use it"): thumbnail.jpg = thumbnail-depth.jpg (Fight Club still, "brilliant." behind the head, "but a coward." arrow).
 - Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.
