@@ -22,7 +22,7 @@ Write the one thing you've been "planning" all year, and the first step you'll t
 
 Music: (Kevin MacLeod tracks from OpenFilm on delivery, CC BY 4.0)
 Sound effects: (from OpenFilm on delivery)
-Film and series excerpts: (from OpenFilm on delivery)
+Film and series excerpts: (from OpenFilm on delivery). Thumbnail still: Fight Club (1999, dir. David Fincher).
 
 Narration: the creator's own voice, generated with a voice model.
 
