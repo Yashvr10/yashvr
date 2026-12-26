@@ -74,4 +74,4 @@ Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip c
 ## Owner's own topics
 | # | Title | Source | Status |
 |---|---|---|---|
-| video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | SCRIPT v2 drafted 26 Dec, awaiting approval |
+| video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | APPROVED 26 Dec, at OpenFilm (aim: out before 31 Dec) |
