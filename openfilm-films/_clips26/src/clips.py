@@ -14,6 +14,9 @@ AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y]
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
  "s01": ("1024:576:128:16", None, None),       # Black Swan: subtitles burned in low; a tighter crop above them
+ "s27": ("1080:608:0:540", None, None),         # the tweet text above the picture cropped off
+ "s28": ("1080:608:0:530", None, None),         # "How introvert are you? / Me:" cropped off
+ "s38": ("720:404:0:470", None, None),          # "When you want sleep..." cropped off
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions

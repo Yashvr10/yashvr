@@ -66,16 +66,81 @@ for pat, word, kind, txt, ln in CC:
         ln = min(i["at"] for i in items if i["kind"] == "line" and i["at"] > at and i["scene"] != it["scene"]) - at
     items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
-ALT = {}                                                     # stock if the owner's reel could not be downloaded
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
-CLIPS = {}                                                   # scene -> clips in order (owner's reels sNN, stock mNNNNN); filled on arrival
+CLIPS = {                                                    # scene -> clips in order: the owner's reels sNN (2026-12-26), Mixkit stock mNNNNN
+    "n01": ['s01'],
+    "n03": ['m38501', 'm2847'],
+    "n04": ['m15774'],
+    "n05": ['s05'],
+    "n06": ['s06'],
+    "n07": ['s07'],
+    "n08": ['s08'],
+    "n09": ['s09'],
+    "n10": ['s10'],
+    "n11": ['s11', 'm47877'],
+    "n12": ['s12', 'm18296'],
+    "n13": ['m3653', 'm42897'],
+    "n15": ['s15'],
+    "n16": ['s16', 'm23131'],
+    "n17": ['s17'],
+    "n18": ['m42130'],
+    "n19": ['m35925', 'm24217'],
+    "n20": ['s20'],
+    "n21": ['s21'],
+    "n22": ['s22'],
+    "n23": ['s23'],
+    "n24": ['m20235', 'm28321'],
+    "n25": ['m1776', 'm35881'],
+    "n26": ['s26'],
+    "n27": ['s27'],
+    "n28": ['s28'],
+    "n29": ['s29'],
+    "n30": ['s30'],
+    "n31": ['m45953'],
+    "n32": ['s32'],
+    "n33": ['s33'],
+    "n34": ['s34'],
+    "n35": ['s35', 'm46352'],
+    "n36": ['m15914', 'm15901'],
+    "n37": ['m15016', 'm28327'],
+    "n38": ['s38', 'm31413'],
+    "n39": ['s39'],
+    "n40": ['m15158'],
+    "n42": ['s42', 'm24021'],
+    "n43": ['m8983', 'm588'],
+    "n44": ['m15997', 'm4893'],
+    "n45": ['s45'],
+    "n46": ['m12998'],
+    "n47": ['m36846', 'm40762'],
+    "n48": ['s48'],
+    "n49": ['s49', 'm23791', 'm50756'],
+    "n50": ['m24054'],
+    "n51": ['m9173', 'm5701'],
+    "n52": ['s52'],
+    "n53": ['s53', 'm3167', 'm27668'],
+    "n54": ['s54'],
+    "n55": ['s55'],
+    "n56": ['s56'],
+    "n57": ['m6490'],
+    "n58": ['s58', 'm4831', 'm23826'],
+    "n59": ['m50471', 'm13101'],
+    "n60": ['s60'],
+    "n61": ['s61'],
+}
+ALT = {"s10": ["m24262"], "s23": ["m22056", "m23117"], "s34": ["m39489", "m2296"]}   # age-restricted / failed reels -> stock
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
 CARD_ONLY = {"n14", "n41"}                                   # colour cards fill these scenes
-for sc in CARD_ONLY: CLIPS[sc] = []
-GROUPS = [([sc], CLIPS[sc]) for sc in SC]
+
+MERGE = {"n02": "n01"}                                       # scenes 1 and 2 share the Black Swan reel (owner)
+GROUPS = []
+for sc in SC:
+    if sc in MERGE: GROUPS[-1][0].append(sc); continue
+    cl = [] if sc in CARD_ONLY else CLIPS[sc]
+    cl = sum((ALT[k] if k in ALT and k not in AV else [k] for k in cl), [])
+    GROUPS.append(([sc], cl))
 START = {}                                                   # where in a clip to begin
-FILL = set()                                              # stock added where a scene's own clip runs short
+FILL = {"m18296", "m23131", "m23791", "m23826", "m24021", "m27668", "m31413", "m3167", "m46352", "m47877", "m4831", "m50756"}                # stock added where the owner's reel runs short                                              # stock added where a scene's own clip runs short
 def longest(k):                                              # the clip's longest usable stretch (from START if given)
     a, b = max(AV[k], key=lambda ab: ab[1] - ab[0])
     return (max(a, START.get(k, a)), b)
