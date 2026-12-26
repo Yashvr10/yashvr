@@ -67,6 +67,6 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 | The Privilege of Chasing Your Dreams | 417K (4x) | He thinks the chase is the pain; one day it hits him that it's the gift | S009 Brian Tracy ("go confidently in the direction of your dreams") |
 | Stop Doing Things That Mean Nothing to You | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
 | Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("commit to becoming the best person you can be") |
-| **video 24 (DELIVERED 25 Dec, waiting for thumbnail)** Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
+| **video 24 (SCHEDULED 26 Dec 10:00 IST)** Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
 
 Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip columns above are for reference only. Future scripts are narration only.
