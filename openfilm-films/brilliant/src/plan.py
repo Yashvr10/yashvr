@@ -52,7 +52,7 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
 # --- colour cards (Nextcore): over a line from a given word, carrying their own text (no caption under them) ------------
 CC = [(r"^\"You could be brilliant", "coward", "red", "coward.", 1.3),
       (r"^And later always becomes never", None, "black", "later always becomes never.", None),
-      (r"^Because they're braver", None, "lav", "braver./not/better.", None),
+      (r"^Not because they're better", None, "lav", "braver./not/better.", None),
       (r"^But imagine it's next December", None, "white", "twelve months later", 1.6)]
 for pat, word, kind, txt, ln in CC:
     it = next(i for i in items if i["kind"] == "line" and re.search(pat, i["text"]))
@@ -60,13 +60,17 @@ for pat, word, kind, txt, ln in CC:
     wf = f"assets/vo/{it['id']}.words.json"
     if word and os.path.exists(wf):
         at += next((w["start"] for w in json.load(open(wf)) if word in w["word"].lower()), 0.0)
-    items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln or it["len"] + 0.5, 3)))
+    if not ln:                                   # a card-only scene (14, 41): the card holds until the next scene's first line
+        ln = min(i["at"] for i in items if i["kind"] == "line" and i["at"] > at and i["scene"] != it["scene"]) - at
+    items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 ALT = {}                                                     # stock if the owner's reel could not be downloaded
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
 CLIPS = {}                                                   # scene -> clips in order (owner's reels sNN, stock mNNNNN); filled on arrival
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
+CARD_ONLY = {"n14", "n41"}                                   # colour cards fill these scenes
+for sc in CARD_ONLY: CLIPS[sc] = []
 GROUPS = [([sc], CLIPS[sc]) for sc in SC]
 START = {}                                                   # where in a clip to begin
 FILL = set()                                              # stock added where a scene's own clip runs short
@@ -93,6 +97,7 @@ for (scenes, clips), (a, b) in zip(GROUPS, spans):
     need = (b - a) - sum(h1 - h0 for h0, h1 in holes)
     have = {k: longest(k)[1] - longest(k)[0] for k in clips}
     tot = sum(have.values())
+    if not clips: continue
     sp = 1.0
     if tot < need:
         sp = max(0.9, tot / need)                                       # slow down up to 10 % (baked into the export)

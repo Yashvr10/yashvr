@@ -1,98 +1,70 @@
-# Video 26 "You Could Be Brilliant (But You're a Coward)" v3: scenes for the owner's clips
+# Video 26 v3 (new style): scenes for the owner's clips
 
-Script v3 (Nextcore storytelling, talks to "you") was approved on 2026-12-26. It replaces the earlier 60-scene list: please don't send clips for that one.
-It has to go out before 31 December. Clips by the evening of 28 December; stock fills any scene without one.
-Times are estimates at the slower narration pace (about 140 words a minute); the final times come from the recording (about 9:30 in all).
-Each clip appears once, as one unbroken stretch, and fills only its scene's narration. If a scene's clips run short, I'll say so.
-Look: Nextcore house style (halftone grade, rounded corners, word-by-word captions beside the subject, cuts about 2-4 s).
-Long scenes can take two or three reels. Shots with empty space on one side suit the captions best. "Stock" is fine for any scene.
-No speech clips. Burned-in captions are cropped or cut, so reels without text are best. Footage from earlier videos can't be used again.
-Made here (no clips needed): the four cream chapter cards, the January list, the jam study bars, the four step cards, and the colour cards
-(red "coward.", black "later always becomes never.", white "twelve months later", lavender "braver. not better.").
+(Copy of the strategy session's 61-scene list, channel/batch-2026-11-29/video-26-you-could-be-brilliant/scenes-for-clips.md. The owner labels clips by these numbers; src/script.py maps each line to scene nNN.)
 
+Drafted by me from the approved v3 script (26 Dec), so the owner can start before OpenFilm's own list lands. OpenFilm may adjust the timings to the recording. Times assume the slower voice (about 145 wpm).
+"Stock" is fine for any scene. Graphics and colour cards are made by OpenFilm, so no clips are needed for them. No speech clips; reels without burned-in text are best.
 
-## Intro
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 1 | "You could be brilliant. But you're a coward." | 14 s | The Black Swan scene (Thomas to Nina, "You could be brilliant"), picture only; or a dancer alone in a rehearsal room |
-| 2 | Because the year is ending. | 4 s | Late December: a window at dusk, fairy lights, a calendar on its last page |
-| 3 | All those things you said you'd do. | 8 s | (the January list graphic covers most of it) a phone notes app, a thumb scrolling |
-| 4 | Where are they now? | 7 s | A man staring out of a window, lost in thought |
-| 5 | And here's the hard part. | 8 s | Someone clearly gifted: sketching, playing an instrument, coding fast |
-| 6 | What you were missing was the nerve to start. | 4 s | A figure at the edge of a diving board or a cliff, not jumping |
-| 7 | And that's what this video is about. | 14 s | A slow walk into a new morning; a door opening onto light |
-
-## Part one, why later feels safe
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 8 | Let's be fair to you for a second. | 6 s | A man on a sofa with a laptop, looking busy |
-| 9 | You've been researching. | 8 s | Tabs, YouTube videos, saving posts, notes typed on a phone in bed at 1 a.m. |
-| 10 | It feels like progress. | 7 s | A desk full of notes and plans; a whiteboard covered in ideas |
-| 11 | And you have a perfect explanation for it. | 18 s | Waiting: a man looking at a clock, a calendar, a savings app; an office getting hectic |
-| 12 | There's only now. | 4 s | A clock ticking; a hand turning a calendar page (the black card "later always becomes never." goes in here) |
-| 13 | And while you wait, you're not resting. | 14 s | Waking up heavy in the morning; lying awake at night |
-| 14 | That weight follows you everywhere. | 11 s | Walking to work, an empty gym, friends at a dinner table talking |
-| 15 | Which means you're burning more energy avoiding the work than the w... | 6 s | Exhausted, rubbing his face; a candle burning down |
-| 16 | That business idea you've been "thinking about" for six months? | 10 s | A notebook of a business idea gathering dust |
-| 17 | That conversation you need to have? | 8 s | A phone with an unsent message; two people not speaking |
-| 18 | Later doesn't make things easier. | 4 s | A snowball or a shadow growing; a pile getting bigger |
-
-## Part two, what you're really afraid of
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 19 | So if it's not laziness, and it's not talent, what is it? | 5 s | A man thinking, chin on his hands |
-| 20 | It's fear. | 8 s | Fear: hesitating at a door, a hand trembling |
-| 21 | Because right now, in your head, you could be brilliant. | 11 s | A daydream: someone imagining success; a mirror |
-| 22 | Psychologists have a name for this. | 21 s | An old 1970s psychology lab; two pills or two bottles on a table |
-| 23 | A lot of the unsure people picked the one that would make them worse. | 13 s | Someone picking the wrong option on purpose; a shrug |
-| 24 | That's what "I'm still planning" really is. | 6 s | A man saying "I'm still planning" to friends; a pile of plans |
-| 25 | And all that research you're doing makes it worse, not better. | 18 s | (the jam bars graphic covers most of it) a supermarket shelf of jams |
-| 26 | More options. | 2 s | Too many choices: endless shelves, many browser tabs |
-| 27 | Every extra course, every extra tab, every extra comparison isn't g... | 8 s | Closing a laptop; hiding under a blanket |
-
-## Part three, the people who just start
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 28 | Now here's the part that stings. | 11 s | Someone very ordinary just going for it |
-| 29 | Their website looks cheap. | 7 s | An awkward first video, a cheap-looking website, a clumsy first try |
-| 30 | But they have customers. | 8 s | First customers paying, a small shop opening, people giving feedback |
-| 31 | You probably know someone like this. | 8 s | Old school photos; a classmate |
-| 32 | And one day you're scrolling, and there they are. | 12 s | Scrolling Instagram and stopping on someone's post |
-| 33 | And it hits you in the chest. | 8 s | A man stunned at his phone, jaw tight |
-| 34 | And now they're ahead of you. | 6 s | Someone running ahead in a race (the lavender card "braver. not better." goes in here) |
-| 35 | And this isn't just a feeling. | 19 s | West Point cadets in summer training: running, drills, carrying loads |
-| 36 | Talent gets you to the starting line. | 6 s | Runners at a starting line |
-| 37 | And that first step? | 12 s | A first step onto a ledge or into cold water; walking up stairs |
-| 38 | The problem is, you never get to step two. | 6 s | Feet frozen on the spot |
-| 39 | You're standing at the start line, stretching, checking your shoes,... | 6 s | A runner stretching, tying shoes, looking at the sky |
-| 40 | And the race already started. | 2 s | The race already running past |
-
-## Part four, how to start before you're ready
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 41 | So here's how you get off the start line. | 5 s | Getting up off a sofa; feet stepping forward |
-| 42 | One. | 18 s | (card "step 1, call it fear") a man saying something out loud to himself in a mirror |
-| 43 | Two. | 9 s | (card "step 2") closing browser tabs, deleting apps |
-| 44 | Three. | 19 s | (card "step 3") registering a website, writing a first paragraph, sending a message |
-| 45 | Four. | 9 s | (card "step 4") a messy first attempt that keeps going |
-| 46 | You don't need more confidence to do any of this. | 12 s | Diving into a pool without hesitating |
-| 47 | And here's the thing nobody tells you. | 11 s | Someone climbing, a boxer stepping into the ring |
-
-## Close
-
-| # | narration starts | about | footage idea |
-|---|---|---|---|
-| 48 | So, twenty twenty six is almost over. | 3 s | New Year's Eve: fireworks, the last night of the year |
-| 49 | You could have started the business. | 9 s | Montage of missed chances; someone watching from a window |
-| 50 | That's okay. | 4 s | A man letting go, breathing out |
-| 51 | But imagine it's next December instead. | 7 s | (white card "twelve months later") next December, opening the notes app |
-| 52 | The business is real. | 6 s | A small business that's real: a shop, a customer paying |
-| 53 | You're fitter than you've been in years. | 14 s | Training in a gym, running; a warm talk with a father |
-| 54 | You never felt ready. | 4 s | Someone nervous who starts anyway |
-| 55 | The only question that matters now is the next one. | 8 s | A 2027 calendar or fireworks over a city |
-| 56 | Because you could be brilliant. | 10 s | A man walking into the light; the closing shot |
+| # | Part | Narration (start) | Pictures that fit | About |
+|---|---|---|---|---|
+| 1 | Intro | "You could be brilliant. But you're a coward." | **Black Swan**, the rehearsal scene (Vincent Cassel and Natalie Portman) | 4 s |
+| 2 | Intro | "That's a line from the film Black Swan…" | Black Swan continued, or a stern director, a dancer | 10 s |
+| 3 | Intro | "the year is ending. So look back at January." | a calendar flipping back, snow falling outside a window | 5 s |
+| 4 | Intro | "The business. The body. The move…" | (graphic: the January list) plus a man at a desk with plans | 8 s |
+| 5 | Intro | "Where are they now? Still in your head…" | a man staring at the ceiling, lost in thought | 7 s |
+| 6 | Intro | "It was never talent you were missing…" | a gifted kid praised, trophies gathering dust | 8 s |
+| 7 | Intro | "the nerve to start." | a man on a high ledge or diving board, hesitating | 4 s |
+| 8 | Intro | "Why you keep waiting… next December…" | a montage: waiting, fear, a first step, a New Year street | 13 s |
+| 9 | Part 1 | (red/cream card) "You haven't been doing nothing." | a man busy at a laptop at night | 6 s |
+| 10 | Part 1 | "Researching. Comparing. Watching videos…" | tabs, saved posts, phone notes at 1 a.m. | 8 s |
+| 11 | Part 1 | "It feels like progress… preparation that never ends." | a hamster wheel, a treadmill, running in place | 8 s |
+| 12 | Part 1 | "You're waiting for the right time…" | counting money, reading, an office that never calms down | 13 s |
+| 13 | Part 1 | "It doesn't exist. There's only now. And later." | a clock ticking, close-up | 8 s |
+| 14 | Part 1 | (black card) "later always becomes never." | none: card made by OpenFilm | 3 s |
+| 15 | Part 1 | "You're carrying it. Every morning…" | waking up heavy, lying awake at night | 14 s |
+| 16 | Part 1 | "That weight follows you everywhere…" | a man at work, walking past a gym, at dinner with friends talking | 11 s |
+| 17 | Part 1 | "burning more energy avoiding the work…" | exhaustion, a drained face | 6 s |
+| 18 | Part 1 | "That business idea… launched it in week one" | a scrappy launch, a first product shipped | 10 s |
+| 19 | Part 1 | "That conversation you need to have…" | a phone in hand, a name on screen, not calling | 8 s |
+| 20 | Part 1 | "Later doesn't make things easier. It makes them bigger." | a snowball rolling, a shadow growing | 4 s |
+| 21 | Part 2 | "If it's not laziness… what is it? It's fear." | a man frozen, fear in his eyes | 9 s |
+| 22 | Part 2 | "You're afraid of finding out." | a man about to open an envelope or results, stopping | 5 s |
+| 23 | Part 2 | "in your head, you could be brilliant…" | daydream of success, applause in his head | 11 s |
+| 24 | Part 2 | "Self-handicapping." | a 1970s psychology lab, a test paper | 3 s |
+| 25 | Part 2 | "people… offered a choice of two drugs…" | two pills or two cups on a table, a hand hovering | 17 s |
+| 26 | Part 2 | "picked the one that would make them worse." | a hand choosing the wrong one, a shrug | 6 s |
+| 27 | Part 2 | "now they had an excuse…" | a man pointing the blame elsewhere, a ready-made excuse | 7 s |
+| 28 | Part 2 | "your excuse, prepared in advance." | a man writing a note in advance, an umbrella opened before the rain | 6 s |
+| 29 | Part 2 | "the famous jam study…" | (graphic: jam bars) plus a supermarket jam shelf, shoppers | 18 s |
+| 30 | Part 2 | "More options. Less action." | a frozen shopper, endless scrolling | 2 s |
+| 31 | Part 2 | "every extra course, every extra tab…" | buying courses, closing a laptop full of tabs | 6 s |
+| 32 | Part 2 | "It's giving you somewhere to hide." | a man hiding, a door closing, under the covers | 3 s |
+| 33 | Part 3 | "Now here's the part that stings." | a wince, a sting | 3 s |
+| 34 | Part 3 | "someone dumber… And they just started." | an ordinary guy getting on with it, rolling up sleeves | 9 s |
+| 35 | Part 3 | "Their website looks cheap… embarrassing." | a clumsy first video, a cheap shopfront, a messy first try | 7 s |
+| 36 | Part 3 | "But they have customers… a little better." | customers buying, packing orders, practising | 8 s |
+| 37 | Part 3 | "someone like this. Maybe from school…" | old school photos, a classmate | 8 s |
+| 38 | Part 3 | "one day you're scrolling, and there they are…" | scrolling at night, someone's post, a face lit by a phone | 12 s |
+| 39 | Part 3 | "it hits you in the chest… But could doesn't count." | a gut punch, sitting back in the dark | 8 s |
+| 40 | Part 3 | "And now they're ahead of you." | a runner overtaking another | 3 s |
+| 41 | Part 3 | (lavender card) "Not because they're better. Because they're braver." | none: card made by OpenFilm | 4 s |
+| 42 | Part 3 | "cadets at West Point… Grit was." | military cadets in brutal training, mud, drills | 19 s |
+| 43 | Part 3 | "Talent gets you to the starting line…" | a starting line, runners in blocks | 7 s |
+| 44 | Part 3 | "that first step? It's the worst one…" | feet on the first stair, a first step into the unknown | 5 s |
+| 45 | Part 3 | "the second step is easier… in motion" | climbing, running, gathering speed | 8 s |
+| 46 | Part 3 | "you won't take step one." | a foot stopping at the edge | 6 s |
+| 47 | Part 3 | "stretching, checking your shoes… the race already started." | a runner stretching while the race runs past | 8 s |
+| 48 | Part 4 | (cream card) "Four moves." | a man standing up, decisive | 5 s |
+| 49 | Part 4 | "One. Call it what it is… I'm scared." | (move card) plus an honest face in the mirror | 18 s |
+| 50 | Part 4 | "Two. Cut the options…" | (move card) plus closing tabs, deleting, one choice | 10 s |
+| 51 | Part 4 | "Three. Take step one today…" | (move card) plus typing at night, sending a message, a timer | 19 s |
+| 52 | Part 4 | "Four. Keep going, badly…" | (move card) plus a clumsy attempt, laughing it off, carrying on | 9 s |
+| 53 | Part 4 | "move a few seconds before the fear…" | a jump, diving in without thinking | 11 s |
+| 54 | Part 4 | "Courage doesn't come first… you started." | a man walking forward, getting stronger | 11 s |
+| 55 | Close | "2026 is almost over… too busy being afraid." | the year's last sunset, a man alone at a window | 12 s |
+| 56 | Close | "That's okay. That's this year." | a calm breath, letting go | 4 s |
+| 57 | Close | (white card) "imagine it's next December…" | a man scrolling his notes a year later, calmer | 7 s |
+| 58 | Close | "The business is real… fitter… that conversation…" | a small business running, a run at dawn, a father and son laughing | 16 s |
+| 59 | Close | "You never felt ready. You started anyway." | a man stepping off, jumping in | 8 s |
+| 60 | Close | "Is 2027 going to be different?" | New Year fireworks, a countdown to 2027 | 7 s |
+| 61 | Close | "you could be brilliant… The world only sees what you actually do." | Black Swan again, or a dancer on stage; hands at work; a closing wide shot | 10 s |

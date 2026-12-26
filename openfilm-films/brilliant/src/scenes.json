@@ -10,7 +10,7 @@
   {
    "id": "c41dca420de",
    "text": "\"You could be brilliant. But you're a coward.\"",
-   "scene": "swan",
+   "scene": "n01",
    "data": null,
    "acc": "you could be brilliant",
    "chap": 1,
@@ -19,7 +19,7 @@
   {
    "id": "c7e40a610aa",
    "text": "That's a line from the film Black Swan.",
-   "scene": "swan",
+   "scene": "n02",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -28,7 +28,7 @@
   {
    "id": "c65d5e2a0a1",
    "text": "And if you're honest, it might be the most accurate thing anyone could say about your year.",
-   "scene": "swan",
+   "scene": "n02",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -37,7 +37,7 @@
   {
    "id": "c3b01b7ec21",
    "text": "Because the year is ending.",
-   "scene": "yearend",
+   "scene": "n03",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -46,7 +46,7 @@
   {
    "id": "cb5d1492f7d",
    "text": "So look back at January.",
-   "scene": "yearend",
+   "scene": "n03",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -55,7 +55,7 @@
   {
    "id": "c9354005c4a",
    "text": "All those things you said you'd do.",
-   "scene": "list",
+   "scene": "n04",
    "data": "january",
    "acc": null,
    "chap": 1,
@@ -64,7 +64,7 @@
   {
    "id": "cbbf00cd371",
    "text": "The business.",
-   "scene": "list",
+   "scene": "n04",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -73,7 +73,7 @@
   {
    "id": "c66a3b2458f",
    "text": "The body.",
-   "scene": "list",
+   "scene": "n04",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -82,7 +82,7 @@
   {
    "id": "cf45a290b8a",
    "text": "The move.",
-   "scene": "list",
+   "scene": "n04",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -91,7 +91,7 @@
   {
    "id": "c26749bf9ed",
    "text": "The conversation you've been putting off.",
-   "scene": "list",
+   "scene": "n04",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -100,7 +100,7 @@
   {
    "id": "c96ad98dbaa",
    "text": "Where are they now?",
-   "scene": "head",
+   "scene": "n05",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -109,7 +109,7 @@
   {
    "id": "c9b0dd39a0f",
    "text": "Still in your head.",
-   "scene": "head",
+   "scene": "n05",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -118,7 +118,7 @@
   {
    "id": "cb12a3b0eac",
    "text": "Still \"planning\".",
-   "scene": "head",
+   "scene": "n05",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -127,7 +127,7 @@
   {
    "id": "c75a6f462a8",
    "text": "Still waiting for the perfect moment.",
-   "scene": "head",
+   "scene": "n05",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -136,7 +136,7 @@
   {
    "id": "cd43b38de5c",
    "text": "And here's the hard part.",
-   "scene": "talent",
+   "scene": "n06",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -145,7 +145,7 @@
   {
    "id": "cba307e6105",
    "text": "It was never talent you were missing.",
-   "scene": "talent",
+   "scene": "n06",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -154,7 +154,7 @@
   {
    "id": "c89bb1a31a1",
    "text": "You've always had enough of that.",
-   "scene": "talent",
+   "scene": "n06",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -163,7 +163,7 @@
   {
    "id": "c61096486c6",
    "text": "What you were missing was the nerve to start.",
-   "scene": "nerve",
+   "scene": "n07",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -172,7 +172,7 @@
   {
    "id": "c051d504c07",
    "text": "And that's what this video is about.",
-   "scene": "promise",
+   "scene": "n08",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -181,7 +181,7 @@
   {
    "id": "cded7a22da4",
    "text": "Why you keep waiting, what you're actually afraid of, and how to start before you feel ready, so next December looks nothing like this one.",
-   "scene": "promise",
+   "scene": "n08",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -197,7 +197,7 @@
   {
    "id": "c75a8bc2fac",
    "text": "Let's be fair to you for a second.",
-   "scene": "fair",
+   "scene": "n09",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -206,7 +206,7 @@
   {
    "id": "c0296288a7f",
    "text": "You haven't been doing nothing.",
-   "scene": "fair",
+   "scene": "n09",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -215,7 +215,7 @@
   {
    "id": "c4ae70fe9e2",
    "text": "You've been researching.",
-   "scene": "research",
+   "scene": "n10",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -224,7 +224,7 @@
   {
    "id": "cc795740ed2",
    "text": "Comparing.",
-   "scene": "research",
+   "scene": "n10",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -233,7 +233,7 @@
   {
    "id": "cd2c012f35b",
    "text": "Watching videos.",
-   "scene": "research",
+   "scene": "n10",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -242,7 +242,7 @@
   {
    "id": "c77544b0f84",
    "text": "Saving posts.",
-   "scene": "research",
+   "scene": "n10",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -251,7 +251,7 @@
   {
    "id": "c6f6255b5ea",
    "text": "Making notes on your phone at one in the morning.",
-   "scene": "research",
+   "scene": "n10",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -260,7 +260,7 @@
   {
    "id": "c527fab5946",
    "text": "It feels like progress.",
-   "scene": "progress",
+   "scene": "n11",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -269,7 +269,7 @@
   {
    "id": "c1d3527f395",
    "text": "It looks like progress.",
-   "scene": "progress",
+   "scene": "n11",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -278,7 +278,7 @@
   {
    "id": "c3a9c31a926",
    "text": "But it isn't progress.",
-   "scene": "progress",
+   "scene": "n11",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -287,7 +287,7 @@
   {
    "id": "c9e0562e748",
    "text": "It's preparation that never ends.",
-   "scene": "progress",
+   "scene": "n11",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -296,7 +296,7 @@
   {
    "id": "c8f6ed7ae6e",
    "text": "And you have a perfect explanation for it.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -305,7 +305,7 @@
   {
    "id": "c7b29837f8d",
    "text": "You're waiting for the right time.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -314,7 +314,7 @@
   {
    "id": "cba4112a670",
    "text": "When you've saved a bit more.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -323,7 +323,7 @@
   {
    "id": "cefe8b792a8",
    "text": "When you know a bit more.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -332,7 +332,7 @@
   {
    "id": "cc0e256e4f5",
    "text": "When things calm down at work.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -341,7 +341,7 @@
   {
    "id": "c0655d9c991",
    "text": "But here's the thing about the right time.",
-   "scene": "waiting",
+   "scene": "n12",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -350,7 +350,7 @@
   {
    "id": "c6f1d85b735",
    "text": "It doesn't exist.",
-   "scene": "waiting",
+   "scene": "n13",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -359,7 +359,7 @@
   {
    "id": "ce8c98a1eed",
    "text": "There's only now.",
-   "scene": "clock",
+   "scene": "n13",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -368,7 +368,7 @@
   {
    "id": "c34f14e7a3a",
    "text": "And later.",
-   "scene": "clock",
+   "scene": "n13",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -377,7 +377,7 @@
   {
    "id": "c65a3e13b0e",
    "text": "And later always becomes never.",
-   "scene": "clock",
+   "scene": "n14",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -386,7 +386,7 @@
   {
    "id": "c7d9b422a6d",
    "text": "And while you wait, you're not resting.",
-   "scene": "weight",
+   "scene": "n15",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -395,7 +395,7 @@
   {
    "id": "c8ef3fdc5c9",
    "text": "You're carrying it.",
-   "scene": "weight",
+   "scene": "n15",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -404,7 +404,7 @@
   {
    "id": "c381169109e",
    "text": "Every morning you wake up with that list sitting on your chest.",
-   "scene": "weight",
+   "scene": "n15",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -413,7 +413,7 @@
   {
    "id": "c7f1103b9d2",
    "text": "Every night you go to bed knowing you avoided it again.",
-   "scene": "weight",
+   "scene": "n15",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -422,7 +422,7 @@
   {
    "id": "c66cdaded2d",
    "text": "That weight follows you everywhere.",
-   "scene": "follows",
+   "scene": "n16",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -431,7 +431,7 @@
   {
    "id": "cab2dd40c6b",
    "text": "To work.",
-   "scene": "follows",
+   "scene": "n16",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -440,7 +440,7 @@
   {
    "id": "cfe90cddc92",
    "text": "To the gym you don't go to.",
-   "scene": "follows",
+   "scene": "n16",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -449,7 +449,7 @@
   {
    "id": "c4436f93622",
    "text": "To dinner with friends where you talk about the plan, again.",
-   "scene": "follows",
+   "scene": "n16",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -458,7 +458,7 @@
   {
    "id": "cbaec6093fb",
    "text": "Which means you're burning more energy avoiding the work than the work would actually take.",
-   "scene": "burning",
+   "scene": "n17",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -467,7 +467,7 @@
   {
    "id": "c3feabd5a6b",
    "text": "That business idea you've been \"thinking about\" for six months?",
-   "scene": "idea",
+   "scene": "n18",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -476,7 +476,7 @@
   {
    "id": "c7acd73a7bc",
    "text": "You could have launched it in week one, and been fixing it by now.",
-   "scene": "idea",
+   "scene": "n18",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -485,7 +485,7 @@
   {
    "id": "c3ba5955c0d",
    "text": "That conversation you need to have?",
-   "scene": "talk",
+   "scene": "n19",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -494,7 +494,7 @@
   {
    "id": "c5207e86e05",
    "text": "Every day you don't have it, it gets heavier.",
-   "scene": "talk",
+   "scene": "n19",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -503,7 +503,7 @@
   {
    "id": "c87eb3e08b2",
    "text": "Harder.",
-   "scene": "talk",
+   "scene": "n19",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -512,7 +512,7 @@
   {
    "id": "c620964365d",
    "text": "More painful.",
-   "scene": "talk",
+   "scene": "n19",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -521,7 +521,7 @@
   {
    "id": "c27ce821469",
    "text": "Later doesn't make things easier.",
-   "scene": "bigger",
+   "scene": "n20",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -530,7 +530,7 @@
   {
    "id": "c1c9bb9df23",
    "text": "It makes them bigger.",
-   "scene": "bigger",
+   "scene": "n20",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -546,7 +546,7 @@
   {
    "id": "c601a29f50b",
    "text": "So if it's not laziness, and it's not talent, what is it?",
-   "scene": "notlazy",
+   "scene": "n21",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -555,7 +555,7 @@
   {
    "id": "c1c56e3bd4e",
    "text": "It's fear.",
-   "scene": "fear",
+   "scene": "n21",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -564,7 +564,7 @@
   {
    "id": "ceade3bad07",
    "text": "But not the kind you think.",
-   "scene": "fear",
+   "scene": "n21",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -573,7 +573,7 @@
   {
    "id": "cbf0b2b6b0a",
    "text": "You're not afraid of the work.",
-   "scene": "fear",
+   "scene": "n21",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -582,7 +582,7 @@
   {
    "id": "c8b549efd85",
    "text": "You're afraid of finding out.",
-   "scene": "fear",
+   "scene": "n22",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -591,7 +591,7 @@
   {
    "id": "c843566792a",
    "text": "Because right now, in your head, you could be brilliant.",
-   "scene": "inhead",
+   "scene": "n23",
    "data": null,
    "acc": "you could be brilliant",
    "chap": 3,
@@ -600,7 +600,7 @@
   {
    "id": "c3937f75c02",
    "text": "And as long as you never really try, nobody can prove you're not.",
-   "scene": "inhead",
+   "scene": "n23",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -609,7 +609,7 @@
   {
    "id": "cfd959f1b8c",
    "text": "Not even you.",
-   "scene": "inhead",
+   "scene": "n23",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -618,7 +618,7 @@
   {
    "id": "c806fb7e4a2",
    "text": "Psychologists have a name for this.",
-   "scene": "lab",
+   "scene": "n24",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -627,7 +627,7 @@
   {
    "id": "cbefde5f4cc",
    "text": "Self-handicapping.",
-   "scene": "lab",
+   "scene": "n24",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -636,7 +636,7 @@
   {
    "id": "c04e912575d",
    "text": "In one classic experiment from the late seventies, people who weren't sure they'd do well on a test were offered a choice of two drugs to take first.",
-   "scene": "lab",
+   "scene": "n25",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -645,7 +645,7 @@
   {
    "id": "c0f63e9ec12",
    "text": "One, they were told, would help them.",
-   "scene": "lab",
+   "scene": "n25",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -654,7 +654,7 @@
   {
    "id": "c28bfd67b1e",
    "text": "The other would make them worse.",
-   "scene": "lab",
+   "scene": "n25",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -663,7 +663,7 @@
   {
    "id": "c4cea1be2d9",
    "text": "A lot of the unsure people picked the one that would make them worse.",
-   "scene": "worse",
+   "scene": "n26",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -672,7 +672,7 @@
   {
    "id": "cd77989c1e3",
    "text": "Why?",
-   "scene": "worse",
+   "scene": "n27",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -681,7 +681,7 @@
   {
    "id": "ce97c4f0f16",
    "text": "Because now they had an excuse.",
-   "scene": "worse",
+   "scene": "n27",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -690,7 +690,7 @@
   {
    "id": "cf73e6b4c37",
    "text": "If they failed, it was the drug.",
-   "scene": "worse",
+   "scene": "n27",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -699,7 +699,7 @@
   {
    "id": "c5bf31af7d4",
    "text": "Not them.",
-   "scene": "worse",
+   "scene": "n27",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -708,7 +708,7 @@
   {
    "id": "c680688255d",
    "text": "That's what \"I'm still planning\" really is.",
-   "scene": "excuse",
+   "scene": "n28",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -717,7 +717,7 @@
   {
    "id": "c0a1dd798d7",
    "text": "It's your excuse, prepared in advance.",
-   "scene": "excuse",
+   "scene": "n28",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -726,7 +726,7 @@
   {
    "id": "c75a66927ba",
    "text": "And all that research you're doing makes it worse, not better.",
-   "scene": "jam",
+   "scene": "n29",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -735,7 +735,7 @@
   {
    "id": "cbb17a76036",
    "text": "In the famous jam study, a table with twenty four flavours got lots of attention, but only about three percent of people bought anything.",
-   "scene": "jam",
+   "scene": "n29",
    "data": "jam",
    "acc": null,
    "chap": 3,
@@ -744,7 +744,7 @@
   {
    "id": "c5c3e8a0b58",
    "text": "With six flavours, about thirty percent did.",
-   "scene": "jam",
+   "scene": "n29",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -753,7 +753,7 @@
   {
    "id": "cc3d4d464dd",
    "text": "More options.",
-   "scene": "options",
+   "scene": "n30",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -762,7 +762,7 @@
   {
    "id": "c48a42c637c",
    "text": "Less action.",
-   "scene": "options",
+   "scene": "n30",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -771,7 +771,7 @@
   {
    "id": "c1bce1bf5b2",
    "text": "Every extra course, every extra tab, every extra comparison isn't getting you ready.",
-   "scene": "tabs",
+   "scene": "n31",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -780,7 +780,7 @@
   {
    "id": "c3296e8a939",
    "text": "It's giving you somewhere to hide.",
-   "scene": "tabs",
+   "scene": "n32",
    "data": null,
    "acc": "somewhere to hide",
    "chap": 3,
@@ -796,7 +796,7 @@
   {
    "id": "c9ac6b0334e",
    "text": "Now here's the part that stings.",
-   "scene": "stings",
+   "scene": "n33",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -805,7 +805,7 @@
   {
    "id": "ca2b698f58b",
    "text": "Somewhere out there is someone dumber than you.",
-   "scene": "stings",
+   "scene": "n34",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -814,7 +814,7 @@
   {
    "id": "c053baef509",
    "text": "Less talented than you.",
-   "scene": "stings",
+   "scene": "n34",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -823,7 +823,7 @@
   {
    "id": "c7c5ae3f9b1",
    "text": "Less prepared than you.",
-   "scene": "stings",
+   "scene": "n34",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -832,7 +832,7 @@
   {
    "id": "cff2ebf6c9f",
    "text": "And they just started.",
-   "scene": "stings",
+   "scene": "n34",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -841,7 +841,7 @@
   {
    "id": "cfc256c7792",
    "text": "Their website looks cheap.",
-   "scene": "cheap",
+   "scene": "n35",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -850,7 +850,7 @@
   {
    "id": "c0f610c468a",
    "text": "Their first video is awkward.",
-   "scene": "cheap",
+   "scene": "n35",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -859,7 +859,7 @@
   {
    "id": "ccea05aa665",
    "text": "Their first attempt is, honestly, a little embarrassing.",
-   "scene": "cheap",
+   "scene": "n35",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -868,7 +868,7 @@
   {
    "id": "cf0844d4ce3",
    "text": "But they have customers.",
-   "scene": "customers",
+   "scene": "n36",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -877,7 +877,7 @@
   {
    "id": "c9340173e9e",
    "text": "They have feedback.",
-   "scene": "customers",
+   "scene": "n36",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -886,7 +886,7 @@
   {
    "id": "cb1f6c1113e",
    "text": "They have reps.",
-   "scene": "customers",
+   "scene": "n36",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -895,7 +895,7 @@
   {
    "id": "c5b73312a1f",
    "text": "And every week, they get a little better.",
-   "scene": "customers",
+   "scene": "n36",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -904,7 +904,7 @@
   {
    "id": "c7d2ae9f2d5",
    "text": "You probably know someone like this.",
-   "scene": "school",
+   "scene": "n37",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -913,7 +913,7 @@
   {
    "id": "c2c114764b5",
    "text": "Maybe from school.",
-   "scene": "school",
+   "scene": "n37",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -922,7 +922,7 @@
   {
    "id": "c2d40198158",
    "text": "Someone you always quietly thought was less clever than you.",
-   "scene": "school",
+   "scene": "n37",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -931,7 +931,7 @@
   {
    "id": "c637b3076f1",
    "text": "And one day you're scrolling, and there they are.",
-   "scene": "scroll",
+   "scene": "n38",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -940,7 +940,7 @@
   {
    "id": "c6569a219d0",
    "text": "Doing the exact thing you've been planning for two years.",
-   "scene": "scroll",
+   "scene": "n38",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -949,7 +949,7 @@
   {
    "id": "c9627f443d1",
    "text": "Not perfectly.",
-   "scene": "scroll",
+   "scene": "n38",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -958,7 +958,7 @@
   {
    "id": "c6e1b042eb2",
    "text": "Not even well.",
-   "scene": "scroll",
+   "scene": "n38",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -967,7 +967,7 @@
   {
    "id": "c5094ee2aff",
    "text": "But doing it.",
-   "scene": "scroll",
+   "scene": "n38",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -976,7 +976,7 @@
   {
    "id": "c1cb3344649",
    "text": "And it hits you in the chest.",
-   "scene": "chest",
+   "scene": "n39",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -985,7 +985,7 @@
   {
    "id": "c3acdc0e9d2",
    "text": "Because you know you could do it better.",
-   "scene": "chest",
+   "scene": "n39",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -994,7 +994,7 @@
   {
    "id": "cfba7f768e6",
    "text": "But could doesn't count.",
-   "scene": "chest",
+   "scene": "n39",
    "data": null,
    "acc": "could doesn't count",
    "chap": 4,
@@ -1003,7 +1003,7 @@
   {
    "id": "c597057b3b5",
    "text": "And now they're ahead of you.",
-   "scene": "ahead",
+   "scene": "n40",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1012,7 +1012,7 @@
   {
    "id": "c02b4c94ce3",
    "text": "Not because they're better.",
-   "scene": "ahead",
+   "scene": "n41",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1021,7 +1021,7 @@
   {
    "id": "c46cb37a701",
    "text": "Because they're braver.",
-   "scene": "ahead",
+   "scene": "n41",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1030,7 +1030,7 @@
   {
    "id": "cef64c978f6",
    "text": "And this isn't just a feeling.",
-   "scene": "cadets",
+   "scene": "n42",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1039,7 +1039,7 @@
   {
    "id": "c323638a951",
    "text": "When researchers studied cadets at West Point, during a brutal first summer of training, the academy's own talent score wasn't the best predictor of who made it through.",
-   "scene": "cadets",
+   "scene": "n42",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1048,7 +1048,7 @@
   {
    "id": "c36378519f9",
    "text": "Grit was.",
-   "scene": "cadets",
+   "scene": "n42",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1057,7 +1057,7 @@
   {
    "id": "c794a8cc4d3",
    "text": "The willingness to keep going when it's hard.",
-   "scene": "cadets",
+   "scene": "n42",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1066,7 +1066,7 @@
   {
    "id": "c938cc51df2",
    "text": "Talent gets you to the starting line.",
-   "scene": "startline",
+   "scene": "n43",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1075,7 +1075,7 @@
   {
    "id": "ccf2601fd37",
    "text": "It doesn't move you one step past it.",
-   "scene": "startline",
+   "scene": "n43",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1084,7 +1084,7 @@
   {
    "id": "c057c71c812",
    "text": "And that first step?",
-   "scene": "steps",
+   "scene": "n44",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1093,7 +1093,7 @@
   {
    "id": "cf283d2b254",
    "text": "It's the worst one.",
-   "scene": "steps",
+   "scene": "n44",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1102,7 +1102,7 @@
   {
    "id": "cb0dce48d29",
    "text": "It's terrifying.",
-   "scene": "steps",
+   "scene": "n44",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1111,7 +1111,7 @@
   {
    "id": "ce50a4d20f1",
    "text": "But the second step is easier.",
-   "scene": "steps",
+   "scene": "n45",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1120,7 +1120,7 @@
   {
    "id": "c2e23306aee",
    "text": "And by step ten, you're in motion, and the fear barely matters anymore.",
-   "scene": "steps",
+   "scene": "n45",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1129,7 +1129,7 @@
   {
    "id": "c27d7ce5a74",
    "text": "The problem is, you never get to step two.",
-   "scene": "steptwo",
+   "scene": "n46",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1138,7 +1138,7 @@
   {
    "id": "c17ac4b9236",
    "text": "Because you won't take step one.",
-   "scene": "steptwo",
+   "scene": "n46",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1147,7 +1147,7 @@
   {
    "id": "c956e5fc810",
    "text": "You're standing at the start line, stretching, checking your shoes, waiting for perfect weather.",
-   "scene": "stretch",
+   "scene": "n47",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1156,7 +1156,7 @@
   {
    "id": "c47b041f123",
    "text": "And the race already started.",
-   "scene": "race",
+   "scene": "n47",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -1172,7 +1172,7 @@
   {
    "id": "ceacf607e5f",
    "text": "So here's how you get off the start line.",
-   "scene": "moves",
+   "scene": "n48",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1181,7 +1181,7 @@
   {
    "id": "cd27ae9d524",
    "text": "Four moves.",
-   "scene": "moves",
+   "scene": "n48",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1190,7 +1190,7 @@
   {
    "id": "c194d30aed0",
    "text": "One.",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1199,7 +1199,7 @@
   {
    "id": "c6fb2ccff5d",
    "text": "Call it what it is.",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1208,7 +1208,7 @@
   {
    "id": "c9acae4a995",
    "text": "Next time you hear yourself say \"I'm just waiting for the right time\", translate it.",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1217,7 +1217,7 @@
   {
    "id": "ce18ac82f90",
    "text": "\"I'm scared.\"",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1226,7 +1226,7 @@
   {
    "id": "ca50ba36d9a",
    "text": "Out loud if you have to.",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1235,7 +1235,7 @@
   {
    "id": "c7a5be28a0a",
    "text": "Fear loses a lot of its power when it loses its disguise.",
-   "scene": "step1",
+   "scene": "n49",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1244,7 +1244,7 @@
   {
    "id": "c55691f9051",
    "text": "Two.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1253,7 +1253,7 @@
   {
    "id": "c943927392b",
    "text": "Cut the options.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1262,7 +1262,7 @@
   {
    "id": "cf877112b07",
    "text": "No more courses.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1271,7 +1271,7 @@
   {
    "id": "cea4ecec708",
    "text": "No more comparing twelve platforms.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1280,7 +1280,7 @@
   {
    "id": "c6b869890fd",
    "text": "Pick one.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1289,7 +1289,7 @@
   {
    "id": "c47ad2cb566",
    "text": "The simplest one.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1298,7 +1298,7 @@
   {
    "id": "c1ad6e83161",
    "text": "And close every other tab.",
-   "scene": "step2",
+   "scene": "n50",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1307,7 +1307,7 @@
   {
    "id": "c671e4e22d9",
    "text": "Three.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1316,7 +1316,7 @@
   {
    "id": "cf1687ba3cc",
    "text": "Take step one today.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1325,7 +1325,7 @@
   {
    "id": "cd0982fa6e1",
    "text": "Not this week.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1334,7 +1334,7 @@
   {
    "id": "c9e1a07e7a3",
    "text": "Today.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1343,7 +1343,7 @@
   {
    "id": "c0065a1d136",
    "text": "Make it small enough that you can't argue with it.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1352,7 +1352,7 @@
   {
    "id": "c37d80dabba",
    "text": "Register the name.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1361,7 +1361,7 @@
   {
    "id": "cf460370d5d",
    "text": "Write the first paragraph.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1370,7 +1370,7 @@
   {
    "id": "c6336217274",
    "text": "Send the message.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1379,7 +1379,7 @@
   {
    "id": "cd7c7050dea",
    "text": "Most first steps take less than fifteen minutes.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1388,7 +1388,7 @@
   {
    "id": "cfb7c1ff7a1",
    "text": "You've been avoiding fifteen minutes for a year.",
-   "scene": "step3",
+   "scene": "n51",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1397,7 +1397,7 @@
   {
    "id": "c739cf7b62e",
    "text": "Four.",
-   "scene": "step4",
+   "scene": "n52",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1406,7 +1406,7 @@
   {
    "id": "c73dc1ab2ef",
    "text": "Keep going, badly.",
-   "scene": "step4",
+   "scene": "n52",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1415,7 +1415,7 @@
   {
    "id": "ca61356b18c",
    "text": "Your first version will be bad.",
-   "scene": "step4",
+   "scene": "n52",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1424,7 +1424,7 @@
   {
    "id": "cbdc919c586",
    "text": "Good.",
-   "scene": "step4",
+   "scene": "n52",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1433,7 +1433,7 @@
   {
    "id": "cb02ab18880",
    "text": "Bad and real beats perfect and imaginary, every single time.",
-   "scene": "step4",
+   "scene": "n52",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1442,7 +1442,7 @@
   {
    "id": "cbb54e5ce17",
    "text": "You don't need more confidence to do any of this.",
-   "scene": "seconds",
+   "scene": "n53",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1451,7 +1451,7 @@
   {
    "id": "c92ad36bf15",
    "text": "You just need to move a few seconds before the fear can talk you out of it.",
-   "scene": "seconds",
+   "scene": "n53",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1460,7 +1460,7 @@
   {
    "id": "c3ffbf79263",
    "text": "And here's the thing nobody tells you.",
-   "scene": "courage",
+   "scene": "n54",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1469,7 +1469,7 @@
   {
    "id": "c3aceae4713",
    "text": "Courage doesn't come first.",
-   "scene": "courage",
+   "scene": "n54",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1478,7 +1478,7 @@
   {
    "id": "c1a582bde85",
    "text": "It comes after.",
-   "scene": "courage",
+   "scene": "n54",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1487,7 +1487,7 @@
   {
    "id": "c587db25413",
    "text": "You don't start because you're brave.",
-   "scene": "courage",
+   "scene": "n54",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1496,7 +1496,7 @@
   {
    "id": "cab49aab8d6",
    "text": "You get brave because you started.",
-   "scene": "courage",
+   "scene": "n54",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1512,7 +1512,7 @@
   {
    "id": "c1cb947519c",
    "text": "So, twenty twenty six is almost over.",
-   "scene": "over",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1521,7 +1521,7 @@
   {
    "id": "cb6f6622ef5",
    "text": "You could have started the business.",
-   "scene": "couldhave",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1530,7 +1530,7 @@
   {
    "id": "cbafee65af9",
    "text": "Had the conversation.",
-   "scene": "couldhave",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1539,7 +1539,7 @@
   {
    "id": "cb459369a7c",
    "text": "Made the move.",
-   "scene": "couldhave",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1548,7 +1548,7 @@
   {
    "id": "c0a71a56e2f",
    "text": "Taken the risk.",
-   "scene": "couldhave",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1557,7 +1557,7 @@
   {
    "id": "c9389c58fbe",
    "text": "But you were too busy being afraid.",
-   "scene": "couldhave",
+   "scene": "n55",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1566,7 +1566,7 @@
   {
    "id": "c52bd541da0",
    "text": "That's okay.",
-   "scene": "okay",
+   "scene": "n56",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1575,7 +1575,7 @@
   {
    "id": "c224e14a672",
    "text": "That's this year.",
-   "scene": "okay",
+   "scene": "n56",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1584,7 +1584,7 @@
   {
    "id": "c3bf3d41d36",
    "text": "You can't change it now.",
-   "scene": "okay",
+   "scene": "n56",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1593,7 +1593,7 @@
   {
    "id": "c75751ba3dd",
    "text": "But imagine it's next December instead.",
-   "scene": "nextdec",
+   "scene": "n57",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1602,7 +1602,7 @@
   {
    "id": "cfea4cf96d3",
    "text": "You open your notes and scroll back to the list.",
-   "scene": "nextdec",
+   "scene": "n57",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1611,7 +1611,7 @@
   {
    "id": "c1654b188a7",
    "text": "The business is real.",
-   "scene": "real",
+   "scene": "n58",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1620,7 +1620,7 @@
   {
    "id": "cd97a31cdab",
    "text": "Small, maybe.",
-   "scene": "real",
+   "scene": "n58",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1629,7 +1629,7 @@
   {
    "id": "c3fefa8f9c7",
    "text": "But real, with people actually paying for it.",
-   "scene": "real",
+   "scene": "n58",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1638,7 +1638,7 @@
   {
    "id": "c4d7aab5032",
    "text": "You're fitter than you've been in years.",
-   "scene": "fitter",
+   "scene": "n58",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1647,7 +1647,7 @@
   {
    "id": "c5ec23468e1",
    "text": "You finally had that conversation, and it went better than the version in your head ever did.",
-   "scene": "fitter",
+   "scene": "n58",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1656,7 +1656,7 @@
   {
    "id": "c312cb8b681",
    "text": "None of it happened because you suddenly felt ready.",
-   "scene": "fitter",
+   "scene": "n59",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1665,7 +1665,7 @@
   {
    "id": "c1226d7ea22",
    "text": "You never felt ready.",
-   "scene": "anyway",
+   "scene": "n59",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1674,7 +1674,7 @@
   {
    "id": "c09cf7f26ea",
    "text": "It happened because you started anyway.",
-   "scene": "anyway",
+   "scene": "n59",
    "data": null,
    "acc": "you started anyway",
    "chap": 6,
@@ -1683,7 +1683,7 @@
   {
    "id": "cb2e5434fb6",
    "text": "The only question that matters now is the next one.",
-   "scene": "newyear",
+   "scene": "n60",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1692,7 +1692,7 @@
   {
    "id": "cf55090a40f",
    "text": "Is twenty twenty seven going to be different?",
-   "scene": "newyear",
+   "scene": "n60",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1701,7 +1701,7 @@
   {
    "id": "c05d44bef7b",
    "text": "Because you could be brilliant.",
-   "scene": "final",
+   "scene": "n61",
    "data": null,
    "acc": "you could be brilliant",
    "chap": 6,
@@ -1710,7 +1710,7 @@
   {
    "id": "c9312d24a64",
    "text": "You really could.",
-   "scene": "final",
+   "scene": "n61",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1719,7 +1719,7 @@
   {
    "id": "c9a09d7bc28",
    "text": "But brilliant in theory is worth nothing.",
-   "scene": "final",
+   "scene": "n61",
    "data": null,
    "acc": null,
    "chap": 6,
@@ -1728,7 +1728,7 @@
   {
    "id": "cc36ea952bc",
    "text": "The world only sees what you actually do.",
-   "scene": "final",
+   "scene": "n61",
    "data": null,
    "acc": "you actually do",
    "chap": 6,
