@@ -73,3 +73,12 @@ Reel DhJy8GnCk-O; spec openfilm-films/_styles/dusk/STYLE.md.
 - Large thin Bodoni italic for soft or key words.
 - Unchanged: the halftone grade, cuts, the MacLeod bed and the SFX layer.
 - In the script header, mark ACCENT LINES (go amber) and SOFT/KEY WORDS (go italic).
+
+## NEW STYLE "NEXTCORE" (owner, 26 Dec), from video 27 on. Replaces the rules above where they conflict.
+Reference: Nextcore, "This Is Boring, But You'll Outlearn Everyone" (channel/references/nextcore/NOTES.md; OpenFilm spec openfilm-films/_styles/nextcore/STYLE.md).
+- KEEP: the halftone grade and rounded corners on a dark ground; 16:9; narration only, no speech clips; the SFX palette and the MacLeod bed.
+- DROP the "dusk" captions. Use Nextcore typography instead: a tight heavy grotesk, lowercase, small word-by-word captions beside the subject, occasional big stacked words and words behind the subject, a serif italic or red accent word, and solid colour cards (red / cream / black / white / lavender).
+- DROP "picture a man". Scripts talk directly to "you", casual and direct, with a fast hook that gives the promise and a twist in the first seconds.
+- BRING BACK on-screen chapter labels: numbered parts on cream cards with red text ("part one, why …", "part two, how …", "part 3, DO THE THING"). This lifts the 9 Dec no-chapter-labels rule.
+- Cuts: a bit SLOWER than Nextcore (they cut every 1–2 s; aim for about 2–4 s per shot).
+- Video 26 "You Could Be Brilliant" was already in production and keeps its current style.

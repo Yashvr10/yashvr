@@ -22,4 +22,4 @@ speech clips are delivered *inside* the story, as what the character learns, nev
 Rules
 - The hook's question is the spine: every chapter must move toward answering it, and the climax must answer it clearly.
 - Chapter headings follow the five steps (6-8 chapters total; confirmation and climax may take two chapters each).
-- Keep the channel's standing rules: one idea, 8-12 min, the owner's speech clips placed at the story's beats (the strongest clip at the climax), sources noted in the header, nothing invented presented as fact. A composite/hypothetical protagonist is told as "imagine" or "picture a man", never passed off as a real case.
+- Keep the channel's standing rules: one idea, 8-12 min, the owner's speech clips placed at the story's beats (the strongest clip at the climax), sources noted in the header, nothing invented presented as fact. A composite/hypothetical protagonist is told as "imagine" or "picture a man", never passed off as a real case. (From video 27 on, owner 26 Dec: NO "picture a man"; speak to "you" in numbered parts with on-screen chapter labels, see STANDING-ORDERS.md "NEXTCORE".)

@@ -34,3 +34,6 @@ File: reference-360p.mp4 (the owner's download, 2:32, 640x360). **It has no audi
 ## What this changes for us (to confirm with the owner)
 - Narration would move from our third-person "picture a man" composite to direct "you" address, with numbered "part one / two / three" chapters shown on cream cards. This conflicts with the standing "picture a man" and "no on-screen chapter labels" rules, so the owner has to confirm before future scripts change.
 - Captions would move from "dusk" (serif + amber) to the tight grotesk + red/cream/lavender cards. The halftone grade and rounded corners would go.
+
+## Owner's decision (26 Dec)
+Keep the halftone grade and rounded corners. Drop the dusk captions (use Nextcore typography). Drop "picture a man" (use "you"). Bring back chapter labels (cream "part one" cards). Cuts a bit slower than Nextcore. Recorded in STANDING-ORDERS.md.
