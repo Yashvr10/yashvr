@@ -4,17 +4,8 @@
    "id": "ch1",
    "card": "part",
    "num": 1,
-   "title": "the list",
+   "title": "intro",
    "len": 0.0
-  },
-  {
-   "id": "ce4872d8380",
-   "text": "There's a scene in the film Black Swan where a ballet director looks at his most gifted dancer and says something brutal.",
-   "scene": "swan",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
   },
   {
    "id": "c41dca420de",
@@ -26,26 +17,44 @@
    "gap": 0.55
   },
   {
-   "id": "c27404f4273",
-   "text": "Now picture a man, the last week of December, scrolling back through the notes on his phone.",
-   "scene": "phone",
+   "id": "c7e40a610aa",
+   "text": "That's a line from the film Black Swan.",
+   "scene": "swan",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c65d5e2a0a1",
+   "text": "And if you're honest, it might be the most accurate thing anyone could say about your year.",
+   "scene": "swan",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "c2e33c06c21",
-   "text": "He finds the list he wrote on the first of January.",
-   "scene": "list",
+   "id": "c3b01b7ec21",
+   "text": "Because the year is ending.",
+   "scene": "yearend",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb5d1492f7d",
+   "text": "So look back at January.",
+   "scene": "yearend",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "c86bc7bde10",
-   "text": "Start the business.",
+   "id": "c9354005c4a",
+   "text": "All those things you said you'd do.",
    "scene": "list",
    "data": "january",
    "acc": null,
@@ -53,8 +62,8 @@
    "gap": 0.22
   },
   {
-   "id": "c389c03e990",
-   "text": "Get in shape.",
+   "id": "cbbf00cd371",
+   "text": "The business.",
    "scene": "list",
    "data": null,
    "acc": null,
@@ -62,8 +71,8 @@
    "gap": 0.22
   },
   {
-   "id": "cfccf07125e",
-   "text": "Move to a new city.",
+   "id": "c66a3b2458f",
+   "text": "The body.",
    "scene": "list",
    "data": null,
    "acc": null,
@@ -71,17 +80,8 @@
    "gap": 0.22
   },
   {
-   "id": "cc54d2c6158",
-   "text": "Finally have that conversation with his father.",
-   "scene": "list",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.55
-  },
-  {
-   "id": "ccaa07cc3a5",
-   "text": "He reads it slowly.",
+   "id": "cf45a290b8a",
+   "text": "The move.",
    "scene": "list",
    "data": null,
    "acc": null,
@@ -89,8 +89,8 @@
    "gap": 0.22
   },
   {
-   "id": "cdc4f981f64",
-   "text": "Not one line is ticked.",
+   "id": "c26749bf9ed",
+   "text": "The conversation you've been putting off.",
    "scene": "list",
    "data": null,
    "acc": null,
@@ -98,126 +98,90 @@
    "gap": 0.55
   },
   {
-   "id": "cbf2989a52d",
-   "text": "It's not that he forgot.",
-   "scene": "thought",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c1e0e075f9f",
-   "text": "He thought about that list every single week.",
-   "scene": "thought",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c342c4ab46e",
-   "text": "He talked about it with friends.",
-   "scene": "friends",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c7de9f57d63",
-   "text": "He watched videos about it.",
-   "scene": "videos",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c507430068d",
-   "text": "He planned it, again and again.",
-   "scene": "videos",
+   "id": "c96ad98dbaa",
+   "text": "Where are they now?",
+   "scene": "head",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "c9307a6100b",
-   "text": "But he never actually did it.",
-   "scene": "videos",
+   "id": "c9b0dd39a0f",
+   "text": "Still in your head.",
+   "scene": "head",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb12a3b0eac",
+   "text": "Still \"planning\".",
+   "scene": "head",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c75a6f462a8",
+   "text": "Still waiting for the perfect moment.",
+   "scene": "head",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "ca60615e544",
-   "text": "Twelve months have passed, and he's standing in exactly the same place.",
-   "scene": "same",
+   "id": "cd43b38de5c",
+   "text": "And here's the hard part.",
+   "scene": "talent",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.22
   },
   {
-   "id": "ce31c112a81",
-   "text": "Same job.",
-   "scene": "same",
+   "id": "cba307e6105",
+   "text": "It was never talent you were missing.",
+   "scene": "talent",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.22
   },
   {
-   "id": "c5db7e959b1",
-   "text": "Same flat.",
-   "scene": "same",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c48bc699303",
-   "text": "Same body.",
-   "scene": "same",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "c4318a8f119",
-   "text": "Same silence with his dad.",
-   "scene": "same",
+   "id": "c89bb1a31a1",
+   "text": "You've always had enough of that.",
+   "scene": "talent",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "c0551e6285f",
-   "text": "He could be brilliant.",
-   "scene": "praise",
-   "data": null,
-   "acc": null,
-   "chap": 1,
-   "gap": 0.22
-  },
-  {
-   "id": "cfdcc65e2a4",
-   "text": "Everyone always said so.",
-   "scene": "praise",
+   "id": "c61096486c6",
+   "text": "What you were missing was the nerve to start.",
+   "scene": "nerve",
    "data": null,
    "acc": null,
    "chap": 1,
    "gap": 0.55
   },
   {
-   "id": "c93ff96d4c8",
-   "text": "So why is he exactly where he was a year ago?",
-   "scene": "question",
+   "id": "c051d504c07",
+   "text": "And that's what this video is about.",
+   "scene": "promise",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cded7a22da4",
+   "text": "Why you keep waiting, what you're actually afraid of, and how to start before you feel ready, so next December looks nothing like this one.",
+   "scene": "promise",
    "data": null,
    "acc": null,
    "chap": 1,
@@ -227,21 +191,30 @@
    "id": "ch2",
    "card": "part",
    "num": 2,
-   "title": "still planning",
+   "title": "why later feels safe",
    "len": 0.0
   },
   {
-   "id": "c4a41f3105a",
-   "text": "If you'd asked him at any point this year, he'd have told you he was working on it.",
-   "scene": "working",
+   "id": "c75a8bc2fac",
+   "text": "Let's be fair to you for a second.",
+   "scene": "fair",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c0296288a7f",
+   "text": "You haven't been doing nothing.",
+   "scene": "fair",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.55
   },
   {
-   "id": "c8e0b3fb9ae",
-   "text": "In February, he was researching the business.",
+   "id": "c4ae70fe9e2",
+   "text": "You've been researching.",
    "scene": "research",
    "data": null,
    "acc": null,
@@ -249,107 +222,80 @@
    "gap": 0.22
   },
   {
-   "id": "cc4bcdea40d",
-   "text": "In April, he was comparing gyms.",
-   "scene": "gyms",
+   "id": "cc795740ed2",
+   "text": "Comparing.",
+   "scene": "research",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.22
   },
   {
-   "id": "c18785a9362",
-   "text": "In June, he was looking at flats in other cities.",
-   "scene": "flats",
+   "id": "cd2c012f35b",
+   "text": "Watching videos.",
+   "scene": "research",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.22
   },
   {
-   "id": "c914dcf38da",
-   "text": "In September, he was waiting for things to settle down at work.",
-   "scene": "work",
+   "id": "c77544b0f84",
+   "text": "Saving posts.",
+   "scene": "research",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6f6255b5ea",
+   "text": "Making notes on your phone at one in the morning.",
+   "scene": "research",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.55
   },
   {
-   "id": "cfc83be6fb7",
-   "text": "Always busy.",
-   "scene": "busy",
+   "id": "c527fab5946",
+   "text": "It feels like progress.",
+   "scene": "progress",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.22
   },
   {
-   "id": "c2d2ecc79be",
-   "text": "Always preparing.",
-   "scene": "busy",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "cb1f893a231",
-   "text": "Always about to start.",
-   "scene": "busy",
+   "id": "c1d3527f395",
+   "text": "It looks like progress.",
+   "scene": "progress",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.55
   },
   {
-   "id": "c4db8d1a72a",
-   "text": "He has the vision.",
-   "scene": "vision",
+   "id": "c3a9c31a926",
+   "text": "But it isn't progress.",
+   "scene": "progress",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.22
   },
   {
-   "id": "c2ce3ce65d6",
-   "text": "That's the painful part.",
-   "scene": "vision",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "c9bd082bfc5",
-   "text": "He can see exactly who he could become.",
-   "scene": "vision",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "c9de3225ae4",
-   "text": "He knows exactly what needs to be done.",
-   "scene": "vision",
+   "id": "c9e0562e748",
+   "text": "It's preparation that never ends.",
+   "scene": "progress",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.55
   },
   {
-   "id": "c273803b18d",
-   "text": "He just won't make the move.",
-   "scene": "vision",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.55
-  },
-  {
-   "id": "cbe155b4379",
-   "text": "And he has a perfect explanation.",
+   "id": "c8f6ed7ae6e",
+   "text": "And you have a perfect explanation for it.",
    "scene": "waiting",
    "data": null,
    "acc": null,
@@ -357,8 +303,8 @@
    "gap": 0.22
   },
   {
-   "id": "ccfdaf4d3be",
-   "text": "He's waiting for the right time.",
+   "id": "c7b29837f8d",
+   "text": "You're waiting for the right time.",
    "scene": "waiting",
    "data": null,
    "acc": null,
@@ -366,8 +312,8 @@
    "gap": 0.22
   },
   {
-   "id": "ce722cd899e",
-   "text": "When he's saved a bit more.",
+   "id": "cba4112a670",
+   "text": "When you've saved a bit more.",
    "scene": "waiting",
    "data": null,
    "acc": null,
@@ -375,8 +321,8 @@
    "gap": 0.22
   },
   {
-   "id": "cd65b6dc837",
-   "text": "When he knows a bit more.",
+   "id": "cefe8b792a8",
+   "text": "When you know a bit more.",
    "scene": "waiting",
    "data": null,
    "acc": null,
@@ -384,8 +330,8 @@
    "gap": 0.22
   },
   {
-   "id": "cff92979709",
-   "text": "When he feels ready.",
+   "id": "cc0e256e4f5",
+   "text": "When things calm down at work.",
    "scene": "waiting",
    "data": null,
    "acc": null,
@@ -393,8 +339,26 @@
    "gap": 0.55
   },
   {
-   "id": "cd28edb3ea8",
-   "text": "But the right time never comes.",
+   "id": "c0655d9c991",
+   "text": "But here's the thing about the right time.",
+   "scene": "waiting",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6f1d85b735",
+   "text": "It doesn't exist.",
+   "scene": "waiting",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ce8c98a1eed",
+   "text": "There's only now.",
    "scene": "clock",
    "data": null,
    "acc": null,
@@ -402,17 +366,8 @@
    "gap": 0.22
   },
   {
-   "id": "c2c099b74dd",
-   "text": "There's only now, and later.",
-   "scene": "clock",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "caea2f227aa",
-   "text": "And later has a way of quietly turning into never.",
+   "id": "c34f14e7a3a",
+   "text": "And later.",
    "scene": "clock",
    "data": null,
    "acc": null,
@@ -420,45 +375,162 @@
    "gap": 0.55
   },
   {
-   "id": "c706256b101",
-   "text": "And the strange thing is, it isn't making his life easier.",
-   "scene": "bed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "c96e7ad5c73",
-   "text": "He carries that list everywhere.",
-   "scene": "bed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "cfbf829a08b",
-   "text": "He wakes up with it.",
-   "scene": "bed",
-   "data": null,
-   "acc": null,
-   "chap": 2,
-   "gap": 0.22
-  },
-  {
-   "id": "c1765214cca",
-   "text": "He goes to bed with it, knowing he avoided it again.",
-   "scene": "bed",
+   "id": "c65a3e13b0e",
+   "text": "And later always becomes never.",
+   "scene": "clock",
    "data": null,
    "acc": null,
    "chap": 2,
    "gap": 0.55
   },
   {
-   "id": "c5bec833261",
-   "text": "He's burning more energy avoiding the work than the work would ever take.",
+   "id": "c7d9b422a6d",
+   "text": "And while you wait, you're not resting.",
+   "scene": "weight",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8ef3fdc5c9",
+   "text": "You're carrying it.",
+   "scene": "weight",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c381169109e",
+   "text": "Every morning you wake up with that list sitting on your chest.",
+   "scene": "weight",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7f1103b9d2",
+   "text": "Every night you go to bed knowing you avoided it again.",
+   "scene": "weight",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c66cdaded2d",
+   "text": "That weight follows you everywhere.",
+   "scene": "follows",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cab2dd40c6b",
+   "text": "To work.",
+   "scene": "follows",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cfe90cddc92",
+   "text": "To the gym you don't go to.",
+   "scene": "follows",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4436f93622",
+   "text": "To dinner with friends where you talk about the plan, again.",
+   "scene": "follows",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cbaec6093fb",
+   "text": "Which means you're burning more energy avoiding the work than the work would actually take.",
    "scene": "burning",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c3feabd5a6b",
+   "text": "That business idea you've been \"thinking about\" for six months?",
+   "scene": "idea",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7acd73a7bc",
+   "text": "You could have launched it in week one, and been fixing it by now.",
+   "scene": "idea",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c3ba5955c0d",
+   "text": "That conversation you need to have?",
+   "scene": "talk",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5207e86e05",
+   "text": "Every day you don't have it, it gets heavier.",
+   "scene": "talk",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c87eb3e08b2",
+   "text": "Harder.",
+   "scene": "talk",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c620964365d",
+   "text": "More painful.",
+   "scene": "talk",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c27ce821469",
+   "text": "Later doesn't make things easier.",
+   "scene": "bigger",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c1c9bb9df23",
+   "text": "It makes them bigger.",
+   "scene": "bigger",
    "data": null,
    "acc": null,
    "chap": 2,
@@ -468,31 +540,13 @@
    "id": "ch3",
    "card": "part",
    "num": 3,
-   "title": "why he won't start",
+   "title": "what you're really afraid of",
    "len": 0.0
   },
   {
-   "id": "ca6a51a0a14",
-   "text": "So what's really stopping him?",
-   "scene": "stopping",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "c91d5342d53",
-   "text": "It isn't laziness.",
-   "scene": "stopping",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "cd9caf05089",
-   "text": "And it isn't a lack of talent.",
-   "scene": "stopping",
+   "id": "c601a29f50b",
+   "text": "So if it's not laziness, and it's not talent, what is it?",
+   "scene": "notlazy",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -508,17 +562,8 @@
    "gap": 0.22
   },
   {
-   "id": "c282fc2619f",
-   "text": "Not fear of the work.",
-   "scene": "fear",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "c7fb5b85cb2",
-   "text": "Fear of finding out.",
+   "id": "ceade3bad07",
+   "text": "But not the kind you think.",
    "scene": "fear",
    "data": null,
    "acc": null,
@@ -526,8 +571,53 @@
    "gap": 0.55
   },
   {
-   "id": "c989a1e95b2",
-   "text": "In nineteen seventy eight, the psychologists Steven Berglas and Edward Jones ran an experiment.",
+   "id": "cbf0b2b6b0a",
+   "text": "You're not afraid of the work.",
+   "scene": "fear",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8b549efd85",
+   "text": "You're afraid of finding out.",
+   "scene": "fear",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c843566792a",
+   "text": "Because right now, in your head, you could be brilliant.",
+   "scene": "inhead",
+   "data": null,
+   "acc": "you could be brilliant",
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c3937f75c02",
+   "text": "And as long as you never really try, nobody can prove you're not.",
+   "scene": "inhead",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cfd959f1b8c",
+   "text": "Not even you.",
+   "scene": "inhead",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c806fb7e4a2",
+   "text": "Psychologists have a name for this.",
    "scene": "lab",
    "data": null,
    "acc": null,
@@ -535,26 +625,8 @@
    "gap": 0.22
   },
   {
-   "id": "cb0fb908d40",
-   "text": "People who weren't sure they'd do well on a test were given a choice of two drugs to take beforehand.",
-   "scene": "lab",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "c2bc38f9ec9",
-   "text": "One, they were told, would help their performance.",
-   "scene": "lab",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "ca58797d745",
-   "text": "The other would make it worse.",
+   "id": "cbefde5f4cc",
+   "text": "Self-handicapping.",
    "scene": "lab",
    "data": null,
    "acc": null,
@@ -562,45 +634,72 @@
    "gap": 0.55
   },
   {
-   "id": "c04857bff44",
-   "text": "Many of the people who felt unsure chose the drug that would make them worse.",
-   "scene": "excuse",
+   "id": "c04e912575d",
+   "text": "In one classic experiment from the late seventies, people who weren't sure they'd do well on a test were offered a choice of two drugs to take first.",
+   "scene": "lab",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0f63e9ec12",
+   "text": "One, they were told, would help them.",
+   "scene": "lab",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c28bfd67b1e",
+   "text": "The other would make them worse.",
+   "scene": "lab",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.55
   },
   {
-   "id": "cde2f71402d",
-   "text": "Why would anyone do that?",
-   "scene": "excuse",
+   "id": "c4cea1be2d9",
+   "text": "A lot of the unsure people picked the one that would make them worse.",
+   "scene": "worse",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cd77989c1e3",
+   "text": "Why?",
+   "scene": "worse",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.22
   },
   {
-   "id": "c76d9358994",
-   "text": "Because it gave them an excuse.",
-   "scene": "excuse",
+   "id": "ce97c4f0f16",
+   "text": "Because now they had an excuse.",
+   "scene": "worse",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.22
   },
   {
-   "id": "c2250e2d580",
-   "text": "If they failed, it was the drug, not them.",
-   "scene": "excuse",
+   "id": "cf73e6b4c37",
+   "text": "If they failed, it was the drug.",
+   "scene": "worse",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.22
   },
   {
-   "id": "c3521049375",
-   "text": "Psychologists call it self-handicapping.",
-   "scene": "excuse",
+   "id": "c5bf31af7d4",
+   "text": "Not them.",
+   "scene": "worse",
    "data": null,
    "acc": null,
    "chap": 3,
@@ -609,33 +708,24 @@
   {
    "id": "c680688255d",
    "text": "That's what \"I'm still planning\" really is.",
-   "scene": "inhead",
-   "data": null,
-   "acc": "still planning",
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "c9fc7365aa8",
-   "text": "As long as he never truly starts, he never has to find out if he's good enough.",
-   "scene": "inhead",
+   "scene": "excuse",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.22
   },
   {
-   "id": "c513b140e38",
-   "text": "He can stay brilliant in his own head.",
-   "scene": "inhead",
+   "id": "c0a1dd798d7",
+   "text": "It's your excuse, prepared in advance.",
+   "scene": "excuse",
    "data": null,
    "acc": null,
    "chap": 3,
    "gap": 0.55
   },
   {
-   "id": "c306b068401",
-   "text": "And all that research?",
+   "id": "c75a66927ba",
+   "text": "And all that research you're doing makes it worse, not better.",
    "scene": "jam",
    "data": null,
    "acc": null,
@@ -643,17 +733,8 @@
    "gap": 0.22
   },
   {
-   "id": "c9c5ec1ba40",
-   "text": "It makes things worse.",
-   "scene": "jam",
-   "data": null,
-   "acc": null,
-   "chap": 3,
-   "gap": 0.22
-  },
-  {
-   "id": "c9ccc1cf3ed",
-   "text": "In the famous jam study, a table with twenty four flavours drew a crowd, but only about three percent bought.",
+   "id": "cbb17a76036",
+   "text": "In the famous jam study, a table with twenty four flavours got lots of attention, but only about three percent of people bought anything.",
    "scene": "jam",
    "data": "jam",
    "acc": null,
@@ -670,8 +751,17 @@
    "gap": 0.55
   },
   {
-   "id": "c7b45ac022e",
-   "text": "The more options he studies, the less he acts.",
+   "id": "cc3d4d464dd",
+   "text": "More options.",
+   "scene": "options",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c48a42c637c",
+   "text": "Less action.",
    "scene": "options",
    "data": null,
    "acc": null,
@@ -679,150 +769,105 @@
    "gap": 0.55
   },
   {
+   "id": "c1bce1bf5b2",
+   "text": "Every extra course, every extra tab, every extra comparison isn't getting you ready.",
+   "scene": "tabs",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c3296e8a939",
+   "text": "It's giving you somewhere to hide.",
+   "scene": "tabs",
+   "data": null,
+   "acc": "somewhere to hide",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
    "id": "ch4",
    "card": "part",
    "num": 4,
-   "title": "getting ready",
+   "title": "the people who just start",
    "len": 0.0
   },
   {
-   "id": "c066a4ad80c",
-   "text": "In October, he finally decides this is it.",
-   "scene": "decide",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c85b3209c08",
-   "text": "He's going to launch the business before the year ends.",
-   "scene": "decide",
+   "id": "c9ac6b0334e",
+   "text": "Now here's the part that stings.",
+   "scene": "stings",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c64dd15e44b",
-   "text": "So he gets ready.",
-   "scene": "courses",
+   "id": "ca2b698f58b",
+   "text": "Somewhere out there is someone dumber than you.",
+   "scene": "stings",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "ce6c43f6470",
-   "text": "He buys a course.",
-   "scene": "courses",
+   "id": "c053baef509",
+   "text": "Less talented than you.",
+   "scene": "stings",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c0a5d1834e9",
-   "text": "Then another one.",
-   "scene": "courses",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c6e101e32f7",
-   "text": "He reads about branding, websites, pricing, logos.",
-   "scene": "courses",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "cd2edec18d4",
-   "text": "He makes a spreadsheet comparing twelve different platforms.",
-   "scene": "courses",
+   "id": "c7c5ae3f9b1",
+   "text": "Less prepared than you.",
+   "scene": "stings",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c62e105c0ea",
-   "text": "He spends six weeks preparing to prepare.",
-   "scene": "prepare",
+   "id": "cff2ebf6c9f",
+   "text": "And they just started.",
+   "scene": "stings",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "cff9f772df8",
-   "text": "Then one evening, scrolling, he sees a post from someone he went to school with.",
-   "scene": "scroll",
+   "id": "cfc256c7792",
+   "text": "Their website looks cheap.",
+   "scene": "cheap",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c354f62794f",
-   "text": "A guy who barely passed his exams.",
-   "scene": "scroll",
+   "id": "c0f610c468a",
+   "text": "Their first video is awkward.",
+   "scene": "cheap",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c3d05de6cbf",
-   "text": "A guy he always quietly thought was less clever than him.",
-   "scene": "scroll",
+   "id": "ccea05aa665",
+   "text": "Their first attempt is, honestly, a little embarrassing.",
+   "scene": "cheap",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c2dd9a522c4",
-   "text": "He's launched the exact kind of business our man has been planning for two years.",
-   "scene": "launched",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c87aa01436c",
-   "text": "It's rough.",
-   "scene": "launched",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c3458674980",
-   "text": "The website looks cheap.",
-   "scene": "launched",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c5b0c0fd43a",
-   "text": "The logo is terrible.",
-   "scene": "launched",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.55
-  },
-  {
-   "id": "c4fb818690a",
-   "text": "But he has customers.",
+   "id": "cf0844d4ce3",
+   "text": "But they have customers.",
    "scene": "customers",
    "data": null,
    "acc": null,
@@ -830,8 +875,8 @@
    "gap": 0.22
   },
   {
-   "id": "c71daf2a530",
-   "text": "Real ones.",
+   "id": "c9340173e9e",
+   "text": "They have feedback.",
    "scene": "customers",
    "data": null,
    "acc": null,
@@ -839,8 +884,17 @@
    "gap": 0.22
   },
   {
-   "id": "ca84dd75a16",
-   "text": "And he's learning faster every week.",
+   "id": "cb1f6c1113e",
+   "text": "They have reps.",
+   "scene": "customers",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5b73312a1f",
+   "text": "And every week, they get a little better.",
    "scene": "customers",
    "data": null,
    "acc": null,
@@ -848,99 +902,261 @@
    "gap": 0.55
   },
   {
-   "id": "c37cc220b97",
-   "text": "It hits hard.",
-   "scene": "hits",
+   "id": "c7d2ae9f2d5",
+   "text": "You probably know someone like this.",
+   "scene": "school",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c648650b12e",
-   "text": "That guy wasn't smarter.",
-   "scene": "hits",
+   "id": "c2c114764b5",
+   "text": "Maybe from school.",
+   "scene": "school",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "cde73f2ddfc",
-   "text": "He wasn't more talented.",
-   "scene": "hits",
-   "data": null,
-   "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c302b0446e5",
-   "text": "He wasn't more prepared.",
-   "scene": "hits",
+   "id": "c2d40198158",
+   "text": "Someone you always quietly thought was less clever than you.",
+   "scene": "school",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c31369a645c",
-   "text": "He just started.",
-   "scene": "hits",
+   "id": "c637b3076f1",
+   "text": "And one day you're scrolling, and there they are.",
+   "scene": "scroll",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6569a219d0",
+   "text": "Doing the exact thing you've been planning for two years.",
+   "scene": "scroll",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c9627f443d1",
+   "text": "Not perfectly.",
+   "scene": "scroll",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6e1b042eb2",
+   "text": "Not even well.",
+   "scene": "scroll",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5094ee2aff",
+   "text": "But doing it.",
+   "scene": "scroll",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c56c074fcbf",
-   "text": "And now he's ahead.",
-   "scene": "ahead",
+   "id": "c1cb3344649",
+   "text": "And it hits you in the chest.",
+   "scene": "chest",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "cc807fcc5e8",
-   "text": "Not because he's better.",
-   "scene": "ahead",
+   "id": "c3acdc0e9d2",
+   "text": "Because you know you could do it better.",
+   "scene": "chest",
    "data": null,
    "acc": null,
-   "chap": 4,
-   "gap": 0.22
-  },
-  {
-   "id": "c563dd1fb00",
-   "text": "Because he was braver.",
-   "scene": "ahead",
-   "data": null,
-   "acc": "because he was braver",
    "chap": 4,
    "gap": 0.55
   },
   {
-   "id": "c76e86f5ba7",
-   "text": "Our man closes the app and sits in the dark.",
-   "scene": "dark",
+   "id": "cfba7f768e6",
+   "text": "But could doesn't count.",
+   "scene": "chest",
+   "data": null,
+   "acc": "could doesn't count",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c597057b3b5",
+   "text": "And now they're ahead of you.",
+   "scene": "ahead",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c02b4c94ce3",
+   "text": "Not because they're better.",
+   "scene": "ahead",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c46cb37a701",
+   "text": "Because they're braver.",
+   "scene": "ahead",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cef64c978f6",
+   "text": "And this isn't just a feeling.",
+   "scene": "cadets",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c60d7af068b",
-   "text": "He's been brilliant in theory all year.",
-   "scene": "dark",
+   "id": "c323638a951",
+   "text": "When researchers studied cadets at West Point, during a brutal first summer of training, the academy's own talent score wasn't the best predictor of who made it through.",
+   "scene": "cadets",
    "data": null,
    "acc": null,
    "chap": 4,
    "gap": 0.22
   },
   {
-   "id": "c8c2571dafc",
-   "text": "And a coward in practice.",
-   "scene": "dark",
+   "id": "c36378519f9",
+   "text": "Grit was.",
+   "scene": "cadets",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c794a8cc4d3",
+   "text": "The willingness to keep going when it's hard.",
+   "scene": "cadets",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c938cc51df2",
+   "text": "Talent gets you to the starting line.",
+   "scene": "startline",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ccf2601fd37",
+   "text": "It doesn't move you one step past it.",
+   "scene": "startline",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c057c71c812",
+   "text": "And that first step?",
+   "scene": "steps",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf283d2b254",
+   "text": "It's the worst one.",
+   "scene": "steps",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb0dce48d29",
+   "text": "It's terrifying.",
+   "scene": "steps",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce50a4d20f1",
+   "text": "But the second step is easier.",
+   "scene": "steps",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c2e23306aee",
+   "text": "And by step ten, you're in motion, and the fear barely matters anymore.",
+   "scene": "steps",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c27d7ce5a74",
+   "text": "The problem is, you never get to step two.",
+   "scene": "steptwo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c17ac4b9236",
+   "text": "Because you won't take step one.",
+   "scene": "steptwo",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c956e5fc810",
+   "text": "You're standing at the start line, stretching, checking your shoes, waiting for perfect weather.",
+   "scene": "stretch",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c47b041f123",
+   "text": "And the race already started.",
+   "scene": "race",
    "data": null,
    "acc": null,
    "chap": 4,
@@ -950,193 +1166,337 @@
    "id": "ch5",
    "card": "part",
    "num": 5,
-   "title": "the first step",
+   "title": "how to start before you're ready",
    "len": 0.0
   },
   {
-   "id": "c0a55fc6347",
-   "text": "That night, he finally sees it clearly.",
-   "scene": "sees",
+   "id": "ceacf607e5f",
+   "text": "So here's how you get off the start line.",
+   "scene": "moves",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd27ae9d524",
+   "text": "Four moves.",
+   "scene": "moves",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "c880fdac7fd",
-   "text": "He'd always believed the people who made it had something he didn't.",
-   "scene": "sees",
+   "id": "c194d30aed0",
+   "text": "One.",
+   "scene": "step1",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "ce4e9279f61",
-   "text": "More talent.",
-   "scene": "sees",
+   "id": "c6fb2ccff5d",
+   "text": "Call it what it is.",
+   "scene": "step1",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c9b94fd30c9",
-   "text": "Better luck.",
-   "scene": "sees",
+   "id": "c9acae4a995",
+   "text": "Next time you hear yourself say \"I'm just waiting for the right time\", translate it.",
+   "scene": "step1",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c7fb9264b44",
-   "text": "A cleaner start.",
-   "scene": "sees",
+   "id": "ce18ac82f90",
+   "text": "\"I'm scared.\"",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca50ba36d9a",
+   "text": "Out loud if you have to.",
+   "scene": "step1",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c7a5be28a0a",
+   "text": "Fear loses a lot of its power when it loses its disguise.",
+   "scene": "step1",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "c94833b1177",
-   "text": "But in two thousand seven, the psychologist Angela Duckworth and her colleagues studied cadets at the West Point military academy, during a brutal first summer of training.",
-   "scene": "cadets",
+   "id": "c55691f9051",
+   "text": "Two.",
+   "scene": "step2",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "cc5e155d68c",
-   "text": "The academy had its own score to predict who would make it, built from grades, fitness and leadership.",
-   "scene": "cadets",
+   "id": "c943927392b",
+   "text": "Cut the options.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf877112b07",
+   "text": "No more courses.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cea4ecec708",
+   "text": "No more comparing twelve platforms.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c6b869890fd",
+   "text": "Pick one.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c47ad2cb566",
+   "text": "The simplest one.",
+   "scene": "step2",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1ad6e83161",
+   "text": "And close every other tab.",
+   "scene": "step2",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "ce22dc6ffb3",
-   "text": "What predicted who finished best wasn't that score.",
-   "scene": "grit",
+   "id": "c671e4e22d9",
+   "text": "Three.",
+   "scene": "step3",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c4bd457c251",
-   "text": "It was grit.",
-   "scene": "grit",
+   "id": "cf1687ba3cc",
+   "text": "Take step one today.",
+   "scene": "step3",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c5806600175",
-   "text": "Passion and perseverance.",
-   "scene": "grit",
+   "id": "cd0982fa6e1",
+   "text": "Not this week.",
+   "scene": "step3",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c794a8cc4d3",
-   "text": "The willingness to keep going when it's hard.",
-   "scene": "grit",
+   "id": "c9e1a07e7a3",
+   "text": "Today.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0065a1d136",
+   "text": "Make it small enough that you can't argue with it.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c37d80dabba",
+   "text": "Register the name.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf460370d5d",
+   "text": "Write the first paragraph.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c6336217274",
+   "text": "Send the message.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd7c7050dea",
+   "text": "Most first steps take less than fifteen minutes.",
+   "scene": "step3",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb7c1ff7a1",
+   "text": "You've been avoiding fifteen minutes for a year.",
+   "scene": "step3",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "c938cc51df2",
-   "text": "Talent gets you to the starting line.",
-   "scene": "startline",
+   "id": "c739cf7b62e",
+   "text": "Four.",
+   "scene": "step4",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "cae3ecd273f",
-   "text": "It doesn't take you a single step past it.",
-   "scene": "startline",
+   "id": "c73dc1ab2ef",
+   "text": "Keep going, badly.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca61356b18c",
+   "text": "Your first version will be bad.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cbdc919c586",
+   "text": "Good.",
+   "scene": "step4",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb02ab18880",
+   "text": "Bad and real beats perfect and imaginary, every single time.",
+   "scene": "step4",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "cd624eb6594",
-   "text": "And here's the thing about steps.",
-   "scene": "steps",
+   "id": "cbb54e5ce17",
+   "text": "You don't need more confidence to do any of this.",
+   "scene": "seconds",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c9a2b69373d",
-   "text": "The first one is terrifying.",
-   "scene": "steps",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
-  },
-  {
-   "id": "c6028c71440",
-   "text": "The second is a little easier.",
-   "scene": "steps",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.22
-  },
-  {
-   "id": "c85e7d69cca",
-   "text": "By the tenth, you're in motion, and the fear barely matters anymore.",
-   "scene": "steps",
+   "id": "c92ad36bf15",
+   "text": "You just need to move a few seconds before the fear can talk you out of it.",
+   "scene": "seconds",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.55
   },
   {
-   "id": "c4672d31058",
-   "text": "But you never get to step two if you won't take step one.",
-   "scene": "steps",
-   "data": null,
-   "acc": "step one.",
-   "chap": 5,
-   "gap": 0.55
-  },
-  {
-   "id": "c82a72397b2",
-   "text": "He'd spent the whole year standing at the start line, stretching, checking his shoes, waiting for the perfect weather.",
-   "scene": "race",
-   "data": null,
-   "acc": null,
-   "chap": 5,
-   "gap": 0.55
-  },
-  {
-   "id": "cb96d029108",
-   "text": "The race had started without him.",
-   "scene": "race",
+   "id": "c3ffbf79263",
+   "text": "And here's the thing nobody tells you.",
+   "scene": "courage",
    "data": null,
    "acc": null,
    "chap": 5,
    "gap": 0.22
   },
   {
-   "id": "c6234aa5756",
-   "text": "And it would keep going, with or without him, while he stood there telling himself he'd join in when the time was right.",
-   "scene": "race",
+   "id": "c3aceae4713",
+   "text": "Courage doesn't come first.",
+   "scene": "courage",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1a582bde85",
+   "text": "It comes after.",
+   "scene": "courage",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c587db25413",
+   "text": "You don't start because you're brave.",
+   "scene": "courage",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cab49aab8d6",
+   "text": "You get brave because you started.",
+   "scene": "courage",
    "data": null,
    "acc": null,
    "chap": 5,
@@ -1146,299 +1506,107 @@
    "id": "ch6",
    "card": "part",
    "num": 6,
-   "title": "brave, not ready",
+   "title": "close",
    "len": 0.0
   },
   {
-   "id": "c1e4a0d6a3e",
-   "text": "So he stops waiting to feel ready.",
-   "scene": "moves",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "cd27ae9d524",
-   "text": "Four moves.",
-   "scene": "moves",
+   "id": "c1cb947519c",
+   "text": "So, twenty twenty six is almost over.",
+   "scene": "over",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "list-Step 1.",
-   "card": "list",
-   "title": "Step 1.",
-   "sub": "call it fear",
-   "chap": 6,
-   "len": 1.4
-  },
-  {
-   "id": "cda47111dcb",
-   "text": "First, he calls it what it is.",
-   "scene": "step1",
+   "id": "cb6f6622ef5",
+   "text": "You could have started the business.",
+   "scene": "couldhave",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "cdec415d5e9",
-   "text": "When he hears himself say \"I'm just waiting for the right time\", he translates it.",
-   "scene": "step1",
+   "id": "cbafee65af9",
+   "text": "Had the conversation.",
+   "scene": "couldhave",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "ce18ac82f90",
-   "text": "\"I'm scared.\"",
-   "scene": "step1",
+   "id": "cb459369a7c",
+   "text": "Made the move.",
+   "scene": "couldhave",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "ca2aec1517e",
-   "text": "Naming the fear takes away its disguise.",
-   "scene": "step1",
-   "data": null,
-   "acc": "its disguise",
-   "chap": 6,
-   "gap": 0.55
-  },
-  {
-   "id": "list-Step 2.",
-   "card": "list",
-   "title": "Step 2.",
-   "sub": "cut the options",
-   "chap": 6,
-   "len": 1.4
-  },
-  {
-   "id": "c8c9589f2f7",
-   "text": "Second, he cuts the options.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c2febcc598d",
-   "text": "No more courses, no more comparing twelve platforms.",
-   "scene": "step2",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c4e71a2313b",
-   "text": "He picks one, the simplest one, and deletes the spreadsheet.",
-   "scene": "step2",
+   "id": "c0a71a56e2f",
+   "text": "Taken the risk.",
+   "scene": "couldhave",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "list-Step 3.",
-   "card": "list",
-   "title": "Step 3.",
-   "sub": "take step one today",
-   "chap": 6,
-   "len": 1.4
-  },
-  {
-   "id": "c3909871c55",
-   "text": "Third, he takes step one today.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "cd0982fa6e1",
-   "text": "Not this week.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c9e1a07e7a3",
-   "text": "Today.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c20e39c5f81",
-   "text": "He registers the business name before he goes to bed.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c347d8d79d8",
-   "text": "It takes eleven minutes.",
-   "scene": "step3",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c7a6e8dbab3",
-   "text": "He's been avoiding those eleven minutes for two years.",
-   "scene": "step3",
+   "id": "c9389c58fbe",
+   "text": "But you were too busy being afraid.",
+   "scene": "couldhave",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "list-Step 4.",
-   "card": "list",
-   "title": "Step 4.",
-   "sub": "keep going badly",
-   "chap": 6,
-   "len": 1.4
-  },
-  {
-   "id": "c4e46331064",
-   "text": "And fourth, he keeps going, badly.",
-   "scene": "step4",
+   "id": "c52bd541da0",
+   "text": "That's okay.",
+   "scene": "okay",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "cb16b0c3d53",
-   "text": "The first version will be embarrassing.",
-   "scene": "step4",
+   "id": "c224e14a672",
+   "text": "That's this year.",
+   "scene": "okay",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "cbdc919c586",
-   "text": "Good.",
-   "scene": "step4",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c71302cdac0",
-   "text": "Embarrassing and real beats perfect and imaginary.",
-   "scene": "step4",
+   "id": "c3bf3d41d36",
+   "text": "You can't change it now.",
+   "scene": "okay",
    "data": null,
    "acc": null,
    "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "c96fb8c6efd",
-   "text": "None of these moves need courage he doesn't have.",
-   "scene": "seconds",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c791124c606",
-   "text": "They just need him to act a few seconds before the fear can talk him out of it.",
-   "scene": "seconds",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.55
-  },
-  {
-   "id": "c6b10322174",
-   "text": "Then he picks up the phone and calls his father.",
-   "scene": "call",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c74f0d92f53",
-   "text": "Not the big conversation yet.",
-   "scene": "call",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "c47ce07d120",
-   "text": "Just a call.",
-   "scene": "call",
-   "data": null,
-   "acc": null,
-   "chap": 6,
-   "gap": 0.22
-  },
-  {
-   "id": "cae2f60f1ab",
-   "text": "Step one.",
-   "scene": "call",
-   "data": null,
-   "acc": "step one.",
-   "chap": 6,
-   "gap": 0.55
-  },
-  {
-   "id": "ch7",
-   "card": "part",
-   "num": 7,
-   "title": "next december",
-   "len": 0.0
-  },
-  {
-   "id": "c4857c622b9",
-   "text": "Picture him again, the last week of next December.",
+   "id": "c75751ba3dd",
+   "text": "But imagine it's next December instead.",
    "scene": "nextdec",
    "data": null,
    "acc": null,
-   "chap": 7,
-   "gap": 0.55
+   "chap": 6,
+   "gap": 0.22
   },
   {
-   "id": "cf8cc400c44",
-   "text": "He opens his notes app and writes the new list.",
+   "id": "cfea4cf96d3",
+   "text": "You open your notes and scroll back to the list.",
    "scene": "nextdec",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.55
-  },
-  {
-   "id": "c76bc86be39",
-   "text": "But this time, he scrolls back first.",
-   "scene": "real",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
   },
   {
    "id": "c1654b188a7",
@@ -1446,106 +1614,79 @@
    "scene": "real",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "cf613dd5d20",
-   "text": "Small, but real, with paying customers.",
+   "id": "cd97a31cdab",
+   "text": "Small, maybe.",
    "scene": "real",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "c8d717d3f25",
-   "text": "He's fitter than he's been in years.",
+   "id": "c3fefa8f9c7",
+   "text": "But real, with people actually paying for it.",
+   "scene": "real",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c4d7aab5032",
+   "text": "You're fitter than you've been in years.",
    "scene": "fitter",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "ca8018144b5",
-   "text": "He didn't move cities yet, but he's visited two.",
-   "scene": "travel",
+   "id": "c5ec23468e1",
+   "text": "You finally had that conversation, and it went better than the version in your head ever did.",
+   "scene": "fitter",
    "data": null,
    "acc": null,
-   "chap": 7,
-   "gap": 0.22
-  },
-  {
-   "id": "cb6e253968f",
-   "text": "And he and his father talk every Sunday now.",
-   "scene": "sunday",
-   "data": null,
-   "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "c994168a784",
-   "text": "None of it happened because he suddenly felt ready.",
-   "scene": "before",
+   "id": "c312cb8b681",
+   "text": "None of it happened because you suddenly felt ready.",
+   "scene": "fitter",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "c24759001c3",
-   "text": "It happened because he started before he felt ready.",
-   "scene": "before",
+   "id": "c1226d7ea22",
+   "text": "You never felt ready.",
+   "scene": "anyway",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "c556397383a",
-   "text": "The film was right.",
-   "scene": "film",
+   "id": "c09cf7f26ea",
+   "text": "It happened because you started anyway.",
+   "scene": "anyway",
    "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
-  },
-  {
-   "id": "c533a6e32a4",
-   "text": "You could be brilliant.",
-   "scene": "film",
-   "data": null,
-   "acc": "you could be brilliant",
-   "chap": 7,
+   "acc": "you started anyway",
+   "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "c9a09d7bc28",
-   "text": "But brilliant in theory is worth nothing.",
-   "scene": "theory",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.22
-  },
-  {
-   "id": "cce408280cb",
-   "text": "The world only ever sees what you actually do.",
-   "scene": "theory",
-   "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
-  },
-  {
-   "id": "c95433c270f",
-   "text": "So here's the only question that matters as this year ends.",
+   "id": "cb2e5434fb6",
+   "text": "The only question that matters now is the next one.",
    "scene": "newyear",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.22
   },
   {
@@ -1554,34 +1695,43 @@
    "scene": "newyear",
    "data": null,
    "acc": null,
-   "chap": 7,
+   "chap": 6,
    "gap": 0.55
   },
   {
-   "id": "c089315109e",
-   "text": "Or are you going to stay brilliant in your head, and a coward in real life?",
+   "id": "c05d44bef7b",
+   "text": "Because you could be brilliant.",
    "scene": "final",
    "data": null,
-   "acc": null,
-   "chap": 7,
-   "gap": 0.55
-  },
-  {
-   "id": "ceee3194829",
-   "text": "Write in the comments the one thing you've been \"planning\" all year.",
-   "scene": "end",
-   "data": null,
-   "acc": null,
-   "chap": 8,
+   "acc": "you could be brilliant",
+   "chap": 6,
    "gap": 0.22
   },
   {
-   "id": "c5189932d55",
-   "text": "Then write the first step you'll take before the new year starts.",
-   "scene": "end",
+   "id": "c9312d24a64",
+   "text": "You really could.",
+   "scene": "final",
    "data": null,
    "acc": null,
-   "chap": 8,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c9a09d7bc28",
+   "text": "But brilliant in theory is worth nothing.",
+   "scene": "final",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cc36ea952bc",
+   "text": "The world only sees what you actually do.",
+   "scene": "final",
+   "data": null,
+   "acc": "you actually do",
+   "chap": 6,
    "gap": 0.55
   }
  ]

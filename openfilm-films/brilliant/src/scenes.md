@@ -1,74 +1,98 @@
-# Video 26 "You Could Be Brilliant (But You're a Coward)": scenes for the owner's clips
+# Video 26 "You Could Be Brilliant (But You're a Coward)" v3: scenes for the owner's clips
 
-The script was approved on 2026-12-26. The protagonist is a composite man ("picture a man"). It names 2027, so it has to go out before 31 December:
-if clips are slow, stock fills the gaps rather than letting it slip.
-Times are estimates from the narration (about 147 words a minute); the final times come from the recording (about 9:00 in all).
-Each clip appears once, as one unbroken stretch. A scene's clips fill only its narration. If a scene's clips are shorter than its narration, I'll say so.
-The look is the same as video 24: halftone grade, hard cuts and slow push-ins, rounded corners on a dark ground, "dusk" captions beside the subject.
-Shots with empty space on one side suit the captions best. About **50-60 reels** in all would cover it; "Stock" is fine for any scene.
-No speech clips. Burned-in captions are cropped or cut, so reels without text are best. Footage used in earlier videos can't be used again.
-Reels that need an Instagram login (age-restricted or private) can't be downloaded.
-Made here (no clips needed): the January list graphic (four unticked lines), the jam study bars (24 jams about 3%, 6 jams about 30%), the four step cards.
+Script v3 (Nextcore storytelling, talks to "you") was approved on 2026-12-26. It replaces the earlier 60-scene list: please don't send clips for that one.
+It has to go out before 31 December. Clips by the evening of 28 December; stock fills any scene without one.
+Times are estimates at the slower narration pace (about 140 words a minute); the final times come from the recording (about 9:30 in all).
+Each clip appears once, as one unbroken stretch, and fills only its scene's narration. If a scene's clips run short, I'll say so.
+Look: Nextcore house style (halftone grade, rounded corners, word-by-word captions beside the subject, cuts about 2-4 s).
+Long scenes can take two or three reels. Shots with empty space on one side suit the captions best. "Stock" is fine for any scene.
+No speech clips. Burned-in captions are cropped or cut, so reels without text are best. Footage from earlier videos can't be used again.
+Made here (no clips needed): the four cream chapter cards, the January list, the jam study bars, the four step cards, and the colour cards
+(red "coward.", black "later always becomes never.", white "twelve months later", lavender "braver. not better.").
 
-| # | Chapter | Scene | Pictures that fit | About |
-|---|---|---|---|---|
-| 1 | 1 The list | Black Swan | the Black Swan rehearsal scene: Vincent Cassel and Natalie Portman, as picture only (owner's choice); or a ballet studio, a dancer, a stern director | 12 s |
-| 2 | 1 The list | Late December | a man scrolling the notes on his phone at night, winter, the year ending | 7 s |
-| 3 | 1 The list | The January list | (graphic made here: his list, every line unticked) plus a man reading his phone slowly | 16 s |
-| 4 | 1 The list | Every single week | a man lost in thought, staring out of a window, week after week | 5 s |
-| 5 | 1 The list | Talking about it | friends at a bar or table, him talking big plans | 2 s |
-| 6 | 1 The list | Watching, planning | watching motivational videos, notebooks, plans on a whiteboard, never acting | 7 s |
-| 7 | 1 The list | Same place | the same desk job, same small flat, same body in the mirror, a silent phone | 9 s |
-| 8 | 1 The list | Everyone said so | praise, a teacher or friend patting his back, a gifted kid | 3 s |
-| 9 | 1 The list | Why? | a man alone, looking at himself, a year gone by | 4 s |
-| 10 | 2 Still planning | Working on it | a man saying he's busy, laptop open | 7 s |
-| 11 | 2 Still planning | February: research | researching online, tabs, notes | 3 s |
-| 12 | 2 Still planning | April: gyms | looking at gyms, a gym door he never walks through | 2 s |
-| 13 | 2 Still planning | June: flats | browsing flats in another city, a map, a skyline | 4 s |
-| 14 | 2 Still planning | September: waiting | busy at work, a pile of tasks, waiting for things to settle | 5 s |
-| 15 | 2 Still planning | Always about to start | a montage of preparing, getting set, never going | 3 s |
-| 16 | 2 Still planning | The vision | a man picturing who he could be; a dream version of himself | 12 s |
-| 17 | 2 Still planning | The right time | waiting: a man at a window, counting money, reading, a calendar | 11 s |
-| 18 | 2 Still planning | Later becomes never | a clock ticking, seasons passing, a calendar flipping | 9 s |
-| 19 | 2 Still planning | He carries it | waking up and going to bed with it on his mind, lying awake | 13 s |
-| 20 | 2 Still planning | Burning energy | exhaustion, a man drained by avoiding | 5 s |
-| 21 | 3 Why he won't start | Not laziness | a man frozen, not lazy, stuck | 6 s |
-| 22 | 3 Why he won't start | Fear of finding out | fear in a face, a man afraid to look | 4 s |
-| 23 | 3 Why he won't start | The experiment | 1970s psychology lab, a test paper, two pills or two cups | 20 s |
-| 24 | 3 Why he won't start | The excuse | choosing the wrong one, a ready-made excuse, a shrug | 16 s |
-| 25 | 3 Why he won't start | Brilliant in his head | a man daydreaming, success playing only in his head | 13 s |
-| 26 | 3 Why he won't start | The jam study | (graphic made here: 24 jams about 3%, 6 jams about 30%) plus a shop shelf of jams, shoppers | 14 s |
-| 27 | 3 Why he won't start | More options, less action | too many choices, endless scrolling, a frozen shopper | 4 s |
-| 28 | 4 Getting ready | This is it | a man deciding, a determined look, October | 7 s |
-| 29 | 4 Getting ready | Getting ready | buying online courses, logos, websites, a big spreadsheet | 11 s |
-| 30 | 4 Getting ready | Preparing to prepare | busy work that goes nowhere | 3 s |
-| 31 | 4 Getting ready | The post | scrolling at night, seeing an old schoolmate's post | 13 s |
-| 32 | 4 Getting ready | Rough but real | a scrappy small business, a cheap website, a homemade shop | 10 s |
-| 33 | 4 Getting ready | Real customers | customers buying, a small shop busy, packing orders | 5 s |
-| 34 | 4 Getting ready | He just started | it hits him; another man simply getting on with it | 7 s |
-| 35 | 4 Getting ready | Braver | someone moving ahead in a race, a runner passing | 5 s |
-| 36 | 4 Getting ready | In the dark | a man closing his phone and sitting in the dark | 9 s |
-| 37 | 5 The first step | He sees it | realisation at night, looking up | 11 s |
-| 38 | 5 The first step | West Point | military cadets in training, a brutal summer, drills | 18 s |
-| 39 | 5 The first step | Grit | pushing through when it's hard, mud, effort, refusing to stop | 9 s |
-| 40 | 5 The first step | The starting line | a starting line, a runner in blocks | 7 s |
-| 41 | 5 The first step | Steps | a first step, feet on stairs, climbing, in motion | 17 s |
-| 42 | 5 The first step | The race goes on | a man stretching at the start while the race runs past him | 20 s |
-| 43 | 6 Brave, not ready | Four moves | a man getting up, decisive | 4 s |
-| 44 | 6 Brave, not ready | Step 1: call it fear | (card made here) a man admitting it, honest face | 13 s |
-| 45 | 6 Brave, not ready | Step 2: cut the options | (card made here) deleting, closing tabs, one choice | 9 s |
-| 46 | 6 Brave, not ready | Step 3: step one today | (card made here) typing at night, registering a name, a clock showing a few minutes | 13 s |
-| 47 | 6 Brave, not ready | Step 4: keep going badly | (card made here) a messy first attempt, a man laughing it off, carrying on | 8 s |
-| 48 | 6 Brave, not ready | Before the fear talks | acting fast, a jump, a man moving before he can think | 11 s |
-| 49 | 6 Brave, not ready | Calling his father | a man picking up the phone and calling his dad | 8 s |
-| 50 | 7 Next December | Next December | a man writing a new list, a year later, calmer | 8 s |
-| 51 | 7 Next December | The business is real | a small business running, paying customers | 7 s |
-| 52 | 7 Next December | Fitter | training, running, stronger | 3 s |
-| 53 | 7 Next December | Visiting cities | travel, a train, a new city | 4 s |
-| 54 | 7 Next December | Sunday calls | a father and son talking, laughing on the phone | 4 s |
-| 55 | 7 Next December | Before he felt ready | a man stepping off, jumping in | 7 s |
-| 56 | 7 Next December | The film was right | Black Swan again, or a dancer on stage, brilliant | 3 s |
-| 57 | 7 Next December | What you do | action in the real world, hands at work | 7 s |
-| 58 | 7 Next December | 2027 | New Year's Eve fireworks, a countdown, a calendar turning to 2027 | 8 s |
-| 59 | 7 Next December | Your choice | a man at a crossroads, a closing wide shot | 7 s |
-| 60 | 8 Call to action | Call to action | a calm wide shot (comment prompt over it) | 10 s |
+
+## Intro
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 1 | "You could be brilliant. But you're a coward." | 14 s | The Black Swan scene (Thomas to Nina, "You could be brilliant"), picture only; or a dancer alone in a rehearsal room |
+| 2 | Because the year is ending. | 4 s | Late December: a window at dusk, fairy lights, a calendar on its last page |
+| 3 | All those things you said you'd do. | 8 s | (the January list graphic covers most of it) a phone notes app, a thumb scrolling |
+| 4 | Where are they now? | 7 s | A man staring out of a window, lost in thought |
+| 5 | And here's the hard part. | 8 s | Someone clearly gifted: sketching, playing an instrument, coding fast |
+| 6 | What you were missing was the nerve to start. | 4 s | A figure at the edge of a diving board or a cliff, not jumping |
+| 7 | And that's what this video is about. | 14 s | A slow walk into a new morning; a door opening onto light |
+
+## Part one, why later feels safe
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 8 | Let's be fair to you for a second. | 6 s | A man on a sofa with a laptop, looking busy |
+| 9 | You've been researching. | 8 s | Tabs, YouTube videos, saving posts, notes typed on a phone in bed at 1 a.m. |
+| 10 | It feels like progress. | 7 s | A desk full of notes and plans; a whiteboard covered in ideas |
+| 11 | And you have a perfect explanation for it. | 18 s | Waiting: a man looking at a clock, a calendar, a savings app; an office getting hectic |
+| 12 | There's only now. | 4 s | A clock ticking; a hand turning a calendar page (the black card "later always becomes never." goes in here) |
+| 13 | And while you wait, you're not resting. | 14 s | Waking up heavy in the morning; lying awake at night |
+| 14 | That weight follows you everywhere. | 11 s | Walking to work, an empty gym, friends at a dinner table talking |
+| 15 | Which means you're burning more energy avoiding the work than the w... | 6 s | Exhausted, rubbing his face; a candle burning down |
+| 16 | That business idea you've been "thinking about" for six months? | 10 s | A notebook of a business idea gathering dust |
+| 17 | That conversation you need to have? | 8 s | A phone with an unsent message; two people not speaking |
+| 18 | Later doesn't make things easier. | 4 s | A snowball or a shadow growing; a pile getting bigger |
+
+## Part two, what you're really afraid of
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 19 | So if it's not laziness, and it's not talent, what is it? | 5 s | A man thinking, chin on his hands |
+| 20 | It's fear. | 8 s | Fear: hesitating at a door, a hand trembling |
+| 21 | Because right now, in your head, you could be brilliant. | 11 s | A daydream: someone imagining success; a mirror |
+| 22 | Psychologists have a name for this. | 21 s | An old 1970s psychology lab; two pills or two bottles on a table |
+| 23 | A lot of the unsure people picked the one that would make them worse. | 13 s | Someone picking the wrong option on purpose; a shrug |
+| 24 | That's what "I'm still planning" really is. | 6 s | A man saying "I'm still planning" to friends; a pile of plans |
+| 25 | And all that research you're doing makes it worse, not better. | 18 s | (the jam bars graphic covers most of it) a supermarket shelf of jams |
+| 26 | More options. | 2 s | Too many choices: endless shelves, many browser tabs |
+| 27 | Every extra course, every extra tab, every extra comparison isn't g... | 8 s | Closing a laptop; hiding under a blanket |
+
+## Part three, the people who just start
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 28 | Now here's the part that stings. | 11 s | Someone very ordinary just going for it |
+| 29 | Their website looks cheap. | 7 s | An awkward first video, a cheap-looking website, a clumsy first try |
+| 30 | But they have customers. | 8 s | First customers paying, a small shop opening, people giving feedback |
+| 31 | You probably know someone like this. | 8 s | Old school photos; a classmate |
+| 32 | And one day you're scrolling, and there they are. | 12 s | Scrolling Instagram and stopping on someone's post |
+| 33 | And it hits you in the chest. | 8 s | A man stunned at his phone, jaw tight |
+| 34 | And now they're ahead of you. | 6 s | Someone running ahead in a race (the lavender card "braver. not better." goes in here) |
+| 35 | And this isn't just a feeling. | 19 s | West Point cadets in summer training: running, drills, carrying loads |
+| 36 | Talent gets you to the starting line. | 6 s | Runners at a starting line |
+| 37 | And that first step? | 12 s | A first step onto a ledge or into cold water; walking up stairs |
+| 38 | The problem is, you never get to step two. | 6 s | Feet frozen on the spot |
+| 39 | You're standing at the start line, stretching, checking your shoes,... | 6 s | A runner stretching, tying shoes, looking at the sky |
+| 40 | And the race already started. | 2 s | The race already running past |
+
+## Part four, how to start before you're ready
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 41 | So here's how you get off the start line. | 5 s | Getting up off a sofa; feet stepping forward |
+| 42 | One. | 18 s | (card "step 1, call it fear") a man saying something out loud to himself in a mirror |
+| 43 | Two. | 9 s | (card "step 2") closing browser tabs, deleting apps |
+| 44 | Three. | 19 s | (card "step 3") registering a website, writing a first paragraph, sending a message |
+| 45 | Four. | 9 s | (card "step 4") a messy first attempt that keeps going |
+| 46 | You don't need more confidence to do any of this. | 12 s | Diving into a pool without hesitating |
+| 47 | And here's the thing nobody tells you. | 11 s | Someone climbing, a boxer stepping into the ring |
+
+## Close
+
+| # | narration starts | about | footage idea |
+|---|---|---|---|
+| 48 | So, twenty twenty six is almost over. | 3 s | New Year's Eve: fireworks, the last night of the year |
+| 49 | You could have started the business. | 9 s | Montage of missed chances; someone watching from a window |
+| 50 | That's okay. | 4 s | A man letting go, breathing out |
+| 51 | But imagine it's next December instead. | 7 s | (white card "twelve months later") next December, opening the notes app |
+| 52 | The business is real. | 6 s | A small business that's real: a shop, a customer paying |
+| 53 | You're fitter than you've been in years. | 14 s | Training in a gym, running; a warm talk with a father |
+| 54 | You never felt ready. | 4 s | Someone nervous who starts anyway |
+| 55 | The only question that matters now is the next one. | 8 s | A 2027 calendar or fireworks over a city |
+| 56 | Because you could be brilliant. | 10 s | A man walking into the light; the closing shot |

@@ -1,170 +1,188 @@
-# You Could Be Brilliant (But You're a Coward)
+# You Could Be Brilliant (But You're a Coward) (v3, new style)
 
-Format: 16:9, 1920x1080. Target length: 8:30–9:30, about 1,250 narrated words. NARRATION ONLY: there are no speech clips (owner, 9 Dec). Only the text under the headings is narrated; these header notes are not read.
-Topic: the owner's request (26 Dec): the same topic and a similar script to the Instagram carousel DhYV5gQH0mB by stoicmindset0 (seven slides, read from the owner's screenshots). The post opens with the Black Swan line "You could be brilliant. But you're a coward." and says: the year is ending, look back at January; the plans are still in your head, still "planning", waiting for the perfect moment; cowards have the vision but won't start because they're terrified of finding out they might fail; not doing it is heavier than doing it; the first step is terrifying, by step ten fear doesn't matter; someone less talented just started and is ahead because they're braver; is 2027 going to be different, or brilliant in theory and a coward in practice? Our script keeps that arc and tone, told through a composite man, with research added. It is written fresh, not copied from the post.
-Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). The protagonist is a composite man, always introduced as "picture a man" and never presented as a real case.
-Hook: a new opening, late December, he opens the list he wrote on 1 January and nothing on it is done. It doesn't reuse the bathroom stall, the red light, the 11 p.m. group chat, the 6 a.m. gym bag, the glass lobby, the meeting room, the Sunday night, the self-checkout, the mirror, the 1 a.m./3 a.m. scene, or the voice-in-your-head opening.
-Timing: made to go out at the end of December 2026; the script names 2027.
-Editing (owner, 20 Dec, plus rounded corners from video 22):
-- The "dusk" captions (openfilm-films/_styles/dusk/STYLE.md) with the halftone grade and cuts; rounded corners on a dark ground.
-- The SFX palette (openfilm-films/_styles/sfx/SFX.md).
-- The continuous Kevin MacLeod funk/jazz bed.
-- NO on-screen chapter labels; the chapters appear only as YouTube timestamps.
-- Ch 1 would suit the Black Swan scene the line comes from (Vincent Cassel), as picture only, under the narration.
-One idea: **it isn't talent you're missing, it's courage. "Waiting for the right time" is fear in disguise, and the man who just starts beats the man who's still getting ready.**
-Not used again: Zeigarnik and the when-and-where plans study (video 22), Gilovich's regret research (video 19), Ericsson (videos 9, 10), Gollwitzer (video 7), the Stoics.
-Sources:
-- Black Swan (2010, dir. Darren Aronofsky): the ballet director Thomas Leroy (Vincent Cassel) to Nina: "You could be brilliant. But you're a coward."
-- Steven Berglas & Edward Jones, Journal of Personality and Social Psychology (1978): self-handicapping. People unsure they'd succeed chose a drug they were told would impair their performance before a test, giving themselves an excuse in advance.
-- Sheena Iyengar & Mark Lepper, Journal of Personality and Social Psychology (2000): a tasting table with 24 jams drew more shoppers, but about 3% bought; with 6 jams, about 30% bought. More options, less action.
-- Angela Duckworth et al., Journal of Personality and Social Psychology (2007): at West Point, grit predicted who finished the brutal first summer of training better than the academy's own measure of candidate quality.
-Data points and lists for charts and numbered cards:
-- [DATA] Ch 3, the jam study: 24 jams, about 3% bought; 6 jams, about 30% bought (two bars).
-- [LIST] Ch 1: his January list, every line unticked: start the business, get fit, move cities, have the talk with Dad.
-- [LIST] Ch 6: the four moves. 1 call it fear, 2 cut the options, 3 take step one today, 4 keep going badly.
-Accent lines (amber): "you could be brilliant" / "but you're a coward" / "still planning" / "waiting is fear in disguise" / "step one" / "braver, not better".
-Soft or key words (Bodoni italic): "brilliant", "coward", "someday", "ready", "start", "brave".
+Format: 16:9, 1920x1080. Target length: about 9:00 at the slower narration pace (about 140-150 wpm), about 1,250 narrated words. NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
+Style: the NEXTCORE house style (owner, 26 Dec; STANDING-ORDERS.md). It talks straight to "you", with no "picture a man" protagonist. The hook gives the promise and the twist in the first seconds. Numbered parts appear as on-screen chapter cards (cream with red text). Sentences are short, with fragments in threes and contrast pairs. Research is named lightly, one short mention per part at most. It ends by repeating the hook's line, then a two-part line to finish.
+Topic: the owner's request (26 Dec), the Instagram carousel DhYV5gQH0mB by stoicmindset0 (all seven slides read). It keeps the post's arc: the year is ending and the January plans are still "being planned"; you have the vision but won't start because you're afraid to find out; not doing it is heavier than doing it; the first step is the hardest; someone less talented just started and is ahead because they're braver; "Is 2027 going to be different?". The wording is our own, not copied.
+v2 (the "picture a man" version, approved 26 Dec) is kept as script-v2-picture-a-man.md. The owner asked for this rewrite in the new style the same day.
+Chapter cards (on screen, Nextcore style):
+- intro: no card;
+- "part one, why later feels safe";
+- "part two, what you're really afraid of";
+- "part three, the people who just start";
+- "part four, how to start before you're ready";
+- close: no card.
+Sources (named lightly in the narration):
+- Black Swan (2010, dir. Darren Aronofsky): the line "You could be brilliant. But you're a coward."
+- Berglas & Jones (1978): self-handicapping; unsure people chose a drug they were told would hurt their performance.
+- Iyengar & Lepper (2000): the jam study; 24 jams, about 3% bought; 6 jams, about 30%.
+- Duckworth et al. (2007): grit predicted who finished West Point's first summer better than the academy's own talent score.
+Graphics for OpenFilm:
+- [LIST] Intro: your January list, every line unticked (start the business, get in shape, move cities, have the conversation).
+- [DATA] Part 2: jam study bars (24 jams, about 3%; 6 jams, about 30%).
+- [LIST] Part 4: four moves (1 call it fear, 2 cut the options, 3 take step one today, 4 keep going badly).
+Colour cards (suggested): red "coward."; black tiny "later always becomes never."; white "twelve months later"; lavender huge "braver. / not / better."
+Accent words (red / serif italic): brilliant, coward, later, ready, start, braver.
 
 ---
 
-## Chapter 1: The list
-
-There's a scene in the film Black Swan where a ballet director looks at his most gifted dancer and says something brutal.
+## Intro
 
 "You could be brilliant. But you're a coward."
 
-Now picture a man, the last week of December, scrolling back through the notes on his phone.
+That's a line from the film Black Swan. And if you're honest, it might be the most accurate thing anyone could say about your year.
 
-He finds the list he wrote on the first of January.
+Because the year is ending. So look back at January.
 
-Start the business. Get in shape. Move to a new city. Finally have that conversation with his father.
+All those things you said you'd do. The business. The body. The move. The conversation you've been putting off.
 
-He reads it slowly. Not one line is ticked.
+Where are they now?
 
-It's not that he forgot. He thought about that list every single week. He talked about it with friends. He watched videos about it. He planned it, again and again.
+Still in your head. Still "planning". Still waiting for the perfect moment.
 
-But he never actually did it.
+And here's the hard part. It was never talent you were missing. You've always had enough of that.
 
-Twelve months have passed, and he's standing in exactly the same place. Same job. Same flat. Same body. Same silence with his dad.
+What you were missing was the nerve to start.
 
-He could be brilliant. Everyone always said so.
+And that's what this video is about. Why you keep waiting, what you're actually afraid of, and how to start before you feel ready, so next December looks nothing like this one.
 
-So why is he exactly where he was a year ago?
+## Part one, why later feels safe
 
-## Chapter 2: Still planning
+Let's be fair to you for a second. You haven't been doing nothing.
 
-If you'd asked him at any point this year, he'd have told you he was working on it.
+You've been researching. Comparing. Watching videos. Saving posts. Making notes on your phone at one in the morning.
 
-In February, he was researching the business. In April, he was comparing gyms. In June, he was looking at flats in other cities. In September, he was waiting for things to settle down at work.
+It feels like progress. It looks like progress.
 
-Always busy. Always preparing. Always about to start.
+But it isn't progress. It's preparation that never ends.
 
-He has the vision. That's the painful part. He can see exactly who he could become. He knows exactly what needs to be done.
+And you have a perfect explanation for it. You're waiting for the right time. When you've saved a bit more. When you know a bit more. When things calm down at work.
 
-He just won't make the move.
+But here's the thing about the right time. It doesn't exist.
 
-And he has a perfect explanation. He's waiting for the right time. When he's saved a bit more. When he knows a bit more. When he feels ready.
+There's only now. And later.
 
-But the right time never comes. There's only now, and later. And later has a way of quietly turning into never.
+And later always becomes never.
 
-And the strange thing is, it isn't making his life easier. He carries that list everywhere. He wakes up with it. He goes to bed with it, knowing he avoided it again.
+And while you wait, you're not resting. You're carrying it. Every morning you wake up with that list sitting on your chest. Every night you go to bed knowing you avoided it again.
 
-He's burning more energy avoiding the work than the work would ever take.
+That weight follows you everywhere. To work. To the gym you don't go to. To dinner with friends where you talk about the plan, again.
 
-## Chapter 3: Why he won't start
+Which means you're burning more energy avoiding the work than the work would actually take.
 
-So what's really stopping him? It isn't laziness. And it isn't a lack of talent.
+That business idea you've been "thinking about" for six months? You could have launched it in week one, and been fixing it by now.
 
-It's fear. Not fear of the work. Fear of finding out.
+That conversation you need to have? Every day you don't have it, it gets heavier. Harder. More painful.
 
-In nineteen seventy eight, the psychologists Steven Berglas and Edward Jones ran an experiment. People who weren't sure they'd do well on a test were given a choice of two drugs to take beforehand. One, they were told, would help their performance. The other would make it worse.
+Later doesn't make things easier. It makes them bigger.
 
-Many of the people who felt unsure chose the drug that would make them worse.
+## Part two, what you're really afraid of
 
-Why would anyone do that? Because it gave them an excuse. If they failed, it was the drug, not them. Psychologists call it self-handicapping.
+So if it's not laziness, and it's not talent, what is it?
 
-That's what "I'm still planning" really is. As long as he never truly starts, he never has to find out if he's good enough. He can stay brilliant in his own head.
+It's fear. But not the kind you think.
 
-And all that research? It makes things worse. In the famous jam study, a table with twenty four flavours drew a crowd, but only about three percent bought. With six flavours, about thirty percent did.
+You're not afraid of the work. You're afraid of finding out.
 
-The more options he studies, the less he acts.
+Because right now, in your head, you could be brilliant. And as long as you never really try, nobody can prove you're not. Not even you.
 
-## Chapter 4: Getting ready
+Psychologists have a name for this. Self-handicapping.
 
-In October, he finally decides this is it. He's going to launch the business before the year ends.
+In one classic experiment from the late seventies, people who weren't sure they'd do well on a test were offered a choice of two drugs to take first. One, they were told, would help them. The other would make them worse.
 
-So he gets ready. He buys a course. Then another one. He reads about branding, websites, pricing, logos. He makes a spreadsheet comparing twelve different platforms.
+A lot of the unsure people picked the one that would make them worse.
 
-He spends six weeks preparing to prepare.
+Why? Because now they had an excuse. If they failed, it was the drug. Not them.
 
-Then one evening, scrolling, he sees a post from someone he went to school with. A guy who barely passed his exams. A guy he always quietly thought was less clever than him.
+That's what "I'm still planning" really is. It's your excuse, prepared in advance.
 
-He's launched the exact kind of business our man has been planning for two years. It's rough. The website looks cheap. The logo is terrible.
+And all that research you're doing makes it worse, not better. In the famous jam study, a table with twenty four flavours got lots of attention, but only about three percent of people bought anything. With six flavours, about thirty percent did.
 
-But he has customers. Real ones. And he's learning faster every week.
+More options. Less action.
 
-It hits hard. That guy wasn't smarter. He wasn't more talented. He wasn't more prepared.
+Every extra course, every extra tab, every extra comparison isn't getting you ready.
 
-He just started.
+It's giving you somewhere to hide.
 
-And now he's ahead. Not because he's better. Because he was braver.
+## Part three, the people who just start
 
-Our man closes the app and sits in the dark. He's been brilliant in theory all year. And a coward in practice.
+Now here's the part that stings.
 
-## Chapter 5: The first step
+Somewhere out there is someone dumber than you. Less talented than you. Less prepared than you.
 
-That night, he finally sees it clearly.
+And they just started.
 
-He'd always believed the people who made it had something he didn't. More talent. Better luck. A cleaner start.
+Their website looks cheap. Their first video is awkward. Their first attempt is, honestly, a little embarrassing.
 
-But in two thousand seven, the psychologist Angela Duckworth and her colleagues studied cadets at the West Point military academy, during a brutal first summer of training. The academy had its own score to predict who would make it, built from grades, fitness and leadership.
+But they have customers. They have feedback. They have reps. And every week, they get a little better.
 
-What predicted who finished best wasn't that score. It was grit. Passion and perseverance. The willingness to keep going when it's hard.
+You probably know someone like this. Maybe from school. Someone you always quietly thought was less clever than you.
 
-Talent gets you to the starting line. It doesn't take you a single step past it.
+And one day you're scrolling, and there they are. Doing the exact thing you've been planning for two years. Not perfectly. Not even well. But doing it.
 
-And here's the thing about steps. The first one is terrifying. The second is a little easier. By the tenth, you're in motion, and the fear barely matters anymore.
+And it hits you in the chest. Because you know you could do it better.
 
-But you never get to step two if you won't take step one.
+But could doesn't count.
 
-He'd spent the whole year standing at the start line, stretching, checking his shoes, waiting for the perfect weather.
+And now they're ahead of you.
 
-The race had started without him. And it would keep going, with or without him, while he stood there telling himself he'd join in when the time was right.
+Not because they're better.
 
-## Chapter 6: Brave, not ready
+Because they're braver.
 
-So he stops waiting to feel ready. Four moves.
+And this isn't just a feeling. When researchers studied cadets at West Point, during a brutal first summer of training, the academy's own talent score wasn't the best predictor of who made it through. Grit was. The willingness to keep going when it's hard.
 
-First, he calls it what it is. When he hears himself say "I'm just waiting for the right time", he translates it. "I'm scared." Naming the fear takes away its disguise.
+Talent gets you to the starting line. It doesn't move you one step past it.
 
-Second, he cuts the options. No more courses, no more comparing twelve platforms. He picks one, the simplest one, and deletes the spreadsheet.
+And that first step? It's the worst one. It's terrifying.
 
-Third, he takes step one today. Not this week. Today. He registers the business name before he goes to bed. It takes eleven minutes. He's been avoiding those eleven minutes for two years.
+But the second step is easier. And by step ten, you're in motion, and the fear barely matters anymore.
 
-And fourth, he keeps going, badly. The first version will be embarrassing. Good. Embarrassing and real beats perfect and imaginary.
+The problem is, you never get to step two. Because you won't take step one.
 
-None of these moves need courage he doesn't have. They just need him to act a few seconds before the fear can talk him out of it.
+You're standing at the start line, stretching, checking your shoes, waiting for perfect weather.
 
-Then he picks up the phone and calls his father. Not the big conversation yet. Just a call. Step one.
+And the race already started.
 
-## Chapter 7: Next December
+## Part four, how to start before you're ready
 
-Picture him again, the last week of next December.
+So here's how you get off the start line. Four moves.
 
-He opens his notes app and writes the new list.
+One. Call it what it is. Next time you hear yourself say "I'm just waiting for the right time", translate it. "I'm scared." Out loud if you have to. Fear loses a lot of its power when it loses its disguise.
 
-But this time, he scrolls back first. The business is real. Small, but real, with paying customers. He's fitter than he's been in years. He didn't move cities yet, but he's visited two. And he and his father talk every Sunday now.
+Two. Cut the options. No more courses. No more comparing twelve platforms. Pick one. The simplest one. And close every other tab.
 
-None of it happened because he suddenly felt ready. It happened because he started before he felt ready.
+Three. Take step one today. Not this week. Today. Make it small enough that you can't argue with it. Register the name. Write the first paragraph. Send the message. Most first steps take less than fifteen minutes. You've been avoiding fifteen minutes for a year.
 
-The film was right. You could be brilliant.
+Four. Keep going, badly. Your first version will be bad. Good. Bad and real beats perfect and imaginary, every single time.
 
-But brilliant in theory is worth nothing. The world only ever sees what you actually do.
+You don't need more confidence to do any of this. You just need to move a few seconds before the fear can talk you out of it.
 
-So here's the only question that matters as this year ends. Is twenty twenty seven going to be different?
+And here's the thing nobody tells you. Courage doesn't come first. It comes after. You don't start because you're brave. You get brave because you started.
 
-Or are you going to stay brilliant in your head, and a coward in real life?
+## Close
 
-## Call to action
+So, 2026 is almost over.
 
-Write in the comments the one thing you've been "planning" all year. Then write the first step you'll take before the new year starts.
+You could have started the business. Had the conversation. Made the move. Taken the risk.
+
+But you were too busy being afraid.
+
+That's okay. That's this year. You can't change it now.
+
+But imagine it's next December instead. You open your notes and scroll back to the list.
+
+The business is real. Small, maybe. But real, with people actually paying for it.
+
+You're fitter than you've been in years. You finally had that conversation, and it went better than the version in your head ever did.
+
+None of it happened because you suddenly felt ready. You never felt ready.
+
+It happened because you started anyway.
+
+The only question that matters now is the next one. Is 2027 going to be different?
+
+Because you could be brilliant. You really could.
+
+But brilliant in theory is worth nothing.
+
+The world only sees what you actually do.
