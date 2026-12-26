@@ -81,4 +81,5 @@ Reference: Nextcore, "This Is Boring, But You'll Outlearn Everyone" (channel/ref
 - DROP "picture a man". Scripts talk directly to "you", casual and direct, with a fast hook that gives the promise and a twist in the first seconds.
 - BRING BACK on-screen chapter labels: numbered parts on cream cards with red text ("part one, why …", "part two, how …", "part 3, DO THE THING"). This lifts the 9 Dec no-chapter-labels rule.
 - Cuts: a bit SLOWER than Nextcore (they cut every 1–2 s; aim for about 2–4 s per shot).
-- Video 26 "You Could Be Brilliant" was already in production and keeps its current style.
+- APPROVED by the owner 26 Dec after sample v2 (openfilm-films/_styles/nextcore/sample-v2-720p.mp4): "This is good, from now on make every video in this style." That includes video 26, whose edit had not started yet.
+- NARRATION SPEED: slow it down a bit (owner, 26 Dec). Aim for about 140-150 wpm, slower than video 24's pace and well below Nextcore's 165-170. That puts a 1,250-word script at about 9:00-9:30 with pauses.
