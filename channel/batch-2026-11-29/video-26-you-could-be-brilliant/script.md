@@ -1,156 +1,170 @@
-# You Could Be Brilliant
+# You Could Be Brilliant (But You're a Coward)
 
 Format: 16:9, 1920x1080. Target length: 8:30–9:30, about 1,250 narrated words. NARRATION ONLY: there are no speech clips (owner, 9 Dec). Only the text under the headings is narrated; these header notes are not read.
-Topic: the owner's request (26 Dec), from the Instagram post DhYV5gQH0mB by stoicmindset0, caption "You could be brilliant" (a text-image post; only the caption could be read, not the image text). Same topic: the potential you're sitting on, and what stops you using it.
+Topic: the owner's request (26 Dec): the same topic and a similar script to the Instagram carousel DhYV5gQH0mB by stoicmindset0 (seven slides, read from the owner's screenshots). The post opens with the Black Swan line "You could be brilliant. But you're a coward." and says: the year is ending, look back at January; the plans are still in your head, still "planning", waiting for the perfect moment; cowards have the vision but won't start because they're terrified of finding out they might fail; not doing it is heavier than doing it; the first step is terrifying, by step ten fear doesn't matter; someone less talented just started and is ahead because they're braver; is 2027 going to be different, or brilliant in theory and a coward in practice? Our script keeps that arc and tone, told through a composite man, with research added. It is written fresh, not copied from the post.
 Story structure (channel/SCRIPT-STYLE.md): Hook (ch 1) → Confirmation (ch 2–3) → Failure (ch 4, the halfway point) → Climax (ch 5–6) → Resolution (ch 7). The protagonist is a composite man, always introduced as "picture a man" and never presented as a real case.
-Hook: a new opening, a man finds his old school report in a drawer: "He could be brilliant, if he applied himself." It doesn't reuse the bathroom stall, the red light, the 11 p.m. group chat, the 6 a.m. gym bag, the glass lobby, the meeting room, the Sunday night, the self-checkout, the mirror, the 1 a.m./3 a.m. scene, or the voice-in-your-head opening.
+Hook: a new opening, late December, he opens the list he wrote on 1 January and nothing on it is done. It doesn't reuse the bathroom stall, the red light, the 11 p.m. group chat, the 6 a.m. gym bag, the glass lobby, the meeting room, the Sunday night, the self-checkout, the mirror, the 1 a.m./3 a.m. scene, or the voice-in-your-head opening.
+Timing: made to go out at the end of December 2026; the script names 2027.
 Editing (owner, 20 Dec, plus rounded corners from video 22):
 - The "dusk" captions (openfilm-films/_styles/dusk/STYLE.md) with the halftone grade and cuts; rounded corners on a dark ground.
 - The SFX palette (openfilm-films/_styles/sfx/SFX.md).
 - The continuous Kevin MacLeod funk/jazz bed.
 - NO on-screen chapter labels; the chapters appear only as YouTube timestamps.
-One idea: **"could be brilliant" is a hiding place. Brilliance isn't something you have, it's something you do, every day, out loud, badly at first.**
-Not used again: Ericsson's deliberate practice (videos 9, 10), Csikszentmihalyi, Rosenthal's Pygmalion study (planned for video 15), the Stoics, Jung.
+- Ch 1 would suit the Black Swan scene the line comes from (Vincent Cassel), as picture only, under the narration.
+One idea: **it isn't talent you're missing, it's courage. "Waiting for the right time" is fear in disguise, and the man who just starts beats the man who's still getting ready.**
+Not used again: Zeigarnik and the when-and-where plans study (video 22), Gilovich's regret research (video 19), Ericsson (videos 9, 10), Gollwitzer (video 7), the Stoics.
 Sources:
-- Claudia Mueller & Carol Dweck, "Praise for intelligence can undermine children's motivation and performance", Journal of Personality and Social Psychology (1998): children praised for being smart more often chose easier tasks afterwards and did worse after a failure than children praised for effort. Carol Dweck, Mindset (2006).
-- Gloria Mark, Attention Span (2023): her studies found people's attention on a screen now shifts after about 47 seconds on average.
-- Angela Duckworth et al., "Grit: Perseverance and passion for long-term goals", Journal of Personality and Social Psychology (2007): at West Point, grit predicted who finished the gruelling first summer of training better than the academy's own measure of overall candidate quality.
-- C. Northcote Parkinson, The Economist (1955): "Work expands so as to fill the time available for its completion" (Parkinson's law).
+- Black Swan (2010, dir. Darren Aronofsky): the ballet director Thomas Leroy (Vincent Cassel) to Nina: "You could be brilliant. But you're a coward."
+- Steven Berglas & Edward Jones, Journal of Personality and Social Psychology (1978): self-handicapping. People unsure they'd succeed chose a drug they were told would impair their performance before a test, giving themselves an excuse in advance.
+- Sheena Iyengar & Mark Lepper, Journal of Personality and Social Psychology (2000): a tasting table with 24 jams drew more shoppers, but about 3% bought; with 6 jams, about 30% bought. More options, less action.
+- Angela Duckworth et al., Journal of Personality and Social Psychology (2007): at West Point, grit predicted who finished the brutal first summer of training better than the academy's own measure of candidate quality.
 Data points and lists for charts and numbered cards:
-- [DATA] Ch 3, Mueller & Dweck: praised for being smart vs praised for effort, which group chose the harder task next (simple two-bar comparison, labelled "more" / "fewer", no invented percentages).
-- [DATA] Ch 4, Gloria Mark: a 47-second timer.
-- [LIST] Ch 6: the four things. 1 drop the label, 2 pick one thing, 3 guard your attention, 4 finish it in public.
-Accent lines (amber): "he could be brilliant" / "could is a hiding place" / "smart is a cage" / "brilliance is something you do" / "finish it" / "he is becoming".
-Soft or key words (Bodoni italic): "brilliant", "could", "someday", "talent", "finish", "becoming".
+- [DATA] Ch 3, the jam study: 24 jams, about 3% bought; 6 jams, about 30% bought (two bars).
+- [LIST] Ch 1: his January list, every line unticked: start the business, get fit, move cities, have the talk with Dad.
+- [LIST] Ch 6: the four moves. 1 call it fear, 2 cut the options, 3 take step one today, 4 keep going badly.
+Accent lines (amber): "you could be brilliant" / "but you're a coward" / "still planning" / "waiting is fear in disguise" / "step one" / "braver, not better".
+Soft or key words (Bodoni italic): "brilliant", "coward", "someday", "ready", "start", "brave".
 
 ---
 
-## Chapter 1: The report
+## Chapter 1: The list
 
-Picture a man clearing out a drawer at his parents' house.
+There's a scene in the film Black Swan where a ballet director looks at his most gifted dancer and says something brutal.
 
-Under old phone chargers and birthday cards, he finds a folded piece of paper. His school report from when he was fourteen.
+"You could be brilliant. But you're a coward."
 
-He almost throws it away. Then he reads the teacher's comment at the bottom.
+Now picture a man, the last week of December, scrolling back through the notes on his phone.
 
-"He could be brilliant, if he applied himself."
+He finds the list he wrote on the first of January.
 
-He's twenty nine now.
+Start the business. Get in shape. Move to a new city. Finally have that conversation with his father.
 
-He has a job he's fine at. A laptop full of half-finished ideas. A business plan he wrote three years ago. A guitar in the corner with dust on the strings. A gym membership he hasn't used since spring.
+He reads it slowly. Not one line is ticked.
 
-Fifteen years later, the sentence is still true. He could be brilliant.
+It's not that he forgot. He thought about that list every single week. He talked about it with friends. He watched videos about it. He planned it, again and again.
 
-He just never is.
+But he never actually did it.
 
-So why do so many capable men spend their whole lives as could-be? And what does it take to finally become the thing you could have been?
+Twelve months have passed, and he's standing in exactly the same place. Same job. Same flat. Same body. Same silence with his dad.
 
-## Chapter 2: The smart kid
+He could be brilliant. Everyone always said so.
 
-Growing up, things came easily to him.
+So why is he exactly where he was a year ago?
 
-He was the one who finished the test first. The one teachers called gifted. The one his family pointed at and said, "This one's going places."
+## Chapter 2: Still planning
 
-He barely studied, and still got good marks. Everyone told him he was smart. And he believed them.
+If you'd asked him at any point this year, he'd have told you he was working on it.
 
-But something strange happened when things got hard.
+In February, he was researching the business. In April, he was comparing gyms. In June, he was looking at flats in other cities. In September, he was waiting for things to settle down at work.
 
-The first time he failed a maths exam at sixteen, he didn't study harder. He decided maths just wasn't his thing. When the guitar got difficult, he moved on to drawing. When drawing got difficult, he moved on to something else.
+Always busy. Always preparing. Always about to start.
 
-He never stayed long enough to struggle. And because he was always starting something new, it looked like curiosity. It looked like he had a lot of interests. Nobody, including him, called it what it really was. Running.
+He has the vision. That's the painful part. He can see exactly who he could become. He knows exactly what needs to be done.
 
-Because if he struggled, people might see that he wasn't so brilliant after all. And then what would he be?
+He just won't make the move.
 
-So he quit before anything could prove it. And he kept the one thing he cared about most. The label. Smart. Gifted. Could be brilliant.
+And he has a perfect explanation. He's waiting for the right time. When he's saved a bit more. When he knows a bit more. When he feels ready.
 
-He didn't realise it then. But that label had become a cage.
+But the right time never comes. There's only now, and later. And later has a way of quietly turning into never.
 
-## Chapter 3: The praise trap
+And the strange thing is, it isn't making his life easier. He carries that list everywhere. He wakes up with it. He goes to bed with it, knowing he avoided it again.
 
-In nineteen ninety eight, two psychologists at Columbia University, Claudia Mueller and Carol Dweck, ran a series of experiments with children.
+He's burning more energy avoiding the work than the work would ever take.
 
-The children solved some puzzles. Then some were praised for their intelligence. "You must be smart at this." Others were praised for their effort. "You must have worked hard."
+## Chapter 3: Why he won't start
 
-Then the children were offered a choice. An easier task they'd look good at, or a harder one they could learn from.
+So what's really stopping him? It isn't laziness. And it isn't a lack of talent.
 
-The children praised for being smart more often chose the easy one. And after a round of really difficult puzzles, they did worse than before. Failing felt like proof they weren't smart after all.
+It's fear. Not fear of the work. Fear of finding out.
 
-The children praised for effort were more likely to pick the challenge. Failure was just part of the work.
+In nineteen seventy eight, the psychologists Steven Berglas and Edward Jones ran an experiment. People who weren't sure they'd do well on a test were given a choice of two drugs to take beforehand. One, they were told, would help their performance. The other would make it worse.
 
-That's our man. Praised for being clever his whole life, he learned to protect the image instead of growing.
+Many of the people who felt unsure chose the drug that would make them worse.
 
-Being called smart didn't make him brilliant. It made him scared to try.
+Why would anyone do that? Because it gave them an excuse. If they failed, it was the drug, not them. Psychologists call it self-handicapping.
 
-## Chapter 4: Could is a hiding place
+That's what "I'm still planning" really is. As long as he never truly starts, he never has to find out if he's good enough. He can stay brilliant in his own head.
 
-So at twenty nine, holding that report, he decides. This time, he'll prove it.
+And all that research? It makes things worse. In the famous jam study, a table with twenty four flavours drew a crowd, but only about three percent bought. With six flavours, about thirty percent did.
 
-He's going to start the business. Learn to code. Write the book. All of it, this year.
+The more options he studies, the less he acts.
 
-The first two weeks are electric. He watches tutorials until two in the morning. He tells everyone his plans.
+## Chapter 4: Getting ready
 
-Then the coding gets hard. He hits a bug he can't solve for three days. And the old feeling comes back. Maybe this just isn't my thing.
+In October, he finally decides this is it. He's going to launch the business before the year ends.
 
-He opens his phone for a break. Just for a minute.
+So he gets ready. He buys a course. Then another one. He reads about branding, websites, pricing, logos. He makes a spreadsheet comparing twelve different platforms.
 
-The researcher Gloria Mark has measured how long people focus on a screen before switching. The average is now about forty seven seconds.
+He spends six weeks preparing to prepare.
 
-That's his life now. Forty seven seconds of trying, then a notification. A video. Something easier.
+Then one evening, scrolling, he sees a post from someone he went to school with. A guy who barely passed his exams. A guy he always quietly thought was less clever than him.
 
-He tells himself he's just recharging. That he'll go back when he feels inspired again. But every evening ends the same way, on the sofa, phone in hand, the laptop closed on the table.
+He's launched the exact kind of business our man has been planning for two years. It's rough. The website looks cheap. The logo is terrible.
 
-By March, the business plan is back in the drawer, next to the report.
+But he has customers. Real ones. And he's learning faster every week.
 
-And here's the hard truth he can't see yet. As long as he never fully tries, he never has to find out. He can stay a could-be forever. Could is a hiding place. Comfortable. Safe. And empty.
+It hits hard. That guy wasn't smarter. He wasn't more talented. He wasn't more prepared.
 
-## Chapter 5: What brilliant really is
+He just started.
 
-Then he comes across a study from the West Point military academy in America.
+And now he's ahead. Not because he's better. Because he was braver.
 
-Every summer, new cadets go through a brutal seven weeks of training. And every year, some quit. The academy had its own carefully built score to predict who would make it. Grades, fitness, leadership.
+Our man closes the app and sits in the dark. He's been brilliant in theory all year. And a coward in practice.
 
-The psychologist Angela Duckworth and her colleagues tried something else. They measured grit. Passion and perseverance for long-term goals. The willingness to keep going when it's hard and boring.
+## Chapter 5: The first step
 
-And grit predicted who finished better than the academy's own score.
+That night, he finally sees it clearly.
 
-Talent got people in the door. What kept them there was staying.
+He'd always believed the people who made it had something he didn't. More talent. Better luck. A cleaner start.
 
-That's when it lands. He'd always thought brilliance was something you had. Something you were born with, waiting to be discovered.
+But in two thousand seven, the psychologist Angela Duckworth and her colleagues studied cadets at the West Point military academy, during a brutal first summer of training. The academy had its own score to predict who would make it, built from grades, fitness and leadership.
 
-But brilliance isn't something you have. It's something you do. Over and over. Especially on the days when it's hard and nobody's clapping.
+What predicted who finished best wasn't that score. It was grit. Passion and perseverance. The willingness to keep going when it's hard.
 
-He was never short on talent. He was short on staying. And every time he'd quit to protect the label, he'd thrown away the only thing that could have made it true.
+Talent gets you to the starting line. It doesn't take you a single step past it.
 
-## Chapter 6: Becoming brilliant
+And here's the thing about steps. The first one is terrifying. The second is a little easier. By the tenth, you're in motion, and the fear barely matters anymore.
 
-So he changes the plan. Four things.
+But you never get to step two if you won't take step one.
 
-First, he drops the label. He stops trying to look smart. When he gets something wrong, he says, "Good, now I know." He praises himself for effort, the way those children in the study were praised.
+He'd spent the whole year standing at the start line, stretching, checking his shoes, waiting for the perfect weather.
 
-Second, he picks one thing. Not the business, the book and the code. Just the code. One thing, for one year. When the urge comes to jump to something shinier, he writes the idea down and goes back to work.
+The race had started without him. And it would keep going, with or without him, while he stood there telling himself he'd join in when the time was right.
 
-Third, he guards his attention. The phone goes in another room for his first hour of work. One task, one tab. Forty seven seconds becomes forty seven minutes.
+## Chapter 6: Brave, not ready
 
-And fourth, he finishes things, in public. A historian named Northcote Parkinson once wrote that work expands to fill the time available. So he gives every project a deadline and tells a friend. A finished, imperfect app is worth more than a perfect one that lives in a drawer.
+So he stops waiting to feel ready. Four moves.
 
-## Chapter 7: A year later
+First, he calls it what it is. When he hears himself say "I'm just waiting for the right time", he translates it. "I'm scared." Naming the fear takes away its disguise.
 
-A year later, he's back at his parents' house.
+Second, he cuts the options. No more courses, no more comparing twelve platforms. He picks one, the simplest one, and deletes the spreadsheet.
 
-He doesn't feel like a genius. Most days, coding is still hard. He still gets stuck. But he's built three small apps. One of them has a few hundred users. And he's been offered a junior developer job that pays more than his old one.
+Third, he takes step one today. Not this week. Today. He registers the business name before he goes to bed. It takes eleven minutes. He's been avoiding those eleven minutes for two years.
 
-He opens the drawer and finds the report again.
+And fourth, he keeps going, badly. The first version will be embarrassing. Good. Embarrassing and real beats perfect and imaginary.
 
-"He could be brilliant, if he applied himself."
+None of these moves need courage he doesn't have. They just need him to act a few seconds before the fear can talk him out of it.
 
-He takes a pen, crosses out "could be," and writes above it. "Is becoming."
+Then he picks up the phone and calls his father. Not the big conversation yet. Just a call. Step one.
 
-He used to think "could be brilliant" was a compliment. Now he knows it was a warning.
+## Chapter 7: Next December
 
-Brilliance was never something he was waiting to find inside himself. It was something he had to build, one hard, boring, unfinished day at a time.
+Picture him again, the last week of next December.
 
-You could be brilliant too. The only question is what you'll do today.
+He opens his notes app and writes the new list.
+
+But this time, he scrolls back first. The business is real. Small, but real, with paying customers. He's fitter than he's been in years. He didn't move cities yet, but he's visited two. And he and his father talk every Sunday now.
+
+None of it happened because he suddenly felt ready. It happened because he started before he felt ready.
+
+The film was right. You could be brilliant.
+
+But brilliant in theory is worth nothing. The world only ever sees what you actually do.
+
+So here's the only question that matters as this year ends. Is twenty twenty seven going to be different?
+
+Or are you going to stay brilliant in your head, and a coward in real life?
 
 ## Call to action
 
-Write in the comments the one thing you could be brilliant at. And the one thing you'll do this week to stop hiding behind "could."
+Write in the comments the one thing you've been "planning" all year. Then write the first step you'll take before the new year starts.
