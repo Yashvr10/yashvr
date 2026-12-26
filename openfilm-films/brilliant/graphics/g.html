@@ -1,0 +1,100 @@
+<!doctype html>
+<!-- Video 26 data graphics (clean 3D-look objects on a warm studio floor, caption-font labels; halftone-style palette).
+     g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IT;src:url(fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IB;src:url(fonts/Inter-Bold.otf)}
+@font-face{font-family:BI;src:url(fonts/BodoniModa-Italic.ttf)}
+.l.it{font-family:BI;letter-spacing:0;font-weight:400}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+canvas{position:absolute;left:0;top:0}
+.l{position:absolute;font-family:IT;letter-spacing:-0.03em;line-height:.95;color:#111;white-space:nowrap;transform:translate(-50%,-50%)}
+.s{font-family:IB;font-size:40px}
+</style></head><body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const G = new URLSearchParams(location.search).get("g");
+const W = 1920, H = 1080;
+const R = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
+const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lab = [];
+function label(html, cls = "") { const d = document.createElement("div"); d.className = "l " + cls; d.innerHTML = html; document.body.appendChild(d); lab.push(d); return d; }
+function place(d, v, size, op) { C.updateMatrixWorld(); const p = v.clone().project(C); d.style.left = (p.x + 1) / 2 * W + "px"; d.style.top = (1 - p.y) / 2 * H + "px"; if (size) d.style.fontSize = size + "px"; d.style.opacity = op; }
+function studio(bg, floorCol) {                                   // seamless light-grey studio floor with soft shadows
+  S.background = new THREE.Color(bg); S.fog = new THREE.Fog(bg, 18, 40);
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({color: floorCol, roughness: .9}));
+  f.rotation.x = -Math.PI / 2; f.receiveShadow = true; S.add(f);
+  S.add(new THREE.HemisphereLight(0xffffff, 0x8a8a8a, 1.2));
+  const d = new THREE.DirectionalLight(0xffffff, 2.2); d.position.set(-5, 12, 8); d.castShadow = true;
+  d.shadow.mapSize.set(2048, 2048); Object.assign(d.shadow.camera, {left: -12, right: 12, top: 12, bottom: -12}); d.shadow.radius = 6; S.add(d);
+  return f;
+}
+function box(w, h, d, col, r = 0.12) {                             // rounded glossy block, pivot at its base
+  const g = new THREE.BoxGeometry(w, h, d, 6, 6, 6), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {                               // round the edges: push vertices toward a rounded box
+    v.fromBufferAttribute(p, i); const hx = w / 2 - r, hy = h / 2 - r, hz = d / 2 - r;
+    const c = new THREE.Vector3(clamp(v.x, -hx, hx), clamp(v.y, -hy, hy), clamp(v.z, -hz, hz));
+    const n = v.clone().sub(c); if (n.length() > 0) { n.setLength(r); v.copy(c.add(n)); } p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); g.translate(0, h / 2, 0);
+  const m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({color: col, roughness: .25, clearcoat: 1, clearcoatRoughness: .15}));
+  m.castShadow = m.receiveShadow = true; return m;
+}
+let draw;
+// ---------- bar charts: two bars growing, numbers / names under them ----------
+function bars(spec) {
+  studio(0xece6df, 0xe2dbd3);
+  const bw = spec.w || 2.4, gap = spec.gap || 4.2, cz = spec.z || 21;
+  C.position.set(0, 5, cz); C.lookAt(0, 2.6, 0);
+  const B = spec.bars.map((b, i) => { const m = box(bw, 1, bw, b.col); m.position.x = (i - (spec.bars.length - 1) / 2) * gap; S.add(m);
+    return {m, b, top: label(b.top), name: label(b.name, "s")}; });
+  const title = label(spec.title); title.style.color = "#111";
+  let line = null, lineLab = null;
+  if (spec.line) { const L = spec.bars.length * gap + 0.6;
+    line = new THREE.Mesh(new THREE.BoxGeometry(L, 0.1, 0.1), new THREE.MeshStandardMaterial({color: 0x111111, roughness: .5}));
+    line.geometry.translate(L / 2, 0, 0); line.position.set(-L / 2, spec.line.h, bw / 2 + 0.1); S.add(line);
+    lineLab = label(spec.line.text, "s"); lineLab.style.color = "#111"; }
+  draw = t => {
+    C.position.set(0.6 * Math.sin(t * 0.25), 5 + 0.06 * t, cz - 0.45 * t); C.lookAt(0, 2.6, 0);
+    const st = spec.step || 0.35;
+    B.forEach(({m, b, top, name}, i) => {
+      const g = ease((t - 0.25 - i * st) / 1.3), h = Math.max(0.02, b.h * g);
+      m.scale.y = h; place(top, new THREE.Vector3(m.position.x, h + 0.95, 0), spec.topSize || 84, clamp((t - 0.6 - i * st) * 3));
+      place(name, new THREE.Vector3(m.position.x, 0.05, bw / 2 + 1.4), spec.nameSize || 0, clamp((t - 0.2 - i * st) * 3));
+    });
+    if (line) { const g = ease((t - spec.line.at) / 0.6); line.scale.x = Math.max(0.001, g); place(lineLab, new THREE.Vector3(spec.line.lx, spec.line.h + 1.5, 0), 0, clamp((t - spec.line.at - 0.3) * 3)); }
+    title.style.left = "960px"; title.style.top = "120px"; title.style.fontSize = "64px"; title.style.opacity = clamp(t * 4);
+    
+  };
+}
+
+// ---------- his January list: a note card standing on the floor, four lines, every box empty ----------
+function january() {
+  studio(0xece6df, 0xe2dbd3);
+  const card = box(7.6, 5.6, 0.22, 0xfbf6f0, 0.18); card.position.set(0, 0.3, 0); card.rotation.x = -0.06; S.add(card);
+  const stand = box(7.8, 0.3, 1.2, 0x2b2b2e, 0.1); S.add(stand);
+  const head = label("1 January", "it"); head.style.color = "#111";
+  const items = ["start the business", "get in shape", "move to a new city", "talk to Dad"];
+  const L = items.map(t => { const d = label('<span style="display:inline-block;width:.62em;height:.62em;border:5px solid #111;border-radius:6px;margin-right:.45em;vertical-align:-.04em"></span>' + t); d.style.color = "#111"; d.style.transform = "translate(0,-50%)"; return d; });
+  const none = label("not one ticked", "it"); none.style.color = "#c2421f";
+  draw = t => {
+    C.position.set(0.4 * Math.sin(t * 0.25), 3.6 + 0.04 * t, 17.5 - 0.35 * t); C.lookAt(0, 3.0, 0);
+    place(head, new THREE.Vector3(0, 5.05, 0.2), 86, clamp((t - 0.2) * 3));
+    L.forEach((d, i) => place(d, new THREE.Vector3(-3.1, 4.0 - i * 0.95, 0.2), 54, clamp((t - 0.6 - i * 0.55) * 3)));
+    place(none, new THREE.Vector3(1.6, 0.55, 0.3), 76, clamp((t - 3.6) * 3));
+  };
+}
+if (G === "january") january();
+if (G === "jam") bars({title: "how many shoppers bought jam", bars: [
+  {h: 0.45, col: 0xcfc9c2, top: "3%", name: "24 jams"},
+  {h: 4.4, col: 0xeaa664, top: "30%", name: "6 jams"}], gap: 6.0, w: 2.6, step: 0.9, nameSize: 48, topSize: 96, z: 22});
+window.setT = t => { draw(t); R.render(S, C); return true; };
+window.ready = true;
+</script></body></html>
