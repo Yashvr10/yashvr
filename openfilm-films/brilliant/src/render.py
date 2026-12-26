@@ -1,10 +1,11 @@
 # Renders video 26 "You Could Be Brilliant (But You're a Coward)" from src/plan.json.
-# Look: halftone grade (_styles/halftone), picture inset with rounded corners, hard cuts and push-ins; captions in the "dusk" style
-# (_styles/dusk/STYLE.md, dusk.py); sound effects per _styles/sfx/SFX.md (sfx.py); continuous MacLeod bed ~20 dB under the voice.
+# Look: the Nextcore house style (_styles/nextcore/STYLE.md, nextcore.py; owner 2026-12-26): halftone grade, picture inset with rounded
+# corners, Nextcore captions and colour cards, numbered cream chapter cards; sound effects per _styles/sfx/SFX.md (sfx.py);
+# continuous MacLeod bed ~20 dB under the voice.
 #   python3 src/render.py RAW_DIR [steps]   steps: clips cards subs audio video (default: all, in order)
 # clips : clip stretches (_clips26/src/clips.py export) -> .render/clips/<k>-b.mp4; graphics -> .render/clips/g-<id>.mp4
-# cards : the four step cards, dusk style (Bodoni italic "step n." over an amber Inter Display line) -> card-*.mp4
-# subs  : .render/subs.ass (dusk.ass): phrases build word by word, left-anchored on the free side of each shot
+# cards : chapter cards (cream, red "part one, the list") and the four step cards (red, white) -> card-*.mp4
+# subs  : .render/subs.ass (nextcore.ass): phrases build word by word beside the subject; big stacked accent lines
 # audio : .render/mix.wav: narration, bed, sound effects; -15 LUFS
 # video : .render/master.mp4: halftone dot screen over the picture, the picture inset with rounded corners on a dark ground
 #         (owner, 2026-12-21), then the captions (crisp, no blur); no flashes
@@ -15,8 +16,8 @@ UPTO = float(os.environ.get("UPTO", "0"))
 P = json.load(open("src/plan.json")); END = P["end"]; FPS = P["fps"]
 R = ".render"; C = f"{R}/clips"; os.makedirs(C, exist_ok=True)
 CL = os.path.abspath("../_clips26/src/clips.py")
-STY = os.path.abspath("../_styles"); sys.path.insert(0, f"{STY}/dusk"); sys.path.insert(0, f"{STY}/sfx")
-import dusk, sfx
+STY = os.path.abspath("../_styles"); sys.path.insert(0, f"{STY}/dusk"); sys.path.insert(0, f"{STY}/sfx"); sys.path.insert(0, f"{STY}/nextcore")
+import dusk, sfx, nextcore
 FONTS = f"{STY}/dusk/fonts"
 KEYS = ["brilliant", "coward", "someday", "ready", "start", "brave"]
 def sh(*a, **k): return subprocess.run(list(a), check=True, **k)
@@ -32,20 +33,13 @@ if "clips" in STEPS:
 # ---------------------------------------------------------------- cards
 def card_name(t): return "card-" + re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 if "cards" in STEPS:
-    from PIL import Image, ImageDraw, ImageFont
-    Se = ImageFont.truetype(f"{FONTS}/BodoniModa-Italic.ttf", 150); Sa = ImageFont.truetype(f"{FONTS}/InterDisplay-Bold.otf", 78)
-    for i in [i for i in P["items"] if i["kind"] == "list"]:
-        im = Image.new("RGB", (1920, 1080), (14, 12, 11)); d = ImageDraw.Draw(im)
-        d.text((960, 500), i["title"].lower(), font=Se, fill=(251, 246, 244), anchor="ms")
-        # the sub line in the sunset amber gradient (#FACC88 at the top -> #EAA664 at the bottom)
-        m = Image.new("L", (1920, 1080), 0); ImageDraw.Draw(m).text((960, 620), i["sub"].lower(), font=Sa, fill=255, anchor="ms")
-        gr = np.zeros((1080, 1920, 3), np.uint8); top, bot = np.array([250, 204, 136]), np.array([234, 166, 100])
-        y0, y1 = 560, 640; f = np.clip((np.arange(1080) - y0) / (y1 - y0), 0, 1)[:, None]
-        gr[:] = (top * (1 - f) + bot * f).astype(np.uint8)[:, None, :]
-        im.paste(Image.fromarray(gr), (0, 0), m)
-        png = f"{C}/{card_name(i['title'])}.png"; im.save(png)
-        sh("ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", str(i["len"] + 0.1), "-i", png, "-vf", "format=yuv420p",
-           "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-tune", "stillimage", f"{C}/{card_name(i['title'])}.mp4")
+    for p in [p for p in pics if "card" in p]:
+        png = f"{C}/{card_name(p['card'])}.png"
+        if p["card"].startswith("part-"):
+            num = int(p["card"].split("-")[1]); nextcore.card_png(png, "part", *nextcore.part_title(num, p["title"]))
+        else: nextcore.card_png(png, "step", f"step {p['card'].split('-')[1]},", p["sub"].lower())
+        sh("ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", str(p["len"] + 0.1), "-i", png, "-vf", "format=yuv420p",
+           "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-tune", "stillimage", f"{C}/{card_name(p['card'])}.mp4")
     print("cards done")
 # ---------------------------------------------------------------- subtitles
 def lines():
@@ -54,14 +48,14 @@ def lines():
 if "subs" in STEPS:
     sides = []
     for n, p in enumerate(pics):
-        if "clip" not in p: sides.append((p["at"], p["at"] + p["len"], "C")); continue
+        if "clip" not in p or not os.path.exists(f"{C}/{p['clip']}-b.mp4"): sides.append((p["at"], p["at"] + p["len"], "C")); continue
         png = f"{R}/side-{n}.png"
         sh("ffmpeg", "-v", "error", "-y", "-ss", f"{p.get('off', 0) + p['len'] / 2:.3f}", "-i", f"{C}/{p['clip']}-b.mp4", "-frames:v", "1", png)
         sides.append((p["at"], p["at"] + p["len"], dusk.free_side(png)))
     json.dump(sides, open(f"{R}/sides.json", "w"))
     spot = lambda t: next((s for a, b, s in sides if a <= t < b), "C")
-    holes = [(g["at"] - 0.05, g["at"] + g["len"]) for g in P["items"] if g["kind"] in ("graphic", "list")]
-    open(f"{R}/subs.ass", "w").write(dusk.ass(lines(), spot, 0.0, holes, KEYS)); print("subs done")
+    holes = [(g["at"] - 0.05, g["at"] + g["len"]) for g in P["items"] if g["kind"] in ("graphic", "list", "part")]
+    open(f"{R}/subs.ass", "w").write(nextcore.ass(lines(), spot, holes, KEYS)); print("subs done")
 # ---------------------------------------------------------------- audio
 SR = 48000
 def decode(f, a=None, b=None):
@@ -172,7 +166,7 @@ if "video" in STEPS:
     graph = ";".join(pre + fl) + ";" + "".join(parts) + f"concat=n={len(parts)}:v=1:a=0,format=gbrp[vg];[{len(ins)}:v]format=gbrp,fps=30[ht];" \
             f"[vg][ht]blend=all_mode=multiply:all_opacity=0.10:shortest=1,format=yuv420p,scale={RW}:{RH}:flags=lanczos," \
             f"pad=1920:1080:{(1920 - RW) // 2}:{(1080 - RH) // 2}:color=0x0b0b0c[pp];[{len(ins) + 2}:v]format=rgba[mk];[pp][mk]overlay=0:0:format=auto," \
-            f"format=yuv420p,subtitles={R}/subs.ass:fontsdir={FONTS}[v]"
+            f"format=yuv420p,subtitles={R}/subs.ass[v]"
     open(f"{R}/graph.txt", "w").write(graph)
     args = ["ffmpeg", "-v", "error", "-y"]
     for f in ins: args += ["-i", f]

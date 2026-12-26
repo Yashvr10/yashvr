@@ -1,0 +1,2694 @@
+{
+"fps": 30,
+"end": 553.904,
+"items": [
+{
+"kind": "line",
+"id": "ce4872d8380",
+"text": "There's a scene in the film Black Swan where a ballet director looks at his most gifted dancer and says something brutal.",
+"scene": "swan",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 7.296
+},
+{
+"kind": "line",
+"id": "c41dca420de",
+"text": "\"You could be brilliant. But you're a coward.\"",
+"scene": "swan",
+"acc": "you could be brilliant",
+"data": null,
+"chap": 1,
+"at": 8.346,
+"len": 3.168
+},
+{
+"kind": "part",
+"num": 1,
+"title": "the list",
+"at": 12.264,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c27404f4273",
+"text": "Now picture a man, the last week of December, scrolling back through the notes on his phone.",
+"scene": "phone",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 14.414,
+"len": 5.52
+},
+{
+"kind": "line",
+"id": "c2e33c06c21",
+"text": "He finds the list he wrote on the first of January.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 20.484,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c86bc7bde10",
+"text": "Start the business.",
+"scene": "list",
+"acc": null,
+"data": "january",
+"chap": 1,
+"at": 24.202,
+"len": 1.44
+},
+{
+"kind": "line",
+"id": "c389c03e990",
+"text": "Get in shape.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 25.862,
+"len": 1.2
+},
+{
+"kind": "line",
+"id": "cfccf07125e",
+"text": "Move to a new city.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 27.282,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cc54d2c6158",
+"text": "Finally have that conversation with his father.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 29.518,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "ccaa07cc3a5",
+"text": "He reads it slowly.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 33.404,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "cdc4f981f64",
+"text": "Not one line is ticked.",
+"scene": "list",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 35.544,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "cbf2989a52d",
+"text": "It's not that he forgot.",
+"scene": "thought",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 38.374,
+"len": 1.584
+},
+{
+"kind": "line",
+"id": "c1e0e075f9f",
+"text": "He thought about that list every single week.",
+"scene": "thought",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 40.178,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c342c4ab46e",
+"text": "He talked about it with friends.",
+"scene": "friends",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 43.47,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c7de9f57d63",
+"text": "He watched videos about it.",
+"scene": "videos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 46.042,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c507430068d",
+"text": "He planned it, again and again.",
+"scene": "videos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.494,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "c9307a6100b",
+"text": "But he never actually did it.",
+"scene": "videos",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 51.3,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "ca60615e544",
+"text": "Twelve months have passed, and he's standing in exactly the same place.",
+"scene": "same",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 54.154,
+"len": 4.68
+},
+{
+"kind": "line",
+"id": "ce31c112a81",
+"text": "Same job.",
+"scene": "same",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 59.054,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c5db7e959b1",
+"text": "Same flat.",
+"scene": "same",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 60.882,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c48bc699303",
+"text": "Same body.",
+"scene": "same",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 62.854,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "c4318a8f119",
+"text": "Same silence with his dad.",
+"scene": "same",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 64.778,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c0551e6285f",
+"text": "He could be brilliant.",
+"scene": "praise",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 67.344,
+"len": 2.136
+},
+{
+"kind": "line",
+"id": "cfdcc65e2a4",
+"text": "Everyone always said so.",
+"scene": "praise",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 69.7,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c93ff96d4c8",
+"text": "So why is he exactly where he was a year ago?",
+"scene": "question",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 72.458,
+"len": 2.832
+},
+{
+"kind": "part",
+"num": 2,
+"title": "still planning",
+"at": 76.04,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4a41f3105a",
+"text": "If you'd asked him at any point this year, he'd have told you he was working on it.",
+"scene": "working",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 78.19,
+"len": 4.92
+},
+{
+"kind": "line",
+"id": "c8e0b3fb9ae",
+"text": "In February, he was researching the business.",
+"scene": "research",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 83.66,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "cc4bcdea40d",
+"text": "In April, he was comparing gyms.",
+"scene": "gyms",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 87.0,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c18785a9362",
+"text": "In June, he was looking at flats in other cities.",
+"scene": "flats",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 89.452,
+"len": 3.288
+},
+{
+"kind": "line",
+"id": "c914dcf38da",
+"text": "In September, he was waiting for things to settle down at work.",
+"scene": "work",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 92.96,
+"len": 3.888
+},
+{
+"kind": "line",
+"id": "cfc83be6fb7",
+"text": "Always busy.",
+"scene": "busy",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 97.398,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c2d2ecc79be",
+"text": "Always preparing.",
+"scene": "busy",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 99.37,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "cb1f893a231",
+"text": "Always about to start.",
+"scene": "busy",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 101.558,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "c4db8d1a72a",
+"text": "He has the vision.",
+"scene": "vision",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 104.172,
+"len": 1.824
+},
+{
+"kind": "line",
+"id": "c2ce3ce65d6",
+"text": "That's the painful part.",
+"scene": "vision",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 106.216,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c9bd082bfc5",
+"text": "He can see exactly who he could become.",
+"scene": "vision",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 108.644,
+"len": 2.592
+},
+{
+"kind": "line",
+"id": "c9de3225ae4",
+"text": "He knows exactly what needs to be done.",
+"scene": "vision",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 111.456,
+"len": 2.64
+},
+{
+"kind": "line",
+"id": "c273803b18d",
+"text": "He just won't make the move.",
+"scene": "vision",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 114.646,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cbe155b4379",
+"text": "And he has a perfect explanation.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 117.452,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "ccfdaf4d3be",
+"text": "He's waiting for the right time.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 120.144,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "ce722cd899e",
+"text": "When he's saved a bit more.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 122.692,
+"len": 2.256
+},
+{
+"kind": "line",
+"id": "cd65b6dc837",
+"text": "When he knows a bit more.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 125.168,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "cff92979709",
+"text": "When he feels ready.",
+"scene": "waiting",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 127.5,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "cd28edb3ea8",
+"text": "But the right time never comes.",
+"scene": "clock",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 129.97,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c2c099b74dd",
+"text": "There's only now, and later.",
+"scene": "clock",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 132.494,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "caea2f227aa",
+"text": "And later has a way of quietly turning into never.",
+"scene": "clock",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 134.994,
+"len": 3.312
+},
+{
+"kind": "line",
+"id": "c706256b101",
+"text": "And the strange thing is, it isn't making his life easier.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 138.856,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c96e7ad5c73",
+"text": "He carries that list everywhere.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 142.34,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "cfbf829a08b",
+"text": "He wakes up with it.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 144.984,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c1765214cca",
+"text": "He goes to bed with it, knowing he avoided it again.",
+"scene": "bed",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 147.244,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c5bec833261",
+"text": "He's burning more energy avoiding the work than the work would ever take.",
+"scene": "burning",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 151.178,
+"len": 4.608
+},
+{
+"kind": "part",
+"num": 3,
+"title": "why he won't start",
+"at": 156.536,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "ca6a51a0a14",
+"text": "So what's really stopping him?",
+"scene": "stopping",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 158.686,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c91d5342d53",
+"text": "It isn't laziness.",
+"scene": "stopping",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 161.258,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "cd9caf05089",
+"text": "And it isn't a lack of talent.",
+"scene": "stopping",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 163.494,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c1c56e3bd4e",
+"text": "It's fear.",
+"scene": "fear",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 166.348,
+"len": 1.08
+},
+{
+"kind": "line",
+"id": "c282fc2619f",
+"text": "Not fear of the work.",
+"scene": "fear",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 167.648,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c7fb5b85cb2",
+"text": "Fear of finding out.",
+"scene": "fear",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 169.98,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c989a1e95b2",
+"text": "In nineteen seventy eight, the psychologists Steven Berglas and Edward Jones ran an experiment.",
+"scene": "lab",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 172.546,
+"len": 6.432
+},
+{
+"kind": "line",
+"id": "cb0fb908d40",
+"text": "People who weren't sure they'd do well on a test were given a choice of two drugs to take beforehand.",
+"scene": "lab",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 179.198,
+"len": 5.736
+},
+{
+"kind": "line",
+"id": "c2bc38f9ec9",
+"text": "One, they were told, would help their performance.",
+"scene": "lab",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 185.154,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "ca58797d745",
+"text": "The other would make it worse.",
+"scene": "lab",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 188.446,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c04857bff44",
+"text": "Many of the people who felt unsure chose the drug that would make them worse.",
+"scene": "excuse",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 190.892,
+"len": 4.848
+},
+{
+"kind": "line",
+"id": "cde2f71402d",
+"text": "Why would anyone do that?",
+"scene": "excuse",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 196.29,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c76d9358994",
+"text": "Because it gave them an excuse.",
+"scene": "excuse",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 198.79,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c2250e2d580",
+"text": "If they failed, it was the drug, not them.",
+"scene": "excuse",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 201.362,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c3521049375",
+"text": "Psychologists call it self-handicapping.",
+"scene": "excuse",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 204.39,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "c680688255d",
+"text": "That's what \"I'm still planning\" really is.",
+"scene": "inhead",
+"acc": "still planning",
+"data": null,
+"chap": 3,
+"at": 207.868,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c9fc7365aa8",
+"text": "As long as he never truly starts, he never has to find out if he's good enough.",
+"scene": "inhead",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 210.824,
+"len": 4.632
+},
+{
+"kind": "line",
+"id": "c513b140e38",
+"text": "He can stay brilliant in his own head.",
+"scene": "inhead",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 215.676,
+"len": 2.64
+},
+{
+"kind": "line",
+"id": "c306b068401",
+"text": "And all that research?",
+"scene": "jam",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 218.866,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "c9c5ec1ba40",
+"text": "It makes things worse.",
+"scene": "jam",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 220.958,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c9ccc1cf3ed",
+"text": "In the famous jam study, a table with twenty four flavours drew a crowd, but only about three percent bought.",
+"scene": "jam",
+"acc": null,
+"data": "jam",
+"chap": 3,
+"at": 223.338,
+"len": 6.576
+},
+{
+"kind": "line",
+"id": "c5c3e8a0b58",
+"text": "With six flavours, about thirty percent did.",
+"scene": "jam",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 230.134,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "c7b45ac022e",
+"text": "The more options he studies, the less he acts.",
+"scene": "options",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 233.756,
+"len": 3.048
+},
+{
+"kind": "part",
+"num": 4,
+"title": "getting ready",
+"at": 237.554,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c066a4ad80c",
+"text": "In October, he finally decides this is it.",
+"scene": "decide",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 239.704,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "c85b3209c08",
+"text": "He's going to launch the business before the year ends.",
+"scene": "decide",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 242.756,
+"len": 3.576
+},
+{
+"kind": "line",
+"id": "c64dd15e44b",
+"text": "So he gets ready.",
+"scene": "courses",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 246.882,
+"len": 1.872
+},
+{
+"kind": "line",
+"id": "ce6c43f6470",
+"text": "He buys a course.",
+"scene": "courses",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 248.974,
+"len": 1.968
+},
+{
+"kind": "line",
+"id": "c0a5d1834e9",
+"text": "Then another one.",
+"scene": "courses",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 251.162,
+"len": 1.296
+},
+{
+"kind": "line",
+"id": "c6e101e32f7",
+"text": "He reads about branding, websites, pricing, logos.",
+"scene": "courses",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 252.678,
+"len": 3.432
+},
+{
+"kind": "line",
+"id": "cd2edec18d4",
+"text": "He makes a spreadsheet comparing twelve different platforms.",
+"scene": "courses",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 256.33,
+"len": 4.2
+},
+{
+"kind": "line",
+"id": "c62e105c0ea",
+"text": "He spends six weeks preparing to prepare.",
+"scene": "prepare",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 261.08,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "cff9f772df8",
+"text": "Then one evening, scrolling, he sees a post from someone he went to school with.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 264.462,
+"len": 5.136
+},
+{
+"kind": "line",
+"id": "c354f62794f",
+"text": "A guy who barely passed his exams.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 269.818,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c3d05de6cbf",
+"text": "A guy he always quietly thought was less clever than him.",
+"scene": "scroll",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 272.366,
+"len": 3.504
+},
+{
+"kind": "line",
+"id": "c2dd9a522c4",
+"text": "He's launched the exact kind of business our man has been planning for two years.",
+"scene": "launched",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 276.42,
+"len": 5.256
+},
+{
+"kind": "line",
+"id": "c87aa01436c",
+"text": "It's rough.",
+"scene": "launched",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 281.896,
+"len": 1.128
+},
+{
+"kind": "line",
+"id": "c3458674980",
+"text": "The website looks cheap.",
+"scene": "launched",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 283.244,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c5b0c0fd43a",
+"text": "The logo is terrible.",
+"scene": "launched",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 285.48,
+"len": 1.992
+},
+{
+"kind": "line",
+"id": "c4fb818690a",
+"text": "But he has customers.",
+"scene": "customers",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 288.022,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "c71daf2a530",
+"text": "Real ones.",
+"scene": "customers",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 290.402,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "ca84dd75a16",
+"text": "And he's learning faster every week.",
+"scene": "customers",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 292.326,
+"len": 2.544
+},
+{
+"kind": "line",
+"id": "c37cc220b97",
+"text": "It hits hard.",
+"scene": "hits",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 295.42,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "c648650b12e",
+"text": "That guy wasn't smarter.",
+"scene": "hits",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 297.344,
+"len": 2.16
+},
+{
+"kind": "line",
+"id": "cde73f2ddfc",
+"text": "He wasn't more talented.",
+"scene": "hits",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 299.724,
+"len": 1.896
+},
+{
+"kind": "line",
+"id": "c302b0446e5",
+"text": "He wasn't more prepared.",
+"scene": "hits",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 301.84,
+"len": 1.488
+},
+{
+"kind": "line",
+"id": "c31369a645c",
+"text": "He just started.",
+"scene": "hits",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 303.878,
+"len": 1.464
+},
+{
+"kind": "line",
+"id": "c56c074fcbf",
+"text": "And now he's ahead.",
+"scene": "ahead",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 305.892,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "cc807fcc5e8",
+"text": "Not because he's better.",
+"scene": "ahead",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 308.2,
+"len": 2.112
+},
+{
+"kind": "line",
+"id": "c563dd1fb00",
+"text": "Because he was braver.",
+"scene": "ahead",
+"acc": "because he was braver",
+"data": null,
+"chap": 4,
+"at": 310.532,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "c76e86f5ba7",
+"text": "Our man closes the app and sits in the dark.",
+"scene": "dark",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 313.122,
+"len": 2.928
+},
+{
+"kind": "line",
+"id": "c60d7af068b",
+"text": "He's been brilliant in theory all year.",
+"scene": "dark",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 316.27,
+"len": 2.736
+},
+{
+"kind": "line",
+"id": "c8c2571dafc",
+"text": "And a coward in practice.",
+"scene": "dark",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 319.226,
+"len": 2.208
+},
+{
+"kind": "part",
+"num": 5,
+"title": "the first step",
+"at": 322.184,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c0a55fc6347",
+"text": "That night, he finally sees it clearly.",
+"scene": "sees",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 324.334,
+"len": 2.688
+},
+{
+"kind": "line",
+"id": "c880fdac7fd",
+"text": "He'd always believed the people who made it had something he didn't.",
+"scene": "sees",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 327.572,
+"len": 4.416
+},
+{
+"kind": "line",
+"id": "ce4e9279f61",
+"text": "More talent.",
+"scene": "sees",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 332.208,
+"len": 1.224
+},
+{
+"kind": "line",
+"id": "c9b94fd30c9",
+"text": "Better luck.",
+"scene": "sees",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 333.652,
+"len": 1.152
+},
+{
+"kind": "line",
+"id": "c7fb9264b44",
+"text": "A cleaner start.",
+"scene": "sees",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 335.024,
+"len": 1.608
+},
+{
+"kind": "line",
+"id": "c94833b1177",
+"text": "But in two thousand seven, the psychologist Angela Duckworth and her colleagues studied cadets at the West Point military academy, during a brutal first summer of training.",
+"scene": "cadets",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 337.182,
+"len": 11.16
+},
+{
+"kind": "line",
+"id": "cc5e155d68c",
+"text": "The academy had its own score to predict who would make it, built from grades, fitness and leadership.",
+"scene": "cadets",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 348.562,
+"len": 6.288
+},
+{
+"kind": "line",
+"id": "ce22dc6ffb3",
+"text": "What predicted who finished best wasn't that score.",
+"scene": "grit",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 355.4,
+"len": 3.48
+},
+{
+"kind": "line",
+"id": "c4bd457c251",
+"text": "It was grit.",
+"scene": "grit",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 359.1,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c5806600175",
+"text": "Passion and perseverance.",
+"scene": "grit",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 361.072,
+"len": 2.28
+},
+{
+"kind": "line",
+"id": "c794a8cc4d3",
+"text": "The willingness to keep going when it's hard.",
+"scene": "grit",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 363.572,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c938cc51df2",
+"text": "Talent gets you to the starting line.",
+"scene": "startline",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 367.146,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "cae3ecd273f",
+"text": "It doesn't take you a single step past it.",
+"scene": "startline",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 369.598,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "cd624eb6594",
+"text": "And here's the thing about steps.",
+"scene": "steps",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 372.956,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c9a2b69373d",
+"text": "The first one is terrifying.",
+"scene": "steps",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 375.6,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c6028c71440",
+"text": "The second is a little easier.",
+"scene": "steps",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 378.148,
+"len": 2.352
+},
+{
+"kind": "line",
+"id": "c85e7d69cca",
+"text": "By the tenth, you're in motion, and the fear barely matters anymore.",
+"scene": "steps",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 380.72,
+"len": 4.296
+},
+{
+"kind": "line",
+"id": "c4672d31058",
+"text": "But you never get to step two if you won't take step one.",
+"scene": "steps",
+"acc": "step one.",
+"data": null,
+"chap": 5,
+"at": 385.566,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c82a72397b2",
+"text": "He'd spent the whole year standing at the start line, stretching, checking his shoes, waiting for the perfect weather.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 389.5,
+"len": 7.464
+},
+{
+"kind": "line",
+"id": "cb96d029108",
+"text": "The race had started without him.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 397.514,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "c6234aa5756",
+"text": "And it would keep going, with or without him, while he stood there telling himself he'd join in when the time was right.",
+"scene": "race",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 400.206,
+"len": 7.584
+},
+{
+"kind": "part",
+"num": 6,
+"title": "brave, not ready",
+"at": 408.54,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c1e4a0d6a3e",
+"text": "So he stops waiting to feel ready.",
+"scene": "moves",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 410.69,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "cd27ae9d524",
+"text": "Four moves.",
+"scene": "moves",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 413.31,
+"len": 1.728
+},
+{
+"kind": "line",
+"id": "cda47111dcb",
+"text": "First, he calls it what it is.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 415.588,
+"len": 2.256
+},
+{
+"kind": "list",
+"title": "Step 1.",
+"sub": "call it fear",
+"at": 415.588,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cdec415d5e9",
+"text": "When he hears himself say \"I'm just waiting for the right time\", he translates it.",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 418.064,
+"len": 5.112
+},
+{
+"kind": "line",
+"id": "ce18ac82f90",
+"text": "\"I'm scared.\"",
+"scene": "step1",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 423.396,
+"len": 1.848
+},
+{
+"kind": "line",
+"id": "ca2aec1517e",
+"text": "Naming the fear takes away its disguise.",
+"scene": "step1",
+"acc": "its disguise",
+"data": null,
+"chap": 6,
+"at": 425.464,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "c8c9589f2f7",
+"text": "Second, he cuts the options.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 428.822,
+"len": 2.184
+},
+{
+"kind": "list",
+"title": "Step 2.",
+"sub": "cut the options",
+"at": 428.822,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c2febcc598d",
+"text": "No more courses, no more comparing twelve platforms.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 431.226,
+"len": 3.456
+},
+{
+"kind": "line",
+"id": "c4e71a2313b",
+"text": "He picks one, the simplest one, and deletes the spreadsheet.",
+"scene": "step2",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 434.902,
+"len": 3.912
+},
+{
+"kind": "line",
+"id": "c3909871c55",
+"text": "Third, he takes step one today.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 439.364,
+"len": 2.256
+},
+{
+"kind": "list",
+"title": "Step 3.",
+"sub": "take step one today",
+"at": 439.364,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cd0982fa6e1",
+"text": "Not this week.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 441.84,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "c9e1a07e7a3",
+"text": "Today.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 443.404,
+"len": 1.464
+},
+{
+"kind": "line",
+"id": "c20e39c5f81",
+"text": "He registers the business name before he goes to bed.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 445.088,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c347d8d79d8",
+"text": "It takes eleven minutes.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 448.476,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c7a6e8dbab3",
+"text": "He's been avoiding those eleven minutes for two years.",
+"scene": "step3",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 450.928,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c4e46331064",
+"text": "And fourth, he keeps going, badly.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 454.862,
+"len": 2.328
+},
+{
+"kind": "list",
+"title": "Step 4.",
+"sub": "keep going badly",
+"at": 454.862,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cb16b0c3d53",
+"text": "The first version will be embarrassing.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 457.41,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "cbdc919c586",
+"text": "Good.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 460.054,
+"len": 0.816
+},
+{
+"kind": "line",
+"id": "c71302cdac0",
+"text": "Embarrassing and real beats perfect and imaginary.",
+"scene": "step4",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 461.09,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c96fb8c6efd",
+"text": "None of these moves need courage he doesn't have.",
+"scene": "seconds",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 465.048,
+"len": 3.24
+},
+{
+"kind": "line",
+"id": "c791124c606",
+"text": "They just need him to act a few seconds before the fear can talk him out of it.",
+"scene": "seconds",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 468.508,
+"len": 4.824
+},
+{
+"kind": "line",
+"id": "c6b10322174",
+"text": "Then he picks up the phone and calls his father.",
+"scene": "call",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 473.882,
+"len": 3.048
+},
+{
+"kind": "line",
+"id": "c74f0d92f53",
+"text": "Not the big conversation yet.",
+"scene": "call",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 477.15,
+"len": 2.304
+},
+{
+"kind": "line",
+"id": "c47ce07d120",
+"text": "Just a call.",
+"scene": "call",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 479.674,
+"len": 1.656
+},
+{
+"kind": "line",
+"id": "cae2f60f1ab",
+"text": "Step one.",
+"scene": "call",
+"acc": "step one.",
+"data": null,
+"chap": 6,
+"at": 481.55,
+"len": 1.704
+},
+{
+"kind": "part",
+"num": 7,
+"title": "next december",
+"at": 484.004,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4857c622b9",
+"text": "Picture him again, the last week of next December.",
+"scene": "nextdec",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 486.154,
+"len": 3.336
+},
+{
+"kind": "line",
+"id": "cf8cc400c44",
+"text": "He opens his notes app and writes the new list.",
+"scene": "nextdec",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 490.04,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c76bc86be39",
+"text": "But this time, he scrolls back first.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 493.758,
+"len": 2.592
+},
+{
+"kind": "line",
+"id": "c1654b188a7",
+"text": "The business is real.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 496.57,
+"len": 1.944
+},
+{
+"kind": "line",
+"id": "cf613dd5d20",
+"text": "Small, but real, with paying customers.",
+"scene": "real",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 498.734,
+"len": 2.688
+},
+{
+"kind": "line",
+"id": "c8d717d3f25",
+"text": "He's fitter than he's been in years.",
+"scene": "fitter",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 501.642,
+"len": 2.472
+},
+{
+"kind": "line",
+"id": "ca8018144b5",
+"text": "He didn't move cities yet, but he's visited two.",
+"scene": "travel",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 504.334,
+"len": 3.12
+},
+{
+"kind": "line",
+"id": "cb6e253968f",
+"text": "And he and his father talk every Sunday now.",
+"scene": "sunday",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 507.674,
+"len": 3.024
+},
+{
+"kind": "line",
+"id": "c994168a784",
+"text": "None of it happened because he suddenly felt ready.",
+"scene": "before",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 511.248,
+"len": 3.192
+},
+{
+"kind": "line",
+"id": "c24759001c3",
+"text": "It happened because he started before he felt ready.",
+"scene": "before",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 514.66,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c556397383a",
+"text": "The film was right.",
+"scene": "film",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 518.474,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "c533a6e32a4",
+"text": "You could be brilliant.",
+"scene": "film",
+"acc": "you could be brilliant",
+"data": null,
+"chap": 7,
+"at": 520.254,
+"len": 2.328
+},
+{
+"kind": "line",
+"id": "c9a09d7bc28",
+"text": "But brilliant in theory is worth nothing.",
+"scene": "theory",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 523.132,
+"len": 2.904
+},
+{
+"kind": "line",
+"id": "cce408280cb",
+"text": "The world only ever sees what you actually do.",
+"scene": "theory",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 526.256,
+"len": 3.144
+},
+{
+"kind": "line",
+"id": "c95433c270f",
+"text": "So here's the only question that matters as this year ends.",
+"scene": "newyear",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 529.95,
+"len": 3.792
+},
+{
+"kind": "line",
+"id": "cf55090a40f",
+"text": "Is twenty twenty seven going to be different?",
+"scene": "newyear",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 533.962,
+"len": 3.264
+},
+{
+"kind": "line",
+"id": "c089315109e",
+"text": "Or are you going to stay brilliant in your head, and a coward in real life?",
+"scene": "final",
+"acc": null,
+"data": null,
+"chap": 7,
+"at": 537.776,
+"len": 4.968
+},
+{
+"kind": "line",
+"id": "ceee3194829",
+"text": "Write in the comments the one thing you've been \"planning\" all year.",
+"scene": "end",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 543.294,
+"len": 4.416
+},
+{
+"kind": "line",
+"id": "c5189932d55",
+"text": "Then write the first step you'll take before the new year starts.",
+"scene": "end",
+"acc": null,
+"data": null,
+"chap": 8,
+"at": 547.93,
+"len": 4.224
+},
+{
+"kind": "graphic",
+"g": "january",
+"at": 24.202,
+"len": 7.0
+},
+{
+"kind": "graphic",
+"g": "jam",
+"at": 223.338,
+"len": 6.5
+}
+],
+"pics": [
+{
+"clip": "t00",
+"at": 0.0,
+"len": 12.264,
+"off": 0.0
+},
+{
+"card": "part-1",
+"title": "the list",
+"at": 12.264,
+"len": 1.9
+},
+{
+"clip": "t00",
+"at": 14.164,
+"len": 0.25,
+"off": 12.264
+},
+{
+"clip": "t01",
+"at": 14.414,
+"len": 6.07,
+"off": 0.0
+},
+{
+"clip": "t02",
+"at": 20.484,
+"len": 3.718,
+"off": 0.0
+},
+{
+"graphic": "january",
+"at": 24.202,
+"len": 7.0
+},
+{
+"clip": "t02",
+"at": 31.202,
+"len": 7.172,
+"off": 3.718
+},
+{
+"clip": "t03",
+"at": 38.374,
+"len": 5.096,
+"off": 0.0
+},
+{
+"clip": "t04",
+"at": 43.47,
+"len": 2.572,
+"off": 0.0
+},
+{
+"clip": "t05",
+"at": 46.042,
+"len": 8.112,
+"off": 0.0
+},
+{
+"clip": "t06",
+"at": 54.154,
+"len": 13.19,
+"off": 0.0
+},
+{
+"clip": "t07",
+"at": 67.344,
+"len": 5.114,
+"off": 0.0
+},
+{
+"clip": "t08",
+"at": 72.458,
+"len": 3.582,
+"off": 0.0
+},
+{
+"card": "part-2",
+"title": "still planning",
+"at": 76.04,
+"len": 1.9
+},
+{
+"clip": "t08",
+"at": 77.94,
+"len": 0.25,
+"off": 3.582
+},
+{
+"clip": "t09",
+"at": 78.19,
+"len": 5.47,
+"off": 0.0
+},
+{
+"clip": "t10",
+"at": 83.66,
+"len": 3.34,
+"off": 0.0
+},
+{
+"clip": "t11",
+"at": 87.0,
+"len": 2.452,
+"off": 0.0
+},
+{
+"clip": "t12",
+"at": 89.452,
+"len": 3.508,
+"off": 0.0
+},
+{
+"clip": "t13",
+"at": 92.96,
+"len": 4.438,
+"off": 0.0
+},
+{
+"clip": "t14",
+"at": 97.398,
+"len": 6.774,
+"off": 0.0
+},
+{
+"clip": "t15",
+"at": 104.172,
+"len": 13.28,
+"off": 0.0
+},
+{
+"clip": "t16",
+"at": 117.452,
+"len": 12.518,
+"off": 0.0
+},
+{
+"clip": "t17",
+"at": 129.97,
+"len": 8.886,
+"off": 0.0
+},
+{
+"clip": "t18",
+"at": 138.856,
+"len": 12.322,
+"off": 0.0
+},
+{
+"clip": "t19",
+"at": 151.178,
+"len": 5.358,
+"off": 0.0
+},
+{
+"card": "part-3",
+"title": "why he won't start",
+"at": 156.536,
+"len": 1.9
+},
+{
+"clip": "t19",
+"at": 158.436,
+"len": 0.25,
+"off": 5.358
+},
+{
+"clip": "t20",
+"at": 158.686,
+"len": 7.662,
+"off": 0.0
+},
+{
+"clip": "t21",
+"at": 166.348,
+"len": 6.198,
+"off": 0.0
+},
+{
+"clip": "t22",
+"at": 172.546,
+"len": 18.346,
+"off": 0.0
+},
+{
+"clip": "t23",
+"at": 190.892,
+"len": 16.976,
+"off": 0.0
+},
+{
+"clip": "t24",
+"at": 207.868,
+"len": 10.998,
+"off": 0.0
+},
+{
+"clip": "t25",
+"at": 218.866,
+"len": 4.472,
+"off": 0.0
+},
+{
+"graphic": "jam",
+"at": 223.338,
+"len": 6.5
+},
+{
+"clip": "t25",
+"at": 229.838,
+"len": 3.918,
+"off": 4.472
+},
+{
+"clip": "t26",
+"at": 233.756,
+"len": 3.798,
+"off": 0.0
+},
+{
+"card": "part-4",
+"title": "getting ready",
+"at": 237.554,
+"len": 1.9
+},
+{
+"clip": "t26",
+"at": 239.454,
+"len": 0.25,
+"off": 3.798
+},
+{
+"clip": "t27",
+"at": 239.704,
+"len": 7.178,
+"off": 0.0
+},
+{
+"clip": "t28",
+"at": 246.882,
+"len": 14.198,
+"off": 0.0
+},
+{
+"clip": "t29",
+"at": 261.08,
+"len": 3.382,
+"off": 0.0
+},
+{
+"clip": "t30",
+"at": 264.462,
+"len": 11.958,
+"off": 0.0
+},
+{
+"clip": "t31",
+"at": 276.42,
+"len": 11.602,
+"off": 0.0
+},
+{
+"clip": "t32",
+"at": 288.022,
+"len": 7.398,
+"off": 0.0
+},
+{
+"clip": "t33",
+"at": 295.42,
+"len": 10.472,
+"off": 0.0
+},
+{
+"clip": "t34",
+"at": 305.892,
+"len": 7.23,
+"off": 0.0
+},
+{
+"clip": "t35",
+"at": 313.122,
+"len": 9.062,
+"off": 0.0
+},
+{
+"card": "part-5",
+"title": "the first step",
+"at": 322.184,
+"len": 1.9
+},
+{
+"clip": "t35",
+"at": 324.084,
+"len": 0.25,
+"off": 9.062
+},
+{
+"clip": "t36",
+"at": 324.334,
+"len": 12.848,
+"off": 0.0
+},
+{
+"clip": "t37",
+"at": 337.182,
+"len": 18.218,
+"off": 0.0
+},
+{
+"clip": "t38",
+"at": 355.4,
+"len": 11.746,
+"off": 0.0
+},
+{
+"clip": "t39",
+"at": 367.146,
+"len": 5.81,
+"off": 0.0
+},
+{
+"clip": "t40",
+"at": 372.956,
+"len": 16.544,
+"off": 0.0
+},
+{
+"clip": "t41",
+"at": 389.5,
+"len": 19.04,
+"off": 0.0
+},
+{
+"card": "part-6",
+"title": "brave, not ready",
+"at": 408.54,
+"len": 1.9
+},
+{
+"clip": "t41",
+"at": 410.44,
+"len": 0.25,
+"off": 19.04
+},
+{
+"clip": "t42",
+"at": 410.69,
+"len": 4.898,
+"off": 0.0
+},
+{
+"card": "step-1",
+"sub": "call it fear",
+"at": 415.588,
+"len": 1.25
+},
+{
+"clip": "t43",
+"at": 416.838,
+"len": 11.984,
+"off": 0.0
+},
+{
+"card": "step-2",
+"sub": "cut the options",
+"at": 428.822,
+"len": 1.25
+},
+{
+"clip": "t44",
+"at": 430.072,
+"len": 9.292,
+"off": 0.0
+},
+{
+"card": "step-3",
+"sub": "take step one today",
+"at": 439.364,
+"len": 1.25
+},
+{
+"clip": "t45",
+"at": 440.614,
+"len": 14.248,
+"off": 0.0
+},
+{
+"card": "step-4",
+"sub": "keep going badly",
+"at": 454.862,
+"len": 1.25
+},
+{
+"clip": "t46",
+"at": 456.112,
+"len": 8.936,
+"off": 0.0
+},
+{
+"clip": "t47",
+"at": 465.048,
+"len": 8.834,
+"off": 0.0
+},
+{
+"clip": "t48",
+"at": 473.882,
+"len": 10.122,
+"off": 0.0
+},
+{
+"card": "part-7",
+"title": "next december",
+"at": 484.004,
+"len": 1.9
+},
+{
+"clip": "t48",
+"at": 485.904,
+"len": 0.25,
+"off": 10.122
+},
+{
+"clip": "t49",
+"at": 486.154,
+"len": 7.604,
+"off": 0.0
+},
+{
+"clip": "t50",
+"at": 493.758,
+"len": 7.884,
+"off": 0.0
+},
+{
+"clip": "t51",
+"at": 501.642,
+"len": 2.692,
+"off": 0.0
+},
+{
+"clip": "t52",
+"at": 504.334,
+"len": 3.34,
+"off": 0.0
+},
+{
+"clip": "t53",
+"at": 507.674,
+"len": 3.574,
+"off": 0.0
+},
+{
+"clip": "t54",
+"at": 511.248,
+"len": 7.226,
+"off": 0.0
+},
+{
+"clip": "t55",
+"at": 518.474,
+"len": 4.658,
+"off": 0.0
+},
+{
+"clip": "t56",
+"at": 523.132,
+"len": 6.818,
+"off": 0.0
+},
+{
+"clip": "t57",
+"at": 529.95,
+"len": 7.826,
+"off": 0.0
+},
+{
+"clip": "t58",
+"at": 537.776,
+"len": 5.518,
+"off": 0.0
+},
+{
+"clip": "t59",
+"at": 543.294,
+"len": 10.61,
+"off": 0.0
+}
+],
+"uses": {
+"t00": [
+0.0,
+12.514
+],
+"t01": [
+0.0,
+6.07
+],
+"t02": [
+0.0,
+10.89
+],
+"t03": [
+0.0,
+5.096
+],
+"t04": [
+0.0,
+2.572
+],
+"t05": [
+0.0,
+8.112
+],
+"t06": [
+0.0,
+13.19
+],
+"t07": [
+0.0,
+5.114
+],
+"t08": [
+0.0,
+3.832
+],
+"t09": [
+0.0,
+5.47
+],
+"t10": [
+0.0,
+3.34
+],
+"t11": [
+0.0,
+2.452
+],
+"t12": [
+0.0,
+3.508
+],
+"t13": [
+0.0,
+4.438
+],
+"t14": [
+0.0,
+6.774
+],
+"t15": [
+0.0,
+13.28
+],
+"t16": [
+0.0,
+12.518
+],
+"t17": [
+0.0,
+8.886
+],
+"t18": [
+0.0,
+12.322
+],
+"t19": [
+0.0,
+5.608
+],
+"t20": [
+0.0,
+7.662
+],
+"t21": [
+0.0,
+6.198
+],
+"t22": [
+0.0,
+18.346
+],
+"t23": [
+0.0,
+16.976
+],
+"t24": [
+0.0,
+10.998
+],
+"t25": [
+0.0,
+8.39
+],
+"t26": [
+0.0,
+4.048
+],
+"t27": [
+0.0,
+7.178
+],
+"t28": [
+0.0,
+14.198
+],
+"t29": [
+0.0,
+3.382
+],
+"t30": [
+0.0,
+11.958
+],
+"t31": [
+0.0,
+11.602
+],
+"t32": [
+0.0,
+7.398
+],
+"t33": [
+0.0,
+10.472
+],
+"t34": [
+0.0,
+7.23
+],
+"t35": [
+0.0,
+9.312
+],
+"t36": [
+0.0,
+12.848
+],
+"t37": [
+0.0,
+18.218
+],
+"t38": [
+0.0,
+11.746
+],
+"t39": [
+0.0,
+5.81
+],
+"t40": [
+0.0,
+16.544
+],
+"t41": [
+0.0,
+19.29
+],
+"t42": [
+0.0,
+4.898
+],
+"t43": [
+0.0,
+11.984
+],
+"t44": [
+0.0,
+9.292
+],
+"t45": [
+0.0,
+14.248
+],
+"t46": [
+0.0,
+8.936
+],
+"t47": [
+0.0,
+8.834
+],
+"t48": [
+0.0,
+10.372
+],
+"t49": [
+0.0,
+7.604
+],
+"t50": [
+0.0,
+7.884
+],
+"t51": [
+0.0,
+2.692
+],
+"t52": [
+0.0,
+3.34
+],
+"t53": [
+0.0,
+3.574
+],
+"t54": [
+0.0,
+7.226
+],
+"t55": [
+0.0,
+4.658
+],
+"t56": [
+0.0,
+6.818
+],
+"t57": [
+0.0,
+7.826
+],
+"t58": [
+0.0,
+5.518
+],
+"t59": [
+0.0,
+10.61
+]
+},
+"slow": {},
+"music": [
+{
+"name": "smooth-lovin",
+"at": 0.0,
+"end": 157.536
+},
+{
+"name": "covert-affair",
+"at": 155.536,
+"end": 323.184
+},
+{
+"name": "hackbeat",
+"at": 321.184,
+"end": 409.54
+},
+{
+"name": "funky-chunk",
+"at": 407.54,
+"end": 485.004
+},
+{
+"name": "bossa-antigua",
+"at": 483.004,
+"end": 553.904
+}
+]
+}
