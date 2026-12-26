@@ -1,0 +1,52 @@
+[
+{
+"word": "He",
+"start": 0.365,
+"end": 0.506
+},
+{
+"word": "picks",
+"start": 0.506,
+"end": 0.848
+},
+{
+"word": "one,",
+"start": 0.848,
+"end": 1.009
+},
+{
+"word": "the",
+"start": 1.009,
+"end": 1.19
+},
+{
+"word": "simplest",
+"start": 1.19,
+"end": 1.652
+},
+{
+"word": "one,",
+"start": 1.652,
+"end": 2.135
+},
+{
+"word": "and",
+"start": 2.135,
+"end": 2.255
+},
+{
+"word": "deletes",
+"start": 2.255,
+"end": 2.718
+},
+{
+"word": "the",
+"start": 2.718,
+"end": 2.859
+},
+{
+"word": "spreadsheet.",
+"start": 2.859,
+"end": 3.422
+}
+]
