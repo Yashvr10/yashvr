@@ -70,3 +70,8 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 | **video 24 (PUBLISHED 26 Dec, youtu.be/FOe9znhaSKk)** Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
 
 Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip columns above are for reference only. Future scripts are narration only.
+
+## Owner's own topics
+| # | Title | Source | Status |
+|---|---|---|---|
+| video 26 | You Could Be Brilliant | owner, 26 Dec: Instagram post DhYV5gQH0mB (stoicmindset0, "You could be brilliant") | SCRIPT drafted 26 Dec, awaiting approval |
