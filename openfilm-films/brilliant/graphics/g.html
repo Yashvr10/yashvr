@@ -88,7 +88,7 @@ function january() {
     C.position.set(0.4 * Math.sin(t * 0.25), 3.6 + 0.04 * t, 17.5 - 0.35 * t); C.lookAt(0, 3.0, 0);
     place(head, new THREE.Vector3(0, 5.05, 0.2), 86, clamp((t - 0.2) * 3));
     L.forEach((d, i) => place(d, new THREE.Vector3(-3.1, 4.0 - i * 0.95, 0.2), 54, clamp((t - 0.6 - i * 0.55) * 3)));
-    place(none, new THREE.Vector3(1.6, 0.55, 0.3), 76, clamp((t - 3.6) * 3));
+    place(none, new THREE.Vector3(1.5, 1.2, 0.3), 68, clamp((t - 3.6) * 3));
   };
 }
 if (G === "january") january();
