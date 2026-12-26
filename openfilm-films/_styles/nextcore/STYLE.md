@@ -1,5 +1,18 @@
 # Reference style "nextcore"
 
+## House style (owner's decision, 2026-12-26; from video 27 on)
+"Keep the rounded corners halftone grade don't keep dusk caption. Don't keep picture A man bring in the chapter labels. Keep cuts a bit
+slower than the next core." Relayed by the strategy session, with the answers on bed level and length:
+- **Keep:** the halftone grade (warm soft grade with bloom and vignette, plus the 6 px dot screen multiplied at 0.10); rounded corners
+  (1792x1008, radius 40, on `#0B0B0C`); the SFX palette; the continuous MacLeod bed at **18-22 dB under the voice**; 16:9; narration only.
+- **From Nextcore:** the typography (section 2) and the colour cards (red, cream, black, white, lavender).
+- **Chapters:** on screen again, as numbered cream `#EDF4D2` cards with red text ("part one,\Nthe man who reacts"), about 1.9 s,
+  with a one-beat dip in the bed.
+- **Cuts:** about **2-4 s a shot** (the reference cuts every 1-1.5 s). Shorter lines carry the same shot on; cards stay short.
+- **Scripts:** talk to "you"; no "picture a man" (the strategy session writes them). Length 8-10 min.
+- Sample v2 (`sample.py` -> `sample-v2-720p.mp4`) is this mix. v1 (`sample-720p.mp4`, `sample-round-720p.mp4`) predates the decision.
+
+
 Reference: "This Is Boring, But You'll Outlearn Everyone" by Nextcore (@your.nextcore), youtube.com/watch?v=HK3ijv1Q9Ow
 (2:32, 1920x1080, 30 fps). The owner asked for it on 2026-12-26: "I want same kind of videos the way of storytelling (hook, narration),
 the fonts, the typography etc. Copy everything." The analysis comes from its frames (1 per second, plus closer stills) and a
@@ -8,7 +21,7 @@ word-timed transcript. Nothing from the video itself is reused.
 Sample: `sample.py` makes a 1-minute cut of video 24 "Why Calm Men Win" (its recorded lines and the owner's clips) in this style:
 `sample-720p.mp4` (full frame, as in the reference) and `sample-round-720p.mp4` (the standing rounded-corner frame).
 
-**Not decided yet (owner):** these three things in the reference go against standing rules in CLAUDE.md:
+**Settled by the house style above.** Earlier open questions: these three things in the reference go against standing rules in CLAUDE.md:
 1. On-screen "part one, ..." chapter cards. The standing rule since video 16 is no on-screen chapters.
 2. Full frame with no rounded corners. The standing rule since video 22 is rounded corners on every video.
 3. The music bed sits about 10-14 dB under the voice. The standing rule is 18-22 dB.
