@@ -6,12 +6,12 @@
 - C: Another Year of "Planning"
 
 ## Description (OpenFilm fills in the chapter times and credits on delivery)
-"You could be brilliant. But you're a coward." It's the last week of December, and he finds the list he wrote on the first of January. Not one line is ticked. So why do capable men spend a whole year "planning" and end up exactly where they started?
+"You could be brilliant. But you're a coward." The year is ending. Look back at January: the business, the body, the move, the conversation. Still "planning". It was never talent you were missing. It was the nerve to start.
 
-This video follows one man who was brilliant in theory and a coward in practice, and what finally got him to take step one. With self-handicapping, the jam study, grit at West Point, and four moves to start before you feel ready.
+Why "later" feels safe, what you're really afraid of, why the people who just start get ahead, and four moves to start before you feel ready. With self-handicapping, the jam study and grit at West Point.
 
 In this video:
-0:00 The list
+0:00 Intro
 (remaining chapter times from OpenFilm)
 
 Referenced: Black Swan (2010, dir. Darren Aronofsky); Berglas & Jones (1978), Journal of Personality and Social Psychology (self-handicapping); Iyengar & Lepper (2000), "When choice is demotivating", Journal of Personality and Social Psychology; Duckworth et al. (2007), "Grit", Journal of Personality and Social Psychology.
@@ -33,7 +33,7 @@ you could be brilliant but you're a coward, you could be brilliant, black swan, 
 public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 
 ## Status
-- Owner's topic (Instagram carousel DhYV5gQH0mB). Script v2 APPROVED by the owner 26 Dec ("Approved") and sent to OpenFilm. Narration only; dusk captions + halftone grade + rounded corners + SFX palette; continuous MacLeod bed; no on-screen chapters.
+- Owner's topic (Instagram carousel DhYV5gQH0mB). Script v3 in the new Nextcore style APPROVED 26 Dec (replaces v2, which was also APPROVED by the owner 26 Dec ("Approved") and sent to OpenFilm. ). Nextcore house style: halftone + rounded corners + Nextcore captions and cards + chapter cards + 2-4 s cuts; slower narration.
 - Timing: should go out before 31 Dec (the script is a year-end piece).
 - Thumbnail: waiting for the owner.
 - Waiting for: OpenFilm's scene list → the owner's clips → delivery → upload.
