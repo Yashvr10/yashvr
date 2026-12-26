@@ -1,6 +1,5 @@
-# The owner's clips for video 26 "Why Calm Men Win" (sent 2026-12-25, ids as in src/reels.txt):
-# sNN the owner's reels for scene NN, rNN public-domain footage (r35 the US Coast Guard camera on the Hudson, 15 Jan 2009, owner:
-# "actual footage"; r31 "An Airplane Trip by Jet", a public-domain airline film), mNNNNN Mixkit stock (owner: "Stock" for the other scenes).
+# The owner's clips for video 26 "You Could Be Brilliant (But You're a Coward)" (sent 2026-12-26, ids as in src/reels.txt):
+# sNN the owner's reels for scene NN of the 61-scene list, mNNNNN Mixkit stock (owner: "Stock" for the other scenes).
 # No speech clips (owner rule from video 17 on).
 # Each clip: its picture area (cropdetect, area.json), cropped to 16:9 (centred, or as OVER says), and the stretches to keep.
 # Burned-in captions, watermarks and titles are cropped away or cut out (owner rules, 2026-12-01).
@@ -14,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "s01": ("1024:576:128:16", None, None),       # Black Swan: subtitles burned in low; a tighter crop above them
 }                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
