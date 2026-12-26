@@ -41,4 +41,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Script APPROVED by the owner 25 Dec ("Approved") and sent to OpenFilm. Narration only; dusk captions + halftone grade + rounded corners + SFX palette; continuous MacLeod bed; no on-screen chapters.
 - Thumbnail: APPROVED "Use it" 26 Dec (elevator image, "stay calm" behind the centre man's head + "the calm one" arrow; md5 b00b59de…).
 - DELIVERED by OpenFilm 25 Dec (9:03). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/calm/video/why-calm-men-win-720p.mp4
-- SCHEDULED 26 Dec 10:00 IST via Metricool (post 486336235, uuid -2133304839081537943). Live check pending.
+- PUBLISHED 26 Dec 10:00 IST: https://youtu.be/FOe9znhaSKk (Metricool post 486336235).
