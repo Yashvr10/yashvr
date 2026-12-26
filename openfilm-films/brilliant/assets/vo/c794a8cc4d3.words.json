@@ -1,42 +1,42 @@
 [
 {
 "word": "The",
-"start": 0.469,
-"end": 0.61
+"start": 0.503,
+"end": 0.624
 },
 {
 "word": "willingness",
-"start": 0.61,
-"end": 1.112
+"start": 0.624,
+"end": 1.086
 },
 {
 "word": "to",
-"start": 1.112,
-"end": 1.253
+"start": 1.086,
+"end": 1.227
 },
 {
 "word": "keep",
-"start": 1.253,
-"end": 1.514
+"start": 1.227,
+"end": 1.529
 },
 {
 "word": "going",
-"start": 1.514,
-"end": 1.876
+"start": 1.529,
+"end": 2.233
 },
 {
 "word": "when",
-"start": 1.876,
-"end": 2.017
+"start": 2.233,
+"end": 2.394
 },
 {
 "word": "it's",
-"start": 2.017,
-"end": 2.258
+"start": 2.394,
+"end": 2.595
 },
 {
 "word": "hard.",
-"start": 2.258,
-"end": 2.62
+"start": 2.595,
+"end": 2.937
 }
 ]

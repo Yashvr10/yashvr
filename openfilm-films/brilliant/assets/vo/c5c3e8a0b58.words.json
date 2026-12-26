@@ -1,37 +1,37 @@
 [
 {
 "word": "With",
-"start": 0.486,
-"end": 0.727
+"start": 0.227,
+"end": 0.429
 },
 {
 "word": "six",
-"start": 0.727,
-"end": 0.968
+"start": 0.429,
+"end": 0.712
 },
 {
 "word": "flavours,",
-"start": 0.968,
-"end": 1.429
+"start": 0.712,
+"end": 1.479
 },
 {
 "word": "about",
-"start": 1.429,
-"end": 1.65
+"start": 1.479,
+"end": 1.701
 },
 {
 "word": "thirty",
-"start": 1.65,
-"end": 1.7
+"start": 1.701,
+"end": 1.741
 },
 {
 "word": "percent",
-"start": 1.7,
-"end": 1.79
+"start": 1.741,
+"end": 1.822
 },
 {
 "word": "did.",
-"start": 1.79,
-"end": 1.87
+"start": 1.822,
+"end": 1.903
 }
 ]

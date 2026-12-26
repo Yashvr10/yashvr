@@ -1,37 +1,37 @@
 [
 {
 "word": "But",
-"start": 0.0,
-"end": 0.591
+"start": 0.55,
+"end": 0.731
 },
 {
 "word": "brilliant",
-"start": 0.591,
-"end": 1.055
+"start": 0.731,
+"end": 1.133
 },
 {
 "word": "in",
-"start": 1.055,
-"end": 1.196
+"start": 1.133,
+"end": 1.294
 },
 {
 "word": "theory",
-"start": 1.196,
-"end": 1.701
+"start": 1.294,
+"end": 1.897
 },
 {
 "word": "is",
-"start": 1.701,
-"end": 1.842
+"start": 1.897,
+"end": 2.038
 },
 {
 "word": "worth",
-"start": 1.842,
-"end": 2.165
+"start": 2.038,
+"end": 2.481
 },
 {
 "word": "nothing.",
-"start": 2.165,
-"end": 2.488
+"start": 2.481,
+"end": 2.842
 }
 ]

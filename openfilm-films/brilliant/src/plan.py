@@ -9,6 +9,8 @@ FPS = 30
 S = json.load(open("src/scenes.json"))["scenes"]
 AV = json.load(open("../_clips26/src/avail.json")) if not os.environ.get("TEST") else {}
 SPEECH_LEN = {}
+import functools
+@functools.lru_cache(None)
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 # --- the timeline ------------------------------------------------------------------------------------------------
 LEAD = 0.5                 # silence before the first word
@@ -40,10 +42,10 @@ def build(gs):
       nxt = S[S.index(x) + 1] if S.index(x) + 1 < len(S) else None
       if x["scene"] in EXTRA and (nxt is None or nxt.get("scene") != x["scene"]): t += EXTRA[x["scene"]]
   return items, round(t + 1.2, 3)
-GS = 1.0
+GS = 1.0                    # gaps between lines on top of the take's own 0.5 s end silence; kept under 10:00 (owner: 8-10 min)
 items, END = build(GS)
-while END < 485.0 and GS < 2.5:
-    GS += 0.05; items, END = build(GS)
+while END > 585.0 and GS > 0.2:
+    GS -= 0.05; items, END = build(GS)
 
 # --- data graphics: over their line, as long as the graphic runs ----------------------------------------------------
 GLEN = {"january": 7.0, "jam": 6.5}

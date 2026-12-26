@@ -1,0 +1,52 @@
+[
+{
+"word": "You",
+"start": 0.044,
+"end": 0.186
+},
+{
+"word": "don't",
+"start": 0.186,
+"end": 0.428
+},
+{
+"word": "need",
+"start": 0.428,
+"end": 0.65
+},
+{
+"word": "more",
+"start": 0.65,
+"end": 0.832
+},
+{
+"word": "confidence",
+"start": 0.832,
+"end": 1.438
+},
+{
+"word": "to",
+"start": 1.438,
+"end": 1.559
+},
+{
+"word": "do",
+"start": 1.559,
+"end": 1.801
+},
+{
+"word": "any",
+"start": 1.801,
+"end": 2.003
+},
+{
+"word": "of",
+"start": 2.003,
+"end": 2.104
+},
+{
+"word": "this.",
+"start": 2.104,
+"end": 2.306
+}
+]

@@ -1,37 +1,37 @@
 [
 {
 "word": "Talent",
-"start": 0.078,
-"end": 0.5
+"start": 0.533,
+"end": 0.955
 },
 {
 "word": "gets",
-"start": 0.5,
-"end": 0.741
+"start": 0.955,
+"end": 1.175
 },
 {
 "word": "you",
-"start": 0.741,
-"end": 0.882
+"start": 1.175,
+"end": 1.316
 },
 {
 "word": "to",
-"start": 0.882,
-"end": 1.003
+"start": 1.316,
+"end": 1.436
 },
 {
 "word": "the",
-"start": 1.003,
-"end": 1.123
+"start": 1.436,
+"end": 1.597
 },
 {
 "word": "starting",
-"start": 1.123,
-"end": 1.566
+"start": 1.597,
+"end": 2.099
 },
 {
 "word": "line.",
-"start": 1.566,
-"end": 1.807
+"start": 2.099,
+"end": 2.36
 }
 ]
