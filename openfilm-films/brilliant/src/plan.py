@@ -12,8 +12,8 @@ SPEECH_LEN = {}
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 # --- the timeline ------------------------------------------------------------------------------------------------
 LEAD = 0.5                 # silence before the first word
-PART = 1.9                 # a numbered cream chapter card ("part one, the list"), owner 2026-12-26; chapter 1's comes after the hook
-HOOK = 2                   # chapter 1 opens on its first two lines (the Black Swan quote), then "part one"
+PART = 1.9                 # a numbered cream chapter card ("part one, why later feels safe"), owner 2026-12-26; intro and close have none
+LAST = 6                   # the close (chapter 6) has no card
 EXTRA = {}
 CARD = 1.25                # a numbered list card (flow style), shown over the start of its line
 def build(gs):
@@ -21,9 +21,8 @@ def build(gs):
   pending_card = None; pend_part = None; nlines = 0
   for x in S:
       if x.get("card") == "part":
-          if x["num"] == 1: pend_part = x; nlines = 0; continue
-          if x["num"] > 7: continue                                   # the call to action has no card
-          t += 0.2; items.append(dict(kind="part", num=x["num"], title=x["title"], at=round(t, 3), len=PART)); t += PART + 0.25; continue
+          if x["num"] in (1, LAST): continue
+          t += 0.2; items.append(dict(kind="part", num=x["num"] - 1, chap=x["num"], title=x["title"], at=round(t, 3), len=PART)); t += PART + 0.25; continue
       if x.get("card") == "list":
           pending_card = dict(kind="list", title=x["title"], sub=x["sub"]); continue
       if "speech" in x:
@@ -38,9 +37,6 @@ def build(gs):
       items.append(it)
       if pending_card: items.append(dict(pending_card, at=it["at"], len=CARD)); pending_card = None
       t += L + x["gap"] * gs
-      nlines += 1
-      if pend_part and nlines == HOOK:
-          t += 0.2; items.append(dict(kind="part", num=1, title=pend_part["title"], at=round(t, 3), len=PART)); t += PART + 0.25; pend_part = None
       nxt = S[S.index(x) + 1] if S.index(x) + 1 < len(S) else None
       if x["scene"] in EXTRA and (nxt is None or nxt.get("scene") != x["scene"]): t += EXTRA[x["scene"]]
   return items, round(t + 1.2, 3)
@@ -53,6 +49,18 @@ while END < 485.0 and GS < 2.5:
 GLEN = {"january": 7.0, "jam": 6.5}
 for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
+# --- colour cards (Nextcore): over a line from a given word, carrying their own text (no caption under them) ------------
+CC = [(r"^\"You could be brilliant", "coward", "red", "coward.", 1.3),
+      (r"^And later always becomes never", None, "black", "later always becomes never.", None),
+      (r"^Because they're braver", None, "lav", "braver./not/better.", None),
+      (r"^But imagine it's next December", None, "white", "twelve months later", 1.6)]
+for pat, word, kind, txt, ln in CC:
+    it = next(i for i in items if i["kind"] == "line" and re.search(pat, i["text"]))
+    at = it["at"]
+    wf = f"assets/vo/{it['id']}.words.json"
+    if word and os.path.exists(wf):
+        at += next((w["start"] for w in json.load(open(wf)) if word in w["word"].lower()), 0.0)
+    items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln or it["len"] + 0.5, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 ALT = {}                                                     # stock if the owner's reel could not be downloaded
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
@@ -80,7 +88,7 @@ pics, uses, slow, short = [], {}, {}, []
 sp_items = [i for i in items if i["kind"] == "speech"]
 for (scenes, clips), (a, b) in zip(GROUPS, spans):
     holes = [(s["at"], s["at"] + s["len"]) for s in sp_items if a <= s["at"] < b]   # speech clips inside
-    holes += [(g["at"], g["at"] + g["len"]) for g in items if g["kind"] in ("graphic", "list", "part") and a <= g["at"] < b]
+    holes += [(g["at"], g["at"] + g["len"]) for g in items if g["kind"] in ("graphic", "list", "part", "ccard") and a <= g["at"] < b]
     holes.sort()            # the clip pauses under a speech clip, a data graphic or a list card and goes on after it
     need = (b - a) - sum(h1 - h0 for h0, h1 in holes)
     have = {k: longest(k)[1] - longest(k)[0] for k in clips}
@@ -113,14 +121,15 @@ for g in items:
     if g["kind"] == "graphic": pics.append(dict(graphic=g["g"], at=g["at"], len=g["len"]))
     if g["kind"] == "list": pics.append(dict(card="step-" + g["title"].split()[-1].strip("."), sub=g["sub"], at=g["at"], len=g["len"]))
     if g["kind"] == "part": pics.append(dict(card=f"part-{g['num']}", title=g["title"], at=g["at"], len=g["len"]))
+    if g["kind"] == "ccard": pics.append(dict(card=f"cc-{g['style']}", style=g["style"], text=g["text"], at=g["at"], len=g["len"]))
 pics.sort(key=lambda p: p["at"])
 # --- music: one track per mood, 2 s crossfades (flow palette) ------------------------------------------------------
 part_at = {}
 for x in items:
-    if x["kind"] == "part": part_at[x["num"]] = x["at"]
+    if x["kind"] == "part": part_at[x["chap"]] = x["at"]
     if x["kind"] == "line" and x["chap"] not in part_at: part_at[x["chap"]] = x["at"]
 part_at[1] = 0.0
-TR = [("smooth-lovin", 1), ("covert-affair", 3), ("hackbeat", 5), ("funky-chunk", 6), ("bossa-antigua", 7)]
+TR = [("smooth-lovin", 1), ("covert-affair", 3), ("hackbeat", 4), ("funky-chunk", 5), ("bossa-antigua", 6)]
 music = []
 for i, (name, c) in enumerate(TR):
     a = 0.0 if i == 0 else part_at[c] - 1.0

@@ -132,9 +132,10 @@ def card_png(path, kind, top, main=""):
     elif kind == "step":
         f1, f2 = ImageFont.truetype(FONT_FILE, 64), ImageFont.truetype(FONT_FILE, 150)
         _tight(d, (960, 450), top, f1, fg, TRACK); _tight(d, (960, 640), main, f2, fg, TRACK)
-    else:
-        f = ImageFont.truetype(FONT_FILE, 90 if kind != "lav" else 190)
-        _tight(d, (960, 570), top, f, fg, TRACK)
+    else:                                    # colour card: "/" breaks lines (the lavender card is huge, the black one tiny)
+        px = {"lav": 190, "black": 44, "red": 220, "white": 120}.get(kind, 90)
+        f = ImageFont.truetype(FONT_FILE, px); rows = top.split("/"); lh = px * 0.95
+        for k, row in enumerate(rows): _tight(d, (960, 540 + px * 0.35 + (k - (len(rows) - 1) / 2) * lh), row, f, fg, TRACK)
     im.save(path)
 
 

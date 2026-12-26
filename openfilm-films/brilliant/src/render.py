@@ -37,6 +37,7 @@ if "cards" in STEPS:
         png = f"{C}/{card_name(p['card'])}.png"
         if p["card"].startswith("part-"):
             num = int(p["card"].split("-")[1]); nextcore.card_png(png, "part", *nextcore.part_title(num, p["title"]))
+        elif p["card"].startswith("cc-"): nextcore.card_png(png, p["style"], p["text"])
         else: nextcore.card_png(png, "step", f"step {p['card'].split('-')[1]},", p["sub"].lower())
         sh("ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", str(p["len"] + 0.1), "-i", png, "-vf", "format=yuv420p",
            "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-tune", "stillimage", f"{C}/{card_name(p['card'])}.mp4")
@@ -54,7 +55,7 @@ if "subs" in STEPS:
         sides.append((p["at"], p["at"] + p["len"], dusk.free_side(png)))
     json.dump(sides, open(f"{R}/sides.json", "w"))
     spot = lambda t: next((s for a, b, s in sides if a <= t < b), "C")
-    holes = [(g["at"] - 0.05, g["at"] + g["len"]) for g in P["items"] if g["kind"] in ("graphic", "list", "part")]
+    holes = [(g["at"] - 0.05, g["at"] + g["len"]) for g in P["items"] if g["kind"] in ("graphic", "list", "part", "ccard")]
     open(f"{R}/subs.ass", "w").write(nextcore.ass(lines(), spot, holes, KEYS)); print("subs done")
 # ---------------------------------------------------------------- audio
 SR = 48000

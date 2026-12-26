@@ -81,14 +81,14 @@ function january() {
   const card = box(7.6, 5.6, 0.22, 0xfbf6f0, 0.18); card.position.set(0, 0.3, 0); card.rotation.x = -0.06; S.add(card);
   const stand = box(7.8, 0.3, 1.2, 0x2b2b2e, 0.1); S.add(stand);
   const head = label("1 January", "it"); head.style.color = "#111";
-  const items = ["start the business", "get in shape", "move to a new city", "talk to Dad"];
+  const items = ["start the business", "get in shape", "move cities", "have the conversation"];
   const L = items.map(t => { const d = label('<span style="display:inline-block;width:.62em;height:.62em;border:5px solid #111;border-radius:6px;margin-right:.45em;vertical-align:-.04em"></span>' + t); d.style.color = "#111"; d.style.transform = "translate(0,-50%)"; return d; });
   const none = label("not one ticked", "it"); none.style.color = "#c2421f";
   draw = t => {
     C.position.set(0.4 * Math.sin(t * 0.25), 3.6 + 0.04 * t, 17.5 - 0.35 * t); C.lookAt(0, 3.0, 0);
     place(head, new THREE.Vector3(0, 5.05, 0.2), 86, clamp((t - 0.2) * 3));
     L.forEach((d, i) => place(d, new THREE.Vector3(-3.1, 4.0 - i * 0.95, 0.2), 54, clamp((t - 0.6 - i * 0.55) * 3)));
-    place(none, new THREE.Vector3(1.5, 1.2, 0.3), 68, clamp((t - 3.6) * 3));
+    place(none, new THREE.Vector3(1.6, 2.1, 0.3), 68, clamp((t - 3.6) * 3));
   };
 }
 if (G === "january") january();
