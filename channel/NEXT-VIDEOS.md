@@ -75,4 +75,4 @@ Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip c
 | # | Title | Source | Status |
 |---|---|---|---|
 | video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | PUBLISHED 27 Dec 07:40 IST: https://youtu.be/G2MEM9hbzmU (post 487593486) |
-| video 29 | Why You Feel Like a Fraud | owner, 27 Dec: X article "DEEP METAMORPHOSIS" by g2 & r3 (PDF) | SCRIPT drafted 27 Dec (new style, about 11 min), awaiting approval |
+| video 29 | Why You Feel Like a Fraud | owner, 27 Dec: X article "DEEP METAMORPHOSIS" by g2 & r3 (PDF) | SCRIPT v2 (full article) drafted 27 Dec, about 11:30, awaiting approval |
