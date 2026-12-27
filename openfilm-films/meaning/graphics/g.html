@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Video 26 data graphics (clean 3D-look objects on a warm studio floor, caption-font labels; halftone-style palette).
+<!-- Video 27 data graphics (clean 3D-look objects on a warm studio floor, caption-font labels; halftone-style palette).
      g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
 <html><head><meta charset="utf-8">
 <style>
@@ -75,26 +75,32 @@ function bars(spec) {
   };
 }
 
-// ---------- his January list: a note card standing on the floor, four lines, every box empty ----------
-function january() {
+// ---------- four thousand weeks: a board of 80 rows x 50 squares, the first ~1,400 fill in dark ----------
+function weeks() {
   studio(0xece6df, 0xe2dbd3);
-  const card = box(7.6, 5.6, 0.22, 0xfbf6f0, 0.18); card.position.set(0, 0.3, 0); card.rotation.x = -0.06; S.add(card);
-  const stand = box(7.8, 0.3, 1.2, 0x2b2b2e, 0.1); S.add(stand);
-  const head = label("1 January", "it"); head.style.color = "#111";
-  const items = ["start the business", "get in shape", "move cities", "have the conversation"];
-  const L = items.map(t => { const d = label('<span style="display:inline-block;width:.62em;height:.62em;border:5px solid #111;border-radius:6px;margin-right:.45em;vertical-align:-.04em"></span>' + t); d.style.color = "#111"; d.style.transform = "translate(0,-50%)"; return d; });
-  const none = label("not one ticked", "it"); none.style.color = "#c2421f";
+  const cols = 100, rows = 40, n = cols * rows, sz = 0.105, gp = 0.03, bw = cols * (sz + gp), bh = rows * (sz + gp);
+  const board = box(bw + 0.8, bh + 0.8, 0.2, 0xfbf6f0, 0.15); board.position.set(0, 0.25, 0); S.add(board);
+  const geo = new THREE.BoxGeometry(sz, sz, 0.05);
+  const mat = new THREE.MeshStandardMaterial({roughness: 0.6});
+  const M = new THREE.InstancedMesh(geo, mat, n); const o = new THREE.Object3D(); const light = new THREE.Color(0xd9d2c8), dark = new THREE.Color(0x0a0a0a);
+  for (let i = 0; i < n; i++) { const r = Math.floor(i / cols), c = i % cols;
+    o.position.set(-bw / 2 + sz / 2 + c * (sz + gp) + gp / 2, 0.25 + 0.4 + bh - sz / 2 - r * (sz + gp), 0.13); o.updateMatrix(); M.setMatrixAt(i, o.matrix); M.setColorAt(i, light); }
+  S.add(M);
+  const title = label("a life: about 4,000 weeks"); title.style.color = "#111";
+  const gone = label("already gone", "it"); gone.style.color = "#c2421f";
+  const FILL = 1400; let shown = 0;
   draw = t => {
-    C.position.set(0.4 * Math.sin(t * 0.25), 3.6 + 0.04 * t, 17.5 - 0.35 * t); C.lookAt(0, 3.0, 0);
-    place(head, new THREE.Vector3(0, 5.05, 0.2), 86, clamp((t - 0.2) * 3));
-    L.forEach((d, i) => place(d, new THREE.Vector3(-3.1, 4.0 - i * 0.95, 0.2), 54, clamp((t - 0.6 - i * 0.55) * 3)));
-    place(none, new THREE.Vector3(1.6, 2.1, 0.3), 68, clamp((t - 3.6) * 3));
+    C.position.set(0.3 * Math.sin(t * 0.2), 4.2, 31 - 0.5 * t); C.lookAt(0, 3.4, 0);
+    const k = Math.floor(FILL * ease((t - 1.6) / 2.6));
+    if (k !== shown) { for (let i = 0; i < n; i++) M.setColorAt(i, i < k ? dark : light); M.instanceColor.needsUpdate = true; shown = k; }
+    title.style.left = "960px"; title.style.top = "90px"; title.style.fontSize = "64px"; title.style.opacity = clamp(t * 3);
+    place(gone, new THREE.Vector3(bw / 2 + 0.8, 0.65 + bh - (FILL / cols) * (sz + gp) / 2, 0.3), 56, clamp((t - 3.8) * 3)); gone.style.transform = "translate(0,-50%)";
   };
 }
-if (G === "january") january();
-if (G === "jam") bars({title: "how many shoppers bought jam", bars: [
-  {h: 0.45, col: 0xcfc9c2, top: "3%", name: "24 jams"},
-  {h: 4.4, col: 0xeaa664, top: "30%", name: "6 jams"}], gap: 6.0, w: 2.6, step: 0.9, nameSize: 48, topSize: 96, z: 22});
+if (G === "weeks") weeks();
+if (G === "think") bars({title: "pressed the shock button to pass the time", bars: [
+  {h: 4.2, col: 0xeaa664, top: "67%", name: "men"},
+  {h: 1.55, col: 0xcfc9c2, top: "25%", name: "women"}], gap: 6.0, w: 2.6, step: 0.5, nameSize: 52, topSize: 96, z: 22});
 window.setT = t => { draw(t); R.render(S, C); return true; };
 window.ready = true;
 </script></body></html>
