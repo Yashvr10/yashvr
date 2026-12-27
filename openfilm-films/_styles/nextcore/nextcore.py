@@ -7,7 +7,7 @@
       holes: [(a, b)] film times with no captions (cards that carry their own text, graphics)
       keys: soft/key words (red bold italic); accent lines (acc) of up to 4 words become big stacked words in the top corner,
             longer accent lines turn pale lime
-    nextcore.card_png(path, kind, top, main)   kind: "part" (cream, red text) | "step" (red, white) | "red" | "black" | "white" | "lav"
+    nextcore.card_png(path, kind, top, main)   kind: "part" (cream, red text) | "step" (red, white) | "red" | "black" | "white" | "lav" | "cream" (colour card, red text)
 """
 import hashlib, re
 
@@ -105,8 +105,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 # ------------------------------------------------------------------ cards (PNG, 1920x1080)
 FONT_FILE = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
-CARD_BG = {"part": CREAM, "step": RED, "red": RED, "black": "000000", "white": "FFFFFF", "lav": LAV}
-CARD_FG = {"part": RED, "step": "FFFFFF", "red": "FFFFFF", "black": "FFFFFF", "white": "111111", "lav": CREAM}
+CARD_BG = {"part": CREAM, "step": RED, "red": RED, "black": "000000", "white": "FFFFFF", "lav": LAV, "cream": CREAM}
+CARD_FG = {"part": RED, "step": "FFFFFF", "red": "FFFFFF", "black": "FFFFFF", "white": "111111", "lav": CREAM, "cream": RED}
 
 
 def _tight(draw, xy, text, font, fill, track):
@@ -135,7 +135,7 @@ def card_png(path, kind, top, main=""):
         f1, f2 = ImageFont.truetype(FONT_FILE, 64), ImageFont.truetype(FONT_FILE, px)
         _tight(d, (960, 450), top, f1, fg, TRACK); _tight(d, (960, 640), main, f2, fg, TRACK)
     else:                                    # colour card: "/" breaks lines (the lavender card is huge, the black one tiny)
-        px = {"lav": 190, "black": 44, "red": 220, "white": 120}.get(kind, 90)
+        px = {"lav": 190, "black": 44, "red": 220, "white": 120, "cream": 130}.get(kind, 90)
         f = ImageFont.truetype(FONT_FILE, px); rows = top.split("/"); lh = px * 0.95
         for k, row in enumerate(rows): _tight(d, (960, 540 + px * 0.35 + (k - (len(rows) - 1) / 2) * lh), row, f, fg, TRACK)
     im.save(path)

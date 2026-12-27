@@ -1,0 +1,1754 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "intro",
+   "len": 0.0
+  },
+  {
+   "id": "cbb2154b208",
+   "text": "Find a photo of yourself from two years ago.",
+   "scene": "n01",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c5dd0dfbc68",
+   "text": "Look at it properly.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c069b2803b4",
+   "text": "The face.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c2c92f0da49",
+   "text": "The eyes.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc972a0dc0b",
+   "text": "The way you're standing.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cb16c8b264b",
+   "text": "If you've done any real work on yourself, something strange happens.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c5b577ead2c",
+   "text": "You don't recognise him.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c9b6f92737d",
+   "text": "He looks like a stranger.",
+   "scene": "n04",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ca8eb92577e",
+   "text": "And if you're honest, you don't even respect him that much.",
+   "scene": "n04",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cc45acf0c5e",
+   "text": "But here's the part nobody warns you about.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c4fec2d8537",
+   "text": "Some nights, he comes back.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c4fd6cd4765",
+   "text": "You're in a room full of people who respect the new you.",
+   "scene": "n06",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c777e57deca",
+   "text": "Mid-sentence.",
+   "scene": "n06",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c82d622d4ad",
+   "text": "Doing well.",
+   "scene": "n06",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cade565f920",
+   "text": "And for half a second, the old version grabs the wheel.",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c78b10c9287",
+   "text": "And whispers one line.",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c2190787bfb",
+   "text": "\"You don't actually belong here.\"",
+   "scene": "n08",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c99b25e355d",
+   "text": "People call that imposter syndrome.",
+   "scene": "n09",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c20f6627822",
+   "text": "And most men think it means they're a fraud.",
+   "scene": "n09",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c015d2a7ec0",
+   "text": "That one day they'll be found out and sent back to who they used to be.",
+   "scene": "n09",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8056284df2",
+   "text": "Here's the twist.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c97c5bd0e0b",
+   "text": "That feeling isn't proof you don't belong.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c652967d999",
+   "text": "It's proof you're changing.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8e3ac45344",
+   "text": "So in this video: why the old you doesn't die clean, the gap where the fraud feeling lives, the voice that knows exactly where to cut, the door you need to close, and the price nobody tells you about.",
+   "scene": "n11",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "it doesn't die clean",
+   "len": 0.0
+  },
+  {
+   "id": "c1c35d81676",
+   "text": "There's something nobody tells you about leaving an old version of yourself behind.",
+   "scene": "n12",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c4a274b7089",
+   "text": "It doesn't die clean.",
+   "scene": "n13",
+   "data": null,
+   "acc": "it doesn't die clean",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c9fced42804",
+   "text": "It doesn't wave goodbye and walk away quietly.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c9ab3244ac9",
+   "text": "It claws at you.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cb9456c9b47",
+   "text": "It bleeds into the present at the worst possible moments.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c50f8082769",
+   "text": "Maybe your old version was the guy who needed to be liked.",
+   "scene": "n15",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c56846a3d80",
+   "text": "So he played the clown.",
+   "scene": "n15",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cb186669708",
+   "text": "And years later, you realise something painful.",
+   "scene": "n15",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ce45caa58d0",
+   "text": "They weren't laughing with him.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce7c9358703",
+   "text": "They were laughing at him.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cd115459f20",
+   "text": "Here's the truth.",
+   "scene": "n17",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c752c190e99",
+   "text": "The self isn't one thing.",
+   "scene": "n17",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c52f56cd615",
+   "text": "It's more like a crowd of characters.",
+   "scene": "n17",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c941e9e4597",
+   "text": "Every big moment in your life printed one of them into you.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cc3e5368c9b",
+   "text": "The kid who got laughed at.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c835f891774",
+   "text": "The one who failed in public.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c3e13f7d4e5",
+   "text": "The one who swore nobody would ever see him flinch again.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c77ecc6e504",
+   "text": "And they're all still in there.",
+   "scene": "n19",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c48df781220",
+   "text": "Fighting for screen time every time life gets uncomfortable.",
+   "scene": "n19",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c8b66936fd4",
+   "text": "Most people think growth is addition.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c0ff8f542b2",
+   "text": "More skills.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4a978279e1",
+   "text": "Better habits.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cff96d0c674",
+   "text": "More wins.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4aaaf324da",
+   "text": "Pile enough good on top, and eventually it buries the bad.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cbded768fd0",
+   "text": "It doesn't work like that.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cec213c0327",
+   "text": "Growth is excavation.",
+   "scene": "n21",
+   "data": null,
+   "acc": "growth is excavation",
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6b25ec59c8",
+   "text": "It means going into the dark rooms you've been walking past for years.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c41f7966f0a",
+   "text": "The ones you never open, because you already know what's inside.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "the gap",
+   "len": 0.0
+  },
+  {
+   "id": "c2584496dbc",
+   "text": "In 1978, two psychologists, Pauline Clance and Suzanne Imes, gave a name to something they kept seeing in very successful people.",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ce7b8e063e0",
+   "text": "Capable.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6f771c8ae6",
+   "text": "Respected.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4e58c8b29a",
+   "text": "And privately convinced they were frauds who had just got lucky.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ccebdcfdf91",
+   "text": "They called it the imposter phenomenon.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c417668a89e",
+   "text": "And since then, researchers have found it everywhere.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4130c73103",
+   "text": "In students.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce6ed60c8d2",
+   "text": "In doctors.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c63cbf5f99e",
+   "text": "In executives.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4e378e9a79",
+   "text": "In people who, on paper, have nothing to prove.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c0eca068836",
+   "text": "But here's how I want you to think about it.",
+   "scene": "n26",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c166a4e4417",
+   "text": "That feeling isn't a glitch.",
+   "scene": "n26",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c384f5f572b",
+   "text": "It's what happens when you've made a decision about who you are, and the evidence hasn't arrived yet.",
+   "scene": "n27",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cb78e090177",
+   "text": "You've decided you're the disciplined one.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5b87c722cf",
+   "text": "But you've only been disciplined for three months.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c15a74c313e",
+   "text": "You've decided you're a builder.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2b2a529ef8",
+   "text": "But nothing you've built has worked yet.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c2144182286",
+   "text": "So you're standing in the gap.",
+   "scene": "n29",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c32fac8edac",
+   "text": "Between the choice, and the proof.",
+   "scene": "n29",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf3217ee30e",
+   "text": "Inside your head, you already think differently.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ceeeadde336",
+   "text": "But on the outside?",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c81de69514f",
+   "text": "You're still invisible.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c927d27e488",
+   "text": "And you have to hold two things at once.",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2d962d612b",
+   "text": "\"I'm capable of something big.\"",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c9d1fe88269",
+   "text": "And \"I haven't done anything yet.\"",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cd7e506be16",
+   "text": "Both true.",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c72ec850848",
+   "text": "At the same time.",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c47765ffff1",
+   "text": "Most men can't hold that.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ca8afb157ef",
+   "text": "They give up, and go back to the old story because at least it's familiar.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c66351c4bea",
+   "text": "Or they fake it so hard they build a mask, and forget there's nothing behind it yet.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c23fbe7ee3f",
+   "text": "The only way through the gap is to sit in it.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c48c0e5547f",
+   "text": "Admit you're not there yet.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0cf2c62f33",
+   "text": "And refuse to ever go back.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "the case file",
+   "len": 0.0
+  },
+  {
+   "id": "c2018290682",
+   "text": "The worst enemy you'll ever face doesn't have a face.",
+   "scene": "n36",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c1cd1e2cef9",
+   "text": "It doesn't attack when you're already down.",
+   "scene": "n37",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5a58bb125d",
+   "text": "It's smarter than that.",
+   "scene": "n37",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c1a530b3281",
+   "text": "It waits.",
+   "scene": "n37",
+   "data": null,
+   "acc": "it waits",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9f36043d30",
+   "text": "It learns your schedule.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c761d8fcc9b",
+   "text": "It knows the exact hour you're most likely to negotiate with yourself.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c8aa997eba5",
+   "text": "Quiet.",
+   "scene": "n39",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0b0863a951",
+   "text": "Surgical.",
+   "scene": "n39",
+   "data": null,
+   "acc": "surgical",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c28f42b5c66",
+   "text": "It's been building a case file on you for years.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3c6486a39d",
+   "text": "Every time you fell short.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6da1881993",
+   "text": "Every time you quit.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c77562b188a",
+   "text": "Every time someone laughed.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c553195f7f0",
+   "text": "And it opens that file at exactly the right moment.",
+   "scene": "n41",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c8360f2a5b2",
+   "text": "And if you're honest about what's in that file, it usually isn't fear of failure.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ca46a6c097b",
+   "text": "It's fear of being seen trying, and then failing.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cea3febb47d",
+   "text": "That means your whole life has been built around the audience, not the outcome.",
+   "scene": "n43",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c19286cd47d",
+   "text": "Now here's the trap.",
+   "scene": "n44",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c62a2bdf192",
+   "text": "And it catches the smartest people first.",
+   "scene": "n44",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c64dad31bf7",
+   "text": "You start to understand yourself.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce8148b14bf",
+   "text": "You know your patterns, your triggers, your childhood.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8b7c9a8bee",
+   "text": "You can explain exactly why you are the way you are.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c8a6a85949b",
+   "text": "And you still don't move.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c738d793169",
+   "text": "Psychologists who study rumination found that people who keep analysing their problems don't get better answers.",
+   "scene": "n47",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cffee821762",
+   "text": "In one set of experiments, they came up with worse solutions, and were less willing to act on them.",
+   "scene": "n47",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c22b4bd1b59",
+   "text": "Self-awareness can be a scalpel.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7c751f5a74",
+   "text": "Or it can be a shield.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c4d0817d769",
+   "text": "A smart man can always find a convincing reason to do nothing.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0a016f062c",
+   "text": "That isn't wisdom.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c54bd885106",
+   "text": "That's fear, wearing wisdom's clothes.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cb7a284dd4c",
+   "text": "So stop asking what's wrong with you.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd14d315b3f",
+   "text": "Start writing down what you actually do.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c930335cd5f",
+   "text": "And stop waiting for a cinematic rock bottom.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "caadfb4fc72",
+   "text": "Sometimes the turning point is just a Tuesday.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ca4d2cb9746",
+   "text": "And the voice?",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf190ab7742",
+   "text": "It never stops talking.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9f896f1107",
+   "text": "You just stop treating it like it has the final say.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "close the door",
+   "len": 0.0
+  },
+  {
+   "id": "c82640d5113",
+   "text": "Here's where most people get it wrong.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cc7c92a6feb",
+   "text": "They hear \"no plan B\" and think it's a motivational phrase.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c20addd1493",
+   "text": "Something you say to feel committed.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ca3a4f65b66",
+   "text": "It isn't.",
+   "scene": "n53",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c366303e5ea",
+   "text": "It's a decision with real consequences.",
+   "scene": "n53",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c5acf20a277",
+   "text": "When you leave the exit open, part of your mind never stops measuring the distance to it.",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c1649a053d1",
+   "text": "You don't walk around thinking about quitting.",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cea1b1fbfad",
+   "text": "But somewhere underneath, it's always running the math.",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ca86b4182ae",
+   "text": "Which means part of everything you do is never fully committed.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c40b7f85ca8",
+   "text": "You're running at eighty percent, because the other twenty is quietly guarding the escape route.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ce7585f9c41",
+   "text": "Two researchers, Jihae Shin and Katherine Milkman, actually tested this.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ceab3899ca6",
+   "text": "People who were asked to think through a backup plan before a task put in less effort, and did worse, than people who weren't.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf52882c942",
+   "text": "They even wanted the goal less.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cee1e0988f2",
+   "text": "The backup plan wasn't a safety net.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0bba736f11",
+   "text": "It was a leak.",
+   "scene": "n57",
+   "data": null,
+   "acc": "it was a leak",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c5190e7e8da",
+   "text": "So close the door.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c59dd653258",
+   "text": "Lock it.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cde3761b522",
+   "text": "And throw the key somewhere you can't find it in a bad week.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c39a53aa907",
+   "text": "Because whoever you become is simply a record of what you prioritised.",
+   "scene": "n59",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4c1d6673e1",
+   "text": "Prioritise the gym, and you become strong.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cccd9f85957",
+   "text": "Prioritise the work, and you become free.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c7d309edc92",
+   "text": "Prioritise comfort, and comfort is all you'll get.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c25910df8ba",
+   "text": "And stillness?",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c65b8b65105",
+   "text": "For some people it's rest.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cce75c5ded4",
+   "text": "For a man in the gap, too much of it is rust.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "the receipt",
+   "len": 0.0
+  },
+  {
+   "id": "c4c28d1f36a",
+   "text": "But this lifestyle comes with a price tag.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c2411941efb",
+   "text": "And nobody shows you the receipt.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cf5b2ea3248",
+   "text": "You pay in the people who don't understand what you're doing.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c1b7922a4b4",
+   "text": "People who love you, and read your focus as something being wrong with you.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c9326f2e6c3",
+   "text": "You pay in the old versions of yourself you leave behind, with no ceremony, and no permission from anyone who knew them.",
+   "scene": "n64",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cb6eb2112fa",
+   "text": "You pay in a very specific loneliness.",
+   "scene": "n65",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c88b4e1dffc",
+   "text": "Sitting in a room full of people, knowing what's happening in your head has no translation into the conversation around you.",
+   "scene": "n65",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c1cf857311f",
+   "text": "Pay in effort.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce9be39b08c",
+   "text": "Pay in comfort.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c926e43a5f9",
+   "text": "But never in your health.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c748e2b5d55",
+   "text": "A broken body can't climb anything.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c66205eade1",
+   "text": "And some nights, the question that keeps you up isn't \"is this worth it?\"",
+   "scene": "n67",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c6422414749",
+   "text": "You already know the answer to that.",
+   "scene": "n67",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ca4c99d50bf",
+   "text": "It's this.",
+   "scene": "n68",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cd394d63947",
+   "text": "What am I becoming, in the process of becoming this?",
+   "scene": "n68",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c7e3f89d0f9",
+   "text": "Because the change doesn't just add things.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c3572a8089c",
+   "text": "It carves.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c3e0d8b8488",
+   "text": "And some of what it carves away was good.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c0215bb1862",
+   "text": "You don't always know it's gone until you reach for it.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c73968f6a55",
+   "text": "And you will fall.",
+   "scene": "n70",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cb520767efa",
+   "text": "More than once.",
+   "scene": "n70",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c84728d37aa",
+   "text": "That's not the plan failing.",
+   "scene": "n70",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce5df8a7168",
+   "text": "That's part of the plan.",
+   "scene": "n70",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cae3bc82462",
+   "text": "Climbing tells you what you can do.",
+   "scene": "n71",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cd3f560f606",
+   "text": "Falling tells you who you are.",
+   "scene": "n71",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c569d7a931a",
+   "text": "So don't fear the drop.",
+   "scene": "n72",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cf27c103b07",
+   "text": "The landing won't always be perfect.",
+   "scene": "n72",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cb3718edff2",
+   "text": "But every time, you get the chance to climb again.",
+   "scene": "n72",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ch7",
+   "card": "part",
+   "num": 7,
+   "title": "close",
+   "len": 0.0
+  },
+  {
+   "id": "cf3645c74e5",
+   "text": "So let's come back to that photo.",
+   "scene": "n73",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c72f792fb84",
+   "text": "Two years ago, that stranger was you.",
+   "scene": "n74",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c513deec76f",
+   "text": "And two years from now, the person you are tonight will look like a stranger too.",
+   "scene": "n74",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c2c275c01f9",
+   "text": "That's not something to fear.",
+   "scene": "n74",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c101d84a4c1",
+   "text": "That's the whole point.",
+   "scene": "n74",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c23b4b5ac38",
+   "text": "The fraud feeling will still visit.",
+   "scene": "n75",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c5869b8a382",
+   "text": "The old voice will still whisper.",
+   "scene": "n75",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c7d7b2049ec",
+   "text": "Let it talk.",
+   "scene": "n75",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c2c6e7f0097",
+   "text": "It doesn't get the final say.",
+   "scene": "n75",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c12ee5ac7d9",
+   "text": "And if you've watched this far, that already says something about you.",
+   "scene": "n76",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cd7b9448dd2",
+   "text": "The question isn't whether you have what this takes.",
+   "scene": "n77",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c89dd92931b",
+   "text": "It's whether you're willing to pay for it.",
+   "scene": "n77",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.22
+  },
+  {
+   "id": "c3758a7783c",
+   "text": "In full.",
+   "scene": "n77",
+   "data": null,
+   "acc": "in full",
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "cba3e5db7bd",
+   "text": "So don't run from the gap.",
+   "scene": "n78",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  },
+  {
+   "id": "c8c144ede64",
+   "text": "Run it.",
+   "scene": "n78",
+   "data": null,
+   "acc": null,
+   "chap": 7,
+   "gap": 0.55
+  }
+ ]
+}
