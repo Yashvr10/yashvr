@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 551.04,
+"end": 545.164,
 "items": [
 {
 "kind": "line",
@@ -11,7 +11,7 @@
 "data": null,
 "chap": 1,
 "at": 0.5,
-"len": 2.7
+"len": 2.976
 },
 {
 "kind": "line",
@@ -21,8 +21,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 3.75,
-"len": 1.9
+"at": 4.026,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -32,8 +32,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 5.87,
-"len": 1.9
+"at": 6.574,
+"len": 2.688
 },
 {
 "kind": "line",
@@ -43,8 +43,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 7.99,
-"len": 3.5
+"at": 9.482,
+"len": 3.504
 },
 {
 "kind": "line",
@@ -54,8 +54,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 11.71,
-"len": 3.9
+"at": 13.206,
+"len": 3.072
 },
 {
 "kind": "line",
@@ -65,8 +65,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 16.16,
-"len": 3.9
+"at": 16.828,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -76,8 +76,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 20.61,
-"len": 7.1
+"at": 20.498,
+"len": 6.984
 },
 {
 "kind": "line",
@@ -87,8 +87,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 28.26,
-"len": 9.1
+"at": 28.032,
+"len": 6.744
 },
 {
 "kind": "line",
@@ -98,8 +98,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 37.91,
-"len": 3.1
+"at": 35.326,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -109,8 +109,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 41.23,
-"len": 6.7
+"at": 38.114,
+"len": 5.496
 },
 {
 "kind": "line",
@@ -120,8 +120,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 48.15,
-"len": 4.7
+"at": 43.83,
+"len": 3.96
 },
 {
 "kind": "line",
@@ -131,8 +131,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 53.4,
-"len": 1.5
+"at": 48.34,
+"len": 2.424
 },
 {
 "kind": "line",
@@ -142,8 +142,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 55.45,
-"len": 3.5
+"at": 51.314,
+"len": 2.736
 },
 {
 "kind": "line",
@@ -153,8 +153,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 59.17,
-"len": 7.5
+"at": 54.27,
+"len": 6.48
 },
 {
 "kind": "line",
@@ -164,8 +164,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 67.22,
-"len": 4.3
+"at": 61.3,
+"len": 3.24
 },
 {
 "kind": "line",
@@ -175,15 +175,15 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 72.07,
-"len": 11.9
+"at": 65.09,
+"len": 11.088
 },
 {
 "kind": "part",
 "num": 1,
 "chap": 2,
 "title": "why it feels permanent",
-"at": 84.72,
+"at": 76.928,
 "len": 1.9
 },
 {
@@ -194,8 +194,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 86.87,
-"len": 3.9
+"at": 79.078,
+"len": 4.008
 },
 {
 "kind": "line",
@@ -205,8 +205,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 91.32,
-"len": 4.7
+"at": 83.636,
+"len": 4.512
 },
 {
 "kind": "line",
@@ -216,8 +216,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 96.57,
-"len": 3.1
+"at": 88.698,
+"len": 3.48
 },
 {
 "kind": "line",
@@ -227,8 +227,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 99.89,
-"len": 3.1
+"at": 92.398,
+"len": 3.336
 },
 {
 "kind": "line",
@@ -238,8 +238,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 103.21,
-"len": 6.3
+"at": 95.954,
+"len": 4.872
 },
 {
 "kind": "line",
@@ -249,8 +249,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 110.06,
-"len": 2.7
+"at": 101.376,
+"len": 2.064
 },
 {
 "kind": "line",
@@ -260,8 +260,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 112.98,
-"len": 2.7
+"at": 103.66,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -271,8 +271,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 116.23,
-"len": 5.1
+"at": 106.778,
+"len": 4.68
 },
 {
 "kind": "line",
@@ -282,8 +282,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 121.55,
-"len": 1.5
+"at": 111.678,
+"len": 2.64
 },
 {
 "kind": "line",
@@ -293,8 +293,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 123.27,
-"len": 1.1
+"at": 114.538,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -304,8 +304,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 124.59,
-"len": 1.1
+"at": 116.39,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -315,8 +315,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 125.91,
-"len": 5.9
+"at": 118.962,
+"len": 4.056
 },
 {
 "kind": "line",
@@ -326,8 +326,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 132.36,
-"len": 3.9
+"at": 123.568,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -337,8 +337,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 136.48,
-"len": 2.7
+"at": 127.172,
+"len": 3.024
 },
 {
 "kind": "line",
@@ -348,8 +348,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 139.4,
-"len": 3.5
+"at": 130.416,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -359,8 +359,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 143.45,
-"len": 3.1
+"at": 133.822,
+"len": 3.408
 },
 {
 "kind": "line",
@@ -370,8 +370,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 147.1,
-"len": 5.1
+"at": 137.78,
+"len": 6.216
 },
 {
 "kind": "line",
@@ -381,8 +381,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 152.42,
-"len": 0.7
+"at": 144.216,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -392,8 +392,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 153.34,
-"len": 0.7
+"at": 146.068,
+"len": 1.392
 },
 {
 "kind": "line",
@@ -403,8 +403,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 154.26,
-"len": 0.7
+"at": 147.68,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -414,8 +414,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 155.18,
-"len": 3.9
+"at": 149.604,
+"len": 3.504
 },
 {
 "kind": "line",
@@ -425,8 +425,8 @@
 "acc": null,
 "data": "resilience",
 "chap": 2,
-"at": 159.63,
-"len": 2.7
+"at": 153.658,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -436,8 +436,8 @@
 "acc": "it was resilience",
 "data": null,
 "chap": 2,
-"at": 162.55,
-"len": 1.5
+"at": 157.262,
+"len": 1.896
 },
 {
 "kind": "line",
@@ -447,8 +447,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 164.6,
-"len": 1.5
+"at": 159.708,
+"len": 1.872
 },
 {
 "kind": "line",
@@ -458,8 +458,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 166.32,
-"len": 1.5
+"at": 161.8,
+"len": 2.136
 },
 {
 "kind": "line",
@@ -469,8 +469,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 168.04,
-"len": 2.7
+"at": 164.156,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -480,8 +480,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 170.96,
-"len": 1.9
+"at": 167.232,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -491,8 +491,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 173.08,
-"len": 1.9
+"at": 169.252,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -502,8 +502,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 175.2,
-"len": 2.3
+"at": 171.824,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -513,8 +513,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 178.05,
-"len": 1.5
+"at": 175.23,
+"len": 1.608
 },
 {
 "kind": "line",
@@ -524,8 +524,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 179.77,
-"len": 1.1
+"at": 177.058,
+"len": 1.32
 },
 {
 "kind": "line",
@@ -535,8 +535,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 181.09,
-"len": 5.1
+"at": 178.598,
+"len": 4.248
 },
 {
 "kind": "line",
@@ -546,8 +546,8 @@
 "acc": "is lying",
 "data": null,
 "chap": 2,
-"at": 186.74,
-"len": 4.7
+"at": 183.396,
+"len": 4.68
 },
 {
 "kind": "line",
@@ -557,8 +557,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 191.99,
-"len": 1.5
+"at": 188.626,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -568,15 +568,15 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 193.71,
-"len": 3.1
+"at": 191.342,
+"len": 3.168
 },
 {
 "kind": "part",
 "num": 2,
 "chap": 3,
 "title": "the lie of life on hold",
-"at": 197.56,
+"at": 195.26,
 "len": 1.9
 },
 {
@@ -587,8 +587,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 199.71,
-"len": 4.3
+"at": 197.41,
+"len": 3.648
 },
 {
 "kind": "line",
@@ -598,8 +598,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 204.56,
-"len": 1.5
+"at": 201.608,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -609,8 +609,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 206.61,
-"len": 2.7
+"at": 204.27,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -620,8 +620,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 209.53,
-"len": 2.7
+"at": 207.25,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -631,8 +631,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 212.45,
-"len": 4.7
+"at": 210.254,
+"len": 4.08
 },
 {
 "kind": "line",
@@ -642,8 +642,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 217.7,
-"len": 1.5
+"at": 214.884,
+"len": 2.088
 },
 {
 "kind": "line",
@@ -653,8 +653,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 219.42,
-"len": 1.5
+"at": 217.192,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -664,8 +664,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 221.14,
-"len": 1.9
+"at": 219.164,
+"len": 2.472
 },
 {
 "kind": "line",
@@ -675,8 +675,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 223.59,
-"len": 1.9
+"at": 222.186,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -686,8 +686,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 225.71,
-"len": 3.1
+"at": 224.35,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -697,8 +697,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 229.03,
-"len": 7.1
+"at": 227.138,
+"len": 5.304
 },
 {
 "kind": "line",
@@ -708,8 +708,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 236.68,
-"len": 4.3
+"at": 232.992,
+"len": 3.936
 },
 {
 "kind": "line",
@@ -719,8 +719,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 241.53,
-"len": 5.5
+"at": 237.478,
+"len": 5.016
 },
 {
 "kind": "line",
@@ -730,8 +730,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 247.25,
-"len": 5.1
+"at": 242.714,
+"len": 4.704
 },
 {
 "kind": "line",
@@ -741,8 +741,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 252.57,
-"len": 9.9
+"at": 247.638,
+"len": 9.504
 },
 {
 "kind": "line",
@@ -752,8 +752,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 263.02,
-"len": 2.3
+"at": 257.692,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -763,8 +763,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 265.54,
-"len": 5.5
+"at": 260.576,
+"len": 5.256
 },
 {
 "kind": "line",
@@ -774,8 +774,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 271.59,
-"len": 4.7
+"at": 266.382,
+"len": 4.128
 },
 {
 "kind": "line",
@@ -785,8 +785,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 276.84,
-"len": 5.9
+"at": 271.06,
+"len": 5.232
 },
 {
 "kind": "line",
@@ -796,8 +796,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 282.96,
-"len": 3.1
+"at": 276.512,
+"len": 3.168
 },
 {
 "kind": "line",
@@ -807,8 +807,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 286.28,
-"len": 3.1
+"at": 279.9,
+"len": 3.288
 },
 {
 "kind": "line",
@@ -818,8 +818,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 289.6,
-"len": 3.9
+"at": 283.408,
+"len": 3.552
 },
 {
 "kind": "line",
@@ -829,8 +829,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 294.05,
-"len": 1.5
+"at": 287.51,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -840,8 +840,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 296.1,
-"len": 1.5
+"at": 290.172,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -851,8 +851,8 @@
 "acc": "it's freeing",
 "data": null,
 "chap": 3,
-"at": 297.82,
-"len": 1.1
+"at": 292.096,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -862,8 +862,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 299.47,
-"len": 8.7
+"at": 294.758,
+"len": 9.24
 },
 {
 "kind": "line",
@@ -873,8 +873,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 308.39,
-"len": 3.1
+"at": 304.218,
+"len": 3.336
 },
 {
 "kind": "line",
@@ -884,8 +884,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 312.04,
-"len": 1.9
+"at": 308.104,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -895,8 +895,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 314.16,
-"len": 3.1
+"at": 310.724,
+"len": 2.424
 },
 {
 "kind": "line",
@@ -906,8 +906,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 317.81,
-"len": 5.5
+"at": 313.698,
+"len": 5.328
 },
 {
 "kind": "line",
@@ -917,15 +917,15 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 323.86,
-"len": 3.9
+"at": 319.576,
+"len": 3.504
 },
 {
 "kind": "part",
 "num": 3,
 "chap": 4,
 "title": "how to live in the middle",
-"at": 328.51,
+"at": 323.83,
 "len": 1.9
 },
 {
@@ -936,8 +936,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 330.66,
-"len": 3.1
+"at": 325.98,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -947,8 +947,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 333.98,
-"len": 1.5
+"at": 328.912,
+"len": 2.232
 },
 {
 "kind": "line",
@@ -958,14 +958,14 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 336.03,
-"len": 1.1
+"at": 331.694,
+"len": 1.728
 },
 {
 "kind": "list",
 "title": "Move 1.",
 "sub": "shrink the day",
-"at": 336.03,
+"at": 331.694,
 "len": 1.8
 },
 {
@@ -976,8 +976,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 337.35,
-"len": 1.5
+"at": 333.642,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -987,8 +987,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 339.07,
-"len": 4.3
+"at": 335.35,
+"len": 4.416
 },
 {
 "kind": "line",
@@ -998,8 +998,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 343.59,
-"len": 5.1
+"at": 339.986,
+"len": 3.984
 },
 {
 "kind": "line",
@@ -1009,8 +1009,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 348.91,
-"len": 0.7
+"at": 344.19,
+"len": 1.104
 },
 {
 "kind": "line",
@@ -1020,8 +1020,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 349.83,
-"len": 1.5
+"at": 345.514,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -1031,8 +1031,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 351.55,
-"len": 1.5
+"at": 347.51,
+"len": 2.28
 },
 {
 "kind": "line",
@@ -1042,8 +1042,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 353.27,
-"len": 2.7
+"at": 350.01,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -1053,14 +1053,14 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 356.52,
-"len": 1.1
+"at": 353.344,
+"len": 1.248
 },
 {
 "kind": "list",
 "title": "Move 2.",
 "sub": "write it out",
-"at": 356.52,
+"at": 353.344,
 "len": 1.8
 },
 {
@@ -1071,8 +1071,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 357.84,
-"len": 1.5
+"at": 354.812,
+"len": 1.584
 },
 {
 "kind": "line",
@@ -1082,8 +1082,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 359.56,
-"len": 1.9
+"at": 356.616,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -1093,8 +1093,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 361.68,
-"len": 1.5
+"at": 359.164,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -1104,8 +1104,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 363.4,
-"len": 13.5
+"at": 360.824,
+"len": 12.648
 },
 {
 "kind": "line",
@@ -1115,8 +1115,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 377.12,
-"len": 5.1
+"at": 373.692,
+"len": 4.488
 },
 {
 "kind": "line",
@@ -1126,14 +1126,14 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 382.77,
-"len": 1.1
+"at": 378.73,
+"len": 2.064
 },
 {
 "kind": "list",
 "title": "Move 3.",
 "sub": "talk to yourself like a friend",
-"at": 382.77,
+"at": 378.73,
 "len": 1.8
 },
 {
@@ -1144,8 +1144,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 384.09,
-"len": 2.7
+"at": 381.014,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -1155,8 +1155,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 387.01,
-"len": 6.3
+"at": 383.73,
+"len": 5.472
 },
 {
 "kind": "line",
@@ -1166,8 +1166,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 393.53,
-"len": 3.1
+"at": 389.422,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -1177,8 +1177,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 396.85,
-"len": 7.9
+"at": 392.45,
+"len": 9.288
 },
 {
 "kind": "line",
@@ -1188,8 +1188,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 404.97,
-"len": 1.9
+"at": 401.958,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1199,8 +1199,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 407.09,
-"len": 4.3
+"at": 404.29,
+"len": 4.296
 },
 {
 "kind": "line",
@@ -1210,14 +1210,14 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 411.94,
-"len": 1.1
+"at": 409.136,
+"len": 1.368
 },
 {
 "kind": "list",
 "title": "Move 4.",
 "sub": "keep one anchor",
-"at": 411.94,
+"at": 409.136,
 "len": 1.8
 },
 {
@@ -1228,8 +1228,8 @@
 "acc": "keep one anchor",
 "data": null,
 "chap": 4,
-"at": 413.26,
-"len": 1.5
+"at": 410.724,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -1239,8 +1239,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 414.98,
-"len": 3.9
+"at": 413.2,
+"len": 3.624
 },
 {
 "kind": "line",
@@ -1250,8 +1250,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 419.1,
-"len": 1.5
+"at": 417.044,
+"len": 1.656
 },
 {
 "kind": "line",
@@ -1261,8 +1261,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 420.82,
-"len": 2.3
+"at": 418.92,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -1272,8 +1272,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 423.34,
-"len": 2.3
+"at": 422.02,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1283,8 +1283,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 425.86,
-"len": 5.5
+"at": 424.4,
+"len": 4.944
 },
 {
 "kind": "line",
@@ -1294,8 +1294,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 431.91,
-"len": 2.7
+"at": 429.894,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -1305,8 +1305,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 434.83,
-"len": 6.7
+"at": 432.034,
+"len": 4.56
 },
 {
 "kind": "line",
@@ -1316,8 +1316,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 441.75,
-"len": 2.3
+"at": 436.814,
+"len": 2.544
 },
 {
 "kind": "line",
@@ -1327,8 +1327,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 444.27,
-"len": 2.7
+"at": 439.578,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -1338,8 +1338,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 447.19,
-"len": 3.5
+"at": 442.678,
+"len": 3.048
 },
 {
 "kind": "line",
@@ -1349,8 +1349,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 451.24,
-"len": 5.5
+"at": 446.276,
+"len": 4.68
 },
 {
 "kind": "line",
@@ -1360,8 +1360,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 456.96,
-"len": 1.5
+"at": 451.176,
+"len": 1.392
 },
 {
 "kind": "line",
@@ -1371,8 +1371,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 458.68,
-"len": 1.1
+"at": 452.788,
+"len": 1.2
 },
 {
 "kind": "line",
@@ -1382,8 +1382,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 460.0,
-"len": 1.1
+"at": 454.208,
+"len": 1.248
 },
 {
 "kind": "line",
@@ -1393,8 +1393,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 461.32,
-"len": 1.1
+"at": 455.676,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -1404,8 +1404,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 462.64,
-"len": 1.9
+"at": 457.36,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -1415,8 +1415,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 464.76,
-"len": 3.1
+"at": 459.5,
+"len": 3.672
 },
 {
 "kind": "line",
@@ -1426,8 +1426,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 468.41,
-"len": 3.5
+"at": 463.722,
+"len": 2.52
 },
 {
 "kind": "line",
@@ -1437,8 +1437,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 472.46,
-"len": 1.9
+"at": 466.792,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -1448,8 +1448,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 474.58,
-"len": 3.1
+"at": 469.772,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1459,8 +1459,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 478.23,
-"len": 9.5
+"at": 472.434,
+"len": 9.456
 },
 {
 "kind": "line",
@@ -1470,8 +1470,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 487.95,
-"len": 4.7
+"at": 482.11,
+"len": 4.152
 },
 {
 "kind": "line",
@@ -1481,8 +1481,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 493.2,
-"len": 2.7
+"at": 486.812,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1492,8 +1492,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 496.45,
-"len": 3.9
+"at": 490.362,
+"len": 3.552
 },
 {
 "kind": "line",
@@ -1503,8 +1503,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 500.9,
-"len": 4.3
+"at": 494.464,
+"len": 3.312
 },
 {
 "kind": "line",
@@ -1514,8 +1514,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 505.75,
-"len": 2.7
+"at": 498.326,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -1525,8 +1525,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 508.67,
-"len": 0.7
+"at": 500.25,
+"len": 1.104
 },
 {
 "kind": "line",
@@ -1536,8 +1536,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 509.59,
-"len": 1.5
+"at": 501.574,
+"len": 1.584
 },
 {
 "kind": "line",
@@ -1547,8 +1547,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 511.31,
-"len": 1.9
+"at": 503.378,
+"len": 1.872
 },
 {
 "kind": "line",
@@ -1558,8 +1558,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 513.43,
-"len": 1.5
+"at": 505.47,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -1569,8 +1569,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 515.48,
-"len": 3.5
+"at": 507.46,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -1580,8 +1580,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 519.2,
-"len": 2.7
+"at": 510.944,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -1591,8 +1591,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 522.12,
-"len": 3.1
+"at": 513.972,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1602,8 +1602,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 525.44,
-"len": 1.9
+"at": 517.192,
+"len": 1.848
 },
 {
 "kind": "line",
@@ -1613,8 +1613,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 527.56,
-"len": 2.7
+"at": 519.26,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -1624,8 +1624,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 530.48,
-"len": 2.7
+"at": 522.36,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -1635,8 +1635,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 533.4,
-"len": 4.7
+"at": 525.436,
+"len": 3.936
 },
 {
 "kind": "line",
@@ -1646,8 +1646,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 538.65,
-"len": 1.5
+"at": 529.922,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -1657,8 +1657,8 @@
 "acc": "that's living",
 "data": null,
 "chap": 5,
-"at": 540.37,
-"len": 1.1
+"at": 532.59,
+"len": 1.344
 },
 {
 "kind": "line",
@@ -1668,8 +1668,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 542.02,
-"len": 2.3
+"at": 534.484,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1679,8 +1679,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 544.54,
-"len": 1.9
+"at": 537.704,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -1690,741 +1690,747 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 546.99,
-"len": 2.3
+"at": 540.75,
+"len": 2.664
 },
 {
 "kind": "graphic",
 "g": "resilience",
-"at": 159.63,
+"at": 153.658,
 "len": 6.5
 },
 {
 "kind": "ccard",
 "style": "black",
 "text": "i'm fine.",
-"at": 20.61,
+"at": 26.517,
 "len": 1.5
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "everything./at once.",
-"at": 59.17,
-"len": 8.05
+"at": 54.27,
+"len": 7.03
 },
 {
 "kind": "ccard",
 "style": "white",
 "text": "the messy middle/is the main event",
-"at": 312.04,
-"len": 5.77
+"at": 308.104,
+"len": 5.594
 },
 {
 "kind": "ccard",
 "style": "white",
 "text": "one month later",
-"at": 515.48,
+"at": 507.46,
 "len": 1.6
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "still/here.",
-"at": 546.99,
-"len": 4.05
+"at": 540.75,
+"len": 4.414
 }
 ],
 "pics": [
 {
 "clip": "t00",
 "at": 0.0,
-"len": 3.75,
+"len": 4.026,
 "off": 0.0
 },
 {
 "clip": "t01",
-"at": 3.75,
-"len": 4.24,
+"at": 4.026,
+"len": 5.456,
 "off": 0.0
 },
 {
 "clip": "t02",
-"at": 7.99,
-"len": 8.17,
+"at": 9.482,
+"len": 7.346,
 "off": 0.0
 },
 {
 "clip": "t03",
-"at": 16.16,
-"len": 4.45,
+"at": 16.828,
+"len": 3.67,
+"off": 0.0
+},
+{
+"clip": "t04",
+"at": 20.498,
+"len": 6.019,
 "off": 0.0
 },
 {
 "card": "cc-black",
 "style": "black",
 "text": "i'm fine.",
-"at": 20.61,
+"at": 26.517,
 "len": 1.5
 },
 {
 "clip": "t04",
-"at": 22.11,
-"len": 6.15,
-"off": 0.0
+"at": 28.017,
+"len": 0.015,
+"off": 6.019
 },
 {
 "clip": "t05",
-"at": 28.26,
-"len": 9.65,
+"at": 28.032,
+"len": 7.294,
 "off": 0.0
 },
 {
 "clip": "t06",
-"at": 37.91,
-"len": 15.49,
+"at": 35.326,
+"len": 13.014,
 "off": 0.0
 },
 {
 "clip": "t07",
-"at": 53.4,
-"len": 5.77,
+"at": 48.34,
+"len": 5.93,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "everything./at once.",
-"at": 59.17,
-"len": 8.05
+"at": 54.27,
+"len": 7.03
 },
 {
 "clip": "t09",
-"at": 67.22,
-"len": 4.85,
+"at": 61.3,
+"len": 3.79,
 "off": 0.0
 },
 {
 "clip": "t10",
-"at": 72.07,
-"len": 12.65,
+"at": 65.09,
+"len": 11.838,
 "off": 0.0
 },
 {
 "card": "part-1",
 "title": "why it feels permanent",
-"at": 84.72,
+"at": 76.928,
 "len": 1.9
 },
 {
 "clip": "t10",
-"at": 86.62,
+"at": 78.828,
 "len": 0.25,
-"off": 12.65
+"off": 11.838
 },
 {
 "clip": "t11",
-"at": 86.87,
-"len": 4.45,
+"at": 79.078,
+"len": 4.558,
 "off": 0.0
 },
 {
 "clip": "t12",
-"at": 91.32,
-"len": 5.25,
+"at": 83.636,
+"len": 5.062,
 "off": 0.0
 },
 {
 "clip": "t13",
-"at": 96.57,
-"len": 3.32,
+"at": 88.698,
+"len": 3.7,
 "off": 0.0
 },
 {
 "clip": "t14",
-"at": 99.89,
-"len": 3.32,
+"at": 92.398,
+"len": 3.556,
 "off": 0.0
 },
 {
 "clip": "t15",
-"at": 103.21,
-"len": 6.85,
+"at": 95.954,
+"len": 5.422,
 "off": 0.0
 },
 {
 "clip": "t16",
-"at": 110.06,
-"len": 6.17,
+"at": 101.376,
+"len": 5.402,
 "off": 0.0
 },
 {
 "clip": "t17",
-"at": 116.23,
-"len": 9.68,
+"at": 106.778,
+"len": 12.184,
 "off": 0.0
 },
 {
 "clip": "t18",
-"at": 125.91,
-"len": 6.45,
+"at": 118.962,
+"len": 4.606,
 "off": 0.0
 },
 {
 "clip": "t19",
-"at": 132.36,
-"len": 11.09,
+"at": 123.568,
+"len": 10.254,
 "off": 0.0
 },
 {
 "clip": "t20",
-"at": 143.45,
-"len": 3.65,
+"at": 133.822,
+"len": 3.958,
 "off": 0.0
 },
 {
 "clip": "t21",
-"at": 147.1,
-"len": 12.53,
+"at": 137.78,
+"len": 15.878,
 "off": 0.0
 },
 {
 "graphic": "resilience",
-"at": 159.63,
+"at": 153.658,
 "len": 6.5
 },
 {
 "clip": "t23",
-"at": 164.6,
-"len": 6.36,
+"at": 159.708,
+"len": 7.524,
 "off": 0.0
 },
 {
 "clip": "t24",
-"at": 170.96,
-"len": 7.09,
+"at": 167.232,
+"len": 7.998,
 "off": 0.0
 },
 {
 "clip": "t25",
-"at": 178.05,
-"len": 8.69,
+"at": 175.23,
+"len": 8.166,
 "off": 0.0
 },
 {
 "clip": "t26",
-"at": 186.74,
-"len": 5.25,
+"at": 183.396,
+"len": 5.23,
 "off": 0.0
 },
 {
 "clip": "t27",
-"at": 191.99,
-"len": 5.57,
+"at": 188.626,
+"len": 6.634,
 "off": 0.0
 },
 {
 "card": "part-2",
 "title": "the lie of life on hold",
-"at": 197.56,
+"at": 195.26,
 "len": 1.9
 },
 {
 "clip": "t27",
-"at": 199.46,
+"at": 197.16,
 "len": 0.25,
-"off": 5.57
+"off": 6.634
 },
 {
 "clip": "t28",
-"at": 199.71,
-"len": 6.9,
+"at": 197.41,
+"len": 6.86,
 "off": 0.0
 },
 {
 "clip": "t29",
-"at": 206.61,
-"len": 11.09,
+"at": 204.27,
+"len": 10.614,
 "off": 0.0
 },
 {
 "clip": "t30",
-"at": 217.7,
-"len": 5.89,
+"at": 214.884,
+"len": 7.302,
 "off": 0.0
 },
 {
 "clip": "t31",
-"at": 223.59,
-"len": 13.09,
+"at": 222.186,
+"len": 10.806,
 "off": 0.0
 },
 {
 "clip": "t32",
-"at": 236.68,
-"len": 4.85,
+"at": 232.992,
+"len": 4.486,
 "off": 0.0
 },
 {
 "clip": "t33",
-"at": 241.53,
-"len": 5.72,
+"at": 237.478,
+"len": 5.236,
 "off": 0.0
 },
 {
 "clip": "t34",
-"at": 247.25,
-"len": 5.32,
+"at": 242.714,
+"len": 4.924,
 "off": 0.0
 },
 {
 "clip": "t35",
-"at": 252.57,
-"len": 10.45,
+"at": 247.638,
+"len": 10.054,
 "off": 0.0
 },
 {
 "clip": "t36",
-"at": 263.02,
-"len": 8.57,
+"at": 257.692,
+"len": 8.69,
 "off": 0.0
 },
 {
 "clip": "t37",
-"at": 271.59,
-"len": 5.25,
+"at": 266.382,
+"len": 4.678,
 "off": 0.0
 },
 {
 "clip": "t38",
-"at": 276.84,
-"len": 6.12,
+"at": 271.06,
+"len": 5.452,
 "off": 0.0
 },
 {
 "clip": "t39",
-"at": 282.96,
-"len": 11.09,
+"at": 276.512,
+"len": 10.998,
 "off": 0.0
 },
 {
 "clip": "t40",
-"at": 294.05,
-"len": 5.42,
+"at": 287.51,
+"len": 7.248,
 "off": 0.0
 },
 {
 "clip": "t41",
-"at": 299.47,
-"len": 12.57,
+"at": 294.758,
+"len": 13.346,
 "off": 0.0
 },
 {
 "card": "cc-white",
 "style": "white",
 "text": "the messy middle/is the main event",
-"at": 312.04,
-"len": 5.77
+"at": 308.104,
+"len": 5.594
 },
 {
 "clip": "t43",
-"at": 317.81,
-"len": 10.7,
+"at": 313.698,
+"len": 10.132,
 "off": 0.0
 },
 {
 "card": "part-3",
 "title": "how to live in the middle",
-"at": 328.51,
+"at": 323.83,
 "len": 1.9
 },
 {
 "clip": "t43",
-"at": 330.41,
+"at": 325.73,
 "len": 0.25,
-"off": 10.7
+"off": 10.132
 },
 {
 "clip": "t44",
-"at": 330.66,
-"len": 5.37,
+"at": 325.98,
+"len": 5.714,
 "off": 0.0
 },
 {
 "card": "step-move1",
 "head": "move 1,",
 "sub": "shrink the day",
-"at": 336.03,
+"at": 331.694,
 "len": 1.8
 },
 {
 "clip": "t45",
-"at": 337.83,
-"len": 18.69,
+"at": 333.494,
+"len": 19.85,
 "off": 0.0
 },
 {
 "card": "step-move2",
 "head": "move 2,",
 "sub": "write it out",
-"at": 356.52,
+"at": 353.344,
 "len": 1.8
 },
 {
 "clip": "t46",
-"at": 358.32,
-"len": 18.8,
+"at": 355.144,
+"len": 18.548,
 "off": 0.0
 },
 {
 "clip": "t47",
-"at": 377.12,
-"len": 5.65,
+"at": 373.692,
+"len": 5.038,
 "off": 0.0
 },
 {
 "card": "step-move3",
 "head": "move 3,",
 "sub": "talk to yourself like a friend",
-"at": 382.77,
+"at": 378.73,
 "len": 1.8
 },
 {
 "clip": "t48",
-"at": 384.57,
-"len": 12.28,
+"at": 380.53,
+"len": 11.92,
 "off": 0.0
 },
 {
 "clip": "t49",
-"at": 396.85,
-"len": 15.09,
+"at": 392.45,
+"len": 16.686,
 "off": 0.0
 },
 {
 "card": "step-move4",
 "head": "move 4,",
 "sub": "keep one anchor",
-"at": 411.94,
+"at": 409.136,
 "len": 1.8
 },
 {
 "clip": "t50",
-"at": 413.74,
-"len": 30.53,
+"at": 410.936,
+"len": 28.642,
 "off": 0.0
 },
 {
 "clip": "t51",
-"at": 444.27,
-"len": 6.97,
+"at": 439.578,
+"len": 6.698,
 "off": 0.0
 },
 {
 "clip": "t52",
-"at": 451.24,
-"len": 13.52,
+"at": 446.276,
+"len": 13.224,
 "off": 0.0
 },
 {
 "clip": "t53",
-"at": 464.76,
-"len": 3.65,
+"at": 459.5,
+"len": 4.222,
 "off": 0.0
 },
 {
 "clip": "t54",
-"at": 468.41,
-"len": 9.82,
+"at": 463.722,
+"len": 8.712,
 "off": 0.0
 },
 {
 "clip": "t55",
-"at": 478.23,
-"len": 14.97,
+"at": 472.434,
+"len": 14.378,
 "off": 0.0
 },
 {
 "clip": "t56",
-"at": 493.2,
-"len": 7.7,
+"at": 486.812,
+"len": 7.652,
 "off": 0.0
 },
 {
 "clip": "t57",
-"at": 500.9,
-"len": 14.58,
+"at": 494.464,
+"len": 12.996,
 "off": 0.0
 },
 {
 "card": "cc-white",
 "style": "white",
 "text": "one month later",
-"at": 515.48,
+"at": 507.46,
 "len": 1.6
 },
 {
 "clip": "t58",
-"at": 517.08,
-"len": 21.57,
+"at": 509.06,
+"len": 20.862,
 "off": 0.0
 },
 {
 "clip": "t59",
-"at": 538.65,
-"len": 3.37,
+"at": 529.922,
+"len": 4.562,
 "off": 0.0
 },
 {
 "clip": "t60",
-"at": 542.02,
-"len": 4.97,
+"at": 534.484,
+"len": 6.266,
 "off": 0.0
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "still/here.",
-"at": 546.99,
-"len": 4.05
+"at": 540.75,
+"len": 4.414
 }
 ],
 "uses": {
 "t00": [
 0.0,
-3.75
+4.026
 ],
 "t01": [
 0.0,
-4.24
+5.456
 ],
 "t02": [
 0.0,
-8.17
+7.346
 ],
 "t03": [
 0.0,
-4.45
+3.67
 ],
 "t04": [
 0.0,
-6.15
+6.034
 ],
 "t05": [
 0.0,
-9.65
+7.294
 ],
 "t06": [
 0.0,
-15.49
+13.014
 ],
 "t07": [
 0.0,
-5.77
+5.93
 ],
 "t09": [
 0.0,
-4.85
+3.79
 ],
 "t10": [
 0.0,
-12.9
+12.088
 ],
 "t11": [
 0.0,
-4.45
+4.558
 ],
 "t12": [
 0.0,
-5.25
+5.062
 ],
 "t13": [
 0.0,
-3.32
+3.7
 ],
 "t14": [
 0.0,
-3.32
+3.556
 ],
 "t15": [
 0.0,
-6.85
+5.422
 ],
 "t16": [
 0.0,
-6.17
+5.402
 ],
 "t17": [
 0.0,
-9.68
+12.184
 ],
 "t18": [
 0.0,
-6.45
+4.606
 ],
 "t19": [
 0.0,
-11.09
+10.254
 ],
 "t20": [
 0.0,
-3.65
+3.958
 ],
 "t21": [
 0.0,
-12.53
+15.878
 ],
 "t22": [
 0.0,
--1.53
+-0.45
 ],
 "t23": [
 0.0,
-6.36
+7.524
 ],
 "t24": [
 0.0,
-7.09
+7.998
 ],
 "t25": [
 0.0,
-8.69
+8.166
 ],
 "t26": [
 0.0,
-5.25
+5.23
 ],
 "t27": [
 0.0,
-5.82
+6.884
 ],
 "t28": [
 0.0,
-6.9
+6.86
 ],
 "t29": [
 0.0,
-11.09
+10.614
 ],
 "t30": [
 0.0,
-5.89
+7.302
 ],
 "t31": [
 0.0,
-13.09
+10.806
 ],
 "t32": [
 0.0,
-4.85
+4.486
 ],
 "t33": [
 0.0,
-5.72
+5.236
 ],
 "t34": [
 0.0,
-5.32
+4.924
 ],
 "t35": [
 0.0,
-10.45
+10.054
 ],
 "t36": [
 0.0,
-8.57
+8.69
 ],
 "t37": [
 0.0,
-5.25
+4.678
 ],
 "t38": [
 0.0,
-6.12
+5.452
 ],
 "t39": [
 0.0,
-11.09
+10.998
 ],
 "t40": [
 0.0,
-5.42
+7.248
 ],
 "t41": [
 0.0,
-12.57
+13.346
 ],
 "t43": [
 0.0,
-10.95
+10.382
 ],
 "t44": [
 0.0,
-5.37
+5.714
 ],
 "t45": [
 0.0,
-18.69
+19.85
 ],
 "t46": [
 0.0,
-18.8
+18.548
 ],
 "t47": [
 0.0,
-5.65
+5.038
 ],
 "t48": [
 0.0,
-12.28
+11.92
 ],
 "t49": [
 0.0,
-15.09
+16.686
 ],
 "t50": [
 0.0,
-30.53
+28.642
 ],
 "t51": [
 0.0,
-6.97
+6.698
 ],
 "t52": [
 0.0,
-13.52
+13.224
 ],
 "t53": [
 0.0,
-3.65
+4.222
 ],
 "t54": [
 0.0,
-9.82
+8.712
 ],
 "t55": [
 0.0,
-14.97
+14.378
 ],
 "t56": [
 0.0,
-7.7
+7.652
 ],
 "t57": [
 0.0,
-14.58
+12.996
 ],
 "t58": [
 0.0,
-21.57
+20.862
 ],
 "t59": [
 0.0,
-3.37
+4.562
 ],
 "t60": [
 0.0,
-4.97
+6.266
 ]
 },
 "slow": {},
@@ -2432,27 +2438,27 @@
 {
 "name": "covert-affair",
 "at": 0.0,
-"end": 85.72
+"end": 77.928
 },
 {
 "name": "hackbeat",
-"at": 83.72,
-"end": 198.56
+"at": 75.928,
+"end": 196.26
 },
 {
 "name": "smooth-lovin",
-"at": 196.56,
-"end": 329.51
+"at": 194.26,
+"end": 324.83
 },
 {
 "name": "bossa-antigua",
-"at": 327.51,
-"end": 469.41
+"at": 322.83,
+"end": 464.722
 },
 {
 "name": "funky-chunk",
-"at": 467.41,
-"end": 551.04
+"at": 462.722,
+"end": 545.164
 }
 ]
 }
