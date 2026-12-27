@@ -44,11 +44,12 @@ out['16-anime']=c
 im=fit('wolf.jpg',y0=60)
 im=stack(im,[('a full',BLACK),('calendar',BLACK),("isn't a",BLACK),('full life.',RED)],1240,60,120,align='right',shadow=False)
 out['17-wolf']=im
-for k,v in out.items(): v.save(f'../thumb-option-{k}.jpg',quality=92)
-from PIL import ImageFont as IF
-f=IF.truetype(BLK,40); s=Image.new('RGB',(1280,360*3)); d=ImageDraw.Draw(s)
-for i,(k,v) in enumerate(out.items()):
+if __name__=="__main__":
+ for k,v in out.items(): v.save(f"../thumb-option-{k}.jpg",quality=92)
+ from PIL import ImageFont as IF
+ f=IF.truetype(BLK,40); s=Image.new('RGB',(1280,360*3)); d=ImageDraw.Draw(s)
+ for i,(k,v) in enumerate(out.items()):
     x,y=(i%2)*640,(i//2)*360; s.paste(v.resize((640,360)),(x,y))
     d.rounded_rectangle((x+10,y+300,x+80,y+350),10,fill=(20,20,20)); d.text((x+18,y+302),k.split('-')[0],font=f,fill=(255,255,255))
-s.save('../thumb-options-sheet-3.jpg',quality=90)
-print(list(out))
+ s.save('../thumb-options-sheet-3.jpg',quality=90)
+ print(list(out))
