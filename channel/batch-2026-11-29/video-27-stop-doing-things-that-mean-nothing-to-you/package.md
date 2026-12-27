@@ -37,6 +37,6 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 
 ## Status
 - Script APPROVED by the owner 27 Dec ("Approved") and sent to OpenFilm. Nextcore house style (halftone, rounded corners, Nextcore captions and cards, chapter cards, 2-4 s cuts, slower narration).
-- Thumbnail: waiting for the owner.
 - DELIVERED by OpenFilm 27 Dec (9:32; 720p at openfilm-films/meaning/video/stop-doing-things-720p.mp4). All 49 reels downloaded; 3 unused. Scene 3 keeps a faint @iamamrendra watermark for about 3 s.
 - Thumbnail: APPROVED 27 Dec: option B on the owner's own still ("busy. | for what?", label "on autopilot." per the owner) = thumbnail.jpg.
+- UPLOAD: scheduled via Metricool 27 Dec 16:35 IST (post 488012956); public, EDUCATION, not for kids, AI box unticked.
