@@ -1,5 +1,6 @@
 # How to Live While Falling Apart
 
+STATUS: APPROVED by the owner 27 Dec.
 Format: 16:9, 1920x1080. Target length: about 9:00 at the slower narration pace (about 140-150 wpm), about 1,200 narrated words. NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (owner, 26 Dec; STANDING-ORDERS.md).
 - Talks straight to "you", with no "picture a man".
