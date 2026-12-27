@@ -65,7 +65,7 @@ Taken from competitor outliers we haven't used yet and from our own best perform
 | Never Explain Yourself | our #3 ("Never Explain Your Plans") | Every time he explained his dream, he lost a little of it | S023 De Niro ("just be calm") |
 | The Loneliness of Growing | identity lane (fear of becoming yourself, not yourself anymore) | The better he gets, the fewer people he can talk to | S008 Alfred ("they'll hate you for it"), S019 Naruto |
 | The Privilege of Chasing Your Dreams | 417K (4x) | He thinks the chase is the pain; one day it hits him that it's the gift | S009 Brian Tracy ("go confidently in the direction of your dreams") |
-| Stop Doing Things That Mean Nothing to You (video 27, scheduled 27 Dec 16:35 IST, Metricool post 488012956) | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
+| Stop Doing Things That Mean Nothing to You (video 27, PUBLISHED 27 Dec 16:35 IST: https://youtu.be/bTnWLt75rbw (post 488012956)) | our lane + "lock in" 1.5M | He's busy all day, every day, and none of it is his | S028 Shi Heng Yi ("stop doing stuff that doesn't mean anything to you") |
 | Act Like You've Already Made It | our #2 ("Act As If You're the Chosen One") | He started behaving like the man he wanted to be before anyone believed it | S004 Limitless, S026 Brian Tracy ("commit to becoming the best person you can be") |
 | **video 24 (PUBLISHED 26 Dec, youtu.be/FOe9znhaSKk)** Why Calm Men Win | quiet strength; De Niro clip unused | The calmest man in the room is the one everyone ends up following | S023 De Niro, S025 Uchtdorf |
 
