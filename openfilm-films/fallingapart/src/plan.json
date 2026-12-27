@@ -1,0 +1,2458 @@
+{
+"fps": 30,
+"end": 551.04,
+"items": [
+{
+"kind": "line",
+"id": "c48fbe1fd47",
+"text": "Everything is falling apart at once.",
+"scene": "n01",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c18f7511a82",
+"text": "Maybe it's the job.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 3.75,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c3fe7db5e98",
+"text": "Maybe it's the relationship.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 5.87,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c94c3eb297c",
+"text": "Maybe it's your family, your money, your health.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 7.99,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c0ef051ba06",
+"text": "Maybe it's all of it, in the same month.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 11.71,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cc8cfb650d1",
+"text": "And you still have to show up on Monday.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 16.16,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "ce40eff614b",
+"text": "You still have to answer emails, smile in meetings, pay the bills, and tell everyone you're fine.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 20.61,
+"len": 7.1
+},
+{
+"kind": "line",
+"id": "c2d0283b2c6",
+"text": "Then you get home, sit in the car outside for ten minutes, and wonder how much longer you can keep this up.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 28.26,
+"len": 9.1
+},
+{
+"kind": "line",
+"id": "c9038bb65f9",
+"text": "So you do what most people do.",
+"scene": "n08",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 37.91,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ce938c2f224",
+"text": "You grit your teeth, put your life on hold, and wait for things to get better.",
+"scene": "n08",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 41.23,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "c3a08052c8b",
+"text": "You tell yourself you'll start living again once this is over.",
+"scene": "n08",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.15,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c8056284df2",
+"text": "Here's the twist.",
+"scene": "n09",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 53.4,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cf2f4af518b",
+"text": "It might not be over for a while.",
+"scene": "n09",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 55.45,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "ce3b4089cb0",
+"text": "And you don't have to wait for your life to come back together before you start living it.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 59.17,
+"len": 7.5
+},
+{
+"kind": "line",
+"id": "c9277556ba0",
+"text": "You can learn to live in the middle of it.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 67.22,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "ccd66254ada",
+"text": "So in this video: why falling apart feels permanent, the lie of putting your life on hold, and four small ways to keep living while everything is still broken.",
+"scene": "n12",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 72.07,
+"len": 11.9
+},
+{
+"kind": "part",
+"num": 1,
+"chap": 2,
+"title": "why it feels permanent",
+"at": 84.72,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c635618bf9b",
+"text": "When things fall apart, your mind does something cruel.",
+"scene": "n13",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 86.87,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c7e9dab919a",
+"text": "It takes this moment, and stretches it over your whole future.",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 91.32,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c0865fa6c32",
+"text": "The breakup becomes \"I'll be alone forever.\"",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 96.57,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ca107b9efe9",
+"text": "The job loss becomes \"I'll never recover.\"",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 99.89,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c416f1f437a",
+"text": "The bad diagnosis becomes \"this is the end of my life as I knew it.\"",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 103.21,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "c9fb480eb78",
+"text": "It doesn't feel like a chapter.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 110.06,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cef437ab9ea",
+"text": "It feels like the whole book.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 112.98,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "ce6765e4125",
+"text": "And when you look around, it seems like everyone else is coping.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 116.23,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "ca16468b11e",
+"text": "They're posting holidays.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 121.55,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c2326007aa5",
+"text": "Getting promoted.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 123.27,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c6474eae83f",
+"text": "Getting engaged.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 124.59,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c831e810f8a",
+"text": "And you're just trying to get through the day without crying in the car.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 125.91,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c280dc658b6",
+"text": "So you start to believe something's wrong with you.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 132.36,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c54315f692d",
+"text": "That you're weaker than other people.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 136.48,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c8ed5ec6bfc",
+"text": "That you're the one who won't bounce back.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 139.4,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c6e92166ef1",
+"text": "But here's what the research actually says.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 143.45,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c831fe03768",
+"text": "The psychologist George Bonanno spent years studying people after loss and trauma.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 147.1,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cf6a3731b1a",
+"text": "Deaths.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 152.42,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c38d719cd78",
+"text": "Disasters.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 153.34,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c69095f7740",
+"text": "Divorce.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 154.26,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c8bddfc57a0",
+"text": "And what he found surprised a lot of experts.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 155.18,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "ce305aa66ba",
+"text": "The most common response wasn't collapse.",
+"scene": "n24",
+"acc": null,
+"data": "resilience",
+"chap": 2,
+"at": 159.63,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cb978c70057",
+"text": "It was resilience.",
+"scene": "n24",
+"acc": "it was resilience",
+"data": null,
+"chap": 2,
+"at": 162.55,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ce3cebb3310",
+"text": "Not feeling nothing.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 164.6,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c83c5dc4320",
+"text": "Not being fine.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 166.32,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c45a09d1270",
+"text": "But hurting, and still getting up.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 168.04,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cb1e425645d",
+"text": "Still going to work.",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 170.96,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c0b70d6a80e",
+"text": "Still feeding the kids.",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 173.08,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c00ff010050",
+"text": "Still functioning, while it hurts.",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 175.2,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c46a10275cb",
+"text": "That's not rare.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 178.05,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cd6a0182a74",
+"text": "It's normal.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 179.77,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c89739ec2ef",
+"text": "Most people are far tougher than they feel in the worst moment.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 181.09,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c65478fab9d",
+"text": "Which means the voice telling you this is permanent is lying.",
+"scene": "n28",
+"acc": "is lying",
+"data": null,
+"chap": 2,
+"at": 186.74,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cfded10cc05",
+"text": "It feels permanent.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 191.99,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c0ec1c2cd29",
+"text": "That's not the same as being permanent.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 193.71,
+"len": 3.1
+},
+{
+"kind": "part",
+"num": 2,
+"chap": 3,
+"title": "the lie of life on hold",
+"at": 197.56,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cd5d96da477",
+"text": "So what do most of us do when everything breaks?",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 199.71,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c6ff10e100e",
+"text": "We press pause.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 204.56,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c8c646884c4",
+"text": "No gym until things calm down.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 206.61,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "ccf677de37b",
+"text": "No friends until I feel better.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 209.53,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c4c9452c6d8",
+"text": "No plans, no fun, no new anything, until this is fixed.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 212.45,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c573e8e2c16",
+"text": "It sounds sensible.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 217.7,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cca4f592f37",
+"text": "Protect your energy.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 219.42,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cfe72b42e9f",
+"text": "Get through it first.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 221.14,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c53899db537",
+"text": "But here's the problem.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 223.59,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cd0abfed4d4",
+"text": "Life on hold doesn't feel like rest.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 225.71,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cd611668644",
+"text": "It feels like waiting in a dark room for someone else to turn the light back on.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 229.03,
+"len": 7.1
+},
+{
+"kind": "line",
+"id": "cda493d7548",
+"text": "And the longer you wait, the smaller your life gets.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 236.68,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "cb91bab14b9",
+"text": "The friends who used to call stop calling, because you kept saying no.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 241.53,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cf68fa5b831",
+"text": "The gym habit you spent a year building disappears in three weeks.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 247.25,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c8d5f111f2f",
+"text": "The small things that made you feel like yourself, the music, the walks, the dumb jokes with your brother, all get filed under \"later\".",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 252.57,
+"len": 9.9
+},
+{
+"kind": "line",
+"id": "c802dc22f64",
+"text": "And here's the cruel part.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 263.02,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c5259334f61",
+"text": "Those are exactly the things that would have helped you get through it.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 265.54,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "ce50f5bc809",
+"text": "You cut off your support right when you needed it most.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 271.59,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c1f0ff27ebe",
+"text": "The Buddhist teacher Pema Ch\u00f6dr\u00f6n put it in a way that's hard to forget.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 276.84,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "cfe2f9eb41f",
+"text": "Things don't really get solved, she said.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 282.96,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c53c20525ba",
+"text": "They come together, and they fall apart.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 286.28,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c7ba9b992ca",
+"text": "Then they come together again, and fall apart again.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 289.6,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c1af8501016",
+"text": "Read that twice.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 294.05,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c1acf1b454a",
+"text": "It's not depressing.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 296.1,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c4e3cbde9d2",
+"text": "It's freeing.",
+"scene": "n42",
+"acc": "it's freeing",
+"data": null,
+"chap": 3,
+"at": 297.82,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "ce32ee7a180",
+"text": "Because if life is always coming together and falling apart, then there is no perfect moment when everything is finally sorted.",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 299.47,
+"len": 8.7
+},
+{
+"kind": "line",
+"id": "ca3c8bb598f",
+"text": "There's no \"after\" where real life begins.",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 308.39,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cfe46fa173b",
+"text": "This is real life.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 312.04,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c55ef740403",
+"text": "The messy middle is the main event.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 314.16,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ced060b5f5d",
+"text": "So waiting for things to be fixed before you start living isn't patience.",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 317.81,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cd066e655ab",
+"text": "It's giving up the only life you actually have.",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 323.86,
+"len": 3.9
+},
+{
+"kind": "part",
+"num": 3,
+"chap": 4,
+"title": "how to live in the middle",
+"at": 328.51,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c0ce0d93129",
+"text": "So how do you actually do it?",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 330.66,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cb3ea32f33f",
+"text": "Four small moves.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 333.98,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c0983a48394",
+"text": "Move one.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 336.03,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 1.",
+"sub": "shrink the day",
+"at": 336.03,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "ca5c9976f02",
+"text": "Shrink the day.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 337.35,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cfd4bea8bec",
+"text": "When the whole future feels impossible, stop looking at it.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 339.07,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c00a9395627",
+"text": "Just ask: what do I need to get through the next hour?",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 343.59,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cd9660d2dc2",
+"text": "Shower.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 348.91,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cf2081f0098",
+"text": "Eat something real.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 349.83,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cf9c7e04b58",
+"text": "Send one email.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 351.55,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cb7660d3a9b",
+"text": "Small enough that you can't fail.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 353.27,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c9419241c26",
+"text": "Move two.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 356.52,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 2.",
+"sub": "write it out",
+"at": 356.52,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c6a9dcd10d3",
+"text": "Write it out.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 357.84,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c46e9b7a099",
+"text": "Not for anyone else.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 359.56,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cedc7d52788",
+"text": "Just for you.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 361.68,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c40303b7e84",
+"text": "In some well-known studies, people who wrote honestly about something painful for fifteen or twenty minutes, a few days in a row, ended up going to the doctor less in the months after.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 363.4,
+"len": 13.5
+},
+{
+"kind": "line",
+"id": "c39ecf9180f",
+"text": "Getting it out of your head and onto paper makes it smaller.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 377.12,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cadeeded686",
+"text": "Move three.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 382.77,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 3.",
+"sub": "talk to yourself like a friend",
+"at": 382.77,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c017015b033",
+"text": "Talk to yourself like a friend.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 384.09,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c5737c702e2",
+"text": "If your best friend was going through this, you wouldn't call him weak or pathetic.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 387.01,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "c2d3793a464",
+"text": "You'd tell him he's doing his best.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 393.53,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cb7ca22c847",
+"text": "Researchers who study self-compassion have found that people who treat themselves this way cope better and bounce back faster.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 396.85,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "c4e9277b83e",
+"text": "Not because they're softer.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 404.97,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c9e1e8be2fc",
+"text": "Because they're not fighting themselves as well as the problem.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 407.09,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c4c8e12638a",
+"text": "Move four.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 411.94,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 4.",
+"sub": "keep one anchor",
+"at": 411.94,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c3cab6df1f1",
+"text": "Keep one anchor.",
+"scene": "n52",
+"acc": "keep one anchor",
+"data": null,
+"chap": 4,
+"at": 413.26,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c742f206272",
+"text": "One thing that stays the same, no matter what.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 414.98,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "ced07b2371d",
+"text": "A morning walk.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 419.1,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ca8ebab75ac",
+"text": "Sunday dinner with your parents.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 420.82,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cd0d2a57f22",
+"text": "Ten minutes at the gym.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 423.34,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c20a3756d06",
+"text": "Something that reminds you there's still a version of your life that works.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 425.86,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cae9779abea",
+"text": "It doesn't have to be big.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 431.91,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cea1e6c1221",
+"text": "It just has to be yours, and it has to happen even on the bad days.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 434.83,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "c6b4a47794e",
+"text": "Especially on the bad days.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 441.75,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "ccbe610f503",
+"text": "An anchor doesn't stop the storm.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 444.27,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c738da82777",
+"text": "It stops you from drifting away in it.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 447.19,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cef30dd2603",
+"text": "And if it ever gets too heavy to carry, don't carry it alone.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 451.24,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c1c6b8ca867",
+"text": "Talk to someone.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 456.96,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c390df6f40e",
+"text": "A friend.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 458.68,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c5f6c5871fb",
+"text": "A doctor.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 460.0,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cdd8bdf29ca",
+"text": "A helpline.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 461.32,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cb2e90d3717",
+"text": "That isn't weakness either.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 462.64,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c8155050520",
+"text": "It's how strong people survive heavy things.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 464.76,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c822943f5a9",
+"text": "So let's come back to where we started.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 468.41,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c8479e04836",
+"text": "Everything is falling apart.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 472.46,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c334e4ae0f3",
+"text": "Maybe it will be for a while.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 474.58,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cfe70880648",
+"text": "But the psychiatrist Viktor Frankl, who survived the Nazi death camps, wrote that everything can be taken from a person except one thing.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 478.23,
+"len": 9.5
+},
+{
+"kind": "line",
+"id": "c06d20ee3d0",
+"text": "The freedom to choose how you face what's happening to you.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 487.95,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c92b35d10ee",
+"text": "You can't always choose what breaks.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 493.2,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c66b1e5738e",
+"text": "You can choose how you live while it's broken.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 496.45,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c9a28dc3d86",
+"text": "So don't wait for your life to come back together.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 500.9,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c9d62e00e45",
+"text": "Live in the middle of it.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 505.75,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cd9660d2dc2",
+"text": "Shower.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 508.67,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c6a9dcd10d3",
+"text": "Write it out.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 509.59,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ca32902333a",
+"text": "Be kind to yourself.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 511.31,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c54d64d5fc0",
+"text": "Keep your anchor.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 513.43,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cbff5a8d558",
+"text": "A month from now, nothing might be fixed.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 515.48,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cd10a9f6e23",
+"text": "The job might still be uncertain.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 519.2,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cfaac45f93a",
+"text": "The house might still feel too quiet.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 522.12,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cdab0f036ec",
+"text": "But you'll notice something.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 525.44,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c20a27704a8",
+"text": "You laughed at something last Tuesday.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 527.56,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c1f69405bc5",
+"text": "You slept through the night twice.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 530.48,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c42b9f648c5",
+"text": "You went for that walk, even when you didn't want to.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 533.4,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c9197bd1d90",
+"text": "That's not nothing.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 538.65,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c38454fad28",
+"text": "That's living.",
+"scene": "n61",
+"acc": "that's living",
+"data": null,
+"chap": 5,
+"at": 540.37,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c884b71c71c",
+"text": "Things will come together again.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 542.02,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c15a179be33",
+"text": "And fall apart again.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 544.54,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c11a78deb07",
+"text": "And you'll still be here.",
+"scene": "n63",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 546.99,
+"len": 2.3
+},
+{
+"kind": "graphic",
+"g": "resilience",
+"at": 159.63,
+"len": 6.5
+},
+{
+"kind": "ccard",
+"style": "black",
+"text": "i'm fine.",
+"at": 20.61,
+"len": 1.5
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "everything./at once.",
+"at": 59.17,
+"len": 8.05
+},
+{
+"kind": "ccard",
+"style": "white",
+"text": "the messy middle/is the main event",
+"at": 312.04,
+"len": 5.77
+},
+{
+"kind": "ccard",
+"style": "white",
+"text": "one month later",
+"at": 515.48,
+"len": 1.6
+},
+{
+"kind": "ccard",
+"style": "lav",
+"text": "still/here.",
+"at": 546.99,
+"len": 4.05
+}
+],
+"pics": [
+{
+"clip": "t00",
+"at": 0.0,
+"len": 3.75,
+"off": 0.0
+},
+{
+"clip": "t01",
+"at": 3.75,
+"len": 4.24,
+"off": 0.0
+},
+{
+"clip": "t02",
+"at": 7.99,
+"len": 8.17,
+"off": 0.0
+},
+{
+"clip": "t03",
+"at": 16.16,
+"len": 4.45,
+"off": 0.0
+},
+{
+"card": "cc-black",
+"style": "black",
+"text": "i'm fine.",
+"at": 20.61,
+"len": 1.5
+},
+{
+"clip": "t04",
+"at": 22.11,
+"len": 6.15,
+"off": 0.0
+},
+{
+"clip": "t05",
+"at": 28.26,
+"len": 9.65,
+"off": 0.0
+},
+{
+"clip": "t06",
+"at": 37.91,
+"len": 15.49,
+"off": 0.0
+},
+{
+"clip": "t07",
+"at": 53.4,
+"len": 5.77,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "everything./at once.",
+"at": 59.17,
+"len": 8.05
+},
+{
+"clip": "t09",
+"at": 67.22,
+"len": 4.85,
+"off": 0.0
+},
+{
+"clip": "t10",
+"at": 72.07,
+"len": 12.65,
+"off": 0.0
+},
+{
+"card": "part-1",
+"title": "why it feels permanent",
+"at": 84.72,
+"len": 1.9
+},
+{
+"clip": "t10",
+"at": 86.62,
+"len": 0.25,
+"off": 12.65
+},
+{
+"clip": "t11",
+"at": 86.87,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t12",
+"at": 91.32,
+"len": 5.25,
+"off": 0.0
+},
+{
+"clip": "t13",
+"at": 96.57,
+"len": 3.32,
+"off": 0.0
+},
+{
+"clip": "t14",
+"at": 99.89,
+"len": 3.32,
+"off": 0.0
+},
+{
+"clip": "t15",
+"at": 103.21,
+"len": 6.85,
+"off": 0.0
+},
+{
+"clip": "t16",
+"at": 110.06,
+"len": 6.17,
+"off": 0.0
+},
+{
+"clip": "t17",
+"at": 116.23,
+"len": 9.68,
+"off": 0.0
+},
+{
+"clip": "t18",
+"at": 125.91,
+"len": 6.45,
+"off": 0.0
+},
+{
+"clip": "t19",
+"at": 132.36,
+"len": 11.09,
+"off": 0.0
+},
+{
+"clip": "t20",
+"at": 143.45,
+"len": 3.65,
+"off": 0.0
+},
+{
+"clip": "t21",
+"at": 147.1,
+"len": 12.53,
+"off": 0.0
+},
+{
+"graphic": "resilience",
+"at": 159.63,
+"len": 6.5
+},
+{
+"clip": "t23",
+"at": 164.6,
+"len": 6.36,
+"off": 0.0
+},
+{
+"clip": "t24",
+"at": 170.96,
+"len": 7.09,
+"off": 0.0
+},
+{
+"clip": "t25",
+"at": 178.05,
+"len": 8.69,
+"off": 0.0
+},
+{
+"clip": "t26",
+"at": 186.74,
+"len": 5.25,
+"off": 0.0
+},
+{
+"clip": "t27",
+"at": 191.99,
+"len": 5.57,
+"off": 0.0
+},
+{
+"card": "part-2",
+"title": "the lie of life on hold",
+"at": 197.56,
+"len": 1.9
+},
+{
+"clip": "t27",
+"at": 199.46,
+"len": 0.25,
+"off": 5.57
+},
+{
+"clip": "t28",
+"at": 199.71,
+"len": 6.9,
+"off": 0.0
+},
+{
+"clip": "t29",
+"at": 206.61,
+"len": 11.09,
+"off": 0.0
+},
+{
+"clip": "t30",
+"at": 217.7,
+"len": 5.89,
+"off": 0.0
+},
+{
+"clip": "t31",
+"at": 223.59,
+"len": 13.09,
+"off": 0.0
+},
+{
+"clip": "t32",
+"at": 236.68,
+"len": 4.85,
+"off": 0.0
+},
+{
+"clip": "t33",
+"at": 241.53,
+"len": 5.72,
+"off": 0.0
+},
+{
+"clip": "t34",
+"at": 247.25,
+"len": 5.32,
+"off": 0.0
+},
+{
+"clip": "t35",
+"at": 252.57,
+"len": 10.45,
+"off": 0.0
+},
+{
+"clip": "t36",
+"at": 263.02,
+"len": 8.57,
+"off": 0.0
+},
+{
+"clip": "t37",
+"at": 271.59,
+"len": 5.25,
+"off": 0.0
+},
+{
+"clip": "t38",
+"at": 276.84,
+"len": 6.12,
+"off": 0.0
+},
+{
+"clip": "t39",
+"at": 282.96,
+"len": 11.09,
+"off": 0.0
+},
+{
+"clip": "t40",
+"at": 294.05,
+"len": 5.42,
+"off": 0.0
+},
+{
+"clip": "t41",
+"at": 299.47,
+"len": 12.57,
+"off": 0.0
+},
+{
+"card": "cc-white",
+"style": "white",
+"text": "the messy middle/is the main event",
+"at": 312.04,
+"len": 5.77
+},
+{
+"clip": "t43",
+"at": 317.81,
+"len": 10.7,
+"off": 0.0
+},
+{
+"card": "part-3",
+"title": "how to live in the middle",
+"at": 328.51,
+"len": 1.9
+},
+{
+"clip": "t43",
+"at": 330.41,
+"len": 0.25,
+"off": 10.7
+},
+{
+"clip": "t44",
+"at": 330.66,
+"len": 5.37,
+"off": 0.0
+},
+{
+"card": "step-move1",
+"head": "move 1,",
+"sub": "shrink the day",
+"at": 336.03,
+"len": 1.8
+},
+{
+"clip": "t45",
+"at": 337.83,
+"len": 18.69,
+"off": 0.0
+},
+{
+"card": "step-move2",
+"head": "move 2,",
+"sub": "write it out",
+"at": 356.52,
+"len": 1.8
+},
+{
+"clip": "t46",
+"at": 358.32,
+"len": 18.8,
+"off": 0.0
+},
+{
+"clip": "t47",
+"at": 377.12,
+"len": 5.65,
+"off": 0.0
+},
+{
+"card": "step-move3",
+"head": "move 3,",
+"sub": "talk to yourself like a friend",
+"at": 382.77,
+"len": 1.8
+},
+{
+"clip": "t48",
+"at": 384.57,
+"len": 12.28,
+"off": 0.0
+},
+{
+"clip": "t49",
+"at": 396.85,
+"len": 15.09,
+"off": 0.0
+},
+{
+"card": "step-move4",
+"head": "move 4,",
+"sub": "keep one anchor",
+"at": 411.94,
+"len": 1.8
+},
+{
+"clip": "t50",
+"at": 413.74,
+"len": 30.53,
+"off": 0.0
+},
+{
+"clip": "t51",
+"at": 444.27,
+"len": 6.97,
+"off": 0.0
+},
+{
+"clip": "t52",
+"at": 451.24,
+"len": 13.52,
+"off": 0.0
+},
+{
+"clip": "t53",
+"at": 464.76,
+"len": 3.65,
+"off": 0.0
+},
+{
+"clip": "t54",
+"at": 468.41,
+"len": 9.82,
+"off": 0.0
+},
+{
+"clip": "t55",
+"at": 478.23,
+"len": 14.97,
+"off": 0.0
+},
+{
+"clip": "t56",
+"at": 493.2,
+"len": 7.7,
+"off": 0.0
+},
+{
+"clip": "t57",
+"at": 500.9,
+"len": 14.58,
+"off": 0.0
+},
+{
+"card": "cc-white",
+"style": "white",
+"text": "one month later",
+"at": 515.48,
+"len": 1.6
+},
+{
+"clip": "t58",
+"at": 517.08,
+"len": 21.57,
+"off": 0.0
+},
+{
+"clip": "t59",
+"at": 538.65,
+"len": 3.37,
+"off": 0.0
+},
+{
+"clip": "t60",
+"at": 542.02,
+"len": 4.97,
+"off": 0.0
+},
+{
+"card": "cc-lav",
+"style": "lav",
+"text": "still/here.",
+"at": 546.99,
+"len": 4.05
+}
+],
+"uses": {
+"t00": [
+0.0,
+3.75
+],
+"t01": [
+0.0,
+4.24
+],
+"t02": [
+0.0,
+8.17
+],
+"t03": [
+0.0,
+4.45
+],
+"t04": [
+0.0,
+6.15
+],
+"t05": [
+0.0,
+9.65
+],
+"t06": [
+0.0,
+15.49
+],
+"t07": [
+0.0,
+5.77
+],
+"t09": [
+0.0,
+4.85
+],
+"t10": [
+0.0,
+12.9
+],
+"t11": [
+0.0,
+4.45
+],
+"t12": [
+0.0,
+5.25
+],
+"t13": [
+0.0,
+3.32
+],
+"t14": [
+0.0,
+3.32
+],
+"t15": [
+0.0,
+6.85
+],
+"t16": [
+0.0,
+6.17
+],
+"t17": [
+0.0,
+9.68
+],
+"t18": [
+0.0,
+6.45
+],
+"t19": [
+0.0,
+11.09
+],
+"t20": [
+0.0,
+3.65
+],
+"t21": [
+0.0,
+12.53
+],
+"t22": [
+0.0,
+-1.53
+],
+"t23": [
+0.0,
+6.36
+],
+"t24": [
+0.0,
+7.09
+],
+"t25": [
+0.0,
+8.69
+],
+"t26": [
+0.0,
+5.25
+],
+"t27": [
+0.0,
+5.82
+],
+"t28": [
+0.0,
+6.9
+],
+"t29": [
+0.0,
+11.09
+],
+"t30": [
+0.0,
+5.89
+],
+"t31": [
+0.0,
+13.09
+],
+"t32": [
+0.0,
+4.85
+],
+"t33": [
+0.0,
+5.72
+],
+"t34": [
+0.0,
+5.32
+],
+"t35": [
+0.0,
+10.45
+],
+"t36": [
+0.0,
+8.57
+],
+"t37": [
+0.0,
+5.25
+],
+"t38": [
+0.0,
+6.12
+],
+"t39": [
+0.0,
+11.09
+],
+"t40": [
+0.0,
+5.42
+],
+"t41": [
+0.0,
+12.57
+],
+"t43": [
+0.0,
+10.95
+],
+"t44": [
+0.0,
+5.37
+],
+"t45": [
+0.0,
+18.69
+],
+"t46": [
+0.0,
+18.8
+],
+"t47": [
+0.0,
+5.65
+],
+"t48": [
+0.0,
+12.28
+],
+"t49": [
+0.0,
+15.09
+],
+"t50": [
+0.0,
+30.53
+],
+"t51": [
+0.0,
+6.97
+],
+"t52": [
+0.0,
+13.52
+],
+"t53": [
+0.0,
+3.65
+],
+"t54": [
+0.0,
+9.82
+],
+"t55": [
+0.0,
+14.97
+],
+"t56": [
+0.0,
+7.7
+],
+"t57": [
+0.0,
+14.58
+],
+"t58": [
+0.0,
+21.57
+],
+"t59": [
+0.0,
+3.37
+],
+"t60": [
+0.0,
+4.97
+]
+},
+"slow": {},
+"music": [
+{
+"name": "covert-affair",
+"at": 0.0,
+"end": 85.72
+},
+{
+"name": "hackbeat",
+"at": 83.72,
+"end": 198.56
+},
+{
+"name": "smooth-lovin",
+"at": 196.56,
+"end": 329.51
+},
+{
+"name": "bossa-antigua",
+"at": 327.51,
+"end": 469.41
+},
+{
+"name": "funky-chunk",
+"at": 467.41,
+"end": 551.04
+}
+]
+}
