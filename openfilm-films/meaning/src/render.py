@@ -75,10 +75,11 @@ def sfx_events():
         a, b = pics[k - 1], pics[k]
         if "clip" in a and "clip" in b and a["clip"] != b["clip"] and min(a["len"], b["len"]) < 3.0: fast.append(b["at"])
     cuts = [min((p["at"] for p in pics), key=lambda t: abs(t - c)) for c in chap] + fast[::3]
-    keyt = []
+    keyt, seen_k = [], set()
     for L in lines():
         for w in L["words"]:
-            if dusk.clean(w["word"]).lower().strip("?") in KEYS: keyt.append(L["at"] + w["start"])
+            k = dusk.clean(w["word"]).lower().strip("?")
+            if k in KEYS and k not in seen_k: keyt.append(L["at"] + w["start"]); seen_k.add(k)   # sparkles sparingly: first time each key word is said
     ev = sfx.events(P, cuts, keyt, FPS)
     sw = next((p for p in pics if p.get("clip") == "WATER"), None)          # water on screen (set when a clip shows water)
     if sw and all(abs(sw["at"] - t) >= sfx.GAP for t, _ in ev): ev.append((sw["at"] + 0.3, "splash"))
