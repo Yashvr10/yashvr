@@ -110,7 +110,7 @@ function resilience() {
   const most = 8, some = 4, gp = 1.15, gapMid = 1.5, P = [];
   const total = (most + some - 1) * gp + gapMid, x0 = -total / 2;
   for (let i = 0; i < most + some; i++) {
-    const isMost = i < most, f = person(isMost ? 0xeaa664 : 0xbdb6ae, !isMost);
+    const isMost = i < most, f = person(isMost ? 0xe3071d : 0xbdb6ae, !isMost);
     f.position.x = x0 + i * gp + (isMost ? 0 : gapMid); S.add(f); P.push(f);
   }
   const title = label("after loss or trauma"); title.style.color = "#111";
