@@ -1,0 +1,62 @@
+[
+{
+"word": "For",
+"start": 0.385,
+"end": 0.546
+},
+{
+"word": "a",
+"start": 0.546,
+"end": 0.626
+},
+{
+"word": "man",
+"start": 0.626,
+"end": 0.827
+},
+{
+"word": "in",
+"start": 0.827,
+"end": 0.928
+},
+{
+"word": "the",
+"start": 0.928,
+"end": 1.048
+},
+{
+"word": "gap,",
+"start": 1.048,
+"end": 1.53
+},
+{
+"word": "too",
+"start": 1.53,
+"end": 1.771
+},
+{
+"word": "much",
+"start": 1.771,
+"end": 2.052
+},
+{
+"word": "of",
+"start": 2.052,
+"end": 2.173
+},
+{
+"word": "it",
+"start": 2.173,
+"end": 2.273
+},
+{
+"word": "is",
+"start": 2.273,
+"end": 2.434
+},
+{
+"word": "rust.",
+"start": 2.434,
+"end": 2.755
+}
+]

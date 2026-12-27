@@ -1,0 +1,62 @@
+[
+{
+"word": "A",
+"start": 0.3,
+"end": 0.401
+},
+{
+"word": "smart",
+"start": 0.401,
+"end": 0.763
+},
+{
+"word": "man",
+"start": 0.763,
+"end": 1.024
+},
+{
+"word": "can",
+"start": 1.024,
+"end": 1.305
+},
+{
+"word": "always",
+"start": 1.305,
+"end": 1.667
+},
+{
+"word": "find",
+"start": 1.667,
+"end": 1.969
+},
+{
+"word": "a",
+"start": 1.969,
+"end": 2.029
+},
+{
+"word": "convincing",
+"start": 2.029,
+"end": 2.632
+},
+{
+"word": "reason",
+"start": 2.632,
+"end": 3.014
+},
+{
+"word": "to",
+"start": 3.014,
+"end": 3.155
+},
+{
+"word": "do",
+"start": 3.155,
+"end": 3.356
+},
+{
+"word": "nothing.",
+"start": 3.356,
+"end": 3.678
+}
+]
