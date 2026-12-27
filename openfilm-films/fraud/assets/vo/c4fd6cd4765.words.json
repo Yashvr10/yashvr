@@ -1,0 +1,62 @@
+[
+{
+"word": "You're",
+"start": 0.328,
+"end": 0.508
+},
+{
+"word": "in",
+"start": 0.508,
+"end": 0.609
+},
+{
+"word": "a",
+"start": 0.609,
+"end": 0.689
+},
+{
+"word": "room",
+"start": 0.689,
+"end": 1.01
+},
+{
+"word": "full",
+"start": 1.01,
+"end": 1.21
+},
+{
+"word": "of",
+"start": 1.21,
+"end": 1.37
+},
+{
+"word": "people",
+"start": 1.37,
+"end": 2.032
+},
+{
+"word": "who",
+"start": 2.032,
+"end": 2.212
+},
+{
+"word": "respect",
+"start": 2.212,
+"end": 2.694
+},
+{
+"word": "the",
+"start": 2.694,
+"end": 2.834
+},
+{
+"word": "new",
+"start": 2.834,
+"end": 3.034
+},
+{
+"word": "you.",
+"start": 3.034,
+"end": 3.255
+}
+]
