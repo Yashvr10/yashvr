@@ -1,0 +1,62 @@
+[
+{
+"word": "This",
+"start": 0.297,
+"end": 0.598
+},
+{
+"word": "week,",
+"start": 0.598,
+"end": 1.061
+},
+{
+"word": "write",
+"start": 1.061,
+"end": 1.342
+},
+{
+"word": "down",
+"start": 1.342,
+"end": 1.683
+},
+{
+"word": "everything",
+"start": 1.683,
+"end": 2.085
+},
+{
+"word": "you",
+"start": 2.085,
+"end": 2.286
+},
+{
+"word": "spend",
+"start": 2.286,
+"end": 2.688
+},
+{
+"word": "more",
+"start": 2.688,
+"end": 2.889
+},
+{
+"word": "than",
+"start": 2.889,
+"end": 3.07
+},
+{
+"word": "an",
+"start": 3.07,
+"end": 3.23
+},
+{
+"word": "hour",
+"start": 3.23,
+"end": 3.672
+},
+{
+"word": "on.",
+"start": 3.672,
+"end": 3.753
+}
+]

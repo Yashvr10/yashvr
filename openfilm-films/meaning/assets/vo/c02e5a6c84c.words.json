@@ -1,0 +1,47 @@
+[
+{
+"word": "Thirty",
+"start": 0.246,
+"end": 0.547
+},
+{
+"word": "seconds",
+"start": 0.547,
+"end": 0.929
+},
+{
+"word": "of",
+"start": 0.929,
+"end": 1.07
+},
+{
+"word": "silence,",
+"start": 1.07,
+"end": 1.794
+},
+{
+"word": "and",
+"start": 1.794,
+"end": 2.015
+},
+{
+"word": "something",
+"start": 2.015,
+"end": 2.437
+},
+{
+"word": "in",
+"start": 2.437,
+"end": 2.558
+},
+{
+"word": "you",
+"start": 2.558,
+"end": 2.759
+},
+{
+"word": "panics.",
+"start": 2.759,
+"end": 3.161
+}
+]

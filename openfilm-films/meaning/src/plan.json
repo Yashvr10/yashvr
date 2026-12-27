@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 581.38,
+"end": 571.88,
 "items": [
 {
 "kind": "line",
@@ -11,7 +11,7 @@
 "data": null,
 "chap": 1,
 "at": 0.5,
-"len": 1.5
+"len": 1.752
 },
 {
 "kind": "line",
@@ -21,8 +21,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 2.22,
-"len": 1.9
+"at": 2.472,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -32,8 +32,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 4.67,
-"len": 3.9
+"at": 5.59,
+"len": 3.792
 },
 {
 "kind": "line",
@@ -43,8 +43,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 9.12,
-"len": 3.1
+"at": 9.932,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -54,8 +54,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 12.44,
-"len": 0.7
+"at": 13.248,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -65,8 +65,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 13.36,
-"len": 0.7
+"at": 15.388,
+"len": 1.68
 },
 {
 "kind": "line",
@@ -76,8 +76,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 14.28,
-"len": 0.7
+"at": 17.288,
+"len": 2.04
 },
 {
 "kind": "line",
@@ -87,8 +87,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 15.2,
-"len": 0.7
+"at": 19.548,
+"len": 1.104
 },
 {
 "kind": "line",
@@ -98,8 +98,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 16.12,
-"len": 0.7
+"at": 20.872,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -109,8 +109,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 17.04,
-"len": 0.7
+"at": 22.796,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -120,8 +120,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 17.96,
-"len": 1.1
+"at": 24.816,
+"len": 1.68
 },
 {
 "kind": "line",
@@ -131,8 +131,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 19.28,
-"len": 4.3
+"at": 26.716,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -142,8 +142,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 24.13,
-"len": 4.7
+"at": 30.65,
+"len": 3.6
 },
 {
 "kind": "line",
@@ -153,8 +153,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 29.05,
-"len": 3.9
+"at": 34.47,
+"len": 3.36
 },
 {
 "kind": "line",
@@ -164,8 +164,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 33.5,
-"len": 1.5
+"at": 38.38,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -175,8 +175,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 35.55,
-"len": 3.5
+"at": 40.562,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -186,8 +186,8 @@
 "acc": "means nothing to you",
 "data": null,
 "chap": 1,
-"at": 39.27,
-"len": 5.1
+"at": 44.046,
+"len": 4.536
 },
 {
 "kind": "line",
@@ -197,8 +197,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 44.92,
-"len": 1.5
+"at": 49.132,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -208,8 +208,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 46.64,
-"len": 1.9
+"at": 50.84,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -219,8 +219,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 48.76,
-"len": 1.5
+"at": 52.86,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -230,8 +230,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 50.48,
-"len": 2.7
+"at": 54.568,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -241,8 +241,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 53.4,
-"len": 5.5
+"at": 57.668,
+"len": 4.176
 },
 {
 "kind": "line",
@@ -252,15 +252,15 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 59.45,
-"len": 15.1
+"at": 62.394,
+"len": 12.456
 },
 {
 "kind": "part",
 "num": 1,
 "chap": 2,
 "title": "why you stay busy",
-"at": 75.3,
+"at": 75.6,
 "len": 1.9
 },
 {
@@ -271,8 +271,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 77.45,
-"len": 2.7
+"at": 77.75,
+"len": 3.192
 },
 {
 "kind": "line",
@@ -282,8 +282,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 80.7,
-"len": 2.3
+"at": 81.492,
+"len": 1.824
 },
 {
 "kind": "line",
@@ -293,8 +293,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 83.55,
-"len": 1.9
+"at": 83.866,
+"len": 1.968
 },
 {
 "kind": "line",
@@ -304,8 +304,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 85.67,
-"len": 1.5
+"at": 86.054,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -315,8 +315,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 87.72,
-"len": 2.3
+"at": 88.404,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -326,8 +326,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 90.24,
-"len": 6.7
+"at": 91.12,
+"len": 5.808
 },
 {
 "kind": "line",
@@ -337,8 +337,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 97.16,
-"len": 7.9
+"at": 97.148,
+"len": 8.664
 },
 {
 "kind": "line",
@@ -348,8 +348,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 105.61,
-"len": 3.9
+"at": 106.362,
+"len": 3.696
 },
 {
 "kind": "line",
@@ -359,8 +359,8 @@
 "acc": "it's a flex",
 "data": null,
 "chap": 2,
-"at": 109.73,
-"len": 1.5
+"at": 110.278,
+"len": 1.536
 },
 {
 "kind": "line",
@@ -370,8 +370,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 111.78,
-"len": 2.7
+"at": 112.364,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -381,8 +381,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 114.7,
-"len": 3.1
+"at": 115.248,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -392,8 +392,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 118.35,
-"len": 2.3
+"at": 118.582,
+"len": 2.736
 },
 {
 "kind": "line",
@@ -403,8 +403,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 120.87,
-"len": 1.5
+"at": 121.538,
+"len": 2.184
 },
 {
 "kind": "line",
@@ -414,8 +414,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 122.92,
-"len": 4.3
+"at": 124.272,
+"len": 3.936
 },
 {
 "kind": "line",
@@ -425,8 +425,8 @@
 "acc": null,
 "data": "think",
 "chap": 2,
-"at": 127.77,
-"len": 5.9
+"at": 128.758,
+"len": 6.0
 },
 {
 "kind": "line",
@@ -436,8 +436,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 133.89,
-"len": 1.1
+"at": 134.978,
+"len": 1.344
 },
 {
 "kind": "line",
@@ -447,8 +447,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 135.21,
-"len": 1.1
+"at": 136.542,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -458,8 +458,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 136.53,
-"len": 2.3
+"at": 138.226,
+"len": 2.424
 },
 {
 "kind": "line",
@@ -469,8 +469,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 139.05,
-"len": 6.7
+"at": 140.87,
+"len": 5.616
 },
 {
 "kind": "line",
@@ -480,8 +480,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 146.3,
-"len": 7.1
+"at": 147.036,
+"len": 5.448
 },
 {
 "kind": "line",
@@ -491,8 +491,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 153.95,
-"len": 4.3
+"at": 153.034,
+"len": 3.744
 },
 {
 "kind": "line",
@@ -502,8 +502,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 158.47,
-"len": 2.7
+"at": 156.998,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -513,8 +513,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 161.39,
-"len": 2.7
+"at": 159.546,
+"len": 1.896
 },
 {
 "kind": "line",
@@ -524,8 +524,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 164.64,
-"len": 1.9
+"at": 161.992,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -535,8 +535,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 166.76,
-"len": 5.5
+"at": 164.54,
+"len": 5.28
 },
 {
 "kind": "line",
@@ -546,8 +546,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 172.81,
-"len": 3.9
+"at": 170.37,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -557,8 +557,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 176.93,
-"len": 3.9
+"at": 173.47,
+"len": 3.408
 },
 {
 "kind": "line",
@@ -568,8 +568,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 181.05,
-"len": 1.5
+"at": 177.098,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -579,8 +579,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 182.77,
-"len": 1.5
+"at": 178.758,
+"len": 1.368
 },
 {
 "kind": "line",
@@ -590,8 +590,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 184.49,
-"len": 1.9
+"at": 180.346,
+"len": 1.968
 },
 {
 "kind": "line",
@@ -601,8 +601,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 186.61,
-"len": 5.1
+"at": 182.534,
+"len": 4.392
 },
 {
 "kind": "line",
@@ -612,8 +612,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 192.26,
-"len": 3.9
+"at": 187.476,
+"len": 3.888
 },
 {
 "kind": "line",
@@ -623,8 +623,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 196.71,
-"len": 4.3
+"at": 191.914,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -634,8 +634,8 @@
 "acc": "not ambition",
 "data": null,
 "chap": 2,
-"at": 201.23,
-"len": 1.1
+"at": 195.398,
+"len": 1.56
 },
 {
 "kind": "line",
@@ -645,8 +645,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 202.55,
-"len": 0.7
+"at": 197.178,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -656,8 +656,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 203.8,
-"len": 6.7
+"at": 199.432,
+"len": 6.12
 },
 {
 "kind": "line",
@@ -667,15 +667,15 @@
 "acc": "is any of this actually mine",
 "data": null,
 "chap": 2,
-"at": 211.05,
-"len": 2.7
+"at": 206.102,
+"len": 2.232
 },
 {
 "kind": "part",
 "num": 2,
 "chap": 3,
 "title": "what it's costing you",
-"at": 214.5,
+"at": 209.084,
 "len": 1.9
 },
 {
@@ -686,8 +686,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 216.65,
-"len": 3.5
+"at": 211.234,
+"len": 2.928
 },
 {
 "kind": "line",
@@ -697,8 +697,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 220.7,
-"len": 3.5
+"at": 214.712,
+"len": 2.952
 },
 {
 "kind": "line",
@@ -708,8 +708,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 224.42,
-"len": 3.1
+"at": 217.884,
+"len": 2.976
 },
 {
 "kind": "line",
@@ -719,8 +719,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 227.74,
-"len": 4.7
+"at": 221.08,
+"len": 4.272
 },
 {
 "kind": "line",
@@ -730,8 +730,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 232.66,
-"len": 4.3
+"at": 225.572,
+"len": 4.272
 },
 {
 "kind": "line",
@@ -741,8 +741,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 237.51,
-"len": 3.5
+"at": 230.394,
+"len": 3.408
 },
 {
 "kind": "line",
@@ -752,8 +752,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 241.23,
-"len": 3.5
+"at": 234.022,
+"len": 3.216
 },
 {
 "kind": "line",
@@ -763,8 +763,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 244.95,
-"len": 5.9
+"at": 237.458,
+"len": 5.544
 },
 {
 "kind": "line",
@@ -774,8 +774,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 251.4,
-"len": 2.3
+"at": 243.552,
+"len": 1.68
 },
 {
 "kind": "line",
@@ -785,8 +785,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 253.92,
-"len": 2.7
+"at": 245.452,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -796,8 +796,8 @@
 "acc": "but none of it is yours",
 "data": null,
 "chap": 3,
-"at": 257.17,
-"len": 2.7
+"at": 248.666,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -807,8 +807,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 260.42,
-"len": 2.3
+"at": 251.208,
+"len": 2.736
 },
 {
 "kind": "line",
@@ -818,8 +818,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 262.94,
-"len": 3.5
+"at": 254.164,
+"len": 4.464
 },
 {
 "kind": "line",
@@ -829,8 +829,8 @@
 "acc": null,
 "data": "weeks",
 "chap": 3,
-"at": 266.66,
-"len": 4.7
+"at": 258.848,
+"len": 3.984
 },
 {
 "kind": "line",
@@ -840,8 +840,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 271.91,
-"len": 1.1
+"at": 263.382,
+"len": 1.344
 },
 {
 "kind": "line",
@@ -851,8 +851,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 273.23,
-"len": 1.1
+"at": 264.946,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -862,8 +862,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 274.88,
-"len": 5.9
+"at": 266.96,
+"len": 5.424
 },
 {
 "kind": "line",
@@ -873,8 +873,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 281.33,
-"len": 7.9
+"at": 272.934,
+"len": 6.024
 },
 {
 "kind": "line",
@@ -884,8 +884,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 289.45,
-"len": 2.3
+"at": 279.178,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -895,8 +895,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 291.97,
-"len": 2.3
+"at": 281.174,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -906,8 +906,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 294.49,
-"len": 3.1
+"at": 284.154,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -917,8 +917,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 298.14,
-"len": 2.3
+"at": 287.584,
+"len": 2.64
 },
 {
 "kind": "line",
@@ -928,8 +928,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 300.66,
-"len": 1.9
+"at": 290.444,
+"len": 1.728
 },
 {
 "kind": "line",
@@ -939,8 +939,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 303.11,
-"len": 4.3
+"at": 292.722,
+"len": 4.248
 },
 {
 "kind": "line",
@@ -950,8 +950,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 307.63,
-"len": 7.1
+"at": 297.19,
+"len": 6.888
 },
 {
 "kind": "line",
@@ -961,8 +961,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 315.28,
-"len": 4.7
+"at": 304.628,
+"len": 4.032
 },
 {
 "kind": "line",
@@ -972,8 +972,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 320.2,
-"len": 1.5
+"at": 308.88,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -983,8 +983,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 322.25,
-"len": 3.5
+"at": 311.926,
+"len": 3.216
 },
 {
 "kind": "line",
@@ -994,8 +994,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 326.3,
-"len": 4.7
+"at": 315.692,
+"len": 3.84
 },
 {
 "kind": "line",
@@ -1005,8 +1005,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 331.22,
-"len": 1.5
+"at": 319.752,
+"len": 2.016
 },
 {
 "kind": "line",
@@ -1016,8 +1016,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 332.94,
-"len": 2.3
+"at": 321.988,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1027,8 +1027,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 335.46,
-"len": 3.1
+"at": 324.32,
+"len": 3.24
 },
 {
 "kind": "line",
@@ -1038,8 +1038,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 339.11,
-"len": 1.1
+"at": 328.11,
+"len": 1.296
 },
 {
 "kind": "line",
@@ -1049,15 +1049,15 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 340.43,
-"len": 3.9
+"at": 329.626,
+"len": 3.72
 },
 {
 "kind": "part",
 "num": 3,
 "chap": 4,
 "title": "how to stop",
-"at": 345.08,
+"at": 334.096,
 "len": 1.9
 },
 {
@@ -1068,8 +1068,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 347.23,
-"len": 2.3
+"at": 336.246,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -1079,8 +1079,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 349.75,
-"len": 2.7
+"at": 338.77,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -1090,8 +1090,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 352.67,
-"len": 2.7
+"at": 341.87,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -1101,8 +1101,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 355.92,
-"len": 1.5
+"at": 345.516,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -1112,8 +1112,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 357.64,
-"len": 3.1
+"at": 348.184,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -1123,15 +1123,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 361.29,
-"len": 0.7
+"at": 351.83,
+"len": 1.752
 },
 {
 "kind": "list",
 "title": "Question 1.",
 "sub": "did I choose this?",
-"at": 361.29,
-"len": 1.25
+"at": 351.83,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1141,8 +1141,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 362.21,
-"len": 1.9
+"at": 353.802,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -1152,8 +1152,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 364.33,
-"len": 3.1
+"at": 355.726,
+"len": 2.64
 },
 {
 "kind": "line",
@@ -1163,15 +1163,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 367.98,
-"len": 0.7
+"at": 358.916,
+"len": 0.984
 },
 {
 "kind": "list",
 "title": "Question 2.",
 "sub": "would I do it if nobody saw?",
-"at": 367.98,
-"len": 1.25
+"at": 358.916,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1181,8 +1181,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 368.9,
-"len": 4.3
+"at": 360.12,
+"len": 3.432
 },
 {
 "kind": "line",
@@ -1192,8 +1192,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 373.42,
-"len": 1.1
+"at": 363.772,
+"len": 1.512
 },
 {
 "kind": "line",
@@ -1203,8 +1203,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 374.74,
-"len": 1.1
+"at": 365.504,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -1214,8 +1214,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 376.06,
-"len": 1.9
+"at": 367.212,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1225,15 +1225,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 378.51,
-"len": 0.7
+"at": 369.922,
+"len": 1.248
 },
 {
 "kind": "list",
 "title": "Question 3.",
 "sub": "will it matter in a year?",
-"at": 378.51,
-"len": 1.25
+"at": 369.922,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1243,8 +1243,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 379.43,
-"len": 3.9
+"at": 371.39,
+"len": 3.048
 },
 {
 "kind": "line",
@@ -1254,8 +1254,8 @@
 "acc": "means nothing to you",
 "data": null,
 "chap": 4,
-"at": 383.88,
-"len": 5.5
+"at": 374.988,
+"len": 4.176
 },
 {
 "kind": "line",
@@ -1265,8 +1265,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 389.6,
-"len": 1.9
+"at": 379.384,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -1276,8 +1276,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 392.05,
-"len": 6.7
+"at": 381.71,
+"len": 6.288
 },
 {
 "kind": "line",
@@ -1287,8 +1287,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 398.97,
-"len": 5.1
+"at": 388.218,
+"len": 4.896
 },
 {
 "kind": "line",
@@ -1298,8 +1298,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 404.62,
-"len": 1.9
+"at": 393.664,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -1309,8 +1309,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 406.74,
-"len": 3.9
+"at": 396.14,
+"len": 3.84
 },
 {
 "kind": "line",
@@ -1320,8 +1320,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 410.86,
-"len": 5.5
+"at": 400.2,
+"len": 4.2
 },
 {
 "kind": "line",
@@ -1331,8 +1331,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 416.58,
-"len": 7.1
+"at": 404.62,
+"len": 6.096
 },
 {
 "kind": "line",
@@ -1342,8 +1342,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 424.23,
-"len": 2.3
+"at": 411.266,
+"len": 2.688
 },
 {
 "kind": "line",
@@ -1353,8 +1353,8 @@
 "acc": "a very honest compass",
 "data": null,
 "chap": 4,
-"at": 426.75,
-"len": 2.7
+"at": 414.174,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -1364,8 +1364,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 430.0,
-"len": 1.5
+"at": 417.484,
+"len": 1.512
 },
 {
 "kind": "line",
@@ -1375,15 +1375,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 432.05,
-"len": 1.1
+"at": 419.546,
+"len": 1.392
 },
 {
 "kind": "list",
 "title": "Move 1.",
 "sub": "the audit",
-"at": 432.05,
-"len": 1.25
+"at": 419.546,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1393,8 +1393,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 433.37,
-"len": 1.1
+"at": 421.158,
+"len": 1.224
 },
 {
 "kind": "line",
@@ -1404,8 +1404,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 434.69,
-"len": 5.1
+"at": 422.602,
+"len": 4.368
 },
 {
 "kind": "line",
@@ -1415,8 +1415,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 440.01,
-"len": 1.5
+"at": 427.19,
+"len": 1.176
 },
 {
 "kind": "line",
@@ -1426,8 +1426,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 441.73,
-"len": 3.5
+"at": 428.586,
+"len": 3.456
 },
 {
 "kind": "line",
@@ -1437,8 +1437,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 445.45,
-"len": 1.9
+"at": 432.262,
+"len": 2.28
 },
 {
 "kind": "line",
@@ -1448,8 +1448,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 447.57,
-"len": 2.7
+"at": 434.762,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -1459,15 +1459,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 450.82,
-"len": 1.1
+"at": 438.12,
+"len": 1.248
 },
 {
 "kind": "list",
 "title": "Move 2.",
 "sub": "quit one thing",
-"at": 450.82,
-"len": 1.25
+"at": 438.12,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1477,8 +1477,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 452.14,
-"len": 1.5
+"at": 439.588,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1488,8 +1488,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 453.86,
-"len": 1.1
+"at": 441.92,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -1499,8 +1499,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 455.18,
-"len": 0.7
+"at": 443.628,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -1510,8 +1510,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 456.1,
-"len": 3.9
+"at": 445.6,
+"len": 3.192
 },
 {
 "kind": "line",
@@ -1521,8 +1521,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 460.22,
-"len": 2.7
+"at": 449.012,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -1532,8 +1532,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 463.14,
-"len": 2.7
+"at": 452.088,
+"len": 3.048
 },
 {
 "kind": "line",
@@ -1543,8 +1543,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 466.06,
-"len": 1.1
+"at": 455.356,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -1554,8 +1554,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 467.38,
-"len": 1.5
+"at": 457.016,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1565,8 +1565,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 469.1,
-"len": 2.7
+"at": 459.396,
+"len": 2.64
 },
 {
 "kind": "line",
@@ -1576,15 +1576,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 472.35,
-"len": 1.1
+"at": 462.586,
+"len": 1.368
 },
 {
 "kind": "list",
 "title": "Move 3.",
 "sub": "protect one thing",
-"at": 472.35,
-"len": 1.25
+"at": 462.586,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1594,8 +1594,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 473.67,
-"len": 1.5
+"at": 464.174,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -1605,8 +1605,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 475.39,
-"len": 6.7
+"at": 466.314,
+"len": 5.712
 },
 {
 "kind": "line",
@@ -1616,8 +1616,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 482.31,
-"len": 2.3
+"at": 472.246,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -1627,8 +1627,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 484.83,
-"len": 2.3
+"at": 475.226,
+"len": 2.616
 },
 {
 "kind": "line",
@@ -1638,8 +1638,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 487.35,
-"len": 2.7
+"at": 478.062,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -1649,8 +1649,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 490.27,
-"len": 4.7
+"at": 480.994,
+"len": 4.152
 },
 {
 "kind": "line",
@@ -1660,8 +1660,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 495.52,
-"len": 1.1
+"at": 485.696,
+"len": 1.344
 },
 {
 "kind": "line",
@@ -1671,8 +1671,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 496.84,
-"len": 1.1
+"at": 487.26,
+"len": 1.296
 },
 {
 "kind": "line",
@@ -1682,8 +1682,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 498.16,
-"len": 1.1
+"at": 488.776,
+"len": 1.368
 },
 {
 "kind": "line",
@@ -1693,8 +1693,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 499.48,
-"len": 2.3
+"at": 490.364,
+"len": 2.616
 },
 {
 "kind": "line",
@@ -1704,8 +1704,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 502.33,
-"len": 2.7
+"at": 493.53,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1715,8 +1715,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 505.25,
-"len": 0.7
+"at": 495.91,
+"len": 1.248
 },
 {
 "kind": "line",
@@ -1726,8 +1726,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 506.17,
-"len": 3.9
+"at": 497.378,
+"len": 4.416
 },
 {
 "kind": "line",
@@ -1737,8 +1737,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 510.62,
-"len": 1.9
+"at": 502.344,
+"len": 2.232
 },
 {
 "kind": "line",
@@ -1748,8 +1748,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 513.07,
-"len": 5.1
+"at": 505.126,
+"len": 4.872
 },
 {
 "kind": "line",
@@ -1759,8 +1759,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 518.39,
-"len": 3.9
+"at": 510.218,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -1770,8 +1770,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 522.84,
-"len": 3.9
+"at": 513.888,
+"len": 3.744
 },
 {
 "kind": "line",
@@ -1781,8 +1781,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 527.29,
-"len": 3.5
+"at": 518.182,
+"len": 2.952
 },
 {
 "kind": "line",
@@ -1792,8 +1792,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 531.34,
-"len": 1.5
+"at": 521.684,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -1803,8 +1803,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 533.06,
-"len": 1.5
+"at": 523.656,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -1814,8 +1814,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 535.11,
-"len": 5.9
+"at": 526.198,
+"len": 5.52
 },
 {
 "kind": "line",
@@ -1825,8 +1825,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 541.56,
-"len": 3.1
+"at": 532.268,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1836,8 +1836,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 544.88,
-"len": 2.7
+"at": 535.488,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -1847,8 +1847,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 547.8,
-"len": 3.5
+"at": 538.42,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1858,8 +1858,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 551.85,
-"len": 1.5
+"at": 541.97,
+"len": 1.536
 },
 {
 "kind": "line",
@@ -1869,8 +1869,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 553.57,
-"len": 2.3
+"at": 543.726,
+"len": 2.688
 },
 {
 "kind": "line",
@@ -1880,8 +1880,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 556.09,
-"len": 3.1
+"at": 546.634,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -1891,8 +1891,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 559.41,
-"len": 3.1
+"at": 549.638,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -1902,8 +1902,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 563.06,
-"len": 4.7
+"at": 552.948,
+"len": 4.104
 },
 {
 "kind": "line",
@@ -1913,8 +1913,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 568.31,
-"len": 1.1
+"at": 557.602,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -1924,8 +1924,8 @@
 "acc": "but make it yours",
 "data": null,
 "chap": 5,
-"at": 569.63,
-"len": 1.9
+"at": 559.766,
+"len": 2.136
 },
 {
 "kind": "line",
@@ -1935,8 +1935,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 572.08,
-"len": 3.5
+"at": 562.452,
+"len": 3.504
 },
 {
 "kind": "line",
@@ -1946,47 +1946,47 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 576.13,
-"len": 3.5
+"at": 566.506,
+"len": 3.624
 },
 {
 "kind": "graphic",
 "g": "think",
-"at": 127.77,
+"at": 128.758,
 "len": 6.5
 },
 {
 "kind": "graphic",
 "g": "weeks",
-"at": 266.66,
+"at": 258.848,
 "len": 7.5
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "busy.",
-"at": 105.61,
-"len": 6.17
+"at": 106.362,
+"len": 6.002
 },
 {
 "kind": "ccard",
 "style": "black",
 "text": "none of it was yours.",
-"at": 257.17,
-"len": 3.25
+"at": 248.666,
+"len": 2.542
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "less./but/yours.",
-"at": 568.31,
-"len": 3.77
+"at": 557.602,
+"len": 4.85
 },
 {
 "kind": "ccard",
 "style": "white",
 "text": "one week later",
-"at": 502.33,
+"at": 493.53,
 "len": 1.6
 }
 ],
@@ -1994,712 +1994,712 @@
 {
 "clip": "t00",
 "at": 0.0,
-"len": 4.67,
+"len": 5.59,
 "off": 0.0
 },
 {
 "clip": "t01",
-"at": 4.67,
-"len": 4.45,
+"at": 5.59,
+"len": 4.342,
 "off": 0.0
 },
 {
 "clip": "t02",
-"at": 9.12,
-"len": 3.32,
+"at": 9.932,
+"len": 3.316,
 "off": 0.0
 },
 {
 "clip": "t03",
-"at": 12.44,
-"len": 11.69,
+"at": 13.248,
+"len": 17.402,
 "off": 0.0
 },
 {
 "clip": "t04",
-"at": 24.13,
-"len": 9.37,
+"at": 30.65,
+"len": 7.73,
 "off": 0.0
 },
 {
 "clip": "t05",
-"at": 33.5,
-"len": 11.42,
+"at": 38.38,
+"len": 10.752,
 "off": 0.0
 },
 {
 "clip": "t06",
-"at": 44.92,
-"len": 14.53,
+"at": 49.132,
+"len": 13.262,
 "off": 0.0
 },
 {
 "clip": "t07",
-"at": 59.45,
-"len": 15.85,
+"at": 62.394,
+"len": 13.206,
 "off": 0.0
 },
 {
 "card": "part-1",
 "title": "why you stay busy",
-"at": 75.3,
+"at": 75.6,
 "len": 1.9
 },
 {
 "clip": "t07",
-"at": 77.2,
+"at": 77.5,
 "len": 0.25,
-"off": 15.85
+"off": 13.206
 },
 {
 "clip": "t08",
-"at": 77.45,
-"len": 6.1,
+"at": 77.75,
+"len": 6.116,
 "off": 0.0
 },
 {
 "clip": "t09",
-"at": 83.55,
-"len": 4.17,
+"at": 83.866,
+"len": 4.538,
 "off": 0.0
 },
 {
 "clip": "t10",
-"at": 87.72,
-"len": 9.44,
+"at": 88.404,
+"len": 8.744,
 "off": 0.0
 },
 {
 "clip": "t11",
-"at": 97.16,
-"len": 8.45,
+"at": 97.148,
+"len": 9.214,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "busy.",
-"at": 105.61,
-"len": 6.17
+"at": 106.362,
+"len": 6.002
 },
 {
 "clip": "t13",
-"at": 111.78,
-"len": 6.57,
+"at": 112.364,
+"len": 6.218,
 "off": 0.0
 },
 {
 "clip": "t14",
-"at": 118.35,
-"len": 4.57,
+"at": 118.582,
+"len": 5.69,
 "off": 0.0
 },
 {
 "clip": "t15",
-"at": 122.92,
-"len": 4.85,
+"at": 124.272,
+"len": 4.486,
 "off": 0.0
 },
 {
 "graphic": "think",
-"at": 127.77,
+"at": 128.758,
 "len": 6.5
 },
 {
 "clip": "t16",
-"at": 134.27,
-"len": 4.78,
+"at": 135.258,
+"len": 5.612,
 "off": 0.0
 },
 {
 "clip": "t17",
-"at": 139.05,
-"len": 7.25,
+"at": 140.87,
+"len": 6.166,
 "off": 0.0
 },
 {
 "clip": "t18",
-"at": 146.3,
-"len": 7.65,
+"at": 147.036,
+"len": 5.998,
 "off": 0.0
 },
 {
 "clip": "t19",
-"at": 153.95,
-"len": 10.69,
+"at": 153.034,
+"len": 8.958,
 "off": 0.0
 },
 {
 "clip": "t20",
-"at": 164.64,
-"len": 8.17,
+"at": 161.992,
+"len": 8.378,
 "off": 0.0
 },
 {
 "clip": "t21",
-"at": 172.81,
-"len": 19.45,
+"at": 170.37,
+"len": 17.106,
 "off": 0.0
 },
 {
 "clip": "t22",
-"at": 192.26,
-"len": 4.45,
+"at": 187.476,
+"len": 4.438,
 "off": 0.0
 },
 {
 "clip": "t23",
-"at": 196.71,
-"len": 7.09,
+"at": 191.914,
+"len": 7.518,
 "off": 0.0
 },
 {
 "clip": "t24",
-"at": 203.8,
-"len": 10.7,
+"at": 199.432,
+"len": 9.652,
 "off": 0.0
 },
 {
 "card": "part-2",
 "title": "what it's costing you",
-"at": 214.5,
+"at": 209.084,
 "len": 1.9
 },
 {
 "clip": "t24",
-"at": 216.4,
+"at": 210.984,
 "len": 0.25,
-"off": 10.7
+"off": 9.652
 },
 {
 "clip": "t25",
-"at": 216.65,
-"len": 4.05,
+"at": 211.234,
+"len": 3.478,
 "off": 0.0
 },
 {
 "clip": "t26",
-"at": 220.7,
-"len": 11.96,
+"at": 214.712,
+"len": 10.86,
 "off": 0.0
 },
 {
 "clip": "t27",
-"at": 232.66,
-"len": 4.85,
+"at": 225.572,
+"len": 4.822,
 "off": 0.0
 },
 {
 "clip": "t28",
-"at": 237.51,
-"len": 13.89,
+"at": 230.394,
+"len": 13.158,
 "off": 0.0
 },
 {
 "clip": "t29",
-"at": 251.4,
-"len": 5.77,
+"at": 243.552,
+"len": 5.114,
 "off": 0.0
 },
 {
 "card": "cc-black",
 "style": "black",
 "text": "none of it was yours.",
-"at": 257.17,
-"len": 3.25
+"at": 248.666,
+"len": 2.542
 },
 {
 "clip": "t31",
-"at": 260.42,
-"len": 6.24,
+"at": 251.208,
+"len": 7.64,
 "off": 0.0
 },
 {
 "graphic": "weeks",
-"at": 266.66,
+"at": 258.848,
 "len": 7.5
 },
 {
 "clip": "t31",
-"at": 274.16,
-"len": 0.72,
-"off": 6.24
+"at": 266.348,
+"len": 0.612,
+"off": 7.64
 },
 {
 "clip": "t32",
-"at": 274.88,
-"len": 6.45,
+"at": 266.96,
+"len": 5.974,
 "off": 0.0
 },
 {
 "clip": "t33",
-"at": 281.33,
-"len": 16.81,
+"at": 272.934,
+"len": 14.65,
 "off": 0.0
 },
 {
 "clip": "t34",
-"at": 298.14,
-"len": 4.97,
+"at": 287.584,
+"len": 5.138,
 "off": 0.0
 },
 {
 "clip": "t35",
-"at": 303.11,
-"len": 12.17,
+"at": 292.722,
+"len": 11.906,
 "off": 0.0
 },
 {
 "clip": "t36",
-"at": 315.28,
-"len": 11.02,
+"at": 304.628,
+"len": 11.064,
 "off": 0.0
 },
 {
 "clip": "t37",
-"at": 326.3,
-"len": 12.81,
+"at": 315.692,
+"len": 12.418,
 "off": 0.0
 },
 {
 "clip": "t38",
-"at": 339.11,
-"len": 5.97,
+"at": 328.11,
+"len": 5.986,
 "off": 0.0
 },
 {
 "card": "part-3",
 "title": "how to stop",
-"at": 345.08,
+"at": 334.096,
 "len": 1.9
 },
 {
 "clip": "t38",
-"at": 346.98,
+"at": 335.996,
 "len": 0.25,
-"off": 5.97
+"off": 5.986
 },
 {
 "clip": "t39",
-"at": 347.23,
-"len": 14.06,
+"at": 336.246,
+"len": 15.584,
 "off": 0.0
 },
 {
 "card": "step-question1",
 "head": "question 1,",
 "sub": "did I choose this?",
-"at": 361.29,
-"len": 1.25
+"at": 351.83,
+"len": 1.8
 },
 {
 "clip": "t40",
-"at": 362.54,
-"len": 5.44,
+"at": 353.63,
+"len": 5.286,
 "off": 0.0
 },
 {
 "card": "step-question2",
 "head": "question 2,",
 "sub": "would I do it if nobody saw?",
-"at": 367.98,
-"len": 1.25
+"at": 358.916,
+"len": 1.8
 },
 {
 "clip": "t41",
-"at": 369.23,
-"len": 9.28,
+"at": 360.716,
+"len": 9.206,
 "off": 0.0
 },
 {
 "card": "step-question3",
 "head": "question 3,",
 "sub": "will it matter in a year?",
-"at": 378.51,
-"len": 1.25
+"at": 369.922,
+"len": 1.8
 },
 {
 "clip": "t42",
-"at": 379.76,
-"len": 4.12,
+"at": 371.722,
+"len": 3.266,
 "off": 0.0
 },
 {
 "clip": "t43",
-"at": 383.88,
-"len": 8.17,
+"at": 374.988,
+"len": 6.722,
 "off": 0.0
 },
 {
 "clip": "t44",
-"at": 392.05,
-"len": 12.57,
+"at": 381.71,
+"len": 11.954,
 "off": 0.0
 },
 {
 "clip": "t45",
-"at": 404.62,
-"len": 6.24,
+"at": 393.664,
+"len": 6.536,
 "off": 0.0
 },
 {
 "clip": "t46",
-"at": 410.86,
-"len": 5.72,
+"at": 400.2,
+"len": 4.42,
 "off": 0.0
 },
 {
 "clip": "t47",
-"at": 416.58,
-"len": 7.65,
+"at": 404.62,
+"len": 6.646,
 "off": 0.0
 },
 {
 "clip": "t48",
-"at": 424.23,
-"len": 5.77,
+"at": 411.266,
+"len": 6.218,
 "off": 0.0
 },
 {
 "clip": "t49",
-"at": 430.0,
-"len": 2.05,
+"at": 417.484,
+"len": 2.062,
 "off": 0.0
 },
 {
 "card": "step-move1",
 "head": "move 1,",
 "sub": "the audit",
-"at": 432.05,
-"len": 1.25
+"at": 419.546,
+"len": 1.8
 },
 {
 "clip": "t49",
-"at": 433.3,
-"len": 17.52,
-"off": 2.05
+"at": 421.346,
+"len": 16.774,
+"off": 2.062
 },
 {
 "card": "step-move2",
 "head": "move 2,",
 "sub": "quit one thing",
-"at": 450.82,
-"len": 1.25
+"at": 438.12,
+"len": 1.8
 },
 {
 "clip": "t50",
-"at": 452.07,
-"len": 20.28,
+"at": 439.92,
+"len": 22.666,
 "off": 0.0
 },
 {
 "card": "step-move3",
 "head": "move 3,",
 "sub": "protect one thing",
-"at": 472.35,
-"len": 1.25
+"at": 462.586,
+"len": 1.8
 },
 {
 "clip": "t51",
-"at": 473.6,
-"len": 21.92,
+"at": 464.386,
+"len": 21.31,
 "off": 0.0
 },
 {
 "clip": "t52",
-"at": 495.52,
-"len": 6.81,
+"at": 485.696,
+"len": 7.834,
 "off": 0.0
 },
 {
 "card": "cc-white",
 "style": "white",
 "text": "one week later",
-"at": 502.33,
+"at": 493.53,
 "len": 1.6
 },
 {
 "clip": "t53",
-"at": 503.93,
-"len": 9.14,
+"at": 495.13,
+"len": 9.996,
 "off": 0.0
 },
 {
 "clip": "t54",
-"at": 513.07,
-"len": 9.77,
+"at": 505.126,
+"len": 8.762,
 "off": 0.0
 },
 {
 "clip": "t55",
-"at": 522.84,
-"len": 4.45,
+"at": 513.888,
+"len": 4.294,
 "off": 0.0
 },
 {
 "clip": "t56",
-"at": 527.29,
-"len": 14.27,
+"at": 518.182,
+"len": 14.086,
 "off": 0.0
 },
 {
 "clip": "t57",
-"at": 541.56,
-"len": 10.29,
+"at": 532.268,
+"len": 9.702,
 "off": 0.0
 },
 {
 "clip": "t58",
-"at": 551.85,
-"len": 16.46,
+"at": 541.97,
+"len": 15.632,
 "off": 0.0
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "less./but/yours.",
-"at": 568.31,
-"len": 3.77
+"at": 557.602,
+"len": 4.85
 },
 {
 "clip": "t60",
-"at": 572.08,
-"len": 9.3,
+"at": 562.452,
+"len": 9.428,
 "off": 0.0
 }
 ],
 "uses": {
 "t00": [
 0.0,
-4.67
+5.59
 ],
 "t01": [
 0.0,
-4.45
+4.342
 ],
 "t02": [
 0.0,
-3.32
+3.316
 ],
 "t03": [
 0.0,
-11.69
+17.402
 ],
 "t04": [
 0.0,
-9.37
+7.73
 ],
 "t05": [
 0.0,
-11.42
+10.752
 ],
 "t06": [
 0.0,
-14.53
+13.262
 ],
 "t07": [
 0.0,
-16.1
+13.456
 ],
 "t08": [
 0.0,
-6.1
+6.116
 ],
 "t09": [
 0.0,
-4.17
+4.538
 ],
 "t10": [
 0.0,
-9.44
+8.744
 ],
 "t11": [
 0.0,
-8.45
+9.214
 ],
 "t13": [
 0.0,
-6.57
+6.218
 ],
 "t14": [
 0.0,
-4.57
+5.69
 ],
 "t15": [
 0.0,
-4.85
+4.486
 ],
 "t16": [
 0.0,
-4.78
+5.612
 ],
 "t17": [
 0.0,
-7.25
+6.166
 ],
 "t18": [
 0.0,
-7.65
+5.998
 ],
 "t19": [
 0.0,
-10.69
+8.958
 ],
 "t20": [
 0.0,
-8.17
+8.378
 ],
 "t21": [
 0.0,
-19.45
+17.106
 ],
 "t22": [
 0.0,
-4.45
+4.438
 ],
 "t23": [
 0.0,
-7.09
+7.518
 ],
 "t24": [
 0.0,
-10.95
+9.902
 ],
 "t25": [
 0.0,
-4.05
+3.478
 ],
 "t26": [
 0.0,
-11.96
+10.86
 ],
 "t27": [
 0.0,
-4.85
+4.822
 ],
 "t28": [
 0.0,
-13.89
+13.158
 ],
 "t29": [
 0.0,
-5.77
+5.114
 ],
 "t31": [
 0.0,
-6.96
+8.252
 ],
 "t32": [
 0.0,
-6.45
+5.974
 ],
 "t33": [
 0.0,
-16.81
+14.65
 ],
 "t34": [
 0.0,
-4.97
+5.138
 ],
 "t35": [
 0.0,
-12.17
+11.906
 ],
 "t36": [
 0.0,
-11.02
+11.064
 ],
 "t37": [
 0.0,
-12.81
+12.418
 ],
 "t38": [
 0.0,
-6.22
+6.236
 ],
 "t39": [
 0.0,
-14.06
+15.584
 ],
 "t40": [
 0.0,
-5.44
+5.286
 ],
 "t41": [
 0.0,
-9.28
+9.206
 ],
 "t42": [
 0.0,
-4.12
+3.266
 ],
 "t43": [
 0.0,
-8.17
+6.722
 ],
 "t44": [
 0.0,
-12.57
+11.954
 ],
 "t45": [
 0.0,
-6.24
+6.536
 ],
 "t46": [
 0.0,
-5.72
+4.42
 ],
 "t47": [
 0.0,
-7.65
+6.646
 ],
 "t48": [
 0.0,
-5.77
+6.218
 ],
 "t49": [
 0.0,
-19.57
+18.836
 ],
 "t50": [
 0.0,
-20.28
+22.666
 ],
 "t51": [
 0.0,
-21.92
+21.31
 ],
 "t52": [
 0.0,
-6.81
+7.834
 ],
 "t53": [
 0.0,
-9.14
+9.996
 ],
 "t54": [
 0.0,
-9.77
+8.762
 ],
 "t55": [
 0.0,
-4.45
+4.294
 ],
 "t56": [
 0.0,
-14.27
+14.086
 ],
 "t57": [
 0.0,
-10.29
+9.702
 ],
 "t58": [
 0.0,
-16.46
+15.632
 ],
 "t60": [
 0.0,
-9.3
+9.428
 ]
 },
 "slow": {},
@@ -2707,27 +2707,27 @@
 {
 "name": "covert-affair",
 "at": 0.0,
-"end": 76.3
+"end": 76.6
 },
 {
 "name": "hackbeat",
-"at": 74.3,
-"end": 215.5
+"at": 74.6,
+"end": 210.084
 },
 {
 "name": "smooth-lovin",
-"at": 213.5,
-"end": 346.08
+"at": 208.084,
+"end": 335.096
 },
 {
 "name": "funky-chunk",
-"at": 344.08,
-"end": 528.29
+"at": 333.096,
+"end": 519.182
 },
 {
 "name": "bossa-antigua",
-"at": 526.29,
-"end": 581.38
+"at": 517.182,
+"end": 571.88
 }
 ]
 }
