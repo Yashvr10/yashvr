@@ -13,7 +13,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
-}                    # clip -> (crop "w:h:x:y", TOP or None for the centred 16:9 crop, [(keep_from, keep_to), ...] or None)
+    "s01": ("1080:608:0:878", None),     # "POV: when work cooked you..." meme text above the picture: cropped off
+    "s03": ("1080:608:0:691", None),     # tweet header and footer of the meme: cropped off
+    "p27": (TOP, None),                         # "Later." subtitle under the picture: the 16:9 crop from the top clears it
+}                    # clip -> (crop "w:h:x:y", or TOP for the 16:9 crop from the top, or None for the centred one; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
 # the frame: picture inset with rounded corners on a dark ground
