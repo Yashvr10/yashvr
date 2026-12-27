@@ -17,7 +17,7 @@ LEAD = 0.5                 # silence before the first word
 PART = 1.9                 # a numbered cream chapter card ("part one, why later feels safe"), owner 2026-12-26; intro and close have none
 LAST = 5                   # the close (chapter 5) has no card
 EXTRA = {}
-CARD = 1.25                # a numbered list card (flow style), shown over the start of its line
+CARD = 1.8                 # a numbered question or move card (red, white text), shown over the start of its line
 def build(gs):
   items, t = [], LEAD
   pending_card = None; pend_part = None; nlines = 0
@@ -52,9 +52,9 @@ GLEN = {"think": 6.5, "weeks": 7.5}
 for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
     items.append(dict(kind="graphic", g=it["data"], at=it["at"], len=GLEN[it["data"]]))
 # --- colour cards (Nextcore): over a line from a given word, carrying their own text (no caption under them) ------------
-CC = [(r"^You're probably one of the busiest", "busiest", "red", "busy.", 1.3),
+CC = [(r"^So \"I've been so busy", None, "red", "busy.", None),
       (r"^But none of it is yours", None, "black", "none of it was yours.", None),
-      (r"^Do less\. But make it yours", None, "lav", "less./but/yours.", None),
+      (r"^Do less\.$", None, "lav", "less./but/yours.", None),
       (r"^At first it will feel strange", None, "white", "one week later", 1.6)]
 for pat, word, kind, txt, ln in CC:
     it = next(i for i in items if i["kind"] == "line" and re.search(pat, i["text"]))
@@ -71,7 +71,7 @@ CLIPS = {}                                                   # scene -> clips in
 ALT = {}                                                     # failed reels -> stock
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
-CARD_ONLY = set()                                            # colour cards fill these scenes
+CARD_ONLY = {"n13", "n31", "n60"}                            # colour cards fill these scenes
 
 MERGE = {}                                                   # scenes that share one reel
 GROUPS = []

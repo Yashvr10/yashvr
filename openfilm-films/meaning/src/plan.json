@@ -1,0 +1,2733 @@
+{
+"fps": 30,
+"end": 581.38,
+"items": [
+{
+"kind": "line",
+"id": "cb236468ddf",
+"text": "You're not lazy.",
+"scene": "n01",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cb411a86345",
+"text": "And you're not unmotivated.",
+"scene": "n01",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 2.22,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "caefe187566",
+"text": "You're probably one of the busiest people you know.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 4.67,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c3309a78dfd",
+"text": "You wake up and you're already behind.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 9.12,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ccf626a38d9",
+"text": "Messages.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 12.44,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c098d6cdf05",
+"text": "Work.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 13.36,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cc09ed59224",
+"text": "Errands.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 14.28,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c6cbb69e4d3",
+"text": "Gym.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 15.2,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c432a007ccb",
+"text": "Plans.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 16.12,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cac720a8cf6",
+"text": "Scrolling.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 17.04,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cfda7b5b5dc",
+"text": "More messages.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 17.96,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cfe545c5e4f",
+"text": "Then you fall into bed, and do it all again.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 19.28,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "ce0c1a79990",
+"text": "And still, at the end of the week, you feel empty.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 24.13,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c2a7e6c5612",
+"text": "Like you ran all day and didn't go anywhere.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 29.05,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c8056284df2",
+"text": "Here's the twist.",
+"scene": "n06",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 33.5,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c5c6a885b1b",
+"text": "You're not tired because you do too much.",
+"scene": "n06",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 35.55,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c881a96d635",
+"text": "You're tired because most of what you do means nothing to you.",
+"scene": "n06",
+"acc": "means nothing to you",
+"data": null,
+"chap": 1,
+"at": 39.27,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c36d3fe8b06",
+"text": "Not to you.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 44.92,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c823c3f2d0a",
+"text": "To your boss, maybe.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 46.64,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c289918808c",
+"text": "To your feed.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.76,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cf25c14b4fd",
+"text": "To people you're trying to impress.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 50.48,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c50ed1c94bd",
+"text": "To a version of you that you don't even want to be anymore.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 53.4,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cd9b5ddfeb4",
+"text": "So in this video: why you keep yourself so busy, what it's quietly costing you, and how to stop doing the things that mean nothing to you, so you finally have room for the ones that do.",
+"scene": "n08",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 59.45,
+"len": 15.1
+},
+{
+"kind": "part",
+"num": 1,
+"chap": 2,
+"title": "why you stay busy",
+"at": 75.3,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cd05479cbfa",
+"text": "Let's start with an uncomfortable question.",
+"scene": "n09",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 77.45,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c8aad338d40",
+"text": "Why are you so busy?",
+"scene": "n09",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 80.7,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c3cf4b0b5ec",
+"text": "Not the official answer.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 83.55,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "caa2988957f",
+"text": "The real one.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 85.67,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c5d86b3c7e1",
+"text": "Part of it is status.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 87.72,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c7ef5f73e4e",
+"text": "A team of business school researchers found that being busy has become a kind of badge.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 90.24,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "ce900a77efc",
+"text": "When people hear that someone is always working, always booked, always rushing, they rate that person as more important.",
+"scene": "n12",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 97.16,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "cd3da94e68b",
+"text": "So \"I've been so busy\" isn't a complaint anymore.",
+"scene": "n13",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 105.61,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cc18c126845",
+"text": "It's a flex.",
+"scene": "n13",
+"acc": "it's a flex",
+"data": null,
+"chap": 2,
+"at": 109.73,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cd35c01f7fe",
+"text": "You say it, and people nod.",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 111.78,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c3fff8a6490",
+"text": "It makes you sound like you matter.",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 114.7,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c806cef1182",
+"text": "But there's a second reason.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 118.35,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c899f2e2a4c",
+"text": "And it's darker.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 120.87,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c0fa656f744",
+"text": "Busy keeps you from being alone with your own head.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 122.92,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "cb9ba27b5a5",
+"text": "In one experiment, psychologists put people in a plain room for about fifteen minutes.",
+"scene": "n17",
+"acc": null,
+"data": "think",
+"chap": 2,
+"at": 127.77,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c9374b2ab99",
+"text": "No phone.",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 133.89,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c56d4c8679e",
+"text": "No book.",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 135.21,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c60dffd85b1",
+"text": "Nothing to do but think.",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 136.53,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c304cdf5bf4",
+"text": "There was one thing in the room: a button that gave them a mild electric shock.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 139.05,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "cc4ab592082",
+"text": "They had all felt that shock before, and most had said they'd pay money to avoid it.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 146.3,
+"len": 7.1
+},
+{
+"kind": "line",
+"id": "cf21bd2418d",
+"text": "And still, about two thirds of the men pressed it.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 153.95,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c77ab43e783",
+"text": "Some of them more than once.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 158.47,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cab36754313",
+"text": "Just to have something to do.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 161.39,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c1e701e8ca4",
+"text": "Let that sink in.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 164.64,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c817954f2c9",
+"text": "Many people would rather hurt themselves than sit quietly with their own thoughts.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 166.76,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c243b30b263",
+"text": "And you don't need a lab to see it.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 172.81,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c62179e7a45",
+"text": "Watch what you do the second there's a gap.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 176.93,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c14c56eef8e",
+"text": "In a queue.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 181.05,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c5d8205dd9b",
+"text": "In a lift.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 182.77,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c4a4fa85fcb",
+"text": "Waiting for the kettle.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 184.49,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c2bac636044",
+"text": "The phone comes out before you've even decided to reach for it.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 186.61,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c02e5a6c84c",
+"text": "Thirty seconds of silence, and something in you panics.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 192.26,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c5924be17c4",
+"text": "That's what busy really is for a lot of us.",
+"scene": "n24",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 196.71,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c5fb14787ef",
+"text": "Not ambition.",
+"scene": "n24",
+"acc": "not ambition",
+"data": null,
+"chap": 2,
+"at": 201.23,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "ce40182ff06",
+"text": "Noise.",
+"scene": "n24",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 202.55,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cb9f45887f0",
+"text": "Because if it ever got quiet, you might have to ask the question you've been avoiding.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 203.8,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "c9c0fac350f",
+"text": "Is any of this actually mine?",
+"scene": "n25",
+"acc": "is any of this actually mine",
+"data": null,
+"chap": 2,
+"at": 211.05,
+"len": 2.7
+},
+{
+"kind": "part",
+"num": 2,
+"chap": 3,
+"title": "what it's costing you",
+"at": 214.5,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cac07b84a4b",
+"text": "So let's look at what fills your days.",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 216.65,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cd0b93467e4",
+"text": "The meetings you don't need to be in.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 220.7,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cd4a4319c77",
+"text": "The group chats you don't care about.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 224.42,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c256b873dff",
+"text": "The plans you said yes to because saying no felt awkward.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 227.74,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c5434240e2c",
+"text": "The hours of scrolling through lives you don't even want.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 232.66,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c9def5223ac",
+"text": "The gym routine you copied from someone else.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 237.51,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "ca686d2087c",
+"text": "The goal you picked because it sounded impressive.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 241.23,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c7c04ead998",
+"text": "The degree, the job, the city, chosen because it made sense to other people.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 244.95,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "cedf3964c3e",
+"text": "None of it is evil.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 251.4,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c69057c0db4",
+"text": "Most of it isn't even bad.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 253.92,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cd0189be0ac",
+"text": "But none of it is yours.",
+"scene": "n31",
+"acc": "but none of it is yours",
+"data": null,
+"chap": 3,
+"at": 257.17,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c61bc5fb52e",
+"text": "And here's why that matters.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 260.42,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c5af171ba48",
+"text": "The writer Oliver Burkeman pointed out something brutal.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 262.94,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c1d4e44d059",
+"text": "If you live to eighty, you get about four thousand weeks.",
+"scene": "n32",
+"acc": null,
+"data": "weeks",
+"chap": 3,
+"at": 266.66,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c24962f7844",
+"text": "That's it.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 271.91,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cc79743c6b9",
+"text": "Four thousand.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 273.23,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c330f573519",
+"text": "If you're in your twenties, well over a thousand of them are already gone.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 274.88,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c2a1d880f99",
+"text": "And every week you spend on things that mean nothing to you is a week you don't get back.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 281.33,
+"len": 7.9
+},
+{
+"kind": "line",
+"id": "c7bfc1e80c5",
+"text": "You can earn back money.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 289.45,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c24ee8204f5",
+"text": "You can rebuild a reputation.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 291.97,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c45cc61472c",
+"text": "You can't earn back a single Tuesday.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 294.49,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cb11e573bc8",
+"text": "The cost isn't just time.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 298.14,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c401d545ceb",
+"text": "It's who you become.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 300.66,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cf8feb66327",
+"text": "Because you are what you repeatedly give your hours to.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 303.11,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c6ac7e9ab82",
+"text": "Fill them with things you don't care about, and slowly, you become someone you don't care about.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 307.63,
+"len": 7.1
+},
+{
+"kind": "line",
+"id": "c7708d0d7d9",
+"text": "That's the emptiness you feel at the end of the week.",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 315.28,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c86de9c8a77",
+"text": "It isn't exhaustion.",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 320.2,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c1801610c0c",
+"text": "It's a life that doesn't feel like yours.",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 322.25,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c3668a8100f",
+"text": "And the longer it goes on, the more normal it feels.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 326.3,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c414186536d",
+"text": "You stop noticing.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 331.22,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c1a529f434a",
+"text": "You just call it adulthood.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 332.94,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c3c96fb332b",
+"text": "You tell yourself everyone feels like this.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 335.46,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cdd3c627ef2",
+"text": "They don't.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 339.11,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c74a6dcb33e",
+"text": "Some people have simply stopped giving their weeks away.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 340.43,
+"len": 3.9
+},
+{
+"kind": "part",
+"num": 3,
+"chap": 4,
+"title": "how to stop",
+"at": 345.08,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c0c34b8ed7d",
+"text": "So how do you stop?",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 347.23,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c19b474a40e",
+"text": "Not with a dramatic life overhaul.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 349.75,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c837c216f73",
+"text": "With three questions and three moves.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 352.67,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c6890ce3b7a",
+"text": "The questions first.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 355.92,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c646533c957",
+"text": "For anything that takes your time, ask:",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 357.64,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c194d30aed0",
+"text": "One.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 361.29,
+"len": 0.7
+},
+{
+"kind": "list",
+"title": "Question 1.",
+"sub": "did I choose this?",
+"at": 361.29,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c34d1abd9f2",
+"text": "Did I choose this?",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 362.21,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c93cc1b525e",
+"text": "Or did I just drift into it?",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 364.33,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c55691f9051",
+"text": "Two.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 367.98,
+"len": 0.7
+},
+{
+"kind": "list",
+"title": "Question 2.",
+"sub": "would I do it if nobody saw?",
+"at": 367.98,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "cb5eef3f680",
+"text": "Would I still do this if nobody ever saw it?",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 368.9,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c3ed53801f8",
+"text": "No likes.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 373.42,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c1a4420400f",
+"text": "No praise.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 374.74,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c6157e150ae",
+"text": "No one to tell.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 376.06,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c671e4e22d9",
+"text": "Three.",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 378.51,
+"len": 0.7
+},
+{
+"kind": "list",
+"title": "Question 3.",
+"sub": "will it matter in a year?",
+"at": 378.51,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c994316fe33",
+"text": "Will this matter to me a year from now?",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 379.43,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cb410acfdfc",
+"text": "If the answer to all three is no, it means nothing to you.",
+"scene": "n44",
+"acc": "means nothing to you",
+"data": null,
+"chap": 4,
+"at": 383.88,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cf3a434b2c3",
+"text": "Be honest about it.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 389.6,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c930c7e33ac",
+"text": "And if you're thinking, \"But I don't even know what means something to me\", that's normal.",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 392.05,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "ce6f842799e",
+"text": "Most people don't, because they've never had the quiet to find out.",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 398.97,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cbeac1b65e0",
+"text": "So look for clues.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 404.62,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cb132647631",
+"text": "What did you love doing before anyone was watching?",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 406.74,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cc96b7312b7",
+"text": "What would you keep doing even if you were never paid for it?",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 410.86,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c10b2dd6c2d",
+"text": "Whose life do you secretly envy, not for the money, but for how they spend their days?",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 416.58,
+"len": 7.1
+},
+{
+"kind": "line",
+"id": "c084c1baadd",
+"text": "Envy is a terrible feeling.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 424.23,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c4882e07cbc",
+"text": "But it's a very honest compass.",
+"scene": "n49",
+"acc": "a very honest compass",
+"data": null,
+"chap": 4,
+"at": 426.75,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "ce07450e61e",
+"text": "Now the moves.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 430.0,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c0983a48394",
+"text": "Move one.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 432.05,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 1.",
+"sub": "the audit",
+"at": 432.05,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c2c655c1d36",
+"text": "The audit.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 433.37,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c243cdf399f",
+"text": "This week, write down everything you spend more than an hour on.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 434.69,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c379c34cf7a",
+"text": "All of it.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 440.01,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ce464028779",
+"text": "Then run the three questions on every line.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 441.73,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c91742d5a1a",
+"text": "Most people are shocked.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 445.45,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cc3dd002169",
+"text": "Half their week fails the test.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 447.57,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c9419241c26",
+"text": "Move two.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 450.82,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 2.",
+"sub": "quit one thing",
+"at": 450.82,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "ca6c27fa6f9",
+"text": "Quit one thing.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 452.14,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cf98a651554",
+"text": "Not everything.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 453.86,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c194d30aed0",
+"text": "One.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 455.18,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cb527a8275f",
+"text": "The group you only stay in out of guilt.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 456.1,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cfb617ec8a3",
+"text": "The show you watch on autopilot.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 460.22,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c7ceff3000d",
+"text": "The commitment you dread every week.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 463.14,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c4a65354d02",
+"text": "Drop it.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 466.06,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c156216ba05",
+"text": "Say no once.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 467.38,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c66681ecb34",
+"text": "Notice that the world doesn't end.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 469.1,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cadeeded686",
+"text": "Move three.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 472.35,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 3.",
+"sub": "protect one thing",
+"at": 472.35,
+"len": 1.25
+},
+{
+"kind": "line",
+"id": "c88b7b0349b",
+"text": "Protect one thing.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 473.67,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cf230c13dda",
+"text": "Take the time you just freed up, and give it to something that passes the test.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 475.39,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "cd0bf52e609",
+"text": "The skill you actually want.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 482.31,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cfdf7b29f25",
+"text": "The person you actually love.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 484.83,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cccf34dcd10",
+"text": "The work that feels like yours.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 487.35,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cc2342f1a9d",
+"text": "Put it in your calendar like a meeting you can't cancel.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 490.27,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c24962f7844",
+"text": "That's it.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 495.52,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c8b1926cb8b",
+"text": "Quit one.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 496.84,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "caa1af3d9a7",
+"text": "Protect one.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 498.16,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c8365611839",
+"text": "Then repeat it next month.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 499.48,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "ccad0227d08",
+"text": "At first it will feel strange.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 502.33,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c2cc83d2207",
+"text": "Quieter.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 505.25,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "cfb16c9d795",
+"text": "Maybe even a little uncomfortable, like that empty room.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 506.17,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c9263255244",
+"text": "Stay in it anyway.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 510.62,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c9dc046a84e",
+"text": "Because in that quiet, you'll start to hear what you actually want.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 513.07,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c4dbc093614",
+"text": "And you'll realise you were never short of time.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 518.39,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c07d2beaf2a",
+"text": "You were just spending it on other people's lives.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 522.84,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c822943f5a9",
+"text": "So let's come back to where we started.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 527.29,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cb236468ddf",
+"text": "You're not lazy.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 531.34,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ca0a3505d6d",
+"text": "You're not unmotivated.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 533.06,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cc9a9c3008f",
+"text": "You've just been giving your best hours to things that mean nothing to you.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 535.11,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c18a5756863",
+"text": "You only get about four thousand weeks.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 541.56,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cdbf2a6c581",
+"text": "You can't make more of them.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 544.88,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c38cdd6d831",
+"text": "But you can choose what goes in them.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 547.8,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "ca13c1177f9",
+"text": "Not next year.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 551.85,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c6696c6ba0a",
+"text": "Not when things calm down.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 553.57,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c0180687e81",
+"text": "Things never calm down on their own.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 556.09,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cce211262ba",
+"text": "You calm them down, by saying no.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 559.41,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c768567bfad",
+"text": "So stop filling your life with noise just to feel busy.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 563.06,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c3ddf1c8a3a",
+"text": "Do less.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 568.31,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cf6b4b94f16",
+"text": "But make it yours.",
+"scene": "n60",
+"acc": "but make it yours",
+"data": null,
+"chap": 5,
+"at": 569.63,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c0eed140acb",
+"text": "Because a full calendar isn't a full life.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 572.08,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "ceb85806d94",
+"text": "And a busy man isn't always going somewhere.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 576.13,
+"len": 3.5
+},
+{
+"kind": "graphic",
+"g": "think",
+"at": 127.77,
+"len": 6.5
+},
+{
+"kind": "graphic",
+"g": "weeks",
+"at": 266.66,
+"len": 7.5
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "busy.",
+"at": 105.61,
+"len": 6.17
+},
+{
+"kind": "ccard",
+"style": "black",
+"text": "none of it was yours.",
+"at": 257.17,
+"len": 3.25
+},
+{
+"kind": "ccard",
+"style": "lav",
+"text": "less./but/yours.",
+"at": 568.31,
+"len": 3.77
+},
+{
+"kind": "ccard",
+"style": "white",
+"text": "one week later",
+"at": 502.33,
+"len": 1.6
+}
+],
+"pics": [
+{
+"clip": "t00",
+"at": 0.0,
+"len": 4.67,
+"off": 0.0
+},
+{
+"clip": "t01",
+"at": 4.67,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t02",
+"at": 9.12,
+"len": 3.32,
+"off": 0.0
+},
+{
+"clip": "t03",
+"at": 12.44,
+"len": 11.69,
+"off": 0.0
+},
+{
+"clip": "t04",
+"at": 24.13,
+"len": 9.37,
+"off": 0.0
+},
+{
+"clip": "t05",
+"at": 33.5,
+"len": 11.42,
+"off": 0.0
+},
+{
+"clip": "t06",
+"at": 44.92,
+"len": 14.53,
+"off": 0.0
+},
+{
+"clip": "t07",
+"at": 59.45,
+"len": 15.85,
+"off": 0.0
+},
+{
+"card": "part-1",
+"title": "why you stay busy",
+"at": 75.3,
+"len": 1.9
+},
+{
+"clip": "t07",
+"at": 77.2,
+"len": 0.25,
+"off": 15.85
+},
+{
+"clip": "t08",
+"at": 77.45,
+"len": 6.1,
+"off": 0.0
+},
+{
+"clip": "t09",
+"at": 83.55,
+"len": 4.17,
+"off": 0.0
+},
+{
+"clip": "t10",
+"at": 87.72,
+"len": 9.44,
+"off": 0.0
+},
+{
+"clip": "t11",
+"at": 97.16,
+"len": 8.45,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "busy.",
+"at": 105.61,
+"len": 6.17
+},
+{
+"clip": "t13",
+"at": 111.78,
+"len": 6.57,
+"off": 0.0
+},
+{
+"clip": "t14",
+"at": 118.35,
+"len": 4.57,
+"off": 0.0
+},
+{
+"clip": "t15",
+"at": 122.92,
+"len": 4.85,
+"off": 0.0
+},
+{
+"graphic": "think",
+"at": 127.77,
+"len": 6.5
+},
+{
+"clip": "t16",
+"at": 134.27,
+"len": 4.78,
+"off": 0.0
+},
+{
+"clip": "t17",
+"at": 139.05,
+"len": 7.25,
+"off": 0.0
+},
+{
+"clip": "t18",
+"at": 146.3,
+"len": 7.65,
+"off": 0.0
+},
+{
+"clip": "t19",
+"at": 153.95,
+"len": 10.69,
+"off": 0.0
+},
+{
+"clip": "t20",
+"at": 164.64,
+"len": 8.17,
+"off": 0.0
+},
+{
+"clip": "t21",
+"at": 172.81,
+"len": 19.45,
+"off": 0.0
+},
+{
+"clip": "t22",
+"at": 192.26,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t23",
+"at": 196.71,
+"len": 7.09,
+"off": 0.0
+},
+{
+"clip": "t24",
+"at": 203.8,
+"len": 10.7,
+"off": 0.0
+},
+{
+"card": "part-2",
+"title": "what it's costing you",
+"at": 214.5,
+"len": 1.9
+},
+{
+"clip": "t24",
+"at": 216.4,
+"len": 0.25,
+"off": 10.7
+},
+{
+"clip": "t25",
+"at": 216.65,
+"len": 4.05,
+"off": 0.0
+},
+{
+"clip": "t26",
+"at": 220.7,
+"len": 11.96,
+"off": 0.0
+},
+{
+"clip": "t27",
+"at": 232.66,
+"len": 4.85,
+"off": 0.0
+},
+{
+"clip": "t28",
+"at": 237.51,
+"len": 13.89,
+"off": 0.0
+},
+{
+"clip": "t29",
+"at": 251.4,
+"len": 5.77,
+"off": 0.0
+},
+{
+"card": "cc-black",
+"style": "black",
+"text": "none of it was yours.",
+"at": 257.17,
+"len": 3.25
+},
+{
+"clip": "t31",
+"at": 260.42,
+"len": 6.24,
+"off": 0.0
+},
+{
+"graphic": "weeks",
+"at": 266.66,
+"len": 7.5
+},
+{
+"clip": "t31",
+"at": 274.16,
+"len": 0.72,
+"off": 6.24
+},
+{
+"clip": "t32",
+"at": 274.88,
+"len": 6.45,
+"off": 0.0
+},
+{
+"clip": "t33",
+"at": 281.33,
+"len": 16.81,
+"off": 0.0
+},
+{
+"clip": "t34",
+"at": 298.14,
+"len": 4.97,
+"off": 0.0
+},
+{
+"clip": "t35",
+"at": 303.11,
+"len": 12.17,
+"off": 0.0
+},
+{
+"clip": "t36",
+"at": 315.28,
+"len": 11.02,
+"off": 0.0
+},
+{
+"clip": "t37",
+"at": 326.3,
+"len": 12.81,
+"off": 0.0
+},
+{
+"clip": "t38",
+"at": 339.11,
+"len": 5.97,
+"off": 0.0
+},
+{
+"card": "part-3",
+"title": "how to stop",
+"at": 345.08,
+"len": 1.9
+},
+{
+"clip": "t38",
+"at": 346.98,
+"len": 0.25,
+"off": 5.97
+},
+{
+"clip": "t39",
+"at": 347.23,
+"len": 14.06,
+"off": 0.0
+},
+{
+"card": "step-question1",
+"head": "question 1,",
+"sub": "did I choose this?",
+"at": 361.29,
+"len": 1.25
+},
+{
+"clip": "t40",
+"at": 362.54,
+"len": 5.44,
+"off": 0.0
+},
+{
+"card": "step-question2",
+"head": "question 2,",
+"sub": "would I do it if nobody saw?",
+"at": 367.98,
+"len": 1.25
+},
+{
+"clip": "t41",
+"at": 369.23,
+"len": 9.28,
+"off": 0.0
+},
+{
+"card": "step-question3",
+"head": "question 3,",
+"sub": "will it matter in a year?",
+"at": 378.51,
+"len": 1.25
+},
+{
+"clip": "t42",
+"at": 379.76,
+"len": 4.12,
+"off": 0.0
+},
+{
+"clip": "t43",
+"at": 383.88,
+"len": 8.17,
+"off": 0.0
+},
+{
+"clip": "t44",
+"at": 392.05,
+"len": 12.57,
+"off": 0.0
+},
+{
+"clip": "t45",
+"at": 404.62,
+"len": 6.24,
+"off": 0.0
+},
+{
+"clip": "t46",
+"at": 410.86,
+"len": 5.72,
+"off": 0.0
+},
+{
+"clip": "t47",
+"at": 416.58,
+"len": 7.65,
+"off": 0.0
+},
+{
+"clip": "t48",
+"at": 424.23,
+"len": 5.77,
+"off": 0.0
+},
+{
+"clip": "t49",
+"at": 430.0,
+"len": 2.05,
+"off": 0.0
+},
+{
+"card": "step-move1",
+"head": "move 1,",
+"sub": "the audit",
+"at": 432.05,
+"len": 1.25
+},
+{
+"clip": "t49",
+"at": 433.3,
+"len": 17.52,
+"off": 2.05
+},
+{
+"card": "step-move2",
+"head": "move 2,",
+"sub": "quit one thing",
+"at": 450.82,
+"len": 1.25
+},
+{
+"clip": "t50",
+"at": 452.07,
+"len": 20.28,
+"off": 0.0
+},
+{
+"card": "step-move3",
+"head": "move 3,",
+"sub": "protect one thing",
+"at": 472.35,
+"len": 1.25
+},
+{
+"clip": "t51",
+"at": 473.6,
+"len": 21.92,
+"off": 0.0
+},
+{
+"clip": "t52",
+"at": 495.52,
+"len": 6.81,
+"off": 0.0
+},
+{
+"card": "cc-white",
+"style": "white",
+"text": "one week later",
+"at": 502.33,
+"len": 1.6
+},
+{
+"clip": "t53",
+"at": 503.93,
+"len": 9.14,
+"off": 0.0
+},
+{
+"clip": "t54",
+"at": 513.07,
+"len": 9.77,
+"off": 0.0
+},
+{
+"clip": "t55",
+"at": 522.84,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t56",
+"at": 527.29,
+"len": 14.27,
+"off": 0.0
+},
+{
+"clip": "t57",
+"at": 541.56,
+"len": 10.29,
+"off": 0.0
+},
+{
+"clip": "t58",
+"at": 551.85,
+"len": 16.46,
+"off": 0.0
+},
+{
+"card": "cc-lav",
+"style": "lav",
+"text": "less./but/yours.",
+"at": 568.31,
+"len": 3.77
+},
+{
+"clip": "t60",
+"at": 572.08,
+"len": 9.3,
+"off": 0.0
+}
+],
+"uses": {
+"t00": [
+0.0,
+4.67
+],
+"t01": [
+0.0,
+4.45
+],
+"t02": [
+0.0,
+3.32
+],
+"t03": [
+0.0,
+11.69
+],
+"t04": [
+0.0,
+9.37
+],
+"t05": [
+0.0,
+11.42
+],
+"t06": [
+0.0,
+14.53
+],
+"t07": [
+0.0,
+16.1
+],
+"t08": [
+0.0,
+6.1
+],
+"t09": [
+0.0,
+4.17
+],
+"t10": [
+0.0,
+9.44
+],
+"t11": [
+0.0,
+8.45
+],
+"t13": [
+0.0,
+6.57
+],
+"t14": [
+0.0,
+4.57
+],
+"t15": [
+0.0,
+4.85
+],
+"t16": [
+0.0,
+4.78
+],
+"t17": [
+0.0,
+7.25
+],
+"t18": [
+0.0,
+7.65
+],
+"t19": [
+0.0,
+10.69
+],
+"t20": [
+0.0,
+8.17
+],
+"t21": [
+0.0,
+19.45
+],
+"t22": [
+0.0,
+4.45
+],
+"t23": [
+0.0,
+7.09
+],
+"t24": [
+0.0,
+10.95
+],
+"t25": [
+0.0,
+4.05
+],
+"t26": [
+0.0,
+11.96
+],
+"t27": [
+0.0,
+4.85
+],
+"t28": [
+0.0,
+13.89
+],
+"t29": [
+0.0,
+5.77
+],
+"t31": [
+0.0,
+6.96
+],
+"t32": [
+0.0,
+6.45
+],
+"t33": [
+0.0,
+16.81
+],
+"t34": [
+0.0,
+4.97
+],
+"t35": [
+0.0,
+12.17
+],
+"t36": [
+0.0,
+11.02
+],
+"t37": [
+0.0,
+12.81
+],
+"t38": [
+0.0,
+6.22
+],
+"t39": [
+0.0,
+14.06
+],
+"t40": [
+0.0,
+5.44
+],
+"t41": [
+0.0,
+9.28
+],
+"t42": [
+0.0,
+4.12
+],
+"t43": [
+0.0,
+8.17
+],
+"t44": [
+0.0,
+12.57
+],
+"t45": [
+0.0,
+6.24
+],
+"t46": [
+0.0,
+5.72
+],
+"t47": [
+0.0,
+7.65
+],
+"t48": [
+0.0,
+5.77
+],
+"t49": [
+0.0,
+19.57
+],
+"t50": [
+0.0,
+20.28
+],
+"t51": [
+0.0,
+21.92
+],
+"t52": [
+0.0,
+6.81
+],
+"t53": [
+0.0,
+9.14
+],
+"t54": [
+0.0,
+9.77
+],
+"t55": [
+0.0,
+4.45
+],
+"t56": [
+0.0,
+14.27
+],
+"t57": [
+0.0,
+10.29
+],
+"t58": [
+0.0,
+16.46
+],
+"t60": [
+0.0,
+9.3
+]
+},
+"slow": {},
+"music": [
+{
+"name": "covert-affair",
+"at": 0.0,
+"end": 76.3
+},
+{
+"name": "hackbeat",
+"at": 74.3,
+"end": 215.5
+},
+{
+"name": "smooth-lovin",
+"at": 213.5,
+"end": 346.08
+},
+{
+"name": "funky-chunk",
+"at": 344.08,
+"end": 528.29
+},
+{
+"name": "bossa-antigua",
+"at": 526.29,
+"end": 581.38
+}
+]
+}
