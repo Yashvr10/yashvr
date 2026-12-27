@@ -1,0 +1,62 @@
+[
+{
+"word": "The",
+"start": 0.3,
+"end": 0.422
+},
+{
+"word": "gym",
+"start": 0.422,
+"end": 0.684
+},
+{
+"word": "habit",
+"start": 0.684,
+"end": 1.29
+},
+{
+"word": "you",
+"start": 1.29,
+"end": 1.472
+},
+{
+"word": "spent",
+"start": 1.472,
+"end": 1.774
+},
+{
+"word": "a",
+"start": 1.774,
+"end": 1.835
+},
+{
+"word": "year",
+"start": 1.835,
+"end": 2.077
+},
+{
+"word": "building",
+"start": 2.077,
+"end": 2.521
+},
+{
+"word": "disappears",
+"start": 2.521,
+"end": 3.289
+},
+{
+"word": "in",
+"start": 3.289,
+"end": 3.43
+},
+{
+"word": "three",
+"start": 3.43,
+"end": 3.713
+},
+{
+"word": "weeks.",
+"start": 3.713,
+"end": 3.995
+}
+]
