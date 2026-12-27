@@ -1,5 +1,6 @@
 # Why You Feel Like a Fraud
 
+STATUS: APPROVED by the owner 27 Dec (v2).
 Format: 16:9, 1920x1080. Target length: about 11:00 at the slower narration pace (about 2 words a second in the finished cut), about 1,380 narrated words. NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (STANDING-ORDERS.md).
 - Talks straight to "you", with no "picture a man".
