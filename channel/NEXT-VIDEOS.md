@@ -74,4 +74,4 @@ Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip c
 ## Owner's own topics
 | # | Title | Source | Status |
 |---|---|---|---|
-| video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | DELIVERED 26 Dec; scheduled 27 Dec 07:40 IST (Metricool post 487593486) |
+| video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | PUBLISHED 27 Dec 07:40 IST: https://youtu.be/G2MEM9hbzmU (post 487593486) |

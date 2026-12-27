@@ -42,3 +42,4 @@ public, EDUCATION, madeForKids false, isAiGeneratedContent FALSE.
 - Thumbnail: APPROVED 26 Dec ("Use it"): thumbnail.jpg = thumbnail-depth.jpg (Fight Club still, "brilliant." behind the head, "but a coward." arrow).
 - DELIVERED by OpenFilm 26 Dec (9:44, 720p at openfilm-films/brilliant/video/you-could-be-brilliant-720p.mp4).
 - UPLOAD: scheduled via Metricool 27 Dec 07:40 IST (post 487593486); public, EDUCATION, not for kids, AI box unticked.
+- PUBLISHED 27 Dec 07:40 IST: https://youtu.be/G2MEM9hbzmU
