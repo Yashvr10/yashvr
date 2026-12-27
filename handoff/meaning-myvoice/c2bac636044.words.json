@@ -1,62 +1,62 @@
 [
 {
 "word": "The",
-"start": 0.0,
-"end": 0.266
+"start": 0.313,
+"end": 0.494
 },
 {
 "word": "phone",
-"start": 0.266,
-"end": 0.532
+"start": 0.494,
+"end": 0.814
 },
 {
 "word": "comes",
-"start": 0.532,
-"end": 0.914
+"start": 0.814,
+"end": 1.135
 },
 {
 "word": "out",
-"start": 0.914,
-"end": 1.175
+"start": 1.135,
+"end": 1.335
 },
 {
 "word": "before",
-"start": 1.175,
-"end": 1.496
+"start": 1.335,
+"end": 1.736
 },
 {
 "word": "you've",
-"start": 1.496,
-"end": 1.838
+"start": 1.736,
+"end": 2.036
 },
 {
 "word": "even",
-"start": 1.838,
-"end": 2.079
+"start": 2.036,
+"end": 2.297
 },
 {
 "word": "decided",
-"start": 2.079,
-"end": 2.541
+"start": 2.297,
+"end": 2.778
 },
 {
 "word": "to",
-"start": 2.541,
-"end": 2.682
+"start": 2.778,
+"end": 3.138
 },
 {
 "word": "reach",
-"start": 2.682,
-"end": 2.923
+"start": 3.138,
+"end": 3.419
 },
 {
 "word": "for",
-"start": 2.923,
-"end": 3.164
+"start": 3.419,
+"end": 3.659
 },
 {
 "word": "it.",
-"start": 3.164,
-"end": 3.224
+"start": 3.659,
+"end": 3.739
 }
 ]
