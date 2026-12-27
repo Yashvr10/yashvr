@@ -41,5 +41,6 @@ face=Image.open('homelander.jpg').convert('RGB'); s=1280/face.width
 face=face.resize((1280,round(face.height*s)),Image.LANCZOS).crop((330,10,970,730))
 card.paste(face,(640,0))
 out['7-card']=stack(card,[('busy.',WHITE),('but',WHITE),('going',WHITE),('nowhere.',BLACK)],60,90,128,shadow=False)
-for k,v in out.items(): v.save(f'../thumb-option-{k}.jpg',quality=92)
-print(list(out))
+if __name__=="__main__":
+  for k,v in out.items(): v.save(f'../thumb-option-{k}.jpg',quality=92)
+  print(list(out))
