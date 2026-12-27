@@ -1,0 +1,1626 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "intro",
+   "len": 0.0
+  },
+  {
+   "id": "cb236468ddf",
+   "text": "You're not lazy.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb411a86345",
+   "text": "And you're not unmotivated.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "caefe187566",
+   "text": "You're probably one of the busiest people you know.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c3309a78dfd",
+   "text": "You wake up and you're already behind.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ccf626a38d9",
+   "text": "Messages.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c098d6cdf05",
+   "text": "Work.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc09ed59224",
+   "text": "Errands.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c6cbb69e4d3",
+   "text": "Gym.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c432a007ccb",
+   "text": "Plans.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cac720a8cf6",
+   "text": "Scrolling.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cfda7b5b5dc",
+   "text": "More messages.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cfe545c5e4f",
+   "text": "Then you fall into bed, and do it all again.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ce0c1a79990",
+   "text": "And still, at the end of the week, you feel empty.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c2a7e6c5612",
+   "text": "Like you ran all day and didn't go anywhere.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8056284df2",
+   "text": "Here's the twist.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c5c6a885b1b",
+   "text": "You're not tired because you do too much.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c881a96d635",
+   "text": "You're tired because most of what you do means nothing to you.",
+   "scene": "c1",
+   "data": null,
+   "acc": "means nothing to you",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c36d3fe8b06",
+   "text": "Not to you.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c823c3f2d0a",
+   "text": "To your boss, maybe.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c289918808c",
+   "text": "To your feed.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cf25c14b4fd",
+   "text": "To people you're trying to impress.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c50ed1c94bd",
+   "text": "To a version of you that you don't even want to be anymore.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cd9b5ddfeb4",
+   "text": "So in this video: why you keep yourself so busy, what it's quietly costing you, and how to stop doing the things that mean nothing to you, so you finally have room for the ones that do.",
+   "scene": "c1",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "why you stay busy",
+   "len": 0.0
+  },
+  {
+   "id": "cd05479cbfa",
+   "text": "Let's start with an uncomfortable question.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c8aad338d40",
+   "text": "Why are you so busy?",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c3cf4b0b5ec",
+   "text": "Not the official answer.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "caa2988957f",
+   "text": "The real one.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c5d86b3c7e1",
+   "text": "Part of it is status.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c7ef5f73e4e",
+   "text": "A team of business school researchers found that being busy has become a kind of badge.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce900a77efc",
+   "text": "When people hear that someone is always working, always booked, always rushing, they rate that person as more important.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cd3da94e68b",
+   "text": "So \"I've been so busy\" isn't a complaint anymore.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cc18c126845",
+   "text": "It's a flex.",
+   "scene": "c2",
+   "data": null,
+   "acc": "it's a flex",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cd35c01f7fe",
+   "text": "You say it, and people nod.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c3fff8a6490",
+   "text": "It makes you sound like you matter.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c806cef1182",
+   "text": "But there's a second reason.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c899f2e2a4c",
+   "text": "And it's darker.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c0fa656f744",
+   "text": "Busy keeps you from being alone with your own head.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cb9ba27b5a5",
+   "text": "In one experiment, psychologists put people in a plain room for about fifteen minutes.",
+   "scene": "c2",
+   "data": "think",
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c9374b2ab99",
+   "text": "No phone.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c56d4c8679e",
+   "text": "No book.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c60dffd85b1",
+   "text": "Nothing to do but think.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c304cdf5bf4",
+   "text": "There was one thing in the room: a button that gave them a mild electric shock.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc4ab592082",
+   "text": "They had all felt that shock before, and most had said they'd pay money to avoid it.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cf21bd2418d",
+   "text": "And still, about two thirds of the men pressed it.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c77ab43e783",
+   "text": "Some of them more than once.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cab36754313",
+   "text": "Just to have something to do.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c1e701e8ca4",
+   "text": "Let that sink in.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c817954f2c9",
+   "text": "Many people would rather hurt themselves than sit quietly with their own thoughts.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c243b30b263",
+   "text": "And you don't need a lab to see it.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c62179e7a45",
+   "text": "Watch what you do the second there's a gap.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c14c56eef8e",
+   "text": "In a queue.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5d8205dd9b",
+   "text": "In a lift.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4a4fa85fcb",
+   "text": "Waiting for the kettle.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c2bac636044",
+   "text": "The phone comes out before you've even decided to reach for it.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c02e5a6c84c",
+   "text": "Thirty seconds of silence, and something in you panics.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c5924be17c4",
+   "text": "That's what busy really is for a lot of us.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5fb14787ef",
+   "text": "Not ambition.",
+   "scene": "c2",
+   "data": null,
+   "acc": "not ambition",
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce40182ff06",
+   "text": "Noise.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cb9f45887f0",
+   "text": "Because if it ever got quiet, you might have to ask the question you've been avoiding.",
+   "scene": "c2",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c9c0fac350f",
+   "text": "Is any of this actually mine?",
+   "scene": "c2",
+   "data": null,
+   "acc": "is any of this actually mine",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "what it's costing you",
+   "len": 0.0
+  },
+  {
+   "id": "cac07b84a4b",
+   "text": "So let's look at what fills your days.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cd0b93467e4",
+   "text": "The meetings you don't need to be in.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd4a4319c77",
+   "text": "The group chats you don't care about.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c256b873dff",
+   "text": "The plans you said yes to because saying no felt awkward.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5434240e2c",
+   "text": "The hours of scrolling through lives you don't even want.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c9def5223ac",
+   "text": "The gym routine you copied from someone else.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ca686d2087c",
+   "text": "The goal you picked because it sounded impressive.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c7c04ead998",
+   "text": "The degree, the job, the city, chosen because it made sense to other people.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cedf3964c3e",
+   "text": "None of it is evil.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c69057c0db4",
+   "text": "Most of it isn't even bad.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cd0189be0ac",
+   "text": "But none of it is yours.",
+   "scene": "c3",
+   "data": null,
+   "acc": "but none of it is yours",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c61bc5fb52e",
+   "text": "And here's why that matters.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5af171ba48",
+   "text": "The writer Oliver Burkeman pointed out something brutal.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1d4e44d059",
+   "text": "If you live to eighty, you get about four thousand weeks.",
+   "scene": "c3",
+   "data": "weeks",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c24962f7844",
+   "text": "That's it.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cc79743c6b9",
+   "text": "Four thousand.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c330f573519",
+   "text": "If you're in your twenties, well over a thousand of them are already gone.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c2a1d880f99",
+   "text": "And every week you spend on things that mean nothing to you is a week you don't get back.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c7bfc1e80c5",
+   "text": "You can earn back money.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c24ee8204f5",
+   "text": "You can rebuild a reputation.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c45cc61472c",
+   "text": "You can't earn back a single Tuesday.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cb11e573bc8",
+   "text": "The cost isn't just time.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c401d545ceb",
+   "text": "It's who you become.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf8feb66327",
+   "text": "Because you are what you repeatedly give your hours to.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6ac7e9ab82",
+   "text": "Fill them with things you don't care about, and slowly, you become someone you don't care about.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c7708d0d7d9",
+   "text": "That's the emptiness you feel at the end of the week.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c86de9c8a77",
+   "text": "It isn't exhaustion.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c1801610c0c",
+   "text": "It's a life that doesn't feel like yours.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c3668a8100f",
+   "text": "And the longer it goes on, the more normal it feels.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c414186536d",
+   "text": "You stop noticing.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1a529f434a",
+   "text": "You just call it adulthood.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c3c96fb332b",
+   "text": "You tell yourself everyone feels like this.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cdd3c627ef2",
+   "text": "They don't.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c74a6dcb33e",
+   "text": "Some people have simply stopped giving their weeks away.",
+   "scene": "c3",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "how to stop",
+   "len": 0.0
+  },
+  {
+   "id": "c0c34b8ed7d",
+   "text": "So how do you stop?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c19b474a40e",
+   "text": "Not with a dramatic life overhaul.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c837c216f73",
+   "text": "With three questions and three moves.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c6890ce3b7a",
+   "text": "The questions first.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c646533c957",
+   "text": "For anything that takes your time, ask:",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Question 1.",
+   "card": "list",
+   "title": "Question 1.",
+   "sub": "did I choose this?",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "c194d30aed0",
+   "text": "One.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c34d1abd9f2",
+   "text": "Did I choose this?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c93cc1b525e",
+   "text": "Or did I just drift into it?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Question 2.",
+   "card": "list",
+   "title": "Question 2.",
+   "sub": "would I do it if nobody saw?",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "c55691f9051",
+   "text": "Two.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb5eef3f680",
+   "text": "Would I still do this if nobody ever saw it?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3ed53801f8",
+   "text": "No likes.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c1a4420400f",
+   "text": "No praise.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c6157e150ae",
+   "text": "No one to tell.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Question 3.",
+   "card": "list",
+   "title": "Question 3.",
+   "sub": "will it matter in a year?",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "c671e4e22d9",
+   "text": "Three.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c994316fe33",
+   "text": "Will this matter to me a year from now?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cb410acfdfc",
+   "text": "If the answer to all three is no, it means nothing to you.",
+   "scene": "c4",
+   "data": null,
+   "acc": "means nothing to you",
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf3a434b2c3",
+   "text": "Be honest about it.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c930c7e33ac",
+   "text": "And if you're thinking, \"But I don't even know what means something to me\", that's normal.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce6f842799e",
+   "text": "Most people don't, because they've never had the quiet to find out.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cbeac1b65e0",
+   "text": "So look for clues.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb132647631",
+   "text": "What did you love doing before anyone was watching?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc96b7312b7",
+   "text": "What would you keep doing even if you were never paid for it?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c10b2dd6c2d",
+   "text": "Whose life do you secretly envy, not for the money, but for how they spend their days?",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c084c1baadd",
+   "text": "Envy is a terrible feeling.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c4882e07cbc",
+   "text": "But it's a very honest compass.",
+   "scene": "c4",
+   "data": null,
+   "acc": "a very honest compass",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce07450e61e",
+   "text": "Now the moves.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 1.",
+   "card": "list",
+   "title": "Move 1.",
+   "sub": "the audit",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "c0983a48394",
+   "text": "Move one.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c2c655c1d36",
+   "text": "The audit.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c243cdf399f",
+   "text": "This week, write down everything you spend more than an hour on.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c379c34cf7a",
+   "text": "All of it.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce464028779",
+   "text": "Then run the three questions on every line.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c91742d5a1a",
+   "text": "Most people are shocked.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc3dd002169",
+   "text": "Half their week fails the test.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 2.",
+   "card": "list",
+   "title": "Move 2.",
+   "sub": "quit one thing",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "c9419241c26",
+   "text": "Move two.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ca6c27fa6f9",
+   "text": "Quit one thing.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf98a651554",
+   "text": "Not everything.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c194d30aed0",
+   "text": "One.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb527a8275f",
+   "text": "The group you only stay in out of guilt.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb617ec8a3",
+   "text": "The show you watch on autopilot.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7ceff3000d",
+   "text": "The commitment you dread every week.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c4a65354d02",
+   "text": "Drop it.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c156216ba05",
+   "text": "Say no once.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c66681ecb34",
+   "text": "Notice that the world doesn't end.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 3.",
+   "card": "list",
+   "title": "Move 3.",
+   "sub": "protect one thing",
+   "chap": 4,
+   "len": 1.4
+  },
+  {
+   "id": "cadeeded686",
+   "text": "Move three.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c88b7b0349b",
+   "text": "Protect one thing.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cf230c13dda",
+   "text": "Take the time you just freed up, and give it to something that passes the test.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd0bf52e609",
+   "text": "The skill you actually want.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfdf7b29f25",
+   "text": "The person you actually love.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cccf34dcd10",
+   "text": "The work that feels like yours.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc2342f1a9d",
+   "text": "Put it in your calendar like a meeting you can't cancel.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c24962f7844",
+   "text": "That's it.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8b1926cb8b",
+   "text": "Quit one.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "caa1af3d9a7",
+   "text": "Protect one.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8365611839",
+   "text": "Then repeat it next month.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ccad0227d08",
+   "text": "At first it will feel strange.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c2cc83d2207",
+   "text": "Quieter.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb16c9d795",
+   "text": "Maybe even a little uncomfortable, like that empty room.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9263255244",
+   "text": "Stay in it anyway.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c9dc046a84e",
+   "text": "Because in that quiet, you'll start to hear what you actually want.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c4dbc093614",
+   "text": "And you'll realise you were never short of time.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c07d2beaf2a",
+   "text": "You were just spending it on other people's lives.",
+   "scene": "c4",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "close",
+   "len": 0.0
+  },
+  {
+   "id": "c822943f5a9",
+   "text": "So let's come back to where we started.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cb236468ddf",
+   "text": "You're not lazy.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca0a3505d6d",
+   "text": "You're not unmotivated.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cc9a9c3008f",
+   "text": "You've just been giving your best hours to things that mean nothing to you.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c18a5756863",
+   "text": "You only get about four thousand weeks.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cdbf2a6c581",
+   "text": "You can't make more of them.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c38cdd6d831",
+   "text": "But you can choose what goes in them.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ca13c1177f9",
+   "text": "Not next year.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c6696c6ba0a",
+   "text": "Not when things calm down.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c0180687e81",
+   "text": "Things never calm down on their own.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cce211262ba",
+   "text": "You calm them down, by saying no.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c768567bfad",
+   "text": "So stop filling your life with noise just to feel busy.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c3ddf1c8a3a",
+   "text": "Do less.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf6b4b94f16",
+   "text": "But make it yours.",
+   "scene": "c5",
+   "data": null,
+   "acc": "but make it yours",
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c0eed140acb",
+   "text": "Because a full calendar isn't a full life.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ceb85806d94",
+   "text": "And a busy man isn't always going somewhere.",
+   "scene": "c5",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  }
+ ]
+}
