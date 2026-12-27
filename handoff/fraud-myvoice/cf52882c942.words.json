@@ -1,32 +1,32 @@
 [
 {
 "word": "They",
-"start": 0.398,
-"end": 0.54
+"start": 0.463,
+"end": 0.767
 },
 {
 "word": "even",
-"start": 0.54,
-"end": 0.824
+"start": 0.767,
+"end": 1.01
 },
 {
 "word": "wanted",
-"start": 0.824,
-"end": 1.249
+"start": 1.01,
+"end": 1.313
 },
 {
 "word": "the",
-"start": 1.249,
-"end": 1.442
+"start": 1.313,
+"end": 1.435
 },
 {
 "word": "goal",
-"start": 1.442,
-"end": 1.695
+"start": 1.435,
+"end": 1.739
 },
 {
 "word": "less.",
-"start": 1.695,
-"end": 1.998
+"start": 1.739,
+"end": 2.002
 }
 ]
