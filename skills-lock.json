@@ -1,25 +1,26 @@
 {
-  "version": 2,
   "skills": {
     "openfilm": {
-      "source": "openfilm/openfilm",
-      "sourceType": "github",
+      "commit": "77601e7a2dfde5bdbb9e1678631e458d65f25e9e",
+      "computedHash": "11849765a5732cb67fa73f1ae58380102d96b84a265c1d4f65a411d5d45a84ff",
       "skillPath": "skills/openfilm/SKILL.md",
-      "computedHash": "c5a254e8aed6cbfd2098cae414081fa155b6e22fbd409a4460f8931565729fb1"
+      "source": "openfilm/openfilm",
+      "sourceType": "github"
     },
     "voicestudio": {
-      "source": "debpalash/VoiceStudio",
       "commit": "202e2139814897a438541c707668e6ae90c159d2",
-      "sourceType": "github",
+      "computedHash": "6be5d454355930839c1b2636f64199ce4087dc8e0243da74bd1fc5b90918932a",
       "skillPath": "skills/voicestudio/SKILL.md",
-      "computedHash": "6be5d454355930839c1b2636f64199ce4087dc8e0243da74bd1fc5b90918932a"
+      "source": "debpalash/VoiceStudio",
+      "sourceType": "github"
     },
     "voicestudio-maintainer": {
-      "source": "debpalash/VoiceStudio",
       "commit": "202e2139814897a438541c707668e6ae90c159d2",
-      "sourceType": "github",
+      "computedHash": "b92c4f96f2c4d30fe8f2c994215d8da83e21f3a52b520404276733f8e1c27f19",
       "skillPath": "skills/voicestudio-maintainer/SKILL.md",
-      "computedHash": "b92c4f96f2c4d30fe8f2c994215d8da83e21f3a52b520404276733f8e1c27f19"
+      "source": "debpalash/VoiceStudio",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
