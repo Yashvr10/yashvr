@@ -40,6 +40,11 @@ for i in range(21):
     t=i/20; (ax,ay),(bx,by),(cx,cy)=(LX+30,LY-12),(748,205),(820,165)
     q.append(((1-t)**2*ax+2*(1-t)*t*cx+t*t*bx,(1-t)**2*ay+2*(1-t)*t*cy+t*t*by))
 d.line(q,fill=WHITE,width=4,joint='curve')
-ex,ey=q[-1]; d.line([(ex,ey),(ex+19,ey-7)],fill=WHITE,width=4); d.line([(ex,ey),(ex+9,ey+17)],fill=WHITE,width=4)
+import math
+ex,ey=q[-1]; px_,py_=q[-3]; ang=math.atan2(ey-py_,ex-px_)
+for da in (math.radians(150),math.radians(-150)):
+    hx,hy=ex+22*math.cos(ang+da),ey+22*math.sin(ang+da)
+    d.line([(hx,hy),(ex,ey)],fill=WHITE,width=4)
+d.ellipse((ex-2,ey-2,ex+2,ey+2),fill=WHITE)
 out.save(sys.argv[1] if len(sys.argv)>1 else '../thumb-option-16-night.jpg',quality=92)
 mask.save('/tmp/claude-0/s/949423688956/scratchpad/nightmask.png'); print(round(tw(L)),round(tw(R)))
