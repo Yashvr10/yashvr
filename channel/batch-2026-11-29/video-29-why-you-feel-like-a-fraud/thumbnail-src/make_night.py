@@ -27,5 +27,19 @@ def draw(dr,dy,mono=None):
 sh=Image.new('L',(W,H),0); draw(ImageDraw.Draw(sh),6,170); sh=sh.filter(ImageFilter.GaussianBlur(14))
 layer=Image.composite(Image.new('RGB',(W,H),(0,0,0)),im,sh); draw(ImageDraw.Draw(layer),0)
 out=Image.composite(im,layer,mask)
+# small label + hand-drawn arrow (as videos 24, 26, 27), on a soft dark plate
+LBL=sys.argv[3] if len(sys.argv)>3 else 'no safety net.'
+lab=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf',34)
+LX,LY=900,236; TW=ImageDraw.Draw(out).textlength(LBL,font=lab)
+if LX+TW>W-28: LX=W-28-TW
+plate=Image.new('L',(W,H),0); ImageDraw.Draw(plate).rounded_rectangle((LX-22,LY-14,LX+TW+22,LY+52),24,fill=150)
+out=Image.composite(Image.new('RGB',(W,H),(0,0,0)),out,plate.filter(ImageFilter.GaussianBlur(16)))
+d=ImageDraw.Draw(out); d.text((LX,LY),LBL,font=lab,fill=WHITE)
+q=[]
+for i in range(21):
+    t=i/20; (ax,ay),(bx,by),(cx,cy)=(LX+30,LY-12),(748,205),(820,165)
+    q.append(((1-t)**2*ax+2*(1-t)*t*cx+t*t*bx,(1-t)**2*ay+2*(1-t)*t*cy+t*t*by))
+d.line(q,fill=WHITE,width=4,joint='curve')
+ex,ey=q[-1]; d.line([(ex,ey),(ex+19,ey-7)],fill=WHITE,width=4); d.line([(ex,ey),(ex+9,ey+17)],fill=WHITE,width=4)
 out.save(sys.argv[1] if len(sys.argv)>1 else '../thumb-option-16-night.jpg',quality=92)
 mask.save('/tmp/claude-0/s/949423688956/scratchpad/nightmask.png'); print(round(tw(L)),round(tw(R)))
