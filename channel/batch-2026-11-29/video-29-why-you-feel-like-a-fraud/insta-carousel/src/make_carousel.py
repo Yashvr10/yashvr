@@ -24,8 +24,8 @@ def subtitle(im,text,y):
     d=ImageDraw.Draw(im); d.text((x,y),text,font=sub,fill=(245,245,245))
 def cover():
     c=Image.new('RGB',(W,H),(255,255,255))
-    top=panel(frame('young.jpg'),600,0.25); bot=panel(frame('older.jpg'),600,0.0)
-    subtitle(top,"Find a photo of you from two years ago.",500); subtitle(bot,"You won't recognise him.",500)
+    top=panel(frame('norton1.jpg'),600,0.3); bot=panel(frame('norton2.jpg'),600,0.3)
+    subtitle(top,"You’re not a fraud.",500); subtitle(bot,"You’re just in the gap.",500)
     c.paste(top,(0,70)); c.paste(bot,(0,680)); return c
 def wrap(d,text,font,width):
     out=[]
