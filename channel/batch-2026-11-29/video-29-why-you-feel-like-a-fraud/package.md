@@ -1,8 +1,8 @@
 # Video 29 "Why You Feel Like a Fraud": package
 
-## Title
-A: Why You Feel Like a Fraud
-B: The Dark Psychology of Becoming Someone New
+## Title (owner, 28 Dec)
+DEEP METAMORPHOSIS: The Hidden Psychology of High Functioning Maniacs
+(earlier drafts: "Why You Feel Like a Fraud" / "The Dark Psychology of Becoming Someone New")
 
 ## Description (final)
 Find a photo of yourself from two years ago. If you've done real work on yourself, you won't recognise him. But some nights, he comes back, and whispers one line: "You don't actually belong here." That feeling isn't proof you're a fraud. It's proof you're changing.
@@ -31,7 +31,7 @@ Film, series, anime and online excerpts, among them The Dark Knight Rises, Fight
 Narration: the creator's own voice, generated with a voice model.
 
 ## Tags
-why you feel like a fraud, imposter syndrome, impostor phenomenon, how to beat imposter syndrome, becoming someone new, identity shift, old version of yourself, overthinking, self awareness, no plan b, burn the boats, price of success, dark psychology, mindset, self improvement, motivation, discipline, psychology, transformation, high achievers
+deep metamorphosis, high functioning maniacs, hidden psychology, why you feel like a fraud, imposter syndrome, impostor phenomenon, how to beat imposter syndrome, becoming someone new, identity shift, old version of yourself, overthinking, self awareness, no plan b, burn the boats, price of success, dark psychology, mindset, self improvement, motivation, discipline, psychology, transformation, high achievers
 
 ## Status
 - Script APPROVED 27 Dec (v2, from the full article); sent to OpenFilm with the 78-scene list (new folder: openfilm-films/fraud/).
