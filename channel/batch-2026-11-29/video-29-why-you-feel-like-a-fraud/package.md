@@ -38,3 +38,4 @@ deep metamorphosis, high functioning maniacs, hidden psychology, why you feel li
 - DELIVERED by OpenFilm 28 Dec: 11:29; 720p at openfilm-films/fraud/video/why-you-feel-like-a-fraud-720p.mp4. Failed reels: scene 2 (photo post), 5 and 28 (needed a login), 13 (age-restricted): stock or pool used. 29–30 reel already used in video 26, so replaced.
 - Thumbnail: APPROVED 28 Dec ("Use it"): the owner's own night-city Spider-Man image, "don't fear | the drop." behind his head plus the label "no safety net." and an arrow = thumb-option-17-night-arrow.jpg = thumbnail.jpg.
 - UPLOAD: scheduled via Metricool 28 Dec 17:00 IST (post 489762025); public, EDUCATION, not for kids, AI box unticked.
+- 28 Dec 17:00: Metricool post 489762025 FAILED: "You have reached your Metricool account limit." NOT on YouTube. Waiting for the owner (manual upload, or a Metricool upgrade/reset).
