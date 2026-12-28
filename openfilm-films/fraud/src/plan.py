@@ -68,8 +68,23 @@ for pat, word, kind, txt, ln in CC:
     items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
-CLIPS = {}                                                   # scene -> clips in order (the owner's reels, Mixkit stock mNNNNN)
-ALT = {}                                                     # failed reels -> stock
+CLIPS = {                                                    # scene -> clips in order (the owner's reels sNN/pNN, Mixkit stock mNNNNN)
+ "n01": ["s01"], "n02": ["p03"], "n03": ["s03"], "n04": ["s04"], "n05": ["s05"], "n06": ["s06"], "n07": ["s07"],
+ "n09": ["s09", "m50745"], "n10": ["s10"], "n11": ["s11", "m45923"], "n12": ["m34526"], "n13": ["m30733"],
+ "n14": ["s14"], "n15": ["s15"], "n16": ["s16"], "n17": ["s17"], "n18": ["s18"], "n19": ["s19", "m49225"],
+ "n20": ["s20"], "n21": ["s21"], "n22": ["s22"], "n23": ["m10395", "m10396"], "n24": ["s24"],
+ "n25": ["m28321", "m17625", "m39843"], "n26": ["s26"], "n27": ["s27"], "n28": ["s28"], "n29": ["m524"],
+ "n30": ["p20"], "n31": ["s31"], "n32": ["s32"], "n33": ["s33"], "n34": ["s34"], "n35": ["s35"], "n36": ["s36"],
+ "n37": ["s37"], "n38": ["s38"], "n39": ["m22930"], "n40": ["s40"], "n41": ["m46977"], "n42": ["p16", "m36820"],
+ "n43": ["p01"], "n44": ["p08"], "n45": ["p11", "m50112"], "n46": ["p18"], "n47": ["m15774", "m23674"],
+ "n49": ["p12", "m48574"], "n50": ["p15"], "n51": ["m4832", "m4454"], "n52": ["m5419"], "n53": ["m28360"],
+ "n54": ["p06", "m21817"], "n55": ["m40948"], "n56": ["m15897", "m4531", "m50109"], "n57": ["m26670"],
+ "n58": ["m2501"], "n59": ["p17"], "n60": ["p19"], "n61": ["p13"], "n62": ["m20847"], "n63": ["p10"],
+ "n64": ["p14"], "n65": ["p07", "m46893"], "n66": ["p05", "m719"], "n67": ["p04"], "n68": ["p21"],
+ "n69": ["m39500", "m20438"], "n70": ["m40969"], "n71": ["m40962"], "n72": ["p23"], "n73": ["m21449"],
+ "n74": ["p22"], "n75": ["p02", "m46458"], "n76": ["p09"], "n77": ["m5507"],
+}
+ALT = {"s05": ["m41170"], "s28": ["m606", "m39840"], "s31": ["m39668"]}   # failed reels -> stock
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
 CARD_ONLY = {"n08", "n48", "n78"}                            # colour cards fill these scenes
@@ -109,7 +124,7 @@ for (scenes, clips), (a, b) in zip(GROUPS, spans):
     if not clips: continue
     sp = 1.0
     if tot < need:
-        sp = max(0.88, tot / need)                                      # slow down up to 12 % (baked into the export)
+        sp = max(0.86 if set(scenes) & {"n14", "n38"} else 0.88, tot / need)                                      # slow down up to 12 % (baked into the export)
         if tot / sp < need - 0.05: short.append((scenes, round(need - tot / sp, 1)))
     share = {k: min(have[k] / sp, need * have[k] / tot if tot / sp > need else have[k] / sp) for k in clips}
     main = [k for k in clips if k not in FILL]
