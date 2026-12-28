@@ -3,9 +3,13 @@
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 W,H=1080,1350; M=86
 INTER='/usr/share/fonts/opentype/inter/'
-body=ImageFont.truetype(INTER+'Inter-Medium.otf',41)
+body=ImageFont.truetype(INTER+'InterDisplay-SemiBold.otf',43); TR=-0.025*43
+import re
+def curly(t):
+    t=re.sub(r'(^|[\s(])"',lambda m:m.group(1)+'\u201c',t); t=t.replace('"','\u201d'); return t.replace("'",'\u2019')
+def tlen(d,t,font): return sum(font.getlength(c) for c in t)+TR*max(len(t)-1,0)
 pill=ImageFont.truetype(INTER+'Inter-SemiBold.otf',26)
-sub=ImageFont.truetype(INTER+'Inter-Medium.otf',44)
+sub=ImageFont.truetype(INTER+'Inter-Regular.otf',42)
 N=8
 def frame(p): # crop the cut's rounded-corner border away
     im=Image.open(p).convert('RGB'); return im.crop((44,24,1236,696))
@@ -13,10 +17,11 @@ def panel(im,h,cy=0.5):
     s=W/im.width; im=im.resize((W,round(im.height*s)),Image.LANCZOS)
     y=int((im.height-h)*cy); return im.crop((0,y,W,y+h))
 def subtitle(im,text,y):
+    # film-subtitle look of the reference cover: white text on a translucent dark box
     d=ImageDraw.Draw(im); tw=d.textlength(text,font=sub); x=(W-tw)/2
-    sh=Image.new('L',im.size,0); ImageDraw.Draw(sh).text((x,y+3),text,font=sub,fill=255)
-    im.paste((0,0,0),(0,0),sh.filter(ImageFilter.GaussianBlur(5)).point(lambda v:int(v*0.85)))
-    d=ImageDraw.Draw(im); d.text((x,y),text,font=sub,fill=(250,250,250))
+    box=Image.new('L',im.size,0); ImageDraw.Draw(box).rectangle((x-14,y-4,x+tw+14,y+58),fill=150)
+    im.paste((0,0,0),(0,0),box)
+    d=ImageDraw.Draw(im); d.text((x,y),text,font=sub,fill=(245,245,245))
 def cover():
     c=Image.new('RGB',(W,H),(255,255,255))
     top=panel(frame('young.jpg'),600,0.25); bot=panel(frame('older.jpg'),600,0.0)
@@ -29,17 +34,19 @@ def wrap(d,text,font,width):
         line=''
         for w in para.split(' '):
             t=(line+' '+w).strip()
-            if d.textlength(t,font=font)<=width: line=t
+            if tlen(d,t,font)<=width: line=t
             else: out.append(line); line=w
         out.append(line)
     return out
 def text_slide(i,text):
     c=Image.new('RGB',(W,H),(255,255,255)); d=ImageDraw.Draw(c)
-    lines=wrap(d,text,body,W-2*M); lh=55; gap=26
+    lines=wrap(d,curly(text),body,W-108-140); lh=51; gap=51
     hgt=sum(gap if l=='' else lh for l in lines); y=(H-hgt)//2
     for l in lines:
         if l=='': y+=gap; continue
-        d.text((M,y),l,font=body,fill=(12,12,12)); y+=lh
+        x=108
+        for ch in l: d.text((x,y),ch,font=body,fill=(10,10,10)); x+=body.getlength(ch)+TR
+        y+=lh
     lab=f'{i}/{N}'; tw=d.textlength(lab,font=pill)
     d.rounded_rectangle((W-60-tw-36,52,W-60,52+46),23,fill=(118,118,118)); d.text((W-60-tw-18,60),lab,font=pill,fill=(255,255,255))
     return c
