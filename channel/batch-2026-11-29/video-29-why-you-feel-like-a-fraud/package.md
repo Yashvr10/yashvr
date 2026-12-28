@@ -26,7 +26,7 @@ What's the one door you need to close? Write it in the comments.
 
 Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/): "Interloper", "Hiding Your Reality", "Lightless Dawn", "Ossuary 6 - Air", "Echoes of Time v2", "Full Moon", "Dreamer".
 Sound effects: Pixabay, Freesound (CC0).
-Film, series, anime and online excerpts, among them The Dark Knight Rises, Fight Club, Dexter, Django Unchained, Constantine, The Amazing Spider-Man 2, 22 Jump Street, Ace Ventura, Breaking Bad, Prison Break, Iron Man, The Motorcycle Diaries, Batman: The Animated Series, Naruto, Naruto Shippuden, One Piece, Attack on Titan, Jujutsu Kaisen, Blue Lock and WWE, and other film, TV and online footage. Stock clips from Mixkit (Mixkit Stock Video Free License).
+Film, series, anime and online excerpts, among them The Dark Knight Rises, Fight Club, Dexter, Django Unchained, Constantine, The Amazing Spider-Man 2, 22 Jump Street, Ace Ventura, Breaking Bad, Prison Break, Iron Man, The Motorcycle Diaries, Batman: The Animated Series, Naruto, Naruto Shippuden, One Piece, Attack on Titan, Jujutsu Kaisen, Blue Lock and WWE, and other film, TV and online footage. Stock clips from Mixkit (Mixkit Stock Video Free License). Thumbnail image: Marvel's Spider-Man (Insomniac Games), photo mode.
 
 Narration: the creator's own voice, generated with a voice model.
 
@@ -36,4 +36,4 @@ deep metamorphosis, high functioning maniacs, hidden psychology, why you feel li
 ## Status
 - Script APPROVED 27 Dec (v2, from the full article); sent to OpenFilm with the 78-scene list (new folder: openfilm-films/fraud/).
 - DELIVERED by OpenFilm 28 Dec: 11:29; 720p at openfilm-films/fraud/video/why-you-feel-like-a-fraud-720p.mp4. Failed reels: scene 2 (photo post), 5 and 28 (needed a login), 13 (age-restricted): stock or pool used. 29–30 reel already used in video 26, so replaced.
-- Thumbnail: waiting on the owner.
+- Thumbnail: APPROVED 28 Dec: the owner's own night-city Spider-Man image, "don't fear | the drop." behind his head (the earlier, smaller version, per the owner) = thumbnail.jpg.

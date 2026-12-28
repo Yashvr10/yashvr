@@ -18,8 +18,8 @@ F='/usr/share/fonts/opentype/inter/InterDisplay-Black.otf'; size=int(sys.argv[2]
 font=ImageFont.truetype(F,size); tr=-0.05*size
 def tw(t): return sum(font.getlength(c) for c in t)+tr*(len(t)-1)
 L,R='don\u2019t fear','the drop.'
-words=[(L,WHITE,640-tw(L)),(R,RED,620)]
-y=50-font.getbbox('l')[1]
+words=[(L,WHITE,512-tw(L)),(R,RED,672)]
+y=62-font.getbbox('l')[1]
 def draw(dr,dy,mono=None):
     for t,c,x0 in words:
         xx=x0
