@@ -36,4 +36,4 @@ deep metamorphosis, high functioning maniacs, hidden psychology, why you feel li
 ## Status
 - Script APPROVED 27 Dec (v2, from the full article); sent to OpenFilm with the 78-scene list (new folder: openfilm-films/fraud/).
 - DELIVERED by OpenFilm 28 Dec: 11:29; 720p at openfilm-films/fraud/video/why-you-feel-like-a-fraud-720p.mp4. Failed reels: scene 2 (photo post), 5 and 28 (needed a login), 13 (age-restricted): stock or pool used. 29–30 reel already used in video 26, so replaced.
-- Thumbnail: APPROVED 28 Dec: the owner's own night-city Spider-Man image, "don't fear | the drop." behind his head (the earlier, smaller version, per the owner) = thumbnail.jpg.
+- Thumbnail: APPROVED 28 Dec ("Use it"): the owner's own night-city Spider-Man image, "don't fear | the drop." behind his head plus the label "no safety net." and an arrow = thumb-option-17-night-arrow.jpg = thumbnail.jpg.
