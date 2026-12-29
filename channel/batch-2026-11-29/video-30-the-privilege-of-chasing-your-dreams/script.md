@@ -1,5 +1,7 @@
 # The Privilege of Chasing Your Dreams
 
+> APPROVED by the owner on 29 Dec ("Start privileged of chasing dream video"). Sent to OpenFilm the same day.
+
 Format: 16:9, 1920x1080. Target length: about 9:30 at the slower narration pace, about 1,180 narrated words. NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (STANDING-ORDERS.md).
 - Talks straight to "you", with no "picture a man".
