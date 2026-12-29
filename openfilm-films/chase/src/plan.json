@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 560.08,
+"end": 555.136,
 "items": [
 {
 "kind": "line",
@@ -11,7 +11,7 @@
 "data": null,
 "chap": 1,
 "at": 0.5,
-"len": 3.1
+"len": 2.808
 },
 {
 "kind": "line",
@@ -21,8 +21,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 4.15,
-"len": 1.5
+"at": 3.858,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -32,8 +32,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 5.87,
-"len": 1.5
+"at": 5.854,
+"len": 1.656
 },
 {
 "kind": "line",
@@ -43,8 +43,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 7.59,
-"len": 2.7
+"at": 7.73,
+"len": 2.088
 },
 {
 "kind": "line",
@@ -54,8 +54,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 10.51,
-"len": 2.7
+"at": 10.038,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -65,8 +65,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 13.43,
-"len": 3.1
+"at": 12.826,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -76,8 +76,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 17.08,
-"len": 2.7
+"at": 16.496,
+"len": 2.736
 },
 {
 "kind": "line",
@@ -87,8 +87,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 20.0,
-"len": 5.1
+"at": 19.452,
+"len": 4.608
 },
 {
 "kind": "line",
@@ -98,8 +98,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 25.65,
-"len": 2.3
+"at": 24.61,
+"len": 2.376
 },
 {
 "kind": "line",
@@ -109,8 +109,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 28.5,
-"len": 1.5
+"at": 27.536,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -120,8 +120,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 30.55,
-"len": 3.5
+"at": 30.078,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -131,8 +131,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 34.6,
-"len": 3.1
+"at": 33.532,
+"len": 2.736
 },
 {
 "kind": "line",
@@ -142,8 +142,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 37.92,
-"len": 5.9
+"at": 36.488,
+"len": 5.496
 },
 {
 "kind": "line",
@@ -153,15 +153,15 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 44.37,
-"len": 13.1
+"at": 42.534,
+"len": 10.68
 },
 {
 "kind": "part",
 "num": 1,
 "chap": 2,
 "title": "the arrival lie",
-"at": 58.22,
+"at": 53.964,
 "len": 1.9
 },
 {
@@ -172,8 +172,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 60.37,
-"len": 6.3
+"at": 56.114,
+"len": 6.6
 },
 {
 "kind": "line",
@@ -183,8 +183,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 67.22,
-"len": 1.5
+"at": 63.264,
+"len": 1.584
 },
 {
 "kind": "line",
@@ -194,8 +194,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 68.94,
-"len": 3.5
+"at": 65.068,
+"len": 3.72
 },
 {
 "kind": "line",
@@ -205,8 +205,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 72.66,
-"len": 2.3
+"at": 69.008,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -216,8 +216,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 75.51,
-"len": 3.5
+"at": 72.222,
+"len": 3.888
 },
 {
 "kind": "line",
@@ -227,8 +227,8 @@
 "acc": "he fell apart",
 "data": null,
 "chap": 2,
-"at": 79.56,
-"len": 1.5
+"at": 76.66,
+"len": 1.848
 },
 {
 "kind": "line",
@@ -238,8 +238,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 81.61,
-"len": 2.7
+"at": 79.058,
+"len": 2.376
 },
 {
 "kind": "line",
@@ -249,8 +249,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 84.53,
-"len": 1.1
+"at": 81.654,
+"len": 1.728
 },
 {
 "kind": "line",
@@ -260,8 +260,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 85.85,
-"len": 1.1
+"at": 83.602,
+"len": 1.896
 },
 {
 "kind": "line",
@@ -271,8 +271,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 87.17,
-"len": 8.7
+"at": 85.718,
+"len": 6.072
 },
 {
 "kind": "line",
@@ -282,8 +282,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 96.42,
-"len": 1.9
+"at": 92.34,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -293,8 +293,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 98.54,
-"len": 2.3
+"at": 94.192,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -304,8 +304,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 101.39,
-"len": 4.7
+"at": 97.19,
+"len": 4.152
 },
 {
 "kind": "line",
@@ -315,8 +315,8 @@
 "acc": "the arrival fallacy",
 "data": null,
 "chap": 2,
-"at": 106.31,
-"len": 1.5
+"at": 101.562,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -326,8 +326,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 108.36,
-"len": 9.1
+"at": 104.56,
+"len": 7.8
 },
 {
 "kind": "line",
@@ -337,8 +337,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 117.68,
-"len": 1.1
+"at": 112.58,
+"len": 1.248
 },
 {
 "kind": "line",
@@ -348,8 +348,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 119.33,
-"len": 2.3
+"at": 114.378,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -359,8 +359,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 121.85,
-"len": 1.5
+"at": 116.926,
+"len": 1.32
 },
 {
 "kind": "line",
@@ -370,8 +370,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 123.9,
-"len": 1.5
+"at": 118.796,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -381,8 +381,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 125.62,
-"len": 2.3
+"at": 121.176,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -392,8 +392,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 128.14,
-"len": 4.7
+"at": 124.18,
+"len": 4.752
 },
 {
 "kind": "line",
@@ -403,8 +403,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 133.39,
-"len": 1.5
+"at": 129.482,
+"len": 1.872
 },
 {
 "kind": "line",
@@ -414,8 +414,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 135.44,
-"len": 1.5
+"at": 131.904,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -425,8 +425,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 137.16,
-"len": 3.1
+"at": 133.612,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -436,8 +436,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 140.48,
-"len": 3.9
+"at": 136.592,
+"len": 3.672
 },
 {
 "kind": "line",
@@ -447,8 +447,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 144.93,
-"len": 3.1
+"at": 140.814,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -458,8 +458,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 148.58,
-"len": 2.7
+"at": 144.172,
+"len": 2.064
 },
 {
 "kind": "line",
@@ -469,8 +469,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 151.5,
-"len": 3.1
+"at": 146.456,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -480,15 +480,15 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 154.82,
-"len": 9.5
+"at": 149.172,
+"len": 8.76
 },
 {
 "kind": "part",
 "num": 2,
 "chap": 3,
 "title": "why the chase hurts",
-"at": 165.07,
+"at": 158.682,
 "len": 1.9
 },
 {
@@ -499,8 +499,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 167.22,
-"len": 5.9
+"at": 160.832,
+"len": 4.128
 },
 {
 "kind": "line",
@@ -510,8 +510,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 173.67,
-"len": 3.5
+"at": 165.51,
+"len": 3.408
 },
 {
 "kind": "line",
@@ -521,8 +521,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 177.72,
-"len": 2.7
+"at": 169.468,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -532,8 +532,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 180.64,
-"len": 1.1
+"at": 172.808,
+"len": 1.872
 },
 {
 "kind": "line",
@@ -543,8 +543,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 181.96,
-"len": 1.1
+"at": 174.9,
+"len": 1.512
 },
 {
 "kind": "line",
@@ -554,8 +554,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 183.28,
-"len": 1.1
+"at": 176.632,
+"len": 2.208
 },
 {
 "kind": "line",
@@ -565,8 +565,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 184.93,
-"len": 2.7
+"at": 179.39,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -576,8 +576,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 187.85,
-"len": 1.1
+"at": 182.274,
+"len": 1.608
 },
 {
 "kind": "line",
@@ -587,8 +587,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 189.17,
-"len": 1.1
+"at": 184.102,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -598,8 +598,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 190.82,
-"len": 1.5
+"at": 186.116,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -609,8 +609,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 192.54,
-"len": 2.3
+"at": 187.776,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -620,8 +620,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 195.06,
-"len": 7.5
+"at": 190.492,
+"len": 6.48
 },
 {
 "kind": "line",
@@ -631,8 +631,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 203.11,
-"len": 3.5
+"at": 197.522,
+"len": 3.24
 },
 {
 "kind": "line",
@@ -642,8 +642,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 206.83,
-"len": 2.7
+"at": 200.982,
+"len": 2.616
 },
 {
 "kind": "line",
@@ -653,8 +653,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 209.75,
-"len": 3.5
+"at": 203.818,
+"len": 3.288
 },
 {
 "kind": "line",
@@ -664,8 +664,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 213.8,
-"len": 3.5
+"at": 207.656,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -675,8 +675,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 217.52,
-"len": 3.9
+"at": 210.972,
+"len": 4.68
 },
 {
 "kind": "line",
@@ -686,8 +686,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 221.64,
-"len": 1.5
+"at": 215.872,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -697,8 +697,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 223.36,
-"len": 1.5
+"at": 217.844,
+"len": 1.56
 },
 {
 "kind": "line",
@@ -708,8 +708,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 225.08,
-"len": 1.5
+"at": 219.624,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -719,8 +719,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 226.8,
-"len": 2.3
+"at": 222.148,
+"len": 2.52
 },
 {
 "kind": "line",
@@ -730,8 +730,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 229.65,
-"len": 3.9
+"at": 225.218,
+"len": 4.512
 },
 {
 "kind": "line",
@@ -741,8 +741,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 233.77,
-"len": 1.5
+"at": 229.95,
+"len": 1.584
 },
 {
 "kind": "line",
@@ -752,8 +752,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 235.82,
-"len": 2.7
+"at": 232.084,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -763,8 +763,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 239.07,
-"len": 7.1
+"at": 235.346,
+"len": 5.664
 },
 {
 "kind": "line",
@@ -774,8 +774,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 246.39,
-"len": 2.7
+"at": 241.23,
+"len": 2.688
 },
 {
 "kind": "line",
@@ -785,8 +785,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 249.64,
-"len": 2.3
+"at": 244.468,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -796,8 +796,8 @@
 "acc": null,
 "data": "stamps",
 "chap": 3,
-"at": 252.16,
-"len": 7.1
+"at": 246.632,
+"len": 6.168
 },
 {
 "kind": "line",
@@ -807,8 +807,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 259.48,
-"len": 1.9
+"at": 253.02,
+"len": 2.04
 },
 {
 "kind": "line",
@@ -818,8 +818,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 261.6,
-"len": 1.5
+"at": 255.28,
+"len": 2.52
 },
 {
 "kind": "line",
@@ -829,8 +829,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 263.65,
-"len": 1.9
+"at": 258.35,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -840,8 +840,8 @@
 "acc": null,
 "data": "stamps2",
 "chap": 3,
-"at": 266.1,
-"len": 2.3
+"at": 261.66,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -851,8 +851,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 268.62,
-"len": 5.5
+"at": 264.688,
+"len": 4.776
 },
 {
 "kind": "line",
@@ -862,8 +862,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 274.67,
-"len": 2.7
+"at": 270.014,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -873,8 +873,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 277.59,
-"len": 2.7
+"at": 272.586,
+"len": 2.952
 },
 {
 "kind": "line",
@@ -884,15 +884,15 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 280.51,
-"len": 2.7
+"at": 275.758,
+"len": 2.808
 },
 {
 "kind": "part",
 "num": 3,
 "chap": 4,
 "title": "the privilege",
-"at": 283.96,
+"at": 279.316,
 "len": 1.9
 },
 {
@@ -903,8 +903,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 286.11,
-"len": 2.3
+"at": 281.466,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -914,8 +914,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 288.96,
-"len": 3.1
+"at": 284.008,
+"len": 2.88
 },
 {
 "kind": "line",
@@ -925,8 +925,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 292.61,
-"len": 1.9
+"at": 287.438,
+"len": 2.592
 },
 {
 "kind": "line",
@@ -936,8 +936,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 294.73,
-"len": 3.1
+"at": 290.25,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -947,8 +947,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 298.05,
-"len": 1.1
+"at": 293.59,
+"len": 1.416
 },
 {
 "kind": "line",
@@ -958,8 +958,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 299.37,
-"len": 1.1
+"at": 295.226,
+"len": 2.232
 },
 {
 "kind": "line",
@@ -969,8 +969,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 300.69,
-"len": 1.5
+"at": 297.678,
+"len": 2.04
 },
 {
 "kind": "line",
@@ -980,8 +980,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 302.41,
-"len": 5.1
+"at": 299.938,
+"len": 4.224
 },
 {
 "kind": "line",
@@ -991,8 +991,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 308.06,
-"len": 7.9
+"at": 304.712,
+"len": 6.12
 },
 {
 "kind": "line",
@@ -1002,8 +1002,8 @@
 "acc": "is a privilege",
 "data": null,
 "chap": 4,
-"at": 316.51,
-"len": 8.3
+"at": 311.382,
+"len": 7.032
 },
 {
 "kind": "line",
@@ -1013,8 +1013,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 325.36,
-"len": 4.3
+"at": 318.964,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -1024,8 +1024,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 329.88,
-"len": 6.7
+"at": 322.568,
+"len": 5.856
 },
 {
 "kind": "line",
@@ -1035,8 +1035,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 336.8,
-"len": 1.1
+"at": 328.644,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -1046,8 +1046,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 338.12,
-"len": 1.1
+"at": 330.784,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -1057,8 +1057,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 339.44,
-"len": 2.3
+"at": 333.26,
+"len": 2.472
 },
 {
 "kind": "line",
@@ -1068,8 +1068,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 342.29,
-"len": 1.5
+"at": 336.282,
+"len": 1.632
 },
 {
 "kind": "line",
@@ -1079,8 +1079,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 344.01,
-"len": 2.3
+"at": 338.134,
+"len": 3.288
 },
 {
 "kind": "line",
@@ -1090,8 +1090,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 346.86,
-"len": 6.7
+"at": 341.972,
+"len": 6.336
 },
 {
 "kind": "line",
@@ -1101,8 +1101,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 354.11,
-"len": 3.9
+"at": 348.858,
+"len": 3.96
 },
 {
 "kind": "line",
@@ -1112,8 +1112,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 358.23,
-"len": 5.9
+"at": 353.038,
+"len": 4.8
 },
 {
 "kind": "line",
@@ -1123,8 +1123,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 364.35,
-"len": 4.3
+"at": 358.058,
+"len": 3.96
 },
 {
 "kind": "line",
@@ -1134,8 +1134,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 369.2,
-"len": 3.1
+"at": 362.568,
+"len": 3.768
 },
 {
 "kind": "line",
@@ -1145,8 +1145,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 372.85,
-"len": 5.9
+"at": 366.886,
+"len": 4.896
 },
 {
 "kind": "line",
@@ -1156,8 +1156,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 379.3,
-"len": 7.5
+"at": 372.332,
+"len": 7.248
 },
 {
 "kind": "line",
@@ -1167,8 +1167,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 387.35,
-"len": 3.9
+"at": 380.13,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -1178,8 +1178,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 391.8,
-"len": 2.3
+"at": 384.064,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -1189,8 +1189,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 394.32,
-"len": 1.9
+"at": 386.684,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -1200,8 +1200,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 396.44,
-"len": 5.9
+"at": 389.208,
+"len": 4.872
 },
 {
 "kind": "line",
@@ -1211,8 +1211,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 402.89,
-"len": 1.5
+"at": 394.63,
+"len": 1.536
 },
 {
 "kind": "line",
@@ -1222,8 +1222,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 404.61,
-"len": 3.9
+"at": 396.386,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -1233,15 +1233,15 @@
 "acc": "they are your life",
 "data": null,
 "chap": 4,
-"at": 409.06,
-"len": 1.9
+"at": 399.936,
+"len": 2.016
 },
 {
 "kind": "part",
 "num": 4,
 "chap": 5,
 "title": "how to love the chase",
-"at": 411.71,
+"at": 402.702,
 "len": 1.9
 },
 {
@@ -1252,8 +1252,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 413.86,
-"len": 3.5
+"at": 404.852,
+"len": 3.24
 },
 {
 "kind": "line",
@@ -1263,8 +1263,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 417.58,
-"len": 1.1
+"at": 408.312,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -1274,14 +1274,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 419.23,
-"len": 1.1
+"at": 410.806,
+"len": 1.224
 },
 {
 "kind": "list",
 "title": "Move 1.",
 "sub": "count the stamps",
-"at": 419.23,
+"at": 410.806,
 "len": 1.8
 },
 {
@@ -1292,8 +1292,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 420.55,
-"len": 2.7
+"at": 412.25,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -1303,8 +1303,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 423.47,
-"len": 4.3
+"at": 415.254,
+"len": 4.488
 },
 {
 "kind": "line",
@@ -1314,8 +1314,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 427.99,
-"len": 1.1
+"at": 419.962,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -1325,8 +1325,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 429.31,
-"len": 1.1
+"at": 422.174,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1336,8 +1336,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 430.63,
-"len": 1.5
+"at": 424.506,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -1347,8 +1347,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 432.35,
-"len": 3.9
+"at": 427.078,
+"len": 3.912
 },
 {
 "kind": "line",
@@ -1358,14 +1358,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 436.8,
-"len": 1.1
+"at": 431.54,
+"len": 1.272
 },
 {
 "kind": "list",
 "title": "Move 2.",
 "sub": "win the day",
-"at": 436.8,
+"at": 431.54,
 "len": 1.8
 },
 {
@@ -1376,8 +1376,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 438.12,
-"len": 2.7
+"at": 433.032,
+"len": 2.496
 },
 {
 "kind": "line",
@@ -1387,8 +1387,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 441.04,
-"len": 3.9
+"at": 435.748,
+"len": 3.072
 },
 {
 "kind": "line",
@@ -1398,8 +1398,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 445.16,
-"len": 1.5
+"at": 439.04,
+"len": 1.56
 },
 {
 "kind": "line",
@@ -1409,8 +1409,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 446.88,
-"len": 5.1
+"at": 440.82,
+"len": 4.776
 },
 {
 "kind": "line",
@@ -1420,8 +1420,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 452.2,
-"len": 2.3
+"at": 445.816,
+"len": 2.544
 },
 {
 "kind": "line",
@@ -1431,8 +1431,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 454.72,
-"len": 1.1
+"at": 448.58,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -1442,8 +1442,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 456.04,
-"len": 1.5
+"at": 450.288,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -1453,8 +1453,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 457.76,
-"len": 1.5
+"at": 452.26,
+"len": 1.8
 },
 {
 "kind": "line",
@@ -1464,8 +1464,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 459.48,
-"len": 3.5
+"at": 454.28,
+"len": 2.592
 },
 {
 "kind": "line",
@@ -1475,14 +1475,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 463.53,
-"len": 1.1
+"at": 457.422,
+"len": 1.392
 },
 {
 "kind": "list",
 "title": "Move 3.",
 "sub": "find the next mountain early",
-"at": 463.53,
+"at": 457.422,
 "len": 1.8
 },
 {
@@ -1493,8 +1493,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 464.85,
-"len": 3.9
+"at": 459.034,
+"len": 3.648
 },
 {
 "kind": "line",
@@ -1504,8 +1504,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 468.97,
-"len": 1.5
+"at": 462.902,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -1515,8 +1515,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 470.69,
-"len": 3.5
+"at": 465.57,
+"len": 3.816
 },
 {
 "kind": "line",
@@ -1526,8 +1526,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 474.41,
-"len": 3.9
+"at": 469.606,
+"len": 3.792
 },
 {
 "kind": "line",
@@ -1537,8 +1537,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 478.53,
-"len": 1.9
+"at": 473.618,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -1548,8 +1548,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 480.65,
-"len": 1.5
+"at": 476.166,
+"len": 1.584
 },
 {
 "kind": "line",
@@ -1559,14 +1559,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 482.7,
-"len": 1.1
+"at": 478.3,
+"len": 1.392
 },
 {
 "kind": "list",
 "title": "Move 4.",
 "sub": "remember who'd trade places",
-"at": 482.7,
+"at": 478.3,
 "len": 1.8
 },
 {
@@ -1577,8 +1577,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 484.02,
-"len": 3.1
+"at": 479.912,
+"len": 3.336
 },
 {
 "kind": "line",
@@ -1588,8 +1588,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 487.34,
-"len": 3.5
+"at": 483.468,
+"len": 4.344
 },
 {
 "kind": "line",
@@ -1599,8 +1599,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 491.06,
-"len": 1.5
+"at": 488.032,
+"len": 1.944
 },
 {
 "kind": "line",
@@ -1610,8 +1610,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 492.78,
-"len": 1.5
+"at": 490.196,
+"len": 2.376
 },
 {
 "kind": "line",
@@ -1621,8 +1621,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 494.5,
-"len": 1.9
+"at": 492.792,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -1632,8 +1632,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 496.95,
-"len": 1.5
+"at": 495.694,
+"len": 1.488
 },
 {
 "kind": "line",
@@ -1643,8 +1643,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 498.67,
-"len": 1.1
+"at": 497.402,
+"len": 2.136
 },
 {
 "kind": "line",
@@ -1654,8 +1654,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 499.99,
-"len": 5.9
+"at": 499.758,
+"len": 4.992
 },
 {
 "kind": "line",
@@ -1665,8 +1665,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 506.11,
-"len": 5.5
+"at": 504.97,
+"len": 4.392
 },
 {
 "kind": "line",
@@ -1676,8 +1676,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 512.16,
-"len": 3.5
+"at": 509.912,
+"len": 3.072
 },
 {
 "kind": "line",
@@ -1687,8 +1687,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 516.21,
-"len": 3.1
+"at": 513.534,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -1698,8 +1698,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 519.53,
-"len": 4.3
+"at": 516.562,
+"len": 3.72
 },
 {
 "kind": "line",
@@ -1709,8 +1709,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 524.38,
-"len": 4.3
+"at": 520.832,
+"len": 3.912
 },
 {
 "kind": "line",
@@ -1720,8 +1720,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 528.9,
-"len": 1.5
+"at": 524.964,
+"len": 1.536
 },
 {
 "kind": "line",
@@ -1731,8 +1731,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 530.62,
-"len": 1.5
+"at": 526.72,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -1742,8 +1742,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 532.34,
-"len": 1.1
+"at": 529.244,
+"len": 1.224
 },
 {
 "kind": "line",
@@ -1753,8 +1753,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 533.66,
-"len": 1.1
+"at": 530.688,
+"len": 1.2
 },
 {
 "kind": "line",
@@ -1764,8 +1764,8 @@
 "acc": "it was the good part",
 "data": null,
 "chap": 6,
-"at": 535.31,
-"len": 3.5
+"at": 532.438,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -1775,8 +1775,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 539.36,
-"len": 2.3
+"at": 536.084,
+"len": 2.592
 },
 {
 "kind": "line",
@@ -1786,8 +1786,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 541.88,
-"len": 3.1
+"at": 538.896,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -1797,8 +1797,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 545.53,
-"len": 4.3
+"at": 542.158,
+"len": 3.312
 },
 {
 "kind": "line",
@@ -1808,8 +1808,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 550.38,
-"len": 3.5
+"at": 546.02,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -1819,876 +1819,876 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 554.43,
-"len": 3.9
+"at": 549.666,
+"len": 3.72
 },
 {
 "kind": "graphic",
 "g": "stamps",
-"at": 252.16,
+"at": 246.632,
 "len": 7.5
 },
 {
 "kind": "graphic",
 "g": "stamps2",
-"at": 266.1,
+"at": 261.66,
 "len": 5.5
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "the chase/is the prize.",
-"at": 34.6,
-"len": 3.32
+"at": 33.532,
+"len": 2.956
 },
 {
 "kind": "ccard",
 "style": "black",
 "text": "and then what?",
-"at": 133.39,
-"len": 2.05
+"at": 129.482,
+"len": 2.422
 },
 {
 "kind": "ccard",
 "style": "cream",
 "text": "12 stamps./2 already filled.",
-"at": 263.65,
-"len": 2.45
+"at": 258.35,
+"len": 3.31
 },
 {
 "kind": "ccard",
 "style": "white",
 "text": "one must imagine/sisyphus happy.",
-"at": 372.85,
-"len": 14.5
+"at": 366.886,
+"len": 13.244
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "keep/chasing.",
-"at": 554.43,
-"len": 5.65
+"at": 549.666,
+"len": 5.47
 }
 ],
 "pics": [
 {
 "clip": "t00",
 "at": 0.0,
-"len": 4.15,
+"len": 3.858,
 "off": 0.0
 },
 {
 "clip": "t01",
-"at": 4.15,
-"len": 3.44,
+"at": 3.858,
+"len": 3.872,
 "off": 0.0
 },
 {
 "clip": "t02",
-"at": 7.59,
-"len": 5.84,
+"at": 7.73,
+"len": 5.096,
 "off": 0.0
 },
 {
 "clip": "t03",
-"at": 13.43,
-"len": 3.65,
+"at": 12.826,
+"len": 3.67,
 "off": 0.0
 },
 {
 "clip": "t04",
-"at": 17.08,
-"len": 8.57,
+"at": 16.496,
+"len": 8.114,
 "off": 0.0
 },
 {
 "clip": "t05",
-"at": 25.65,
-"len": 2.85,
+"at": 24.61,
+"len": 2.926,
 "off": 0.0
 },
 {
 "clip": "t06",
-"at": 28.5,
-"len": 6.1,
+"at": 27.536,
+"len": 5.996,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "the chase/is the prize.",
-"at": 34.6,
-"len": 3.32
+"at": 33.532,
+"len": 2.956
 },
 {
 "clip": "t08",
-"at": 37.92,
-"len": 6.45,
+"at": 36.488,
+"len": 6.046,
 "off": 0.0
 },
 {
 "clip": "t09",
-"at": 44.37,
-"len": 13.85,
+"at": 42.534,
+"len": 11.43,
 "off": 0.0
 },
 {
 "card": "part-1",
 "title": "the arrival lie",
-"at": 58.22,
+"at": 53.964,
 "len": 1.9
 },
 {
 "clip": "t09",
-"at": 60.12,
+"at": 55.864,
 "len": 0.25,
-"off": 13.85
+"off": 11.43
 },
 {
 "clip": "t10",
-"at": 60.37,
-"len": 6.85,
+"at": 56.114,
+"len": 7.15,
 "off": 0.0
 },
 {
 "clip": "t11",
-"at": 67.22,
-"len": 1.72,
+"at": 63.264,
+"len": 1.804,
 "off": 0.0
 },
 {
 "clip": "t12",
-"at": 68.94,
-"len": 6.57,
+"at": 65.068,
+"len": 7.154,
 "off": 0.0
 },
 {
 "clip": "t13",
-"at": 75.51,
-"len": 4.05,
+"at": 72.222,
+"len": 4.438,
 "off": 0.0
 },
 {
 "clip": "t14",
-"at": 79.56,
-"len": 2.05,
+"at": 76.66,
+"len": 2.398,
 "off": 0.0
 },
 {
 "clip": "t15",
-"at": 81.61,
-"len": 5.56,
+"at": 79.058,
+"len": 6.66,
 "off": 0.0
 },
 {
 "clip": "t16",
-"at": 87.17,
-"len": 9.25,
+"at": 85.718,
+"len": 6.622,
 "off": 0.0
 },
 {
 "clip": "t17",
-"at": 96.42,
-"len": 4.97,
+"at": 92.34,
+"len": 4.85,
 "off": 0.0
 },
 {
 "clip": "t18",
-"at": 101.39,
-"len": 6.97,
+"at": 97.19,
+"len": 7.37,
 "off": 0.0
 },
 {
 "clip": "t19",
-"at": 108.36,
-"len": 10.97,
+"at": 104.56,
+"len": 9.818,
 "off": 0.0
 },
 {
 "clip": "t20",
-"at": 119.33,
-"len": 4.57,
+"at": 114.378,
+"len": 4.418,
 "off": 0.0
 },
 {
 "clip": "t21",
-"at": 123.9,
-"len": 9.49,
+"at": 118.796,
+"len": 10.686,
 "off": 0.0
 },
 {
 "card": "cc-black",
 "style": "black",
 "text": "and then what?",
-"at": 133.39,
-"len": 2.05
+"at": 129.482,
+"len": 2.422
 },
 {
 "clip": "t23",
-"at": 135.44,
-"len": 9.49,
+"at": 131.904,
+"len": 8.91,
 "off": 0.0
 },
 {
 "clip": "t24",
-"at": 144.93,
-"len": 6.57,
+"at": 140.814,
+"len": 5.642,
 "off": 0.0
 },
 {
 "clip": "t25",
-"at": 151.5,
-"len": 3.32,
+"at": 146.456,
+"len": 2.716,
 "off": 0.0
 },
 {
 "clip": "t26",
-"at": 154.82,
-"len": 10.25,
+"at": 149.172,
+"len": 9.51,
 "off": 0.0
 },
 {
 "card": "part-2",
 "title": "why the chase hurts",
-"at": 165.07,
+"at": 158.682,
 "len": 1.9
 },
 {
 "clip": "t26",
-"at": 166.97,
+"at": 160.582,
 "len": 0.25,
-"off": 10.25
+"off": 9.51
 },
 {
 "clip": "t27",
-"at": 167.22,
-"len": 6.45,
+"at": 160.832,
+"len": 4.678,
 "off": 0.0
 },
 {
 "clip": "t28",
-"at": 173.67,
-"len": 4.05,
+"at": 165.51,
+"len": 3.958,
 "off": 0.0
 },
 {
 "clip": "t29",
-"at": 177.72,
-"len": 7.21,
+"at": 169.468,
+"len": 9.922,
 "off": 0.0
 },
 {
 "clip": "t30",
-"at": 184.93,
-"len": 5.89,
+"at": 179.39,
+"len": 6.726,
 "off": 0.0
 },
 {
 "clip": "t31",
-"at": 190.82,
-"len": 4.24,
+"at": 186.116,
+"len": 4.376,
 "off": 0.0
 },
 {
 "clip": "t32",
-"at": 195.06,
-"len": 8.05,
+"at": 190.492,
+"len": 7.03,
 "off": 0.0
 },
 {
 "clip": "t33",
-"at": 203.11,
-"len": 10.69,
+"at": 197.522,
+"len": 10.134,
 "off": 0.0
 },
 {
 "clip": "t34",
-"at": 213.8,
-"len": 13.0,
+"at": 207.656,
+"len": 14.492,
 "off": 0.0
 },
 {
 "clip": "t35",
-"at": 226.8,
-"len": 2.85,
+"at": 222.148,
+"len": 3.07,
 "off": 0.0
 },
 {
 "clip": "t36",
-"at": 229.65,
-"len": 6.17,
+"at": 225.218,
+"len": 6.866,
 "off": 0.0
 },
 {
 "clip": "t37",
-"at": 235.82,
-"len": 3.25,
+"at": 232.084,
+"len": 3.262,
 "off": 0.0
 },
 {
 "clip": "t38",
-"at": 239.07,
-"len": 10.57,
+"at": 235.346,
+"len": 9.122,
 "off": 0.0
 },
 {
 "clip": "t39",
-"at": 249.64,
-"len": 2.52,
+"at": 244.468,
+"len": 2.164,
 "off": 0.0
 },
 {
 "graphic": "stamps",
-"at": 252.16,
+"at": 246.632,
 "len": 7.5
 },
 {
 "clip": "t39",
-"at": 259.66,
-"len": 3.99,
-"off": 2.52
+"at": 254.132,
+"len": 4.218,
+"off": 2.164
 },
 {
 "card": "cc-cream",
 "style": "cream",
 "text": "12 stamps./2 already filled.",
-"at": 263.65,
-"len": 2.45
+"at": 258.35,
+"len": 3.31
 },
 {
 "graphic": "stamps2",
-"at": 266.1,
+"at": 261.66,
 "len": 5.5
 },
 {
 "clip": "t41",
-"at": 271.6,
-"len": 3.07,
+"at": 267.16,
+"len": 2.854,
 "off": 0.0
 },
 {
 "clip": "t42",
-"at": 274.67,
-"len": 9.29,
+"at": 270.014,
+"len": 9.302,
 "off": 0.0
 },
 {
 "card": "part-3",
 "title": "the privilege",
-"at": 283.96,
+"at": 279.316,
 "len": 1.9
 },
 {
 "clip": "t42",
-"at": 285.86,
+"at": 281.216,
 "len": 0.25,
-"off": 9.29
+"off": 9.302
 },
 {
 "clip": "t43",
-"at": 286.11,
-"len": 6.5,
+"at": 281.466,
+"len": 5.972,
 "off": 0.0
 },
 {
 "clip": "t44",
-"at": 292.61,
-"len": 15.45,
+"at": 287.438,
+"len": 17.274,
 "off": 0.0
 },
 {
 "clip": "t45",
-"at": 308.06,
-"len": 8.45,
+"at": 304.712,
+"len": 6.67,
 "off": 0.0
 },
 {
 "clip": "t46",
-"at": 316.51,
-"len": 8.85,
+"at": 311.382,
+"len": 7.582,
 "off": 0.0
 },
 {
 "clip": "t47",
-"at": 325.36,
-"len": 16.93,
+"at": 318.964,
+"len": 17.318,
 "off": 0.0
 },
 {
 "clip": "t48",
-"at": 342.29,
-"len": 4.57,
+"at": 336.282,
+"len": 5.69,
 "off": 0.0
 },
 {
 "clip": "t49",
-"at": 346.86,
-"len": 7.25,
+"at": 341.972,
+"len": 6.886,
 "off": 0.0
 },
 {
 "clip": "t50",
-"at": 354.11,
-"len": 10.24,
+"at": 348.858,
+"len": 9.2,
 "off": 0.0
 },
 {
 "clip": "t51",
-"at": 364.35,
-"len": 4.85,
+"at": 358.058,
+"len": 4.51,
 "off": 0.0
 },
 {
 "clip": "t52",
-"at": 369.2,
-"len": 3.65,
+"at": 362.568,
+"len": 4.318,
 "off": 0.0
 },
 {
 "card": "cc-white",
 "style": "white",
 "text": "one must imagine/sisyphus happy.",
-"at": 372.85,
-"len": 14.5
+"at": 366.886,
+"len": 13.244
 },
 {
 "clip": "t54",
-"at": 387.35,
-"len": 15.54,
+"at": 380.13,
+"len": 14.5,
 "off": 0.0
 },
 {
 "clip": "t55",
-"at": 402.89,
-"len": 8.82,
+"at": 394.63,
+"len": 8.072,
 "off": 0.0
 },
 {
 "card": "part-4",
 "title": "how to love the chase",
-"at": 411.71,
+"at": 402.702,
 "len": 1.9
 },
 {
 "clip": "t55",
-"at": 413.61,
+"at": 404.602,
 "len": 0.25,
-"off": 8.82
+"off": 8.072
 },
 {
 "clip": "t56",
-"at": 413.86,
-"len": 5.37,
+"at": 404.852,
+"len": 5.954,
 "off": 0.0
 },
 {
 "card": "step-move1",
 "head": "move 1,",
 "sub": "count the stamps",
-"at": 419.23,
+"at": 410.806,
 "len": 1.8
 },
 {
 "clip": "t57",
-"at": 421.03,
-"len": 11.32,
+"at": 412.606,
+"len": 14.472,
 "off": 0.0
 },
 {
 "clip": "t58",
-"at": 432.35,
-"len": 4.45,
+"at": 427.078,
+"len": 4.462,
 "off": 0.0
 },
 {
 "card": "step-move2",
 "head": "move 2,",
 "sub": "win the day",
-"at": 436.8,
+"at": 431.54,
 "len": 1.8
 },
 {
 "clip": "t59",
-"at": 438.6,
-"len": 20.88,
+"at": 433.34,
+"len": 20.94,
 "off": 0.0
 },
 {
 "clip": "t60",
-"at": 459.48,
-"len": 4.05,
+"at": 454.28,
+"len": 3.142,
 "off": 0.0
 },
 {
 "card": "step-move3",
 "head": "move 3,",
 "sub": "find the next mountain early",
-"at": 463.53,
+"at": 457.422,
 "len": 1.8
 },
 {
 "clip": "t61",
-"at": 465.33,
-"len": 9.08,
+"at": 459.222,
+"len": 10.384,
 "off": 0.0
 },
 {
 "clip": "t62",
-"at": 474.41,
-"len": 8.29,
+"at": 469.606,
+"len": 8.694,
 "off": 0.0
 },
 {
 "card": "step-move4",
 "head": "move 4,",
 "sub": "remember who'd trade places",
-"at": 482.7,
+"at": 478.3,
 "len": 1.8
 },
 {
 "clip": "t63",
-"at": 484.5,
-"len": 6.56,
+"at": 480.1,
+"len": 7.932,
 "off": 0.0
 },
 {
 "clip": "t64",
-"at": 491.06,
-"len": 5.89,
+"at": 488.032,
+"len": 7.662,
 "off": 0.0
 },
 {
 "clip": "t65",
-"at": 496.95,
-"len": 15.21,
+"at": 495.694,
+"len": 14.218,
 "off": 0.0
 },
 {
 "clip": "t66",
-"at": 512.16,
-"len": 12.22,
+"at": 509.912,
+"len": 10.92,
 "off": 0.0
 },
 {
 "clip": "t67",
-"at": 524.38,
-"len": 4.52,
+"at": 520.832,
+"len": 4.132,
 "off": 0.0
 },
 {
 "clip": "t68",
-"at": 528.9,
-"len": 6.41,
+"at": 524.964,
+"len": 7.474,
 "off": 0.0
 },
 {
 "clip": "t69",
-"at": 535.31,
-"len": 4.05,
+"at": 532.438,
+"len": 3.646,
 "off": 0.0
 },
 {
 "clip": "t70",
-"at": 539.36,
-"len": 6.17,
+"at": 536.084,
+"len": 6.074,
 "off": 0.0
 },
 {
 "clip": "t71",
-"at": 545.53,
-"len": 4.85,
+"at": 542.158,
+"len": 3.862,
 "off": 0.0
 },
 {
 "clip": "t72",
-"at": 550.38,
-"len": 4.05,
+"at": 546.02,
+"len": 3.646,
 "off": 0.0
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "keep/chasing.",
-"at": 554.43,
-"len": 5.65
+"at": 549.666,
+"len": 5.47
 }
 ],
 "uses": {
 "t00": [
 0.0,
-4.15
+3.858
 ],
 "t01": [
 0.0,
-3.44
+3.872
 ],
 "t02": [
 0.0,
-5.84
+5.096
 ],
 "t03": [
 0.0,
-3.65
+3.67
 ],
 "t04": [
 0.0,
-8.57
+8.114
 ],
 "t05": [
 0.0,
-2.85
+2.926
 ],
 "t06": [
 0.0,
-6.1
+5.996
 ],
 "t08": [
 0.0,
-6.45
+6.046
 ],
 "t09": [
 0.0,
-14.1
+11.68
 ],
 "t10": [
 0.0,
-6.85
+7.15
 ],
 "t11": [
 0.0,
-1.72
+1.804
 ],
 "t12": [
 0.0,
-6.57
+7.154
 ],
 "t13": [
 0.0,
-4.05
+4.438
 ],
 "t14": [
 0.0,
-2.05
+2.398
 ],
 "t15": [
 0.0,
-5.56
+6.66
 ],
 "t16": [
 0.0,
-9.25
+6.622
 ],
 "t17": [
 0.0,
-4.97
+4.85
 ],
 "t18": [
 0.0,
-6.97
+7.37
 ],
 "t19": [
 0.0,
-10.97
+9.818
 ],
 "t20": [
 0.0,
-4.57
+4.418
 ],
 "t21": [
 0.0,
-9.49
+10.686
 ],
 "t23": [
 0.0,
-9.49
+8.91
 ],
 "t24": [
 0.0,
-6.57
+5.642
 ],
 "t25": [
 0.0,
-3.32
+2.716
 ],
 "t26": [
 0.0,
-10.5
+9.76
 ],
 "t27": [
 0.0,
-6.45
+4.678
 ],
 "t28": [
 0.0,
-4.05
+3.958
 ],
 "t29": [
 0.0,
-7.21
+9.922
 ],
 "t30": [
 0.0,
-5.89
+6.726
 ],
 "t31": [
 0.0,
-4.24
+4.376
 ],
 "t32": [
 0.0,
-8.05
+7.03
 ],
 "t33": [
 0.0,
-10.69
+10.134
 ],
 "t34": [
 0.0,
-13.0
+14.492
 ],
 "t35": [
 0.0,
-2.85
+3.07
 ],
 "t36": [
 0.0,
-6.17
+6.866
 ],
 "t37": [
 0.0,
-3.25
+3.262
 ],
 "t38": [
 0.0,
-10.57
+9.122
 ],
 "t39": [
 0.0,
-6.51
+6.382
 ],
 "t41": [
 0.0,
-3.07
+2.854
 ],
 "t42": [
 0.0,
-9.54
+9.552
 ],
 "t43": [
 0.0,
-6.5
+5.972
 ],
 "t44": [
 0.0,
-15.45
+17.274
 ],
 "t45": [
 0.0,
-8.45
+6.67
 ],
 "t46": [
 0.0,
-8.85
+7.582
 ],
 "t47": [
 0.0,
-16.93
+17.318
 ],
 "t48": [
 0.0,
-4.57
+5.69
 ],
 "t49": [
 0.0,
-7.25
+6.886
 ],
 "t50": [
 0.0,
-10.24
+9.2
 ],
 "t51": [
 0.0,
-4.85
+4.51
 ],
 "t52": [
 0.0,
-3.65
+4.318
 ],
 "t54": [
 0.0,
-15.54
+14.5
 ],
 "t55": [
 0.0,
-9.07
+8.322
 ],
 "t56": [
 0.0,
-5.37
+5.954
 ],
 "t57": [
 0.0,
-11.32
+14.472
 ],
 "t58": [
 0.0,
-4.45
+4.462
 ],
 "t59": [
 0.0,
-20.88
+20.94
 ],
 "t60": [
 0.0,
-4.05
+3.142
 ],
 "t61": [
 0.0,
-9.08
+10.384
 ],
 "t62": [
 0.0,
-8.29
+8.694
 ],
 "t63": [
 0.0,
-6.56
+7.932
 ],
 "t64": [
 0.0,
-5.89
+7.662
 ],
 "t65": [
 0.0,
-15.21
+14.218
 ],
 "t66": [
 0.0,
-12.22
+10.92
 ],
 "t67": [
 0.0,
-4.52
+4.132
 ],
 "t68": [
 0.0,
-6.41
+7.474
 ],
 "t69": [
 0.0,
-4.05
+3.646
 ],
 "t70": [
 0.0,
-6.17
+6.074
 ],
 "t71": [
 0.0,
-4.85
+3.862
 ],
 "t72": [
 0.0,
-4.05
+3.646
 ]
 },
 "slow": {},
@@ -2696,32 +2696,32 @@
 {
 "name": "inspired",
 "at": 0.0,
-"end": 59.22
+"end": 54.964
 },
 {
 "name": "ascending-the-vale",
-"at": 57.22,
-"end": 166.07
+"at": 52.964,
+"end": 159.682
 },
 {
 "name": "sincerely",
-"at": 164.07,
-"end": 284.96
+"at": 157.682,
+"end": 280.316
 },
 {
 "name": "eternal-hope",
-"at": 282.96,
-"end": 412.71
+"at": 278.316,
+"end": 403.702
 },
 {
 "name": "clean-soul",
-"at": 410.71,
-"end": 513.16
+"at": 401.702,
+"end": 510.912
 },
 {
 "name": "lasting-hope",
-"at": 511.16,
-"end": 560.08
+"at": 508.912,
+"end": 555.136
 }
 ]
 }

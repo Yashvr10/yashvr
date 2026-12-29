@@ -1,0 +1,47 @@
+[
+{
+"word": "The",
+"start": 0.587,
+"end": 0.707
+},
+{
+"word": "writer",
+"start": 0.707,
+"end": 1.128
+},
+{
+"word": "Albert",
+"start": 1.128,
+"end": 1.409
+},
+{
+"word": "Camus",
+"start": 1.409,
+"end": 1.89
+},
+{
+"word": "told",
+"start": 1.89,
+"end": 2.15
+},
+{
+"word": "the",
+"start": 2.15,
+"end": 2.291
+},
+{
+"word": "story",
+"start": 2.291,
+"end": 2.651
+},
+{
+"word": "of",
+"start": 2.651,
+"end": 2.772
+},
+{
+"word": "Sisyphus.",
+"start": 2.772,
+"end": 3.273
+}
+]

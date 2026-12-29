@@ -1,0 +1,42 @@
+[
+{
+"word": "A",
+"start": 0.098,
+"end": 0.179
+},
+{
+"word": "good",
+"start": 0.179,
+"end": 0.361
+},
+{
+"word": "day,",
+"start": 0.361,
+"end": 0.623
+},
+{
+"word": "repeated,",
+"start": 0.623,
+"end": 1.349
+},
+{
+"word": "is",
+"start": 1.349,
+"end": 1.47
+},
+{
+"word": "a",
+"start": 1.47,
+"end": 1.531
+},
+{
+"word": "good",
+"start": 1.531,
+"end": 1.753
+},
+{
+"word": "year.",
+"start": 1.753,
+"end": 1.914
+}
+]

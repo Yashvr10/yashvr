@@ -1,0 +1,57 @@
+[
+{
+"word": "A",
+"start": 0.084,
+"end": 0.165
+},
+{
+"word": "Harvard",
+"start": 0.165,
+"end": 0.547
+},
+{
+"word": "lecturer",
+"start": 0.547,
+"end": 0.969
+},
+{
+"word": "named",
+"start": 0.969,
+"end": 1.21
+},
+{
+"word": "Tal",
+"start": 1.21,
+"end": 1.532
+},
+{
+"word": "Ben-Shahar",
+"start": 1.532,
+"end": 2.517
+},
+{
+"word": "has",
+"start": 2.517,
+"end": 2.738
+},
+{
+"word": "a",
+"start": 2.738,
+"end": 2.839
+},
+{
+"word": "name",
+"start": 2.839,
+"end": 3.12
+},
+{
+"word": "for",
+"start": 3.12,
+"end": 3.261
+},
+{
+"word": "this.",
+"start": 3.261,
+"end": 3.442
+}
+]
