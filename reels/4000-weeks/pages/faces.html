@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
+import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+document.body.style.background='#000';
+// file, eye centre x y, face width, natural size: every face lands on the same eyes
+const F=[['tongue',735,320,440,1200,1154],['headphones',540,240,205,1079,602],['selfie',752,208,185,1200,675],['f/gordon',822,453,300,1624,1080],['cat',450,158,150,736,414],['f/bale1',808,192,200,1280,720],['f/bale2',808,125,430,1280,720],['ego',560,192,105,1199,675]];
+const band=el('abs','','left:0;width:1080px;overflow:hidden;background:#000');
+const S=520,Y=960;const es=F.map(([n,x,y,w,W,H])=>{const s=S/w;return img(`../assets/${n}.jpg`,`left:${540-x*s}px;width:${W*s}px;height:${H*s}px`,band)});
+const tx=el('c','excuses','top:905px;font-size:236px;mix-blend-mode:difference');
+window.film={duration:1.2,ready:loaded(),frame(t){
+ const n=Math.min(7,Math.floor(t*30/4+1e-3)),h=620+ (1-out(p(t,0,.5)))*900,top=Y-h/2;
+ band.style.top=top+'px';band.style.height=h+'px';
+ es.forEach((e,i)=>{const [,,y,w]=F[i];e.style.opacity=i==n?1:0;e.style.top=(Y-60-y*S/w-top)+'px';e.style.filter='contrast(1.15) saturate(1.1)'});
+ tx.style.opacity=p(t,.05,.2);
+}};
+</script></body>

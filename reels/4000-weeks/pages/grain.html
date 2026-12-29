@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
+import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+const c=document.createElement('canvas');c.width=540;c.height=960;c.style.cssText='position:absolute;inset:0;width:1080px;height:1920px;opacity:.11';document.body.append(c);
+const g=c.getContext('2d'),d=g.createImageData(540,960);
+window.film={duration:60,frame(t){let s=(Math.floor(t*15+1e-3)+1)*2654435761>>>0||1;const a=new Uint32Array(d.data.buffer);for(let i=0;i<a.length;i++){s^=s<<13;s>>>=0;s^=s>>>17;s^=s<<5;s>>>=0;const v=s&255;a[i]=(255<<24)|(v<<16)|(v<<8)|v}g.putImageData(d,0,0)}};
+</script></body>

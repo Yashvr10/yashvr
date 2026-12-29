@@ -1,0 +1,7 @@
+@font-face{font-family:IT;src:url(../fonts/InterTight-700.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:IT,sans-serif;font-weight:700;letter-spacing:-.045em;color:#fff}
+.abs{position:absolute}
+.c{position:absolute;left:0;width:1080px;text-align:center;white-space:nowrap;line-height:1}
+.paper{position:absolute;inset:0;background:radial-gradient(ellipse 62% 52% at 50% 50%,#d9dfde 0%,#dde3e2 55%,#f7f9f8 100%)}
+.ink{color:#2b1438}

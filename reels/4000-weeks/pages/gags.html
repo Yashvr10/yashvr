@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
+import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+el('paper');const D=dust();
+el('c ink','Most go to','top:430px;font-size:104px');
+const W=[['posing',0],['talking',.9],['comfort',1.8]];
+const ws=words(W,'top:1370px;font-size:170px','c ink');
+const cards=[['selfie',0,-4,'56% 50%',760,760],['talk',.9,3,'50% 50%',900,600],['cat',1.8,-2,'62% 50%',860,680]].map(([n,a,r,op,w,h])=>{
+ const c=el('abs','',`left:${540-w/2}px;top:${960-h/2}px;width:${w}px;height:${h}px;overflow:hidden;border:14px solid #fff;box-shadow:0 30px 60px rgba(43,20,56,.35)`);
+ const i=img(`../assets/${n}.jpg`,`inset:0;width:100%;height:100%;object-fit:cover;object-position:${op}`,c);
+ const red=el('abs','','inset:0;background:#e6123c;mix-blend-mode:screen',c);
+ return {c,i,red,a,r}});
+window.film={duration:3,ready:loaded(),frame(t){D(t);ws(t);cards.forEach(({c,i,red,a,r},n)=>{
+ const k=back(p(t,a,a+.2)),push=1+.05*p(t,a,a+1.2);
+ c.style.opacity=t>=a?1:0;c.style.transform=`rotate(${r+(1-k)*9}deg) scale(${(.72+.28*k)*push})`;
+ const hot=t-a<.13;red.style.opacity=hot?1:0;i.style.filter=hot?'grayscale(1) contrast(1.6)':'saturate(.9) contrast(1.05)';
+})}};
+</script></body>

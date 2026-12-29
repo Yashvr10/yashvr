@@ -1,0 +1,4 @@
+# third-party footage and renders: keep local, the repo is public
+assets/
+*.mp4
+.openfilm/

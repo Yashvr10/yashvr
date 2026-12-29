@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
+import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+const h=1440,m='linear-gradient(transparent,#000 14%,#000 86%,transparent)';
+const G=el('abs','','inset:0;transform-origin:49% 72%');
+// the poster's own top and bottom edges, stretched to fill the taller frame
+const E=(h,css,im)=>{const d=el('abs','',`left:-100px;width:1280px;height:${h}px;overflow:hidden;filter:blur(34px);${css}`,G);img('../assets/sleep.jpg',`left:0;width:1280px;height:${h/.05}px;${im}`,d)};
+E((1920-h)/2+270,'top:-90px','top:0');E((1920-h)/2+270,'bottom:-90px','bottom:0');
+const e=img('../assets/sleep.jpg',`left:0;top:${(1920-h)/2}px;width:1080px;height:${h}px;-webkit-mask-image:${m};mask-image:${m}`,G);
+window.film={duration:2,ready:loaded(),frame(t){const x=p(t,0,2);G.style.transform=`scale(${1.02+.05*x+1.5*Math.pow(p(t,1.3,2),4)})`}};
+</script></body>
