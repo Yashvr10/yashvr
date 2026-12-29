@@ -68,13 +68,25 @@ for pat, word, kind, txt, ln in CC:
     items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
-CLIPS = {}                                                   # scene -> clips in order (the owner's reels, Mixkit stock mNNNNN)
+CLIPS = {                                                    # scene -> clips in order (the owner's reels sNN/pNN, Mixkit stock mNNNNN)
+ "n01": ["s01"], "n02": ["s02"], "n03": ["s03"], "n04": ["s04"], "n05": ["s05"], "n06": ["s06"], "n07": ["s07"], "n09": ["s09"],
+ "n10": ["p16"], "n11": ["m45229", "m44926"], "n13": ["m45033"], "n14": ["m9585"], "n15": ["p27"], "n17": ["p13"],
+ "n18": ["m10134"], "n19": ["m23318"], "n20": ["p07"], "n21": ["p05"], "n24": ["p10"], "n26": ["m24683"],
+ "n27": ["m44861", "m39699"], "n28": ["p11"], "n29": ["p12"], "n30": ["p02"], "n31": ["p04"], "n32": ["m30601"],
+ "n33": ["p15"], "n34": ["p23"], "n35": ["m13168", "m32454"], "n36": ["m11466"], "n37": ["m4350"], "n38": ["m3574"],
+ "n39": ["m3575", "m3577"], "n40": ["m222"], "n42": ["m219"], "n43": ["m17412", "m2848"], "n44": ["m1622"],
+ "n45": ["p18"], "n46": ["p25"], "n47": ["p17"], "n48": ["p14"], "n49": ["m29308"], "n50": ["p06"], "n51": ["m1062"],
+ "n52": ["m34860"], "n53": ["m4281"], "n55": ["m16119", "m36996"], "n56": ["m26923", "m4303"], "n57": ["p03"],
+ "n58": ["p24"], "n59": ["m12987"], "n60": ["m4806", "m48972", "m45564", "m23450"], "n61": ["m17413"], "n62": ["m10330"],
+ "n63": ["p01"], "n64": ["m49020", "m48202"], "n65": ["m29961"], "n66": ["m32799", "m609"], "n67": ["m717"],
+ "n68": ["m33210"], "n69": ["m31410", "m24055"], "n70": ["p29"], "n72": ["p28"], "n73": ["m40765"],
+}
 ALT = {}                                                     # failed reels -> stock
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
 CARD_ONLY = {"n08", "n23", "n41", "n54", "n74"}                            # colour cards fill these scenes
 
-MERGE = {}                                                   # scenes that share one reel
+MERGE = {"n12": 1, "n16": 1, "n22": 1, "n25": 1, "n71": 1}                                                   # scenes that share one reel
 GROUPS = []
 for sc in SC:
     if sc in MERGE: GROUPS[-1][0].append(sc); continue

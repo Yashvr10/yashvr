@@ -13,6 +13,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "p01": ("1700:956:108:0", None),     # caption "POV: The homies" at the bottom
+ "p06": ("1760:990:0:0", None),       # MOVIESUITS watermark, bottom right
+ "p23": ("1100:619:0:0", None),       # anima kids logo, bottom right
+ "p03": (None, [(0.0, 13.0)]),        # a beer scene after 13 s (no drinking on screen)
+ "p05": (None, [(0.0, 52.0)]),        # end logo
+ "p09": (None, [(0.0, 15.0)]),        # end logo
 }                    # clip -> (crop "w:h:x:y", or TOP for the 16:9 crop from the top, or None for the centred one; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
