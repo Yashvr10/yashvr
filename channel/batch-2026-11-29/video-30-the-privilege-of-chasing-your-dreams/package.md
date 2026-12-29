@@ -33,3 +33,4 @@ the privilege of chasing your dreams, chasing your dreams, arrival fallacy, the 
 ## Status
 - 29 Dec: script APPROVED; sent to OpenFilm (new folder openfilm-films/chase/). Waiting on the owner's clips.
 - 29 Dec: DELIVERED by OpenFilm (9:15). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/chase/video/the-privilege-of-chasing-your-dreams-720p.mp4 . Thumbnail options 1-4 sent. Upload waits for the owner's go-ahead (Metricool limit last time).
+- 29 Dec: owner asked for the video + copy for a manual upload; sent (720p + title/description/tags file).
