@@ -1,10 +1,10 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
-import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+import {B,at,cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
 const g='text-shadow:0 0 46px rgba(255,255,255,.55);';
 const a=el('c','You get','top:1090px;font-size:84px;'+g), n=el('c','','top:1180px;font-size:290px;font-variant-numeric:tabular-nums;letter-spacing:-.06em;'+g), w=el('c','weeks','top:1470px;font-size:84px;'+g);
-window.film={duration:2.6,ready:loaded(),frame(t){
- n.textContent=Math.round(4000*out(p(t,-.12,1.15))).toLocaleString('en-US');
- const k=1+.05*Math.exp(-Math.max(0,t-1.15)*12)*(t>=1.15?1:0);n.style.transform=`scale(${k})`;
- rise(w,t,1.15);
+window.film={duration:6*B,ready:loaded(),frame(t){
+ n.textContent=Math.round(4000*out(p(t,-.12,at(3)))).toLocaleString('en-US');
+ const k=1+.05*Math.exp(-Math.max(0,t-at(3))*12)*(t>=at(3)?1:0);n.style.transform=`scale(${k})`;
+ rise(w,t,at(3));
 }};
 </script></body>

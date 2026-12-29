@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
-import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+import {B,at,cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
 el('paper');const D=dust();
 const a=el('c ink','4,000 weeks.','top:760px;font-size:150px'),b=el('c ink','Make this one count.','top:950px;font-size:104px');
 const s=el('abs','','left:0;top:1070px;width:1080px;height:120px');s.innerHTML='<svg width="1080" height="120" fill="none" stroke="#4a2166" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M180 58C380 30 640 26 896 38 700 44 470 56 330 84 500 70 640 68 760 74"/></svg>';const P=s.querySelector('path');P.style.strokeDasharray='1 2';
-window.film={duration:2.8,ready:loaded(),frame(t){D(t);rise(a,t,.05);rise(b,t,.6);const k=inOut(p(t,1.05,1.65));P.style.strokeDashoffset=1-k;P.style.opacity=k>0?1:0}};
+window.film={duration:6*B,ready:loaded(),frame(t){D(t);rise(a,t,at(1),.12);rise(b,t,at(2));const k=inOut(p(t,at(3),at(4)));P.style.strokeDashoffset=1-k;P.style.opacity=k>0?1:0}};
 </script></body>

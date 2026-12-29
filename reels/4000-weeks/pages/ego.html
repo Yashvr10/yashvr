@@ -1,7 +1,8 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
-import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+import {B,at,cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
 document.body.style.background='#000';
 const G=el('abs','','inset:0;transform-origin:50% 32%');const i=img('../assets/ego.jpg','left:-714px;top:180px;width:2496px;height:1405px;-webkit-mask-image:linear-gradient(#000 70%,transparent 98%);mask-image:linear-gradient(#000 70%,transparent 98%)',G);
 const s=el('abs','','left:30px;top:486px;width:1020px;height:34px;background:#fff;transform-origin:0 50%',G);
-window.film={duration:1.4,ready:loaded(),frame(t){G.style.transform=`scale(${1+.35*(1-out(p(t,0,.25)))+.04*t})`;s.style.transform=`rotate(-3deg) scaleX(${inOut(p(t,.6,.85))})`}};
+const f=el('abs','','inset:0;background:#fff');
+window.film={duration:4*B,ready:loaded(),frame(t){const q=t%B,j=9*Math.exp(-q*14)*(t<at(3)?1:.5);f.style.opacity=t<.02?.9:t<.05?.45:0;G.style.transform=`translate(${j*Math.sin(t*140)}px,${j*Math.cos(t*117)}px) scale(${1+.35*(1-out(p(t,0,.25)))+.03*t+.045*Math.exp(-q*9)})`;s.style.transform=`rotate(-3deg) scaleX(${inOut(p(t,at(2)-.06,at(2)+.12))})`}};
 </script></body>

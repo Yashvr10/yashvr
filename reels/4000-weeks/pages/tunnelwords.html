@@ -1,5 +1,5 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
-import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
-const e=['all','the','way','in.'].map((x,i)=>[el('c',x,'top:470px;font-size:210px;text-shadow:0 0 60px rgba(255,190,120,.55)'),i*.36+.05]);
-window.film={duration:2.1,ready:loaded(),frame(t){e.forEach(([x,a],i)=>{const b=e[i+1]?.[1]??9;x.style.opacity=0;if(t>=a&&t<b){rise(x,t,a,.12)}})}};
+import {B,at,cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+const e=['all','the','way','in.'].map((x,i)=>[el('c',x,'top:470px;font-size:230px;text-shadow:0 0 60px rgba(255,190,120,.55)'),at(i)]);
+window.film={duration:4*B,ready:loaded(),frame(t){e.forEach(([x,a],i)=>{const b=e[i+1]?.[1]??9;x.style.opacity=0;if(t>=a&&t<b){rise(x,t,a,.12)}})}};
 </script></body>

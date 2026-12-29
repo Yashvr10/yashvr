@@ -1,5 +1,5 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="kit.css"><body><script type="module">
-import {cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
+import {B,at,cl,p,out,inOut,back,rnd,el,img,loaded,rise,words,dust} from './kit.js';
 // file, crop centre x, crop height, crop top, cut-off between figure and ground
 const F=[['f/walk1',255,560,60],['headphones',540,560,30],['ego',590,560,110],['f/tunnel1',930,1000,20],['f/hood',640,660,0],['mytime',362,480,310],['f/bale1',850,600,40],['comfort',200,400,330],['f/bike2',900,900,60],['f/walk2',240,560,60],['selfie',860,660,10],['f/tunnel2',940,1000,20]];
 const c=document.createElement('canvas');c.width=1080;c.height=1920;c.style.cssText='position:absolute;inset:0';document.body.append(c);const g=c.getContext('2d');
@@ -11,6 +11,6 @@ async function prep(){await loaded();plates=[];for(const [n,x,h,y] of F){const i
  hist.sort((m,n)=>m-n);const lo=hist[hist.length*.3|0],hi=Math.max(lo+18,hist[hist.length*.68|0]);
  for(let i=0;i<l.length;i++){const X=i%W,Y=i/W|0;const dot=(Math.sin((X+Y)*.9)+Math.sin((X-Y)*.9))*.13;let k=(l[i]-lo)/(hi-lo)+dot;k=cl((k-.5)*2.2+.5);a[i*4]=14+k*110;a[i*4+1]=14+k*180;a[i*4+2]=22+k*143;a[i*4+3]=255}
  q.putImageData(d,0,0);plates.push(o)}}
-const w=words([['You',0],['were',.24],['built',.46],['for',.74],['more',.92]],'top:890px;font-size:150px;text-shadow:0 0 30px rgba(10,20,20,.8)');
-window.film={duration:1.6,ready:prep(),frame(t){const n=Math.min(11,Math.floor(t*30/4+1e-3));g.imageSmoothingEnabled=true;g.drawImage(plates[n],0,0,1080,1920);w(t)}};
+const w=words([['You',0],['were',at(1)],['built',at(2)],['for',at(2.5)],['more',at(3)]],'top:890px;font-size:150px;text-shadow:0 0 30px rgba(10,20,20,.8)');
+window.film={duration:4*B,ready:prep(),frame(t){const n=(k=>Math.min(11,k<2?Math.floor(k*2):Math.floor(4+(k-2)*4)))((t+.012)/B);g.imageSmoothingEnabled=true;g.drawImage(plates[n],0,0,1080,1920);w(t)}};
 </script></body>

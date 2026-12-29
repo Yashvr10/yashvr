@@ -1,3 +1,5 @@
+// one beat of the music, 132 bpm (a hair early, so a hit lands on the nearest frame)
+export const B=60/132, at=n=>n*B-.012;
 export const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 export const p=(t,a,b)=>cl((t-a)/(b-a));
 export const out=x=>1-Math.pow(1-x,4);
