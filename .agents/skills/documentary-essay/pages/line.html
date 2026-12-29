@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,U,cl,el,ready,ESSAY} from './kit.js';
+// A whole line written on letter by letter, its last letters still fading in, on red, on black or over a shot.
+// It is laid out finished and centered, so the words already there never move.
+const TEXT='which feels like wisdom',GROUND='#bf1020',SIZE=72;   // GROUND: '#bf1020', '#000' or 'transparent'
+const START=.05,PER_LETTER=.045,SOFT=3.5,X=.5,Y=.5,LENGTH=2;
+document.body.style.background=GROUND;
+const row=el('w','',`left:${X*W}px;top:${Y*H}px;font-size:${SIZE*U}px;transform:translate(-50%,-50%);white-space:pre`);
+const ls=[...TEXT].map(c=>{const s=document.createElement('span');s.textContent=c;row.append(s);return s});
+window.film={duration:LENGTH,ready:ready(ESSAY),frame(t){const h=(t-START)/PER_LETTER;ls.forEach((s,i)=>s.style.opacity=cl((h-i)/SOFT))}};
+</script>
+</body>

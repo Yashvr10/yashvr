@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,FR,el,img,ready} from './kit.js';
+// The cut-out flash: the next shot's subject lands on the end of this one as a white shape, flickers, the frame goes
+// white, and the next shot is there. Seven frames. Put its clip over the outgoing shot, starting 7.5 frames before the cut.
+// SRC: the next shot's first frame at the stage's size, everything but its subject transparent (PNG or WebP).
+const SRC='../assets/cutout.png';
+const e=img(SRC,`left:0;top:0;width:${W}px;height:${H}px;object-fit:cover`);
+const w=el('w','','inset:0;background:#fff');
+const LOOK=['brightness(0) invert(1)','none','brightness(3.2) contrast(1.6)','none','none'];
+window.film={duration:7*FR,ready:ready(),frame(t){const n=Math.floor(t/FR+.01);
+  w.style.opacity=n>=5?1:0;e.style.opacity=n<5?1:0;e.style.filter=LOOK[Math.min(n,4)]}};
+</script>
+</body>

@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,U,FR,p,out,el,ready,ESSAY} from './kit.js';
+// Words over a shot, each on its own spoken moment. x, y: the word's left and middle, in fractions of the stage.
+// size: 72 for the small words of a line, 96 for the one it is about. how: 'cut' (just there), 'rise', 'pop' (a year, a number).
+const WORDS=[{"text": "the", "at": 0.0, "x": 0.05, "y": 0.2, "size": 72}, {"text": "good", "at": 0.3, "x": 0.095, "y": 0.31, "size": 72}, {"text": "part", "at": 0.6, "x": 0.14, "y": 0.42000000000000004, "size": 72}, {"text": "is", "at": 0.8999999999999999, "x": 0.185, "y": 0.53, "size": 72}, {"text": "further", "at": 1.2, "x": 0.22999999999999998, "y": 0.64, "size": 72}, {"text": "out", "at": 1.5, "x": 0.27499999999999997, "y": 0.75, "size": 72}];
+const LENGTH=2.8;
+const es=WORDS.map(w=>el('w',w.text,`left:${w.x*W}px;top:${w.y*H}px;font-size:${w.size*U}px;color:${w.color||'#fff'}`));
+window.film={duration:LENGTH,ready:ready(ESSAY),frame(t){WORDS.forEach((w,i)=>{
+  const e=es[i],n=Math.floor((t-w.at)/FR+.01);let s=1,sy=1,y=0,o=n>=0?1:0,b=0;
+  if(w.how==='rise'){const k=out(p(t,w.at,.2));y=(1-k)*70*U;sy=.75+.25*k;o*=.45+.55*k}
+  if(w.how==='pop'){s=n<3?.36:n<4?.72:n<5?1.06:1;b=n===4?5*U:0}
+  e.style.opacity=o;e.style.filter=b?`blur(${b}px)`:'none';
+  e.style.transform=`translateY(-50%) translateY(${y}px) scale(${s},${s*sy})`;
+})}};
+</script>
+</body>

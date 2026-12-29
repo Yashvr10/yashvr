@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "requires": [
+    "film"
+  ],
+  "title": {
+    "en": "Documentary Essay"
+  },
+  "summary": {
+    "en": "Stacked white words, red cards, rough chapter titles, cut-out flashes, old TVs and quiet piano, for a story told over clips."
+  },
+  "category": "picture",
+  "kind": "style",
+  "difficulty": 2,
+  "ease": 4,
+  "cost": "free",
+  "audience": {
+    "en": "People making video essays and biographies from clips and stills"
+  },
+  "details": {
+    "en": "When to use it: a story about a person or an idea, told over footage.\nHow to use it: give the agent your clips and say you want a documentary essay.\nWhat it brings: twelve ready pages, three fonts, six sound effects and two music beds."
+  }
+}

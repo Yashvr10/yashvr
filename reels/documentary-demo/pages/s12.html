@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,U,rnd,el} from './kit.js';
+// The frame of a home movie, over any shot: black sides, soft round corners, a sprocket hole, dust, a slight weave.
+const SIDE=W>H?.115:.03,LENGTH=600;
+const f=el('w','',`left:${SIDE*W}px;right:${SIDE*W}px;top:${-8*U}px;bottom:${-8*U}px;border-radius:${46*U}px;box-shadow:0 0 0 ${W}px #070504,inset 0 0 ${70*U}px rgba(30,12,0,.65),inset 0 0 ${7*U}px ${3*U}px rgba(200,90,30,.4);background:rgba(255,190,110,.07)`);
+const h=W>H?el('w','',`left:${.012*W}px;top:${.4*H}px;width:${.085*W}px;height:${.21*H}px;border-radius:${26*U}px;background:#000;box-shadow:0 0 0 ${2*U}px #6b2c10`):null;
+const d=[...Array(6)].map(()=>el('w','','border-radius:50%;background:#f4ead8'));
+window.film={duration:LENGTH,frame(t){const n=Math.floor(t*16+.01),m=`translate(${(rnd(n)-.5)*3*U}px,${(rnd(n+50)-.5)*7*U}px)`;f.style.transform=m;if(h)h.style.transform=m;
+  d.forEach((e,i)=>{const s=(2+rnd(n*3+i)*5)*U;e.style.left=rnd(n*7+i)*W+'px';e.style.top=rnd(n*5+i*3)*H+'px';e.style.width=s+'px';e.style.height=s*(1+rnd(n+i)*2)+'px';e.style.opacity=rnd(n*11+i)>.6?.75:0})}};
+</script>
+</body>

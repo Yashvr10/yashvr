@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,U,el} from './kit.js';
+// An old television in a dark room, for someone else's voice: archive footage plays through its screen, which is open.
+// Put this over the footage, and give the footage's clip the box printed in SKILL.md (it only has to cover the screen).
+const LENGTH=600,S=Math.min(W/1920,H/1080*1.0),k=W>H?S:W/1180,X=W/2,Y=H*.46;
+document.body.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute"><defs>
+<radialGradient id="room" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#33200f"/><stop offset=".5" stop-color="#150d07"/><stop offset="1" stop-color="#050302"/></radialGradient>
+<linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3420"/><stop offset=".12" stop-color="#22170e"/><stop offset="1" stop-color="#080503"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e4526"/><stop offset=".5" stop-color="#452914"/><stop offset="1" stop-color="#26150a"/></linearGradient>
+<filter id="grain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".004 .16" numOctaves="3"/><feColorMatrix values="0 0 0 0 .08  0 0 0 0 .03  0 0 0 0 0  0 0 0 1.6 -.55"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<radialGradient id="glass" cx=".5" cy=".5" r=".72"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+<filter id="b"><feGaussianBlur stdDeviation="14"/></filter>
+<mask id="open"><rect width="100%" height="100%" fill="#fff"/><path id="scr" transform="translate(${X} ${Y}) scale(${k})" d="M-430 -240Q-130 -262 170 -240Q196 -238 198 -212Q210 0 198 212Q196 238 170 240Q-130 262 -430 240Q-456 238 -458 212Q-470 0 -458 -212Q-456 -238 -430 -240Z" fill="#000"/></mask></defs>
+<g mask="url(#open)"><rect width="${W}" height="${H}" fill="url(#room)"/>
+<rect y="${Y+372*k}" width="${W}" height="${H}" fill="url(#table)"/>
+<g transform="translate(${X} ${Y}) scale(${k})"><ellipse cy="386" rx="560" ry="26" fill="#000" opacity=".8" filter="url(#b)"/>
+<rect x="-470" y="340" width="70" height="42" fill="#0a0604"/><rect x="400" y="340" width="70" height="42" fill="#0a0604"/>
+<rect x="-530" y="-352" width="1060" height="702" rx="16" fill="url(#wood)"/><rect x="-530" y="-352" width="1060" height="702" rx="16" filter="url(#grain)" fill="#000"/>
+<rect x="-530" y="-352" width="1060" height="40" rx="14" fill="#8a8073"/><rect x="-530" y="-322" width="1060" height="10" fill="#1c1510"/>
+<rect x="-506" y="-290" width="752" height="600" rx="22" fill="#0b0806" stroke="#b08d58" stroke-width="4"/>
+<rect x="268" y="-290" width="238" height="600" rx="12" fill="#160e09" stroke="#b08d58" stroke-width="3"/>
+<circle cx="387" cy="-190" r="62" fill="#2a2019" stroke="#c4a573" stroke-width="5"/><rect x="380" y="-246" width="14" height="112" rx="6" fill="#b9a27c" transform="rotate(38 387 -190)"/>
+<circle cx="387" cy="-36" r="40" fill="#2a2019" stroke="#c4a573" stroke-width="4"/><rect x="382" y="-72" width="10" height="38" rx="4" fill="#b9a27c"/>
+${[...Array(13)].map((_,i)=>`<rect x="300" y="${56+i*17}" width="174" height="6" rx="3" fill="#000"/><rect x="300" y="${62+i*17}" width="174" height="2" fill="#5b4128"/>`).join('')}</g></g>
+<path transform="translate(${X} ${Y}) scale(${k})" d="M-430 -240Q-130 -262 170 -240Q196 -238 198 -212Q210 0 198 212Q196 238 170 240Q-130 262 -430 240Q-456 238 -458 212Q-470 0 -458 -212Q-456 -238 -430 -240Z" fill="url(#glass)" stroke="#000" stroke-width="10"/></svg>`;
+const s=el('w','',`inset:0;pointer-events:none`);
+window.film={duration:LENGTH,frame(t){const n=Math.floor(t*12+.01);s.style.background=`rgba(0,0,0,${.02+.03*((n*7)%5)/5})`}};
+</script>
+</body>

@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,FR,rnd,cl} from './kit.js';
+// A film roll running out: thirteen frames of leader, punch hole and orange burn, over the cut between two home-movie
+// shots. Center its clip on the cut: the picture is wholly covered from its 5th frame to its 11th.
+const c=document.createElement('canvas');c.width=W;c.height=H;document.body.append(c);const g=c.getContext('2d');
+const glow=(x,col,r,a)=>{const q=g.createRadialGradient(x*W,H*.5,0,x*W,H*.5,r*W);q.addColorStop(0,col);q.addColorStop(1,'rgba(255,120,20,0)');g.globalAlpha=a;g.fillStyle=q;g.fillRect(0,0,W,H);g.globalAlpha=1};
+const hole=(x,y,w,h,r)=>{g.fillStyle='#0b0302';g.strokeStyle='#f0801c';g.lineWidth=W*.003;g.beginPath();g.roundRect(x*W,y*H,w*W,h*H,r*W);g.fill();g.stroke()};
+window.film={duration:13*FR,frame(t){const n=Math.floor(t/FR+.01);g.clearRect(0,0,W,H);
+  if(n<4){g.fillStyle=`rgba(255,205,180,${[.12,.35,.62,.85][n]})`;g.fillRect(0,0,W,H);glow(0,'rgba(255,60,10,.95)',.35+.1*n,.9)}
+  else if(n<8){g.fillStyle='#fbdccb';g.fillRect(0,0,W,H);hole(.02,.4+.03*(n%2),.12,.28,.018);
+    if(n<5){g.fillStyle='#0b0302';g.beginPath();g.arc(W*.52,H*1.08,H*.42,0,7);g.fill()}else if(n<7)hole(.25,-.1,.55,1.2,.03);else{g.fillStyle='#2a0502';g.beginPath();g.arc(W*.52,-H*.12,H*.42,0,7);g.fill()}}
+  else if(n<11){g.fillStyle=['#c96a06','#fff0a8','#ffe68a'][n-8];g.fillRect(0,0,W,H);
+    for(let i=0;i<7;i++){const x=rnd(n*9+i)*W,w=(.03+rnd(n+i*5)*.12)*W,q=g.createLinearGradient(x,0,x+w,0);q.addColorStop(0,'rgba(150,50,0,0)');q.addColorStop(.5,n==8?'rgba(255,190,60,.6)':'rgba(190,80,0,.45)');q.addColorStop(1,'rgba(150,50,0,0)');g.fillStyle=q;g.fillRect(x,0,w,H)}}
+  else{const a=n==11?.75:.4;g.fillStyle=`rgba(255,150,60,${a*.7})`;g.fillRect(0,0,W,H);glow(n==11?.6:.25,'rgba(255,220,110,.95)',.6,a)}}};
+</script>
+</body>

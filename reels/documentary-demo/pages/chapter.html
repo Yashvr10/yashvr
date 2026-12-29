@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="kit.css">
+<body>
+<script type="module">
+import {W,H,U,el,ready,CHAPTER} from './kit.js';
+// A chapter: two very wide red lines with a rough, breathing ink edge, over a wide shot. No voice and no hit under it.
+const LINES=[{text:'CHAPTER 1',at:0},{text:'THE RISK',at:.45}],WIDTH=W>H?.8:.92,LENGTH=2.1;
+const I=W*WIDTH/1536;   // the ink goes by the title's own width
+document.body.insertAdjacentHTML('beforeend',`<svg width="0" height="0" style="position:absolute"><filter id="ink" x="-5%" y="-10%" width="110%" height="120%"></filter><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="${.045/I}" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="${6*I}" xChannelSelector="R" yChannelSelector="G"/></filter></svg>`);
+document.querySelector('#ink').innerHTML=`<feMorphology operator="dilate" radius="${3.4*I}"/><feGaussianBlur stdDeviation="${3.2*I}"/><feComponentTransfer><feFuncA type="linear" slope="9" intercept="-3.6"/></feComponentTransfer>`;
+const box=el('w','',`left:0;top:0;width:${W}px;height:${H}px;filter:url(#ink) url(#rough)`);
+const size=150*U,es=LINES.map((l,i)=>el('w',l.text,`left:50%;top:50%;font:800 ${size}px/1 Chapter;letter-spacing:-.045em;word-spacing:.12em;color:#d3101f`,box));
+const turb=document.querySelector('#rough feTurbulence');let k=1;
+window.film={duration:LENGTH,ready:ready(CHAPTER).then(()=>{k=WIDTH*W/Math.max(...es.map(e=>e.offsetWidth))}),frame(t){
+  turb.setAttribute('seed',1+Math.floor(t*8+.01)%5);
+  es.forEach((e,i)=>{e.style.opacity=t>=LINES[i].at-.001?1:0;e.style.transform=`translate(-50%,-50%) translateY(${(i-(LINES.length-1)/2)*size*k*1.05}px) scale(${k})`})}};
+</script>
+</body>
