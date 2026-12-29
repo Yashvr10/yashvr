@@ -1,0 +1,1518 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "intro",
+   "len": 0.0
+  },
+  {
+   "id": "c1fd43dd32d",
+   "text": "You think the chase is the pain.",
+   "scene": "n01",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c30a4b54756",
+   "text": "The early mornings.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc0a75fd5d3",
+   "text": "The late nights.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ca2841baf86",
+   "text": "The money you don't have yet.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ccf9e03c41c",
+   "text": "The people who don't get it.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cc54b3a89b3",
+   "text": "The years where nothing seems to move.",
+   "scene": "n04",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c315c703abb",
+   "text": "You tell yourself it's the price.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c39ac9586f0",
+   "text": "Something to survive, so you can finally get to the good part.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c81a05e707e",
+   "text": "The day you make it.",
+   "scene": "n06",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8056284df2",
+   "text": "Here's the twist.",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "caeaedb5cc7",
+   "text": "What if that day isn't the good part?",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cc3372aed3a",
+   "text": "What if the chase is the prize?",
+   "scene": "n08",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ce51ff6c8e1",
+   "text": "And you're living the best part of your story right now, without even noticing?",
+   "scene": "n09",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cedf3d6768c",
+   "text": "So in this video: the lie about arriving, why the chase hurts so much, why it's actually a privilege, and four ways to fall in love with it before the year ends.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "the arrival lie",
+   "len": 0.0
+  },
+  {
+   "id": "c844c92b12a",
+   "text": "In July 1969, Buzz Aldrin became the second human being to walk on the Moon.",
+   "scene": "n11",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c58cfc520e2",
+   "text": "Think about that.",
+   "scene": "n12",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c1f643bec04",
+   "text": "The biggest goal a person could possibly reach.",
+   "scene": "n13",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5e84263743",
+   "text": "Literally out of this world.",
+   "scene": "n13",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc53460cdbe",
+   "text": "And when he got home, something strange happened.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c68da02b101",
+   "text": "He fell apart.",
+   "scene": "n15",
+   "data": null,
+   "acc": "he fell apart",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c6a30836700",
+   "text": "He wrote about it years later.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbb06ac9234",
+   "text": "The depression.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ca909c8d2ff",
+   "text": "The drinking.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cb5488494a6",
+   "text": "The feeling that he'd done the biggest thing a man could do, and now there was nothing left to aim at.",
+   "scene": "n17",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c6c31e07f5f",
+   "text": "He'd reached the top.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8d0fb10ad3",
+   "text": "And the top was empty.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cbc9509509e",
+   "text": "A Harvard lecturer named Tal Ben-Shahar has a name for this.",
+   "scene": "n19",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbcf342f683",
+   "text": "The arrival fallacy.",
+   "scene": "n19",
+   "data": null,
+   "acc": "the arrival fallacy",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c40864cc100",
+   "text": "It's the belief that when you finally get there, the money, the body, the title, the girl, the house, you'll be happy.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce73fbedaa3",
+   "text": "For good.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c40c4527016",
+   "text": "And you will be happy.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5f579d93a5",
+   "text": "For a while.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cd48b1f379a",
+   "text": "Then it fades.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c6825ff2cd4",
+   "text": "The new normal becomes normal.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cabd6eea7f1",
+   "text": "And quietly, a voice asks the question nobody prepares you for.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c54616d2d89",
+   "text": "And then what?",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ccd660d3ee1",
+   "text": "That's the lie.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c1dad98c73f",
+   "text": "Not that the dream isn't worth it.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cfc42497e61",
+   "text": "But that the dream is where the happiness lives.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cdcc0ac30f0",
+   "text": "It doesn't live at the finish line.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cafe2dbee13",
+   "text": "It lives in the getting there.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c90b827a303",
+   "text": "In having something to wake up for.",
+   "scene": "n26",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8e11f1cd49",
+   "text": "In being the guy who is building something, instead of the guy who already built it and is wondering why he feels nothing.",
+   "scene": "n27",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "why the chase hurts",
+   "len": 0.0
+  },
+  {
+   "id": "c3b10609707",
+   "text": "So if the chase is the good part, why does it feel so bad?",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "caa89b02cd8",
+   "text": "Because the middle of the chase is invisible.",
+   "scene": "n29",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c5807f51dcc",
+   "text": "At the start, everything is exciting.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c8317f44d17",
+   "text": "New plan.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c9d5eaaba17",
+   "text": "New energy.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c543b0404a4",
+   "text": "People cheer.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cfb8bf6f0c1",
+   "text": "At the end, there's the win.",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cb75caec8d2",
+   "text": "The photos.",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c91bf6f8fef",
+   "text": "The proof.",
+   "scene": "n31",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c76bfef4c40",
+   "text": "But the middle?",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c064d8ed388",
+   "text": "Nobody claps for the middle.",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce08fa7bc1e",
+   "text": "It's just you, doing the same hard thing, again and again, with nothing to show for it yet.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf57061b573",
+   "text": "And the middle is where most people quit.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c77743f7291",
+   "text": "Not because they can't do it.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cea46aebc9d",
+   "text": "Because they can't see how far they've come.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ca73eaa59f2",
+   "text": "And it gets worse when you look around.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cdfe0378a0c",
+   "text": "Because you're comparing your middle to everyone else's end.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c83ecdc4b50",
+   "text": "Their highlight reel.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c80328153c6",
+   "text": "Their finish line.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5fff66957f",
+   "text": "Their after photo.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c49e5a51987",
+   "text": "Of course yours looks small.",
+   "scene": "n36",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c4a37f14385",
+   "text": "Researchers at Columbia studied this with something very simple.",
+   "scene": "n37",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c4c56e94855",
+   "text": "A coffee card.",
+   "scene": "n37",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf4182a6c69",
+   "text": "Buy ten coffees, get one free.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c463f86d2a0",
+   "text": "What they found was that people bought coffee faster the closer they got to the free one.",
+   "scene": "n39",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c9aca59487a",
+   "text": "The finish line pulled them in.",
+   "scene": "n39",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c60c6a9d2f5",
+   "text": "But here's the clever part.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c0ffe1ea257",
+   "text": "They gave some people a card with twelve stamps instead of ten, with two already filled in.",
+   "scene": "n40",
+   "data": "stamps",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5cd970e16f",
+   "text": "Same distance to go.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c9d52c4671e",
+   "text": "Exactly ten coffees.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cdf03b682a3",
+   "text": "Those people finished faster.",
+   "scene": "n41",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c88cce28a75",
+   "text": "Nothing about the task changed.",
+   "scene": "n42",
+   "data": "stamps2",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ca92702639a",
+   "text": "The only thing that changed was that they could see they'd already started.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cc8652a6c95",
+   "text": "That's the problem with your chase.",
+   "scene": "n43",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ccb5b39cb92",
+   "text": "You're looking at the empty stamps.",
+   "scene": "n43",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cdea0902487",
+   "text": "Not the ones you've already filled.",
+   "scene": "n43",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "the privilege",
+   "len": 0.0
+  },
+  {
+   "id": "cc4576ebe45",
+   "text": "Now here's what we forget.",
+   "scene": "n44",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cf9391e5344",
+   "text": "Most people never get to chase anything.",
+   "scene": "n44",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cceb15eb357",
+   "text": "Not because they're lazy.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c99b542ffbc",
+   "text": "Because life never gave them the space.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce07b746169",
+   "text": "They're surviving.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c01aacaa835",
+   "text": "Paying debts.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce29c0703a0",
+   "text": "Looking after someone.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c99a25b1b6f",
+   "text": "Working a job they can't leave just to keep the lights on.",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cbdfed9aa2b",
+   "text": "To have a dream at all, something you want so badly it keeps you up at night, is rare.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c23e158198f",
+   "text": "To have the time, the health, and the freedom to chase it, even a little, even badly, is a privilege.",
+   "scene": "n47",
+   "data": null,
+   "acc": "is a privilege",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c97c1c7008c",
+   "text": "Think about the version of you who doesn't want anything.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c4720c52d91",
+   "text": "Who wakes up, gets through the day, and goes to sleep with nothing pulling at him.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c8cb1dffa2e",
+   "text": "No fire.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7731d33291",
+   "text": "No direction.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc4eeb66722",
+   "text": "No reason to get better.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ce241fe107b",
+   "text": "That's not peace.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c94ea4fc6c6",
+   "text": "That's emptiness wearing peace's clothes.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ccd9b6a3455",
+   "text": "The ache you feel, the restlessness, the hunger, is proof you still have something worth chasing.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c39c4c86491",
+   "text": "The writer Albert Camus told the story of Sisyphus.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "ce25140a040",
+   "text": "A man punished by the gods to push a boulder up a mountain, forever.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc07e0930c2",
+   "text": "Every time he reached the top, it rolled back down.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c18d843cd03",
+   "text": "It sounds like the worst punishment imaginable.",
+   "scene": "n53",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cc92520871b",
+   "text": "But Camus ended it with a line that changed how people saw the story.",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c2a1fe67ce8",
+   "text": "\"The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.\"",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ca3698bd20d",
+   "text": "Not because the boulder ever stays at the top.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cd8989d3be1",
+   "text": "Because the pushing is his.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c11df86dcaa",
+   "text": "The climb is his.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c3fc578b83e",
+   "text": "Every step up the mountain is a step nobody can take away from him.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cdb2b6ca457",
+   "text": "That's your chase.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c28ee311444",
+   "text": "The hard mornings aren't the price of your life.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c96b5968c75",
+   "text": "They are your life.",
+   "scene": "n56",
+   "data": null,
+   "acc": "they are your life",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "how to love the chase",
+   "len": 0.0
+  },
+  {
+   "id": "c8d6d5c1396",
+   "text": "So how do you actually start enjoying it?",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd27ae9d524",
+   "text": "Four moves.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 1.",
+   "card": "list",
+   "title": "Move 1.",
+   "sub": "count the stamps",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c0983a48394",
+   "text": "Move one.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c19e8cb467d",
+   "text": "Count the stamps you already have.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc0a5b138c0",
+   "text": "Write down everything you've done this year toward the dream.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2a0efd9059",
+   "text": "Every skill.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c22f2290680",
+   "text": "Every rep.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ccf3f050708",
+   "text": "Every small win.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c39bf24375d",
+   "text": "You're further along than your mind lets you believe.",
+   "scene": "n59",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 2.",
+   "card": "list",
+   "title": "Move 2.",
+   "sub": "win the day",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c9419241c26",
+   "text": "Move two.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb0409cd203",
+   "text": "Win the day, not the dream.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c803b9781f0",
+   "text": "The dream is too big to feel every day.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c594373f958",
+   "text": "But today isn't.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cbdc05e3a92",
+   "text": "Decide what one good day looks like, and judge yourself on that.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c3448d511c7",
+   "text": "Three hours of real work.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2a5c418d37",
+   "text": "One workout.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c19ce255972",
+   "text": "One honest page.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c80269f319f",
+   "text": "Tick it off.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c27503c6c94",
+   "text": "A good day, repeated, is a good year.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 3.",
+   "card": "list",
+   "title": "Move 3.",
+   "sub": "find the next mountain early",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "cadeeded686",
+   "text": "Move three.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c9781980b05",
+   "text": "Find the next mountain before you reach the top.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c32a8d45a40",
+   "text": "That's Aldrin's lesson.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c3753579862",
+   "text": "The emptiness hits hardest when the chase stops.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc6cab9866c",
+   "text": "So before you arrive, know what you'll chase next.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c02ea2fb95c",
+   "text": "Not to be restless.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf155b28806",
+   "text": "To stay alive.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-Move 4.",
+   "card": "list",
+   "title": "Move 4.",
+   "sub": "remember who'd trade places",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c4c8e12638a",
+   "text": "Move four.",
+   "scene": "n64",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2f71b81600",
+   "text": "Remember who would trade places with you.",
+   "scene": "n64",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb60ed85bec",
+   "text": "Somewhere, someone would give anything for your problems.",
+   "scene": "n64",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ccb68a8c683",
+   "text": "Your tired mornings.",
+   "scene": "n65",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c32a9dcfb46",
+   "text": "Your half-built dream.",
+   "scene": "n65",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ca371d398a1",
+   "text": "Your chance to try.",
+   "scene": "n65",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "c72bdae954a",
+   "text": "That isn't guilt.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5f768bc10a",
+   "text": "It's perspective.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c530f5bf5d2",
+   "text": "The men who last in the chase aren't the ones who suffer through it.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c23cdd33a8f",
+   "text": "They're the ones who are grateful they get to run it at all.",
+   "scene": "n66",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "close",
+   "len": 0.0
+  },
+  {
+   "id": "c822943f5a9",
+   "text": "So let's come back to where we started.",
+   "scene": "n67",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c1fd43dd32d",
+   "text": "You think the chase is the pain.",
+   "scene": "n67",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c8b937a2694",
+   "text": "The thing you get through to reach the good part.",
+   "scene": "n67",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c1ef48b992d",
+   "text": "But one day you'll look back at this exact season.",
+   "scene": "n68",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c1dc85f4430",
+   "text": "The small room.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cc09b315c98",
+   "text": "The early alarms.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c39bcb2b6ce",
+   "text": "The doubt.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c4ceea5fbe0",
+   "text": "The hunger.",
+   "scene": "n69",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c89b315fc5a",
+   "text": "And you'll realise it was the good part.",
+   "scene": "n70",
+   "data": null,
+   "acc": "it was the good part",
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c12a4fed29f",
+   "text": "Not the day you arrived.",
+   "scene": "n71",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cf17de50163",
+   "text": "The days you were on your way.",
+   "scene": "n71",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cdec93b0ca6",
+   "text": "So as this year ends, don't wish the chase away.",
+   "scene": "n72",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c0262a4ef99",
+   "text": "The chase isn't the price of the dream.",
+   "scene": "n73",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "ca9a8594108",
+   "text": "The chase is the part you get to keep.",
+   "scene": "n74",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  }
+ ]
+}
