@@ -3,7 +3,6 @@
 # card in the middle). Audio: the owner's reel 1 (DTpsu1mD1xM) whole, captioned. Picture: reels 2-4 (DZjHEA6RuDw, DgimZLcKkar,
 # DhejkBRvMpP), muted, each one unbroken stretch.  python3 src/build.py RAW_DIR OUT.mp4
 import json, os, subprocess, sys
-from PIL import ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__)); FD = os.path.join(HERE, "..", "fonts")
 RAW, OUT = sys.argv[1], sys.argv[2]
 W, H = 1080, 1920; BX, BY, B, RAD = 80, 500, 920, 44            # the square picture box and its corner radius
@@ -15,60 +14,33 @@ SHOTS = [(0.0, 2.10, ("black",)),
          (11.90, 15.00, ("r3", 9.0, "530:530:95:375")),          # young Lee raises his hand, Guy
          (15.00, END, ("r4", 7.5, "520:520:280:702"))]          # training: sunset push-ups, the tree
 WORDS = json.load(open(os.path.join(HERE, "words.json")))
-# phrases: (first word index, last word index, ends at, [line, ...]); a line is [(word index, style), ...]
-# styles: s plain sans, t small sans, i italic serif, c big capitals
-def ix(word, after=0):
-    for k in range(after, len(WORDS)):
-        if WORDS[k]["w"].strip(".,?!").lower() == word: return k
-    raise SystemExit(word)
-PH = [
- (2.10, [[("why", "s"), ("bother?", "i")]], "dark"),
- (4.10, [[("you'll", "s"), ("never", "i")], [("be", "t"), ("a", "t")], [("ninja.", "c")]], "pic"),
- (6.05, [[("you", "t"), ("can't", "t"), ("do", "t")], [("ninjutsu", "c")], [("or", "t"), ("genjutsu", "i")]], "pic"),
- (8.70, [[("and", "t"), ("you're", "t")], [("even", "i"), ("worse", "s")], [("than", "t"), ("average", "s")], [("at", "t"), ("taijutsu.", "c")]], "pic"),
- (11.90, [[("i", "s"), ("don't", "s"), ("get", "s"), ("why", "s")], [("you're", "t"), ("even", "t"), ("at", "t"), ("this", "t")], [("ninja", "s"), ("academy.", "i")]], "card"),
- (15.00, [[("i", "t"), ("want", "t"), ("to", "t"), ("show", "t")], [("i", "s"), ("can", "s"), ("be", "s"), ("a", "s")], [("splendid", "i")], [("ninja", "s"), ("as", "t"), ("well.", "t")]], "pic"),
- (END - 0.3, [[("even", "t"), ("if", "t"), ("i", "t")], [("do", "s"), ("not", "s"), ("have", "s")], [("ninjutsu", "c")], [("or", "t"), ("genjutsu.", "i")]], "pic"),
-]
-FONT = {"s": ("Inter Display", os.path.join(FD, "InterDisplay-Bold.otf"), 64, True),
-        "t": ("Inter Display", os.path.join(FD, "InterDisplay-Bold.otf"), 40, True),
-        "i": ("Bodoni Moda 11pt", os.path.join(FD, "BodoniModa-Italic.ttf"), 84, False),
-        "c": ("Inter Display", os.path.join(FD, "InterDisplay-Bold.otf"), 122, True)}
-PIL = {k: ImageFont.truetype(v[1], v[2]) for k, v in FONT.items()}
-def text(w, st): return w.upper() if st == "c" else w.lower()
-def wid(w, st): return PIL[st].getlength(text(w, st))
-def ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
-ev = []; k = 0
-for end, lines, where in PH:
-    # place the block: centred in the box (cards, black) or in its lower half (footage)
-    sizes = [max(FONT[st][2] for _, st in ln) for ln in lines]
-    lh = [s * 0.98 for s in sizes]; tot = sum(lh)
-    cy = BY + B / 2 if where != "pic" else BY + B * 0.66
-    y = cy - tot / 2
-    col = "&H00101010&" if where == "card" else "&H00FFFFFF&"
-    for ln, h in zip(lines, lh):
-        gap = 16; ws = [wid(w, st) for w, st in ln]; x = W / 2 - (sum(ws) + gap * (len(ln) - 1)) / 2
-        for (w, st), ww in zip(ln, ws):
-            k = ix(w.strip(".,?!"), k); t0 = WORDS[k]["s"]; k += 1
-            fam, _, fs, bold = FONT[st]
-            sh = "" if where == "card" else r"\bord2\3c&H000000&\3a&H90&\4c&H000000&\4a&H50&\blur3\xshad2\yshad4"
-            ev.append(f"Dialogue: 0,{ts(t0)},{ts(end)},W,,0,0,0,,{{\\an1\\pos({x:.0f},{y + h * 0.80:.0f})\\fn{fam}\\fs{fs}\\b{1 if bold else 0}"
-                      f"\\fsp{-2 if st != 'i' else 0}\\c{col}\\bord0\\shad0{sh}\\fad(90,0)}}{text(w, st)}")
-            x += ww + gap
-        y += h
-open("/tmp/reel.ass", "w").write(f"""[Script Info]
-ScriptType: v4.00+
-PlayResX: {W}
-PlayResY: {H}
-WrapStyle: 2
-
-[V4+ Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: W,Inter Display,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1
-
-[Events]
-Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-""" + "\n".join(ev) + "\n")
+# captions: the Nextcore house style of the YouTube videos (owner, 2026-12-29: "do the captioning like you do in yt videos"):
+# tight heavy lower-case Inter Display Bold at -0.07 em, phrases of up to 4 words building word by word on two lines, red bold
+# italic key words, the last line pale lime; on the white card the words are near-black.
+sys.path.insert(0, os.path.join(HERE, "..", "..", "_styles", "nextcore")); import nextcore
+nextcore.POS = {"L": (150, 960, 4), "R": (930, 960, 6), "C": (540, 960, 5), "low": (540, 1340, 2)}   # inside the square box
+nextcore.SIZE = {"L": 96, "R": 96, "C": 96, "low": 70}
+KEYS = ["never", "worse", "splendid"]
+CARD = (8.70, 11.90)
+lines, cur = [], []
+for w in WORDS:
+    cur.append({"word": w["w"], "start": w["s"], "end": w["e"]})
+    if w["w"][-1] in ".?!": lines.append(cur); cur = []
+if cur: lines.append(cur)
+L = [{"at": 0.0, "text": " ".join(x["word"] for x in ws), "words": ws, "acc": i == len(lines) - 1} for i, ws in enumerate(lines)]
+txt = nextcore.ass(L, lambda t: "C", keys=KEYS, W=W, H=H)
+out = []
+for ln in txt.split("\n"):
+    if ln.startswith("Dialogue:"):
+        t0 = ln.split(",")[1]; hh, mm, ss = t0.split(":"); t0 = int(hh) * 3600 + int(mm) * 60 + float(ss)
+        if CARD[0] <= t0 < CARD[1]:
+            ln = ln.replace(",N,,0,0,0,,{", ",N,,0,0,0,,{\\c&H00111111&\\shad0", 1)
+        if ln.split(",")[2] > f"0:00:{CARD[0]:05.2f}" and t0 < CARD[0]:          # a phrase before the card stops at the card
+            ln = ln.replace(ln.split(",")[2], f"0:00:{CARD[0]:05.2f}", 1)
+        if t0 >= CARD[1] - 0.01 or t0 < CARD[0]:
+            pass
+    out.append(ln)
+open("/tmp/reel.ass", "w").write("\n".join(out))
 # the rounded mask for the box
 from PIL import Image, ImageDraw
 m = Image.new("L", (B, B), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, B - 1, B - 1), RAD, fill=255); m.save("/tmp/reel-mask.png")
@@ -89,7 +61,7 @@ na = len(SHOTS)
 ins += ["-loop", "1", "-framerate", "30", "-i", "/tmp/reel-mask.png", "-i", f"{RAW}/r1.mp4"]
 g = ";".join(parts) + ";" + "".join(f"[p{n}]" for n in range(na)) + f"concat=n={na}:v=1:a=0,format=yuva420p[box];"
 g += f"[{na}:v]format=gray[mk];[box][mk]alphamerge[boxr];color=c=black:s={W}x{H}:r=30:d={END}[bg];[bg][boxr]overlay={BX}:{BY}:shortest=1,"
-g += f"subtitles=/tmp/reel.ass:fontsdir={FD},fade=t=out:st={END - 0.35:.2f}:d=0.35,format=yuv420p[v];"
+g += f"subtitles=/tmp/reel.ass,fade=t=out:st={END - 0.35:.2f}:d=0.35,format=yuv420p[v];"
 g += f"[{na + 1}:a]atrim=0:{END},afade=t=out:st={END - 0.6:.2f}:d=0.6,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"
 subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", g, "-map", "[v]", "-map", "[a]", "-t", f"{END}",
                 "-c:v", "libx264", "-crf", "18", "-preset", "slow", "-pix_fmt", "yuv420p", "-r", "30",
