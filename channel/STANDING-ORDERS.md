@@ -93,4 +93,4 @@ All thumbnails from now on use the owner's serif reference ("BECOME THE / ANTIFR
 Tool: channel/thumbnail-style/serif_depth.py (render()); fonts Bodoni Moda (OFL) in channel/fonts. Needs `pip install rembg onnxruntime` in a fresh container.
 
 ## Daily Instagram carousel (owner, 29 Dec)
-Make one 8-slide carousel a day for the owner's new Instagram page, on the channel's topics. Log every one in insta-posts/INDEX.md and don't repeat a topic, hook or main study. A scheduled task in this session fires daily at 11:41 IST to do it.
+Make one 8-slide carousel a day for the owner's new Instagram page: self-help, philosophy and stoicism topics DIFFERENT from the YouTube videos, in the style of @stoicmindset0. The owner sends the slide-1 image to edit; I write slides 2–8 and the caption first. Log every one in insta-posts/INDEX.md and don't repeat a topic, hook or main study. A scheduled task in this session fires daily at 11:41 IST to do it.
