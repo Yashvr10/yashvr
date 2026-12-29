@@ -29,8 +29,8 @@ def grade(im,bright=0.62,sat=0.8):
     v=Image.new('L',(W,H),0); d=ImageDraw.Draw(v); d.ellipse((-260,-200,W+260,H+200),fill=255)
     v=v.filter(ImageFilter.GaussianBlur(140))
     return Image.composite(im,ImageEnhance.Brightness(im).enhance(0.45),v)
-def render(im,out,top,big,ital,cx=W//2,y_top=150,big_w=820,stretch=2.1,depth=True,mask=None):
-    im=im.convert('RGB').resize((W,H)); base=grade(im)
+def render(im,out,top,big,ital,cx=W//2,y_top=150,big_w=820,stretch=2.1,depth=True,mask=None,bright=0.62,sat=0.8):
+    im=im.convert('RGB').resize((W,H)); base=grade(im,bright,sat)
     if depth and mask is None: mask=person_mask(im)
     c=base.copy()
     # big red word: scale to the asked width, keep the stretch
