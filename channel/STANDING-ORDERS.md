@@ -83,3 +83,11 @@ Reference: Nextcore, "This Is Boring, But You'll Outlearn Everyone" (channel/ref
 - Cuts: a bit SLOWER than Nextcore (they cut every 1–2 s; aim for about 2–4 s per shot).
 - APPROVED by the owner 26 Dec after sample v2 (openfilm-films/_styles/nextcore/sample-v2-720p.mp4): "This is good, from now on make every video in this style." That includes video 26, whose edit had not started yet.
 - NARRATION SPEED: slow it down a bit (owner, 26 Dec). Aim for about 140-150 wpm, slower than video 24's pace and well below Nextcore's 165-170. That puts a 1,250-word script at about 9:00-9:30 with pauses.
+
+## Thumbnail typography (owner, 29 Dec)
+All thumbnails from now on use the owner's serif reference ("BECOME THE / ANTIFRAGILE / man"):
+- the still darkened and slightly desaturated, with a soft vignette;
+- a small cream line in tall, condensed serif caps on top;
+- one huge red word in the same tall serif, placed BEHIND the person (depth, via a rembg person mask);
+- a lowercase serif-italic word in cream underneath.
+Tool: channel/thumbnail-style/serif_depth.py (render()); fonts Bodoni Moda (OFL) in channel/fonts. Needs `pip install rembg onnxruntime` in a fresh container.
