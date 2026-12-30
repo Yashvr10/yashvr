@@ -41,7 +41,7 @@ const white=document.createElement('i');white.style.cssText='inset:0;background:
 const C='c';
 const WORDS=[
  ['Best','s',0,1.3,C,960,150,{fade:1}],['MEMORIES','g',1.3,2.1,C,960,74],['OF','g',2.1,2.7,C,960,74],['2026','s',2.7,3.9,C,960,150],
- ['some','g',5.4,7.1,172,1188,54],['days','g',5.7,7.1,170,1262,112],['never','g',6.1,7.1,432,1262,112],['leave','g',7.1,8.5,172,1188,54],['you','g',7.4,8.5,170,1262,112],
+ ['some','g',4.9,6.35,172,1188,54],['days','g',5.15,6.35,170,1262,112],['never','g',5.4,6.35,432,1262,112],['leave','g',6.35,8.5,172,1188,54],['you','g',6.55,8.5,170,1262,112],
  ['with the','g',8.6,11.3,300,618,54],['people','s',8.95,11.3,512,622,122],['who matter','g',9.4,11.3,300,710,100],
  ['EVERY','g',11.3,11.9,C,880,76],['CHEER','g',11.9,12.6,C,880,76],['every','g',12.6,14,560,1180,108],['small win','g',12.95,14,632,1262,62],['COUNTED','g',14,15.3,C,910,168],
  ['and','s',15.4,18.5,170,860,80],['keep','g',15.75,18.5,130,942,112],['them','g',16.15,18.5,388,942,112],['forever','s',16.6,18.5,300,1046,128],
@@ -57,8 +57,8 @@ const card=document.createElement('div');card.style.cssText='position:absolute;l
 const CW=[['and',21.3,44,-52],['keep',21.65,78,0],['them',22.1,78,0],['forever',22.55,78,0]];
 const cs=CW.map(w=>{const e=document.createElement('div');e.className='g';e.textContent=w[0];e.style.cssText=`font-size:${w[2]}px;color:#000;top:${459+w[3]}px`;card.append(e);return e});
 let cw=[];
-window.film={duration:44.4,ready:Promise.all([document.fonts.load('700 40px G'),document.fonts.load('40px S'),...[...document.images].map(i=>i.decode())]).then(()=>{cw=cs.map(e=>e.offsetWidth)}),frame(t){
-  t+=E;
+window.film={duration:43.15,ready:Promise.all([document.fonts.load('700 40px G'),document.fonts.load('40px S'),...[...document.images].map(i=>i.decode())]).then(()=>{cw=cs.map(e=>e.offsetWidth)}),frame(t){
+  t+=E;if(t>=7.25)t+=1.25;   // the first video runs at its own speed, so all after it comes 1.25 s sooner than listed
   const clip=(t>=3.9&&t<8.5)||(t>=11.3&&t<15.3);   // the two videos show through the window
   $('#black').style.opacity=clip?0:1;
   sh.forEach((e,i)=>{const s=SHOTS[i],on=t>=s[1]&&t<s[2],k=(t-s[1])/(s[2]-s[1]);e.style.opacity=on?1:0;e.style.transform=`scale(${s[3]+(s[4]-s[3])*k})`;e.style.filter=`contrast(1.06) saturate(1.05) brightness(${s[5]})`});
