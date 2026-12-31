@@ -13,3 +13,4 @@ how to live while falling apart, when everything falls apart, how to cope when l
 ## Status
 - Script APPROVED 27 Dec; sent to OpenFilm with the 63-scene list (new folder: openfilm-films/fallingapart/).
 - Waiting for: the owner's clips → delivery → thumbnail → upload.
+- 31 Dec: STOPPED by the owner. Not made in OpenFilm or InVideo. OpenFilm's work kept in openfilm-films/fallingapart/.
