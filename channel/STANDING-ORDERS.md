@@ -94,3 +94,8 @@ Tool: channel/thumbnail-style/serif_depth.py (render()); fonts Bodoni Moda (OFL)
 
 ## Daily Instagram carousel (owner, 29 Dec)
 Make one 8-slide carousel a day for the owner's new Instagram page: self-help, philosophy and stoicism topics DIFFERENT from the YouTube videos, in the style of @stoicmindset0. The owner sends the slide-1 image to edit; I write slides 2–8 and the caption first. Log every one in insta-posts/INDEX.md and don't repeat a topic, hook or main study. A scheduled task in this session fires daily at 11:41 IST to do it.
+
+## Video production moves to InVideo (owner, 31 Dec)
+From now on all YouTube videos are made in InVideo, not OpenFilm. I have no InVideo connector, so the owner generates the video in InVideo.
+My part: topic, script (approval as before), an InVideo-ready prompt file (invideo-prompt.md in the video folder: the exact script plus settings and style notes), then thumbnail, title/description/tags, and the upload once the owner sends the finished export (file or link) and approves the thumbnail.
+OpenFilm gets no new videos.
