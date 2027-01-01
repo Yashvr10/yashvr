@@ -1,6 +1,6 @@
 # Video 31 "Why Failure Is a Privilege" (working title: The Privilege of Failure): package
 
-Status: script APPROVED 1 Jan (v2). Clips in 1 Jan (clips.md). Sent to OpenFilm 1 Jan to make in InVideo. Waiting on delivery.
+Status: script APPROVED 1 Jan (v2). Clips in 1 Jan. OpenFilm is building it in its own editor, NEXTCORE style (owner chose, 1 Jan; InVideo not reachable), in openfilm-films/failure/. Scene 59 gets a new stock spotlight shot (each clip used once). Waiting on delivery.
 
 ## Title (FINAL, owner 1 Jan)
 Why Failure Is a Privilege
@@ -24,7 +24,7 @@ Referenced: J.K. Rowling, "The Fringe Benefits of Failure, and the Importance of
 
 What did you fail at this week? Write it in the comments.
 
-Video made with InVideo. [Footage and music credits: from the InVideo export / project.]
+[Footage and music credits: from OpenFilm on delivery.]
 
 #Mindset #Motivation #Failure
 
