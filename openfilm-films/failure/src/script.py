@@ -25,7 +25,7 @@ for para in open("src/narration.txt").read().strip().split("\n"):
         ch += 1; rule_i = 0
         S.append(dict(id=f"ch{ch}", card="part", num=ch, title=para.lstrip("# ").strip().lower(), len=0.0)); continue
     tag = re.match(r"<(\d+)>\s*", para); scene = f"n{int(tag.group(1)):02d}"; para = para[tag.end():]
-    sents = re.split(r'(?:(?<=[.?!]["”\'])|(?<=[.?!]))\s+(?=["“\'A-Z])', para)
+    sents = re.split(r'(?<!J\.K\.)(?:(?<=[.?!]["”\'])|(?<=[.?!]))\s+(?=["“\'A-Z])', para)
     m = []
     for t in (x.strip() for x in sents):
         if not t: continue
