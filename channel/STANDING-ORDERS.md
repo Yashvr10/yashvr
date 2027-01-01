@@ -103,3 +103,4 @@ OpenFilm gets no new videos.
 - (owner, 1 Jan) AI label stays UNTICKED for InVideo videos too (isAiGeneratedContent false).
 - (owner, 1 Jan, supersedes the above on who runs InVideo) After the clips arrive, I send the script, clips and InVideo prompt to OpenFilm (session_01QUUoFAcsUs3uWtrzyNv2gE); OpenFilm makes the video IN InVideo and delivers the export to me.
 - (1 Jan) Neither session can reach InVideo (no connector or login). For video 31 the owner chose OpenFilm's own editor in the NEXTCORE style. Until InVideo is connected, production stays with OpenFilm.
+- (owner, 1 Jan) YouTube category: leave it EMPTY. Do not send youtubeData.category in Metricool.
