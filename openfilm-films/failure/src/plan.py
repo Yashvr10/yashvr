@@ -55,7 +55,7 @@ for it in [i for i in items if i["kind"] == "line" and i.get("data")]:
 CC = [(r"^Her name was J\.K\. Rowling", "rowling", "red", "j.k./rowling.", None),
       (r'^"Rock bottom became', "foundation", "cream", "the solid foundation/on which i rebuilt my life.", None),
       (r"^It's a privilege", None, "lav", "failure is/a privilege.", None),
-      (r"^In which case, you fail by default", "fail", "red", "fail/by default.", None),
+      (r"^In which case, you fail by default", "fail", "red", "fail/by default.", "n21"),
       (r"^So what does failure actually give you", None, "black", "what does failure/give you?", None),
       (r"^First, the truth", None, "red", "1/the truth.", None),
       (r"^Second, it shows you who", None, "red", "2/who's really there.", None),
@@ -73,6 +73,7 @@ for pat, word, kind, txt, ln in CC:
     elif word and os.path.exists(wf):
         at += next((w["start"] for w in json.load(open(wf)) if word in w["word"].lower()), 0.0)
     if ln == "line": ln = it["len"] - 0.2
+    elif ln and ln.startswith("n"): ln = min(i["at"] for i in items if i["kind"] == "line" and i["scene"] == ln) - at   # hold until that scene
     if not ln:                                   # a card-only scene (14, 41): the card holds until the next scene's first line
         ln = min([i["at"] for i in items if i["kind"] == "line" and i["at"] > at and i["scene"] != it["scene"]] + [END]) - at
     items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
