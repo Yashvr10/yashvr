@@ -158,7 +158,7 @@ for x in items:
     if x["kind"] == "part": part_at[x["chap"]] = x["at"]
     if x["kind"] == "line" and x["chap"] not in part_at: part_at[x["chap"]] = x["at"]
 part_at[1] = 0.0
-TR = [("long-note-two", 1), ("dark-fog", 2), ("expanse", 3), ("bittersweet", 4), ("healing", 5), ("edge-of-hope", 6)]   # dark and honest, warming in part four and the close; none from 26-30
+TR = [("long-note-two", 1), ("dark-fog", 2), ("long-note-three", 3), ("bittersweet", 4), ("healing", 5), ("study-and-relax", 6)]   # dark and honest, warming in part four and the close; none from 26-30
 music = []
 for i, (name, c) in enumerate(TR):
     a = 0.0 if i == 0 else part_at[c] - 1.0
