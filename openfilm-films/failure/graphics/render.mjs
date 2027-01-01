@@ -4,7 +4,7 @@ import { createRequire } from "module"; const { chromium } = createRequire(impor
 import http from "http"; import fs from "fs"; import path from "path"; import { spawn } from "child_process";
 const HERE = path.dirname(new URL(import.meta.url).pathname);
 const args = process.argv.slice(2), OUT = args[0], still = args.includes("--still");
-const LEN = {stamps: 7.5, stamps2: 5.5};
+const LEN = {nearmiss: 6.5};
 const ids = args.slice(1).filter(a => !a.startsWith("--")); const todo = ids.length ? ids : Object.keys(LEN);
 fs.mkdirSync(OUT, {recursive: true});
 const srv = http.createServer((q, r) => { const f = path.join(HERE, decodeURIComponent(q.url.split("?")[0]));

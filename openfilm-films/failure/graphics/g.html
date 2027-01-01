@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Video 30 data graphics (clean 3D-look objects on a warm studio floor, caption-font labels; halftone-style palette).
+<!-- Video 31 data graphics (clean 3D-look objects on a warm studio floor, caption-font labels; halftone-style palette).
      g.html?g=<id> ; window.setT(seconds) draws one deterministic frame. Rendered by render.mjs. -->
 <html><head><meta charset="utf-8">
 <style>
@@ -161,6 +161,33 @@ function stamps(mode) {
     place(lb, new THREE.Vector3(3.3, 0, 2.6), 50, clamp((t - 1.2) * 3));
   };
 }
+// ---------- the near miss: "just missed" overtakes "just made it" over ten years (Wang, Jones & Wang 2019) ----------
+function nearmiss() {
+  studio(0xece6df, 0xe2dbd3);
+  const X = i => -6 + i * 12 / 9;                                   // year 1..10 along x
+  const made = [1.6, 1.9, 2.15, 2.35, 2.5, 2.65, 2.75, 2.85, 2.95, 3.0], miss = [0.6, 1.05, 1.55, 2.1, 2.6, 3.05, 3.45, 3.8, 4.1, 4.35];
+  const tube = (ys, col, z) => { const c = new THREE.CatmullRomCurve3(ys.map((y, i) => new THREE.Vector3(X(i), y, z)));
+    const g = new THREE.TubeGeometry(c, 240, 0.11, 16, false), m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({color: col, roughness: .3, clearcoat: 1}));
+    m.castShadow = true; S.add(m); const dot = new THREE.Mesh(new THREE.SphereGeometry(0.22, 32, 16), m.material); dot.castShadow = true; S.add(dot);
+    return {g, c, dot, n: g.index.count}; };
+  const A = tube(made, 0x9a948c, -0.5), B = tube(miss, 0xe3071d, 0.5);
+  const base = box(13.2, 0.08, 2.4, 0xf6f1e8, 0.04); base.position.set(0, 0, 0); S.add(base);
+  const ticks = [0, 4, 9].map(i => ({i, l: label("year " + (i + 1), "s")}));
+  ticks.forEach(k => k.l.style.color = "#6b655e");
+  const la = label("just made it"), lb = label("just <span style=\"font-family:BI;font-weight:400;letter-spacing:0\">missed</span>");
+  la.style.color = "#6b655e"; lb.style.color = "#e3071d";
+  const title = label("ten years later"); title.style.color = "#111";
+  draw = t => {
+    C.position.set(-0.4 + 0.15 * t, 4.0 + 0.05 * t, 18.0 - 0.2 * t); C.lookAt(0.3, 2.0, 0);
+    const k = ease((t - 0.5) / 4.2);
+    [A, B].forEach(s => { s.g.setDrawRange(0, Math.floor(s.n * k / 6) * 6); s.dot.position.copy(s.c.getPointAt(Math.max(0.001, k))); s.dot.scale.setScalar(k > 0.01 ? 1 : 0.001); });
+    title.style.left = "960px"; title.style.top = "120px"; title.style.fontSize = "64px"; title.style.opacity = clamp((t - 0.2) * 3);
+    ticks.forEach(({i, l}) => place(l, new THREE.Vector3(X(i), 0, 1.7), 34, clamp((t - 0.6 - i * 0.2) * 3)));
+    place(la, A.c.getPointAt(Math.max(0.001, k)).add(new THREE.Vector3(0.2, -0.75, 0)), 46, clamp((t - 0.9) * 3));
+    place(lb, B.c.getPointAt(Math.max(0.001, k)).add(new THREE.Vector3(0.2, 0.75, 0)), 52, clamp((t - 1.1) * 3));
+  };
+}
+if (G === "nearmiss") nearmiss();
 if (G === "stamps") stamps(1);
 if (G === "stamps2") stamps(2);
 
