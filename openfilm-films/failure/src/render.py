@@ -1,9 +1,9 @@
-# Renders video 30 "The Privilege of Chasing Your Dreams" from src/plan.json.
+# Renders video 31 "Why Failure Is a Privilege" from src/plan.json.
 # Look: the Nextcore house style (_styles/nextcore/STYLE.md, nextcore.py; owner 2026-12-26): halftone grade, picture inset with rounded
 # corners, Nextcore captions and colour cards, numbered cream chapter cards; sound effects per _styles/sfx/SFX.md (sfx.py);
 # continuous MacLeod bed ~20 dB under the voice.
 #   python3 src/render.py RAW_DIR [steps]   steps: clips cards subs audio video (default: all, in order)
-# clips : clip stretches (_clips30/src/clips.py export) -> .render/clips/<k>-b.mp4; graphics -> .render/clips/g-<id>.mp4
+# clips : clip stretches (_clips31/src/clips.py export) -> .render/clips/<k>-b.mp4; graphics -> .render/clips/g-<id>.mp4
 # cards : chapter cards (cream, red "part one, the list") and the four step cards (red, white) -> card-*.mp4
 # subs  : .render/subs.ass (nextcore.ass): phrases build word by word beside the subject; big stacked accent lines
 # audio : .render/mix.wav: narration, bed, sound effects; -15 LUFS
@@ -15,11 +15,11 @@ RAW = sys.argv[1]; STEPS = sys.argv[2:] or ["clips", "cards", "subs", "audio", "
 UPTO = float(os.environ.get("UPTO", "0"))
 P = json.load(open("src/plan.json")); END = P["end"]; FPS = P["fps"]
 R = ".render"; C = f"{R}/clips"; os.makedirs(C, exist_ok=True)
-CL = os.path.abspath("../_clips30/src/clips.py")
+CL = os.path.abspath("../_clips31/src/clips.py")
 STY = os.path.abspath("../_styles"); sys.path.insert(0, f"{STY}/dusk"); sys.path.insert(0, f"{STY}/sfx"); sys.path.insert(0, f"{STY}/nextcore")
 import dusk, sfx, nextcore
 FONTS = f"{STY}/dusk/fonts"
-KEYS = ["chase", "arrival", "moon", "stamps", "privilege", "sisyphus", "keep"]
+KEYS = ["failure", "harvard", "rowling", "foundation", "default", "missed", "privilege", "forward"]
 def sh(*a, **k): return subprocess.run(list(a), check=True, **k)
 pics = sorted(P["pics"], key=lambda p: p["at"])
 # ---------------------------------------------------------------- clips

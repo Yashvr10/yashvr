@@ -81,7 +81,8 @@ SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
 STOCK = {"n07": ["m23066"], "n16": ["m22752"], "n11": ["m1038"], "n12": ["m21812", "m22999", "m47182"], "n15": ["m42937", "m35903"], "n27": ["m23098", "m4733"],
          "n28": ["m45926", "m39848", "m13779"], "n59": ["m37045"]}   # scenes 11 and 15: the owner's reels were in videos 18 and 23
 CLIPS = {sc: STOCK.get(sc, [f"s{sc[1:]}"]) for sc in SC}       # scene NN -> the owner's reel sNN (clips.md, 1 Jan), or stock
-CLIPS["n32"] = ["s32", "s34"]                                  # 32-34 share a span: the near-miss graphic sits between the two reels
+CLIPS["n32"] = ["s32", "s34"]
+CLIPS["n25"] += ["m41022"]; CLIPS["n53"] += ["m23046"]; CLIPS["n56"] += ["m47056"]   # fills: the owner's reels run short                                  # 32-34 share a span: the near-miss graphic sits between the two reels
 ALT = {}                                                     # failed reels -> stock
 if os.environ.get("TEST"):                                   # layout test without footage: a 60 s dummy clip per scene
     CLIPS = {sc: [f"t{n:02d}"] for n, sc in enumerate(SC)}; AV.update({k[0]: [[0.0, 60.0]] for k in CLIPS.values()})
@@ -95,7 +96,7 @@ for sc in SC:
     cl = sum((ALT[k] if k in ALT and k not in AV else [k] for k in cl), [])
     GROUPS.append(([sc], cl))
 START = {}                                                   # where in a clip to begin
-FILL = set()                                                 # stock added where the owner's reel runs short
+FILL = {"m41022", "m23046", "m47056"}                                                 # stock added where the owner's reel runs short
 def longest(k):                                              # the clip's longest usable stretch (from START if given)
     a, b = max(AV[k], key=lambda ab: ab[1] - ab[0])
     return (max(a, START.get(k, a)), b)
@@ -148,7 +149,7 @@ for g in items:
     if g["kind"] == "graphic": pics.append(dict(graphic=g["g"], at=g["at"], len=g["len"]))
     if g["kind"] == "list": pics.append(dict(card="step-" + g["title"].lower().replace(" ", "").strip("."), head=g["title"].lower().rstrip(".") + ",", sub=g["sub"], at=g["at"], len=g["len"]))
     if g["kind"] == "part": pics.append(dict(card=f"part-{g['num']}", title=g["title"], at=g["at"], len=g["len"]))
-    if g["kind"] == "ccard": pics.append(dict(card=f"cc-{g['style']}", style=g["style"], text=g["text"], at=g["at"], len=g["len"]))
+    if g["kind"] == "ccard": pics.append(dict(card=f"cc-{g['style']}-" + re.sub(r"[^a-z0-9]+", "-", g["text"].lower()).strip("-")[:24], style=g["style"], text=g["text"], at=g["at"], len=g["len"]))
 pics.sort(key=lambda p: p["at"])
 # --- music: one track per mood, 2 s crossfades (flow palette) ------------------------------------------------------
 part_at = {}

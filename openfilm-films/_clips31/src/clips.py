@@ -18,6 +18,7 @@ OVER = {
  "s08": ("718:404:0:380", None),     # the picture only: text above and below
  "s35": ("1680:945:0:0", None),      # clear of the subtitles and the corner logo
  "s54": ("720:405:0:200", None),     # above the subtitles
+ "s63": (None, [(0.0, 10.8)]),       # stops before the on-screen word, title card and subtitles
 }                    # clip -> (crop "w:h:x:y", or TOP for the 16:9 crop from the top, or None for the centred one; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
