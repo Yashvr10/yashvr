@@ -99,3 +99,5 @@ Make one 8-slide carousel a day for the owner's new Instagram page: self-help, p
 From now on all YouTube videos are made in InVideo, not OpenFilm. I have no InVideo connector, so the owner generates the video in InVideo.
 My part: topic, script (approval as before), an InVideo-ready prompt file (invideo-prompt.md in the video folder: the exact script plus settings and style notes), then thumbnail, title/description/tags, and the upload once the owner sends the finished export (file or link) and approves the thumbnail.
 OpenFilm gets no new videos.
+- (owner, 1 Jan) InVideo order: after the script is approved I send a scene list (scenes-for-clips.md); the owner sends clips by scene number; only then does the video go to InVideo (script + clips + prompt). Nothing goes to InVideo before the clips arrive.
+- (owner, 1 Jan) AI label stays UNTICKED for InVideo videos too (isAiGeneratedContent false).
