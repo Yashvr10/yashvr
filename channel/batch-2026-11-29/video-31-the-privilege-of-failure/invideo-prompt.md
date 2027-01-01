@@ -6,7 +6,8 @@ Paste the block below into InVideo AI. Settings to pick in InVideo if it asks: 1
 Create a 16:9 YouTube video of about 9 minutes using MY SCRIPT EXACTLY, word for word, as the voiceover. Do not rewrite, shorten or add lines.
 
 Style:
-- Dark, cinematic, moody footage: lone figures, night cities, empty rooms, rain, early mornings, roads, people training, a stage, a grant letter, a dinner table. Real-looking footage only, no cartoons, no talking heads, no on-screen people speaking.
+- USE MY UPLOADED CLIPS, in file-name order (scene-01, scene-02 …), one per script line as numbered in clips.md. Only use stock for scenes 12, 27 and 28, and for any scene I have no clip for. Reuse scene-11 for scene 59. Mute all clip audio.
+- Where stock is needed: dark, cinematic, moody footage: lone figures, night cities, empty rooms, rain, early mornings, roads, people training, a stage, a grant letter, a dinner table. Real-looking footage only, no cartoons, no talking heads, no on-screen people speaking.
 - Slow, deliberate cuts of about 2 to 4 seconds. Light film grain, slightly desaturated, high contrast.
 - Captions: bold lowercase words appearing a few at a time, centred, white, with key words in red: failure, privilege, default, near miss, rock bottom, try, forward.
 - Chapter title cards on a cream background with red lowercase text at each part: "part one, failing by default", "part two, the near miss", "part three, what failure gives you", "part four, how to fail well".
