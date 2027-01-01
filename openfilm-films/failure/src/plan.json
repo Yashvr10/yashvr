@@ -1,0 +1,2616 @@
+{
+"fps": 30,
+"end": 574.47,
+"items": [
+{
+"kind": "line",
+"id": "c540b0d9b5c",
+"text": "In 2008, a woman stood in front of the graduating class at Harvard.",
+"scene": "n01",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.5,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cf1b860f860",
+"text": "They expected a speech about success.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 6.55,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c06ec211b92",
+"text": "She was, by then, one of the most successful writers alive.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 9.47,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cf7f7cac019",
+"text": "She gave them a speech about failure instead.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 14.72,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c27c9765e0f",
+"text": "Seven years after leaving university, she told them, she had failed on an epic scale.",
+"scene": "n04",
+"acc": "epic scale",
+"data": null,
+"chap": 1,
+"at": 18.77,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "cfb96a62083",
+"text": "A marriage that had ended.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 25.29,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c180df3d910",
+"text": "A child to raise on her own.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 27.81,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cf5a22b1018",
+"text": "No job.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 31.13,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "cc18e861cc5",
+"text": "As poor as you can be in Britain without being homeless.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 32.45,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c2407f68374",
+"text": "By every normal measure, she said, she was the biggest failure she knew.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 37.7,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "cf1cfc72270",
+"text": "Her name was J.K. Rowling.",
+"scene": "n06",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 43.75,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cc6098e6cf0",
+"text": "And then she said the line that stayed with people for years.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 46.6,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c5067023bb3",
+"text": "\"Rock bottom became the solid foundation on which I rebuilt my life.\"",
+"scene": "n08",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 52.25,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c8056284df2",
+"text": "Here's the twist.",
+"scene": "n09",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 57.9,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c17bf5b571d",
+"text": "Failure wasn't the thing that nearly ruined her life.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 59.95,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c69de0fe32b",
+"text": "It was the thing that built it.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 64.07,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ccc5dad7952",
+"text": "And it might be the thing you're most afraid of.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 67.72,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c7d07bcac39",
+"text": "In front of people who doubted you.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 72.24,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c843c4c6429",
+"text": "In front of people who believed in you.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 75.56,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c6ce4990bbf",
+"text": "In front of yourself.",
+"scene": "n11",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 79.28,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c266b615e97",
+"text": "So in this video: why playing safe is its own kind of failure, what scientists found about people who just missed, what failure gives you that success never will, and four ways to fail well.",
+"scene": "n12",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 81.73,
+"len": 14.3
+},
+{
+"kind": "line",
+"id": "caa9fe07b8b",
+"text": "Because failure isn't the thing that ruins your life.",
+"scene": "n13",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 96.58,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cb8ee4e3960",
+"text": "It's a privilege.",
+"scene": "n13",
+"acc": "a privilege",
+"data": null,
+"chap": 1,
+"at": 100.7,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c75c51ffed9",
+"text": "And most people never give it to themselves.",
+"scene": "n13",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 102.42,
+"len": 3.5
+},
+{
+"kind": "part",
+"num": 1,
+"chap": 2,
+"title": "failing by default",
+"at": 106.67,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c81df029349",
+"text": "So what do most of us do with that fear?",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 108.82,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c055bde9270",
+"text": "We play it safe.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 113.67,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cd3ed9bfd83",
+"text": "We keep the plan in our head, where it can't go wrong.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 115.79,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c8bce316161",
+"text": "We wait until we're more ready.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 121.11,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c34db6192a6",
+"text": "And the years go by.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 124.36,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c91c85d31ed",
+"text": "And the plan stays perfect, because it has never been tested.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 126.88,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c60b51c180f",
+"text": "Rowling had a line for this too, in the same speech.",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 132.13,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "c757aed1f5f",
+"text": "It's impossible to live without failing at something.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 137.38,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c6fb25d7c89",
+"text": "Unless you live so cautiously that you might as well not have lived at all.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 141.1,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "ca875345bc2",
+"text": "In which case, you fail by default.",
+"scene": "n19",
+"acc": "fail by default",
+"data": null,
+"chap": 2,
+"at": 147.95,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c6beacab91b",
+"text": "Read that again.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 151.6,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cceaf5c7233",
+"text": "Playing it safe doesn't protect you from failure.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 153.65,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c428051beac",
+"text": "It just picks the slowest, quietest kind.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 157.37,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c3d054d6373",
+"text": "The kind where nothing goes wrong, because nothing ever happens.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 160.69,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "cec3798c1b6",
+"text": "The job you never applied for.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 165.54,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c73e6aea37e",
+"text": "The business you never started.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 168.46,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c099da5c513",
+"text": "The thing you never said to the person who mattered.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 170.98,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c4d9919adef",
+"text": "None of them show up as failures.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 175.83,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "cadab5e1ca5",
+"text": "There's no moment where it all goes wrong.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 179.15,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cc99801c879",
+"text": "They just quietly become the life you didn't live.",
+"scene": "n24",
+"acc": "the life you didn't live",
+"data": null,
+"chap": 2,
+"at": 183.2,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cbb2653ae63",
+"text": "The people you admire aren't the ones who avoided failure.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 187.65,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c5ce2069733",
+"text": "They're the ones who could afford to fail, and did it anyway.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 192.17,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c48e60bec77",
+"text": "Again and again.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 197.49,
+"len": 1.5
+},
+{
+"kind": "part",
+"num": 2,
+"chap": 3,
+"title": "the near miss",
+"at": 199.74,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c487ebfbc91",
+"text": "So does failing actually make you better?",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 201.89,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c7c7784399c",
+"text": "Or is that just something successful people say afterwards?",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 205.21,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "cef2a309aef",
+"text": "A team of researchers wanted real numbers.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 209.66,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c9c84815e9c",
+"text": "They looked at young scientists applying for a major research grant in America.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 213.31,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c86443e8a64",
+"text": "Some only just made it.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 219.03,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cba60394c85",
+"text": "Some only just missed.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 221.55,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c83b7e62bb8",
+"text": "Same talent.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 223.67,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c598203b00d",
+"text": "Same work.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 224.99,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c06ce09c2a1",
+"text": "Separated by a few points.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 226.31,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c8e2bb8920d",
+"text": "On paper, the only real difference was luck on one scoring day.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 229.16,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c23f1854587",
+"text": "Then they followed both groups for ten years.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 234.81,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c2ef44769bd",
+"text": "You'd expect the winners to pull ahead.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 238.86,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c6101c85d25",
+"text": "They had the money.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 242.18,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4e5fcddf79",
+"text": "The status.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 244.3,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "ce3631f67c8",
+"text": "The head start.",
+"scene": "n31",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 245.62,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c15cf958487",
+"text": "And in most careers, early wins snowball.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 247.67,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c91d993a85f",
+"text": "Money brings more money.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 250.99,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c7c7b27b05b",
+"text": "Status brings more status.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 253.11,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c9be5bf1089",
+"text": "But the opposite happened.",
+"scene": "n33",
+"acc": null,
+"data": "nearmiss",
+"chap": 3,
+"at": 255.56,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cb7c57c1373",
+"text": "The ones who just missed went on to publish more breakthrough papers.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 258.01,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "cc65b54637d",
+"text": "More of the work that the whole field ends up citing.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 263.33,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cb5dabe199d",
+"text": "Now here's the honest part.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 268.58,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c932d36a241",
+"text": "More of the near-miss group quit.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 271.1,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c0a248a9def",
+"text": "Some walked away from science completely.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 274.02,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "ca0c6b57d43",
+"text": "But the ones who stayed?",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 277.27,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c159cdde4ac",
+"text": "They didn't just catch up.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 279.79,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c644e84e7e8",
+"text": "They outperformed the people who beat them.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 282.31,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "ce902cc3407",
+"text": "That's the deal failure offers you.",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 285.96,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c10dee3d1be",
+"text": "It will knock some people out.",
+"scene": "n37",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 288.88,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c9a12b14685",
+"text": "And the ones it doesn't knock out, it sharpens.",
+"scene": "n38",
+"acc": "it sharpens",
+"data": null,
+"chap": 3,
+"at": 292.13,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "c0079d78cdf",
+"text": "The question isn't whether you'll fail.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 296.58,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c0f817ad7d5",
+"text": "It's whether you stay in the room after you do.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 299.5,
+"len": 4.3
+},
+{
+"kind": "part",
+"num": 3,
+"chap": 4,
+"title": "what failure gives you",
+"at": 304.55,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c7c918c0c8b",
+"text": "So what does failure actually give you, that success never could?",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 306.7,
+"len": 4.7
+},
+{
+"kind": "line",
+"id": "cff6e830a9e",
+"text": "First, the truth.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 311.95,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c40d496644a",
+"text": "Success flatters you.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 314.0,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cd21e8dab1d",
+"text": "It tells you everything you did was right, even the lucky parts.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 315.72,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c0a79683621",
+"text": "Failure shows you exactly where the cracks are.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 321.04,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "ca01708771f",
+"text": "It's the only honest feedback some of us ever get.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 324.76,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c45c496378a",
+"text": "Second, it shows you who's really there.",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 329.61,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c4cf2f17f85",
+"text": "When you're winning, everyone's around.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 333.26,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c7b1bc70dbd",
+"text": "When you fall, the room goes quiet.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 335.78,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c8ce93138f2",
+"text": "And the few people still standing next to you, those are your people.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 339.1,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c99849b531b",
+"text": "You'd never have found them any other way.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 344.82,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c38c49328e9",
+"text": "Third, freedom.",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 348.87,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c4caa954b5c",
+"text": "Most of your fear lives in imagining the worst.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 350.52,
+"len": 3.9
+},
+{
+"kind": "line",
+"id": "ce8ce1b6f26",
+"text": "Then the worst happens.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 354.64,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4f95b61f0a",
+"text": "And you're still here.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 356.76,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cce27cd259b",
+"text": "Still breathing.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 358.88,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c412b87ec7c",
+"text": "Still you.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 360.2,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c86d1286489",
+"text": "And something lets go.",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 361.85,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c948ce6fd5e",
+"text": "Because once you've hit the floor, you stop being afraid of it.",
+"scene": "n47",
+"acc": "you stop being afraid of it",
+"data": null,
+"chap": 4,
+"at": 363.97,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c54e57a2c24",
+"text": "Fourth, it makes you real to other people.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 369.62,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c19966885d7",
+"text": "Nobody connects with a highlight reel.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 373.67,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "ce0e1abc578",
+"text": "People trust the one who can say: I tried this, it went badly, and here's what I learned.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 376.59,
+"len": 7.5
+},
+{
+"kind": "line",
+"id": "ca56c9f468f",
+"text": "Your failures are what make your success believable.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 384.31,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c1e3468349a",
+"text": "That's the privilege nobody talks about.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 388.36,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c2f0b54565e",
+"text": "Not everyone gets to fail.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 391.28,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "caed617def2",
+"text": "To fail, you had to try.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 393.8,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cf3e221ac02",
+"text": "You had to want something enough to risk being seen losing it.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 396.72,
+"len": 5.1
+},
+{
+"kind": "line",
+"id": "c20c0e7d4eb",
+"text": "Most people never get that far.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 402.37,
+"len": 2.7
+},
+{
+"kind": "part",
+"num": 4,
+"chap": 5,
+"title": "how to fail well",
+"at": 405.82,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c98afb6b0d7",
+"text": "So how do you fail well?",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 407.97,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "cd27ae9d524",
+"text": "Four moves.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 410.89,
+"len": 1.1
+},
+{
+"kind": "line",
+"id": "c0983a48394",
+"text": "Move one.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 412.54,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 1.",
+"sub": "ask the dinner question",
+"at": 412.54,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cefe742dc4a",
+"text": "Ask the dinner question.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 413.86,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cf0aa8cf987",
+"text": "Sara Blakely, who built Spanx from nothing, grew up with a father who asked his kids every week: what did you fail at this week?",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 415.98,
+"len": 10.3
+},
+{
+"kind": "line",
+"id": "c902e285506",
+"text": "If they had nothing, he was disappointed.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 426.5,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c2821eba4a2",
+"text": "Failure meant not trying.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 429.82,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c577e3d7a27",
+"text": "Not the result.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 431.94,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c04c9eb585f",
+"text": "Ask yourself that question every Sunday.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 433.66,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c9419241c26",
+"text": "Move two.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 436.91,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 2.",
+"sub": "fail small and often",
+"at": 436.91,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "cbb8369925b",
+"text": "Fail small, and fail often.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 438.23,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c78fdbffe8f",
+"text": "Don't bet your whole life on one shot.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 440.75,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c7f5f170ee6",
+"text": "Post the video.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 444.47,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c047ac90bb8",
+"text": "Pitch the idea.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 446.19,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cfb50e6ba2c",
+"text": "Ask the question.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 447.91,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c82155172b0",
+"text": "Small failures are cheap lessons.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 449.63,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "c4f3366eee2",
+"text": "Avoiding them makes the big ones more expensive.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 452.15,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c1c842dd3d6",
+"text": "Every small failure is a vaccine.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 456.2,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c2aeed779c5",
+"text": "A tiny dose of the thing you fear, so the big dose can't knock you out.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 459.12,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "cadeeded686",
+"text": "Move three.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 466.37,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 3.",
+"sub": "write the lesson, not the verdict",
+"at": 466.37,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "ca42aa51e37",
+"text": "Write down the lesson, not the verdict.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 467.69,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c584bb5cbc6",
+"text": "\"I'm a failure\" is a verdict.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 471.01,
+"len": 2.7
+},
+{
+"kind": "line",
+"id": "c4cf48cd691",
+"text": "\"The offer was too vague, and I pitched to the wrong people\" is a lesson.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 473.93,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "c4339663cda",
+"text": "Verdicts keep you stuck.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 480.45,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c143da4b7bf",
+"text": "Lessons move you.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 482.57,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c4c8e12638a",
+"text": "Move four.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 484.62,
+"len": 1.1
+},
+{
+"kind": "list",
+"title": "Move 4.",
+"sub": "keep the door open",
+"at": 484.62,
+"len": 1.8
+},
+{
+"kind": "line",
+"id": "c8799086ce8",
+"text": "Keep the door open.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 485.94,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4245b9346c",
+"text": "Remember the scientists.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 488.06,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c18c2b30fa4",
+"text": "The ones who won in the end weren't more talented.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 489.78,
+"len": 4.3
+},
+{
+"kind": "line",
+"id": "c3498134f9b",
+"text": "They just didn't leave.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 494.3,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c4e80709c93",
+"text": "Whatever happens, decide now that one failure doesn't get to end the story.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 496.42,
+"len": 5.5
+},
+{
+"kind": "line",
+"id": "c822943f5a9",
+"text": "So let's come back to where we started.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 502.47,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cfac4b7763e",
+"text": "A woman on a stage at Harvard, telling the best students in the world that rock bottom was her foundation.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 506.19,
+"len": 8.3
+},
+{
+"kind": "line",
+"id": "c7bea704284",
+"text": "Failure is the thing you're most afraid of.",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 515.04,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c7b29f17c02",
+"text": "But think about what it really means.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 519.09,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c45448f2b75",
+"text": "It means you tried.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 522.41,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "c7062df47dd",
+"text": "You wanted something enough to risk it.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 524.53,
+"len": 3.1
+},
+{
+"kind": "line",
+"id": "c9b1b1255d8",
+"text": "You stepped into the arena while most people stayed in the stands, safe, and slowly disappointed.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 527.85,
+"len": 6.7
+},
+{
+"kind": "line",
+"id": "c8d84aed9e9",
+"text": "Every person you admire has a pile of failures behind them that you'll never see.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 535.1,
+"len": 6.3
+},
+{
+"kind": "line",
+"id": "c30435d2e38",
+"text": "Rejections.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 541.62,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c9be01dc9a0",
+"text": "Flops.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 542.54,
+"len": 0.7
+},
+{
+"kind": "line",
+"id": "c0b27c72e8b",
+"text": "Years that went nowhere.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 543.46,
+"len": 1.9
+},
+{
+"kind": "line",
+"id": "cf189b2b2cd",
+"text": "You only ever see the part that worked.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 545.58,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "c095a9d2b51",
+"text": "One day, the failures you're scared of now will be the stories you tell.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 549.63,
+"len": 5.9
+},
+{
+"kind": "line",
+"id": "c74a270f29f",
+"text": "The turning points.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 555.75,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c239ca7d362",
+"text": "The floor you built on.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 557.47,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cf4212d615f",
+"text": "So don't run from it.",
+"scene": "n63",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 560.32,
+"len": 2.3
+},
+{
+"kind": "line",
+"id": "cf1df022d65",
+"text": "Failure isn't the opposite of a good life.",
+"scene": "n64",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 563.17,
+"len": 3.5
+},
+{
+"kind": "line",
+"id": "cbc81234bc8",
+"text": "It's the price of living one.",
+"scene": "n65",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 567.22,
+"len": 2.7
+},
+{
+"kind": "graphic",
+"g": "nearmiss",
+"at": 255.56,
+"len": 6.5
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "j.k./rowling.",
+"at": 43.75,
+"len": 2.85
+},
+{
+"kind": "ccard",
+"style": "cream",
+"text": "the solid foundation/on which i rebuilt my life.",
+"at": 52.25,
+"len": 5.65
+},
+{
+"kind": "ccard",
+"style": "lav",
+"text": "failure is/a privilege.",
+"at": 100.7,
+"len": 8.12
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "fail/by default.",
+"at": 147.95,
+"len": 3.65
+},
+{
+"kind": "ccard",
+"style": "black",
+"text": "what does failure/give you?",
+"at": 306.7,
+"len": 5.25
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "1/the truth.",
+"at": 311.95,
+"len": 2.05
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "2/who's really there.",
+"at": 329.61,
+"len": 3.65
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "3/freedom.",
+"at": 348.87,
+"len": 1.65
+},
+{
+"kind": "ccard",
+"style": "red",
+"text": "4/it makes you real.",
+"at": 369.62,
+"len": 4.05
+},
+{
+"kind": "ccard",
+"style": "lav",
+"text": "how to/fail well.",
+"at": 407.97,
+"len": 4.57
+},
+{
+"kind": "ccard",
+"style": "black",
+"text": "failure isn't the opposite/of a good life.",
+"at": 563.17,
+"len": 4.05
+},
+{
+"kind": "ccard",
+"style": "lav",
+"text": "it's the price/of living one.",
+"at": 567.22,
+"len": 2.5
+},
+{
+"kind": "ccard",
+"style": "cream",
+"text": "fail/forward.",
+"at": 569.72,
+"len": 4.75
+}
+],
+"pics": [
+{
+"clip": "t00",
+"at": 0.0,
+"len": 6.55,
+"off": 0.0
+},
+{
+"clip": "t01",
+"at": 6.55,
+"len": 8.17,
+"off": 0.0
+},
+{
+"clip": "t02",
+"at": 14.72,
+"len": 4.05,
+"off": 0.0
+},
+{
+"clip": "t03",
+"at": 18.77,
+"len": 18.93,
+"off": 0.0
+},
+{
+"clip": "t04",
+"at": 37.7,
+"len": 6.05,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "j.k./rowling.",
+"at": 43.75,
+"len": 2.85
+},
+{
+"clip": "t06",
+"at": 46.6,
+"len": 5.65,
+"off": 0.0
+},
+{
+"card": "cc-cream",
+"style": "cream",
+"text": "the solid foundation/on which i rebuilt my life.",
+"at": 52.25,
+"len": 5.65
+},
+{
+"clip": "t08",
+"at": 57.9,
+"len": 2.05,
+"off": 0.0
+},
+{
+"clip": "t09",
+"at": 59.95,
+"len": 7.77,
+"off": 0.0
+},
+{
+"clip": "t10",
+"at": 67.72,
+"len": 14.01,
+"off": 0.0
+},
+{
+"clip": "t11",
+"at": 81.73,
+"len": 14.85,
+"off": 0.0
+},
+{
+"clip": "t12",
+"at": 96.58,
+"len": 2.22,
+"off": 0.0
+},
+{
+"card": "cc-lav",
+"style": "lav",
+"text": "failure is/a privilege.",
+"at": 100.7,
+"len": 8.12
+},
+{
+"card": "part-1",
+"title": "failing by default",
+"at": 106.67,
+"len": 1.9
+},
+{
+"clip": "t13",
+"at": 108.82,
+"len": 4.85,
+"off": 0.0
+},
+{
+"clip": "t14",
+"at": 113.67,
+"len": 10.69,
+"off": 0.0
+},
+{
+"clip": "t15",
+"at": 124.36,
+"len": 7.77,
+"off": 0.0
+},
+{
+"clip": "t16",
+"at": 132.13,
+"len": 5.25,
+"off": 0.0
+},
+{
+"clip": "t17",
+"at": 137.38,
+"len": 10.57,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "fail/by default.",
+"at": 147.95,
+"len": 3.65
+},
+{
+"clip": "t18",
+"at": 151.6,
+"len": 2.05,
+"off": 0.0
+},
+{
+"clip": "t20",
+"at": 153.65,
+"len": 11.89,
+"off": 0.0
+},
+{
+"clip": "t21",
+"at": 165.54,
+"len": 10.29,
+"off": 0.0
+},
+{
+"clip": "t22",
+"at": 175.83,
+"len": 7.37,
+"off": 0.0
+},
+{
+"clip": "t23",
+"at": 183.2,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t24",
+"at": 187.65,
+"len": 12.09,
+"off": 0.0
+},
+{
+"card": "part-2",
+"title": "the near miss",
+"at": 199.74,
+"len": 1.9
+},
+{
+"clip": "t24",
+"at": 201.64,
+"len": 0.25,
+"off": 12.09
+},
+{
+"clip": "t25",
+"at": 201.89,
+"len": 7.77,
+"off": 0.0
+},
+{
+"clip": "t26",
+"at": 209.66,
+"len": 3.65,
+"off": 0.0
+},
+{
+"clip": "t27",
+"at": 213.31,
+"len": 15.85,
+"off": 0.0
+},
+{
+"clip": "t28",
+"at": 229.16,
+"len": 5.65,
+"off": 0.0
+},
+{
+"clip": "t29",
+"at": 234.81,
+"len": 4.05,
+"off": 0.0
+},
+{
+"clip": "t30",
+"at": 238.86,
+"len": 8.81,
+"off": 0.0
+},
+{
+"clip": "t31",
+"at": 247.67,
+"len": 7.89,
+"off": 0.0
+},
+{
+"graphic": "nearmiss",
+"at": 255.56,
+"len": 6.5
+},
+{
+"clip": "t31",
+"at": 262.06,
+"len": 6.52,
+"off": 7.89
+},
+{
+"clip": "t34",
+"at": 268.58,
+"len": 8.69,
+"off": 0.0
+},
+{
+"clip": "t35",
+"at": 277.27,
+"len": 8.69,
+"off": 0.0
+},
+{
+"clip": "t36",
+"at": 285.96,
+"len": 6.17,
+"off": 0.0
+},
+{
+"clip": "t37",
+"at": 292.13,
+"len": 4.45,
+"off": 0.0
+},
+{
+"clip": "t38",
+"at": 296.58,
+"len": 7.97,
+"off": 0.0
+},
+{
+"card": "part-3",
+"title": "what failure gives you",
+"at": 304.55,
+"len": 1.9
+},
+{
+"clip": "t38",
+"at": 306.45,
+"len": 0.25,
+"off": 7.97
+},
+{
+"card": "cc-black",
+"style": "black",
+"text": "what does failure/give you?",
+"at": 306.7,
+"len": 5.25
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "1/the truth.",
+"at": 311.95,
+"len": 2.05
+},
+{
+"clip": "t41",
+"at": 314.0,
+"len": 15.61,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "2/who's really there.",
+"at": 329.61,
+"len": 3.65
+},
+{
+"clip": "t43",
+"at": 333.26,
+"len": 15.61,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "3/freedom.",
+"at": 348.87,
+"len": 1.65
+},
+{
+"clip": "t45",
+"at": 350.52,
+"len": 11.33,
+"off": 0.0
+},
+{
+"clip": "t46",
+"at": 361.85,
+"len": 7.77,
+"off": 0.0
+},
+{
+"card": "cc-red",
+"style": "red",
+"text": "4/it makes you real.",
+"at": 369.62,
+"len": 4.05
+},
+{
+"clip": "t48",
+"at": 373.67,
+"len": 14.69,
+"off": 0.0
+},
+{
+"clip": "t49",
+"at": 388.36,
+"len": 14.01,
+"off": 0.0
+},
+{
+"clip": "t50",
+"at": 402.37,
+"len": 3.45,
+"off": 0.0
+},
+{
+"card": "part-4",
+"title": "how to fail well",
+"at": 405.82,
+"len": 1.9
+},
+{
+"clip": "t50",
+"at": 407.72,
+"len": 0.25,
+"off": 3.45
+},
+{
+"card": "cc-lav",
+"style": "lav",
+"text": "how to/fail well.",
+"at": 407.97,
+"len": 4.57
+},
+{
+"card": "step-move1",
+"head": "move 1,",
+"sub": "ask the dinner question",
+"at": 412.54,
+"len": 1.8
+},
+{
+"clip": "t52",
+"at": 414.34,
+"len": 22.57,
+"off": 0.0
+},
+{
+"card": "step-move2",
+"head": "move 2,",
+"sub": "fail small and often",
+"at": 436.91,
+"len": 1.8
+},
+{
+"clip": "t53",
+"at": 438.71,
+"len": 17.49,
+"off": 0.0
+},
+{
+"clip": "t54",
+"at": 456.2,
+"len": 10.17,
+"off": 0.0
+},
+{
+"card": "step-move3",
+"head": "move 3,",
+"sub": "write the lesson, not the verdict",
+"at": 466.37,
+"len": 1.8
+},
+{
+"clip": "t55",
+"at": 468.17,
+"len": 16.45,
+"off": 0.0
+},
+{
+"card": "step-move4",
+"head": "move 4,",
+"sub": "keep the door open",
+"at": 484.62,
+"len": 1.8
+},
+{
+"clip": "t56",
+"at": 486.42,
+"len": 16.05,
+"off": 0.0
+},
+{
+"clip": "t57",
+"at": 502.47,
+"len": 12.57,
+"off": 0.0
+},
+{
+"clip": "t58",
+"at": 515.04,
+"len": 4.05,
+"off": 0.0
+},
+{
+"clip": "t59",
+"at": 519.09,
+"len": 16.01,
+"off": 0.0
+},
+{
+"clip": "t60",
+"at": 535.1,
+"len": 14.53,
+"off": 0.0
+},
+{
+"clip": "t61",
+"at": 549.63,
+"len": 10.69,
+"off": 0.0
+},
+{
+"clip": "t62",
+"at": 560.32,
+"len": 2.85,
+"off": 0.0
+},
+{
+"card": "cc-black",
+"style": "black",
+"text": "failure isn't the opposite/of a good life.",
+"at": 563.17,
+"len": 4.05
+},
+{
+"card": "cc-lav",
+"style": "lav",
+"text": "it's the price/of living one.",
+"at": 567.22,
+"len": 2.5
+},
+{
+"card": "cc-cream",
+"style": "cream",
+"text": "fail/forward.",
+"at": 569.72,
+"len": 4.75
+}
+],
+"uses": {
+"t00": [
+0.0,
+6.55
+],
+"t01": [
+0.0,
+8.17
+],
+"t02": [
+0.0,
+4.05
+],
+"t03": [
+0.0,
+18.93
+],
+"t04": [
+0.0,
+6.05
+],
+"t05": [
+0.0,
+0.0
+],
+"t06": [
+0.0,
+5.65
+],
+"t07": [
+0.0,
+0.0
+],
+"t08": [
+0.0,
+2.05
+],
+"t09": [
+0.0,
+7.77
+],
+"t10": [
+0.0,
+14.01
+],
+"t11": [
+0.0,
+14.85
+],
+"t12": [
+0.0,
+2.22
+],
+"t13": [
+0.0,
+4.85
+],
+"t14": [
+0.0,
+10.69
+],
+"t15": [
+0.0,
+7.77
+],
+"t16": [
+0.0,
+5.25
+],
+"t17": [
+0.0,
+10.57
+],
+"t18": [
+0.0,
+2.05
+],
+"t20": [
+0.0,
+11.89
+],
+"t21": [
+0.0,
+10.29
+],
+"t22": [
+0.0,
+7.37
+],
+"t23": [
+0.0,
+4.45
+],
+"t24": [
+0.0,
+12.34
+],
+"t25": [
+0.0,
+7.77
+],
+"t26": [
+0.0,
+3.65
+],
+"t27": [
+0.0,
+15.85
+],
+"t28": [
+0.0,
+5.65
+],
+"t29": [
+0.0,
+4.05
+],
+"t30": [
+0.0,
+8.81
+],
+"t31": [
+0.0,
+14.41
+],
+"t34": [
+0.0,
+8.69
+],
+"t35": [
+0.0,
+8.69
+],
+"t36": [
+0.0,
+6.17
+],
+"t37": [
+0.0,
+4.45
+],
+"t38": [
+0.0,
+8.22
+],
+"t41": [
+0.0,
+15.61
+],
+"t43": [
+0.0,
+15.61
+],
+"t45": [
+0.0,
+11.33
+],
+"t46": [
+0.0,
+7.77
+],
+"t48": [
+0.0,
+14.69
+],
+"t49": [
+0.0,
+14.01
+],
+"t50": [
+0.0,
+3.7
+],
+"t52": [
+0.0,
+22.57
+],
+"t53": [
+0.0,
+17.49
+],
+"t54": [
+0.0,
+10.17
+],
+"t55": [
+0.0,
+16.45
+],
+"t56": [
+0.0,
+16.05
+],
+"t57": [
+0.0,
+12.57
+],
+"t58": [
+0.0,
+4.05
+],
+"t59": [
+0.0,
+16.01
+],
+"t60": [
+0.0,
+14.53
+],
+"t61": [
+0.0,
+10.69
+],
+"t62": [
+0.0,
+2.85
+]
+},
+"slow": {},
+"music": [
+{
+"name": "long-note-two",
+"at": 0.0,
+"end": 107.67
+},
+{
+"name": "dark-fog",
+"at": 105.67,
+"end": 200.74
+},
+{
+"name": "expanse",
+"at": 198.74,
+"end": 305.55
+},
+{
+"name": "bittersweet",
+"at": 303.55,
+"end": 406.82
+},
+{
+"name": "healing",
+"at": 404.82,
+"end": 503.47
+},
+{
+"name": "edge-of-hope",
+"at": 501.47,
+"end": 574.47
+}
+]
+}
