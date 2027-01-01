@@ -1,6 +1,6 @@
-# Why You Can Never Forget Your Love
+# Why You Can Never Forget Your First Love
 
-> **DRAFT 1 Jan, awaiting the owner's approval.** Topic from the owner (1 Jan): "why you can never forget your love".
+> **DRAFT 1 Jan, awaiting the owner's approval. Title FINAL (owner, 1 Jan): "Why You Can Never Forget Your First Love".** Topic from the owner (1 Jan): "why you can never forget your love".
 
 Format: 16:9, 1920x1080. Target length: about 9:15 at the slower narration pace (about 1,110 narrated words). NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (STANDING-ORDERS.md): talks straight to "you", no "picture a man"; the hook gives the promise and the twist; numbered parts as cream chapter cards; short sentences; research named lightly; it closes by repeating the hook's line, then a two-part line to finish. The person is "them" throughout, so it works for every viewer.
