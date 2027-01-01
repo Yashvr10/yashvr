@@ -1,4 +1,4 @@
-# Video 31 "The Privilege of Failure": InVideo prompt (use once the script is approved)
+# Video 31 "The Privilege of Failure": InVideo prompt (use once the script is approved; script v2 with the Rowling hook)
 
 Paste the block below into InVideo AI. Settings to pick in InVideo if it asks: 16:9 landscape, YouTube, about 9 minutes, English, male voice (deep, calm, slightly slow), background music on and low, subtitles on.
 

@@ -3,6 +3,7 @@
 Format: 16:9, 1920x1080. Target length: about 9:30 at the slower narration pace (about 1,150 narrated words). NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (STANDING-ORDERS.md): talks straight to "you", no "picture a man"; the hook gives the promise and the twist; numbered parts as cream chapter cards; short sentences; research named lightly; it closes by repeating the hook's line, then a two-part line to finish.
 Topic: "The Privilege of Failure" from the 8 Dec idea list in NEXT-VIDEOS.md (proven by 516K, 5x).
+Hook (owner, 1 Jan): the script OPENS with the J.K. Rowling story (Harvard 2008, rock bottom), then the twist.
 Tone: honest and steady, a little defiant. Not hype, not grief.
 One idea: **you think failure is the thing that could ruin your life. It's actually proof you're living it, and a privilege most people never give themselves.**
 Kept apart from "Why Do We Fall?" (video 12: falling builds strength, toddlers, kintsugi, post-traumatic growth, Kipling) and from video 30 (the chase). Not used again: Seneca, Marcus Aurelius, Epictetus, Nietzsche, Kierkegaard, Edison, Michael Jordan, Gilovich's regret research.
@@ -21,39 +22,41 @@ Accent words (red / serif italic): failure, privilege, default, near miss, rock 
 
 ## Intro
 
-Failure is the thing you're most afraid of.
+In 2008, a woman stood in front of the graduating class at Harvard.
 
-Not spiders. Not heights. Failing. In front of people who doubted you. In front of people who believed in you. In front of yourself.
+They expected a speech about success. She was, by then, one of the most successful writers alive.
 
-So you play it safe. You keep the plan in your head where it can't go wrong. You wait until you're more ready.
+She gave them a speech about failure instead.
 
-And the years go by. And the plan stays perfect, because it has never been tested.
-
-And here's what nobody tells you.
-
-The people you admire aren't the ones who avoided failure.
-
-They're the ones who could afford to fail, and did it anyway. Again and again.
-
-Failure isn't the thing that ruins your life. It's a privilege. And most people never give it to themselves.
-
-So in this video: why playing safe is its own kind of failure, what scientists found about people who just missed, what failure gives you that success never will, and four ways to fail well.
-
-## Part one, failing by default
-
-In 2008, J.K. Rowling stood in front of the graduating class at Harvard. They expected a speech about success.
-
-She gave them one about failure.
-
-Seven years after leaving university, she said, she had failed on an epic scale. A marriage that had ended. A child to raise on her own. No job. As poor as you can be in Britain without being homeless.
+Seven years after leaving university, she told them, she had failed on an epic scale. A marriage that had ended. A child to raise on her own. No job. As poor as you can be in Britain without being homeless.
 
 By every normal measure, she said, she was the biggest failure she knew.
 
-And then she said something strange. That failure stripped away everything that wasn't essential. She stopped pretending to be anything other than what she was. And she put all her energy into the only work that mattered to her.
+Her name was J.K. Rowling.
 
-"Rock bottom," she said, "became the solid foundation on which I rebuilt my life."
+And then she said the line that stayed with people for years.
 
-But the line that stayed with people was this one.
+"Rock bottom became the solid foundation on which I rebuilt my life."
+
+Here's the twist.
+
+Failure wasn't the thing that nearly ruined her life. It was the thing that built it.
+
+And it might be the thing you're most afraid of. In front of people who doubted you. In front of people who believed in you. In front of yourself.
+
+So in this video: why playing safe is its own kind of failure, what scientists found about people who just missed, what failure gives you that success never will, and four ways to fail well.
+
+Because failure isn't the thing that ruins your life. It's a privilege. And most people never give it to themselves.
+
+## Part one, failing by default
+
+So what do most of us do with that fear?
+
+We play it safe. We keep the plan in our head, where it can't go wrong. We wait until we're more ready.
+
+And the years go by. And the plan stays perfect, because it has never been tested.
+
+Rowling had a line for this too, in the same speech.
 
 It's impossible to live without failing at something. Unless you live so cautiously that you might as well not have lived at all.
 
@@ -68,6 +71,8 @@ The job you never applied for. The business you never started. The thing you nev
 None of them show up as failures. There's no moment where it all goes wrong.
 
 They just quietly become the life you didn't live.
+
+The people you admire aren't the ones who avoided failure. They're the ones who could afford to fail, and did it anyway. Again and again.
 
 ## Part two, the near miss
 
@@ -141,7 +146,7 @@ Move four. Keep the door open. Remember the scientists. The ones who won in the 
 
 ## Close
 
-So let's come back to where we started.
+So let's come back to where we started. A woman on a stage at Harvard, telling the best students in the world that rock bottom was her foundation.
 
 Failure is the thing you're most afraid of.
 
