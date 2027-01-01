@@ -1,5 +1,7 @@
 # The Privilege of Failure
 
+> **APPROVED by the owner 1 Jan 2027 (v2, Rowling hook). Made in InVideo.**
+
 Format: 16:9, 1920x1080. Target length: about 9:30 at the slower narration pace (about 1,150 narrated words). NARRATION ONLY: no speech clips. Only the text under the headings is narrated.
 Style: the NEXTCORE house style (STANDING-ORDERS.md): talks straight to "you", no "picture a man"; the hook gives the promise and the twist; numbered parts as cream chapter cards; short sentences; research named lightly; it closes by repeating the hook's line, then a two-part line to finish.
 Topic: "The Privilege of Failure" from the 8 Dec idea list in NEXT-VIDEOS.md (proven by 516K, 5x).
