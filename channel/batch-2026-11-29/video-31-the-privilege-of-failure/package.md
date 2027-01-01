@@ -1,6 +1,6 @@
 # Video 31 "Why Failure Is a Privilege" (working title: The Privilege of Failure): package
 
-Status: DELIVERED 1 Jan by OpenFilm (9:34). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/failure/video/why-failure-is-a-privilege-720p.mp4 (commit ff4f43ac). Thumbnail options 1–3 sent 1 Jan; waiting on the owner.
+Status: DELIVERED 1 Jan by OpenFilm (9:34). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/failure/video/why-failure-is-a-privilege-720p.mp4 (commit ff4f43ac). Thumbnail FINAL: thumbnail-final.jpg (owner's Rock Lee manga image, option A, hand fixed), approved 1 Jan.
 
 ## Title (FINAL, owner 1 Jan)
 Why Failure Is a Privilege
