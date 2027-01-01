@@ -1,11 +1,9 @@
-# Video 31 "The Privilege of Failure": package
+# Video 31 "Why Failure Is a Privilege" (working title: The Privilege of Failure): package
 
 Status: script APPROVED 1 Jan (v2). Made by the owner in InVideo (narration-only.txt + invideo-prompt.md). Waiting on the export.
 
-## Title (owner to pick)
-A: Why Failure Is a Privilege (recommended: keeps it apart from video 30's "The Privilege of…")
-B: The Privilege of Failure
-C: Rock Bottom Is a Foundation
+## Title (FINAL, owner 1 Jan)
+Why Failure Is a Privilege
 
 ## Description (draft; chapter times filled in from the export)
 In 2008, one of the most successful writers alive stood in front of Harvard's graduating class and gave a speech about failure. Seven years earlier she had been, by her own words, the biggest failure she knew. Rock bottom, she said, became the foundation she rebuilt her life on.
