@@ -1,6 +1,6 @@
 {
 "fps": 30,
-"end": 574.47,
+"end": 573.79,
 "items": [
 {
 "kind": "line",
@@ -11,7 +11,7 @@
 "data": null,
 "chap": 1,
 "at": 0.5,
-"len": 5.5
+"len": 5.064
 },
 {
 "kind": "line",
@@ -21,8 +21,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 6.55,
-"len": 2.7
+"at": 6.114,
+"len": 3.072
 },
 {
 "kind": "line",
@@ -32,8 +32,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 9.47,
-"len": 4.7
+"at": 9.406,
+"len": 4.368
 },
 {
 "kind": "line",
@@ -43,8 +43,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 14.72,
-"len": 3.5
+"at": 14.324,
+"len": 3.528
 },
 {
 "kind": "line",
@@ -54,8 +54,8 @@
 "acc": "epic scale",
 "data": null,
 "chap": 1,
-"at": 18.77,
-"len": 6.3
+"at": 18.402,
+"len": 6.12
 },
 {
 "kind": "line",
@@ -65,8 +65,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 25.29,
-"len": 2.3
+"at": 24.742,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -76,8 +76,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 27.81,
-"len": 3.1
+"at": 27.362,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -87,8 +87,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 31.13,
-"len": 1.1
+"at": 29.838,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -98,8 +98,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 32.45,
-"len": 4.7
+"at": 31.834,
+"len": 4.176
 },
 {
 "kind": "line",
@@ -109,8 +109,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 37.7,
-"len": 5.5
+"at": 36.56,
+"len": 5.208
 },
 {
 "kind": "line",
@@ -120,8 +120,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 43.75,
-"len": 2.3
+"at": 42.318,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -131,8 +131,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 46.6,
-"len": 5.1
+"at": 45.316,
+"len": 4.584
 },
 {
 "kind": "line",
@@ -142,8 +142,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 52.25,
-"len": 5.1
+"at": 50.45,
+"len": 5.496
 },
 {
 "kind": "line",
@@ -153,8 +153,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 57.9,
-"len": 1.5
+"at": 56.496,
+"len": 1.776
 },
 {
 "kind": "line",
@@ -164,8 +164,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 59.95,
-"len": 3.9
+"at": 58.822,
+"len": 3.864
 },
 {
 "kind": "line",
@@ -175,8 +175,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 64.07,
-"len": 3.1
+"at": 62.906,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -186,8 +186,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 67.72,
-"len": 4.3
+"at": 66.168,
+"len": 3.648
 },
 {
 "kind": "line",
@@ -197,8 +197,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 72.24,
-"len": 3.1
+"at": 70.036,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -208,8 +208,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 75.56,
-"len": 3.5
+"at": 73.16,
+"len": 3.0
 },
 {
 "kind": "line",
@@ -219,8 +219,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 79.28,
-"len": 1.9
+"at": 76.38,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -230,8 +230,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 81.73,
-"len": 14.3
+"at": 78.682,
+"len": 13.344
 },
 {
 "kind": "line",
@@ -241,8 +241,8 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 96.58,
-"len": 3.9
+"at": 92.576,
+"len": 4.08
 },
 {
 "kind": "line",
@@ -252,8 +252,8 @@
 "acc": "a privilege",
 "data": null,
 "chap": 1,
-"at": 100.7,
-"len": 1.5
+"at": 96.876,
+"len": 2.328
 },
 {
 "kind": "line",
@@ -263,15 +263,15 @@
 "acc": null,
 "data": null,
 "chap": 1,
-"at": 102.42,
-"len": 3.5
+"at": 99.424,
+"len": 3.528
 },
 {
 "kind": "part",
 "num": 1,
 "chap": 2,
 "title": "failing by default",
-"at": 106.67,
+"at": 103.702,
 "len": 1.9
 },
 {
@@ -282,8 +282,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 108.82,
-"len": 4.3
+"at": 105.852,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -293,8 +293,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 113.67,
-"len": 1.9
+"at": 109.522,
+"len": 2.304
 },
 {
 "kind": "line",
@@ -304,8 +304,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 115.79,
-"len": 5.1
+"at": 112.046,
+"len": 3.84
 },
 {
 "kind": "line",
@@ -315,8 +315,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 121.11,
-"len": 2.7
+"at": 116.106,
+"len": 2.256
 },
 {
 "kind": "line",
@@ -326,8 +326,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 124.36,
-"len": 2.3
+"at": 118.912,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -337,8 +337,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 126.88,
-"len": 4.7
+"at": 121.532,
+"len": 4.584
 },
 {
 "kind": "line",
@@ -348,8 +348,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 132.13,
-"len": 4.7
+"at": 126.666,
+"len": 3.816
 },
 {
 "kind": "line",
@@ -359,8 +359,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 137.38,
-"len": 3.5
+"at": 131.032,
+"len": 4.032
 },
 {
 "kind": "line",
@@ -370,8 +370,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 141.1,
-"len": 6.3
+"at": 135.284,
+"len": 5.448
 },
 {
 "kind": "line",
@@ -381,8 +381,8 @@
 "acc": "fail by default",
 "data": null,
 "chap": 2,
-"at": 147.95,
-"len": 3.1
+"at": 141.282,
+"len": 3.264
 },
 {
 "kind": "line",
@@ -392,8 +392,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 151.6,
-"len": 1.5
+"at": 145.096,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -403,8 +403,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 153.65,
-"len": 3.5
+"at": 147.566,
+"len": 3.792
 },
 {
 "kind": "line",
@@ -414,8 +414,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 157.37,
-"len": 3.1
+"at": 151.578,
+"len": 3.192
 },
 {
 "kind": "line",
@@ -425,8 +425,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 160.69,
-"len": 4.3
+"at": 154.99,
+"len": 4.896
 },
 {
 "kind": "line",
@@ -436,8 +436,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 165.54,
-"len": 2.7
+"at": 160.436,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -447,8 +447,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 168.46,
-"len": 2.3
+"at": 163.104,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -458,8 +458,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 170.98,
-"len": 4.3
+"at": 166.084,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -469,8 +469,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 175.83,
-"len": 3.1
+"at": 170.018,
+"len": 2.688
 },
 {
 "kind": "line",
@@ -480,8 +480,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 179.15,
-"len": 3.5
+"at": 172.926,
+"len": 3.36
 },
 {
 "kind": "line",
@@ -491,8 +491,8 @@
 "acc": "the life you didn't live",
 "data": null,
 "chap": 2,
-"at": 183.2,
-"len": 3.9
+"at": 176.836,
+"len": 3.864
 },
 {
 "kind": "line",
@@ -502,8 +502,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 187.65,
-"len": 4.3
+"at": 181.25,
+"len": 4.344
 },
 {
 "kind": "line",
@@ -513,8 +513,8 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 192.17,
-"len": 5.1
+"at": 185.814,
+"len": 4.392
 },
 {
 "kind": "line",
@@ -524,15 +524,15 @@
 "acc": null,
 "data": null,
 "chap": 2,
-"at": 197.49,
-"len": 1.5
+"at": 190.426,
+"len": 2.208
 },
 {
 "kind": "part",
 "num": 2,
 "chap": 3,
 "title": "the near miss",
-"at": 199.74,
+"at": 193.384,
 "len": 1.9
 },
 {
@@ -543,8 +543,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 201.89,
-"len": 3.1
+"at": 195.534,
+"len": 3.36
 },
 {
 "kind": "line",
@@ -554,8 +554,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 205.21,
-"len": 3.9
+"at": 199.114,
+"len": 4.536
 },
 {
 "kind": "line",
@@ -565,8 +565,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 209.66,
-"len": 3.1
+"at": 204.2,
+"len": 3.384
 },
 {
 "kind": "line",
@@ -576,8 +576,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 213.31,
-"len": 5.5
+"at": 208.134,
+"len": 5.952
 },
 {
 "kind": "line",
@@ -587,8 +587,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 219.03,
-"len": 2.3
+"at": 214.306,
+"len": 2.448
 },
 {
 "kind": "line",
@@ -598,8 +598,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 221.55,
-"len": 1.9
+"at": 216.974,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -609,8 +609,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 223.67,
-"len": 1.1
+"at": 219.354,
+"len": 1.536
 },
 {
 "kind": "line",
@@ -620,8 +620,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 224.99,
-"len": 1.1
+"at": 221.11,
+"len": 1.512
 },
 {
 "kind": "line",
@@ -631,8 +631,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 226.31,
-"len": 2.3
+"at": 222.842,
+"len": 2.664
 },
 {
 "kind": "line",
@@ -642,8 +642,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 229.16,
-"len": 5.1
+"at": 226.056,
+"len": 4.632
 },
 {
 "kind": "line",
@@ -653,8 +653,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 234.81,
-"len": 3.5
+"at": 231.238,
+"len": 3.504
 },
 {
 "kind": "line",
@@ -664,8 +664,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 238.86,
-"len": 3.1
+"at": 235.292,
+"len": 3.024
 },
 {
 "kind": "line",
@@ -675,8 +675,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 242.18,
-"len": 1.9
+"at": 238.536,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -686,8 +686,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 244.3,
-"len": 1.1
+"at": 240.508,
+"len": 1.92
 },
 {
 "kind": "line",
@@ -697,8 +697,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 245.62,
-"len": 1.5
+"at": 242.648,
+"len": 1.512
 },
 {
 "kind": "line",
@@ -708,8 +708,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 247.67,
-"len": 3.1
+"at": 244.71,
+"len": 3.288
 },
 {
 "kind": "line",
@@ -719,8 +719,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 250.99,
-"len": 1.9
+"at": 248.218,
+"len": 2.472
 },
 {
 "kind": "line",
@@ -730,8 +730,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 253.11,
-"len": 1.9
+"at": 250.91,
+"len": 2.592
 },
 {
 "kind": "line",
@@ -741,8 +741,8 @@
 "acc": null,
 "data": "nearmiss",
 "chap": 3,
-"at": 255.56,
-"len": 1.9
+"at": 254.052,
+"len": 2.04
 },
 {
 "kind": "line",
@@ -752,8 +752,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 258.01,
-"len": 5.1
+"at": 256.642,
+"len": 5.184
 },
 {
 "kind": "line",
@@ -763,8 +763,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 263.33,
-"len": 4.7
+"at": 262.046,
+"len": 3.84
 },
 {
 "kind": "line",
@@ -774,8 +774,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 268.58,
-"len": 2.3
+"at": 266.436,
+"len": 2.64
 },
 {
 "kind": "line",
@@ -785,8 +785,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 271.1,
-"len": 2.7
+"at": 269.296,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -796,8 +796,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 274.02,
-"len": 2.7
+"at": 272.3,
+"len": 3.456
 },
 {
 "kind": "line",
@@ -807,8 +807,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 277.27,
-"len": 2.3
+"at": 276.306,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -818,8 +818,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 279.79,
-"len": 2.3
+"at": 279.094,
+"len": 2.184
 },
 {
 "kind": "line",
@@ -829,8 +829,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 282.31,
-"len": 3.1
+"at": 281.498,
+"len": 2.952
 },
 {
 "kind": "line",
@@ -840,8 +840,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 285.96,
-"len": 2.7
+"at": 285.0,
+"len": 2.784
 },
 {
 "kind": "line",
@@ -851,8 +851,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 288.88,
-"len": 2.7
+"at": 288.004,
+"len": 2.76
 },
 {
 "kind": "line",
@@ -862,8 +862,8 @@
 "acc": "it sharpens",
 "data": null,
 "chap": 3,
-"at": 292.13,
-"len": 3.9
+"at": 291.314,
+"len": 3.528
 },
 {
 "kind": "line",
@@ -873,8 +873,8 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 296.58,
-"len": 2.7
+"at": 295.392,
+"len": 3.096
 },
 {
 "kind": "line",
@@ -884,15 +884,15 @@
 "acc": null,
 "data": null,
 "chap": 3,
-"at": 299.5,
-"len": 4.3
+"at": 298.708,
+"len": 3.48
 },
 {
 "kind": "part",
 "num": 3,
 "chap": 4,
 "title": "what failure gives you",
-"at": 304.55,
+"at": 302.938,
 "len": 1.9
 },
 {
@@ -903,8 +903,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 306.7,
-"len": 4.7
+"at": 305.088,
+"len": 4.944
 },
 {
 "kind": "line",
@@ -914,8 +914,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 311.95,
-"len": 1.5
+"at": 310.582,
+"len": 2.064
 },
 {
 "kind": "line",
@@ -925,8 +925,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 314.0,
-"len": 1.5
+"at": 313.196,
+"len": 2.376
 },
 {
 "kind": "line",
@@ -936,8 +936,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 315.72,
-"len": 5.1
+"at": 315.792,
+"len": 4.848
 },
 {
 "kind": "line",
@@ -947,8 +947,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 321.04,
-"len": 3.5
+"at": 320.86,
+"len": 3.696
 },
 {
 "kind": "line",
@@ -958,8 +958,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 324.76,
-"len": 4.3
+"at": 324.776,
+"len": 3.816
 },
 {
 "kind": "line",
@@ -969,8 +969,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 329.61,
-"len": 3.1
+"at": 329.142,
+"len": 3.192
 },
 {
 "kind": "line",
@@ -980,8 +980,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 333.26,
-"len": 2.3
+"at": 332.884,
+"len": 3.192
 },
 {
 "kind": "line",
@@ -991,8 +991,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 335.78,
-"len": 3.1
+"at": 336.296,
+"len": 2.832
 },
 {
 "kind": "line",
@@ -1002,8 +1002,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 339.1,
-"len": 5.5
+"at": 339.348,
+"len": 4.536
 },
 {
 "kind": "line",
@@ -1013,8 +1013,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 344.82,
-"len": 3.5
+"at": 344.104,
+"len": 3.168
 },
 {
 "kind": "line",
@@ -1024,8 +1024,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 348.87,
-"len": 1.1
+"at": 347.822,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1035,8 +1035,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 350.52,
-"len": 3.9
+"at": 350.532,
+"len": 3.576
 },
 {
 "kind": "line",
@@ -1046,8 +1046,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 354.64,
-"len": 1.9
+"at": 354.328,
+"len": 1.968
 },
 {
 "kind": "line",
@@ -1057,8 +1057,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 356.76,
-"len": 1.9
+"at": 356.516,
+"len": 1.656
 },
 {
 "kind": "line",
@@ -1068,8 +1068,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 358.88,
-"len": 1.1
+"at": 358.392,
+"len": 1.68
 },
 {
 "kind": "line",
@@ -1079,8 +1079,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 360.2,
-"len": 1.1
+"at": 360.292,
+"len": 1.56
 },
 {
 "kind": "line",
@@ -1090,8 +1090,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 361.85,
-"len": 1.9
+"at": 362.402,
+"len": 2.52
 },
 {
 "kind": "line",
@@ -1101,8 +1101,8 @@
 "acc": "you stop being afraid of it",
 "data": null,
 "chap": 4,
-"at": 363.97,
-"len": 5.1
+"at": 365.142,
+"len": 4.608
 },
 {
 "kind": "line",
@@ -1112,8 +1112,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 369.62,
-"len": 3.5
+"at": 370.3,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -1123,8 +1123,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 373.67,
-"len": 2.7
+"at": 373.97,
+"len": 3.168
 },
 {
 "kind": "line",
@@ -1134,8 +1134,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 376.59,
-"len": 7.5
+"at": 377.358,
+"len": 6.36
 },
 {
 "kind": "line",
@@ -1145,8 +1145,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 384.31,
-"len": 3.5
+"at": 383.938,
+"len": 4.104
 },
 {
 "kind": "line",
@@ -1156,8 +1156,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 388.36,
-"len": 2.7
+"at": 388.592,
+"len": 3.216
 },
 {
 "kind": "line",
@@ -1167,8 +1167,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 391.28,
-"len": 2.3
+"at": 392.028,
+"len": 2.544
 },
 {
 "kind": "line",
@@ -1178,8 +1178,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 393.8,
-"len": 2.7
+"at": 394.792,
+"len": 1.992
 },
 {
 "kind": "line",
@@ -1189,8 +1189,8 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 396.72,
-"len": 5.1
+"at": 397.004,
+"len": 4.656
 },
 {
 "kind": "line",
@@ -1200,15 +1200,15 @@
 "acc": null,
 "data": null,
 "chap": 4,
-"at": 402.37,
-"len": 2.7
+"at": 402.21,
+"len": 2.784
 },
 {
 "kind": "part",
 "num": 4,
 "chap": 5,
 "title": "how to fail well",
-"at": 405.82,
+"at": 405.744,
 "len": 1.9
 },
 {
@@ -1219,8 +1219,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 407.97,
-"len": 2.7
+"at": 407.894,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -1230,8 +1230,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 410.89,
-"len": 1.1
+"at": 410.682,
+"len": 1.608
 },
 {
 "kind": "line",
@@ -1241,14 +1241,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 412.54,
-"len": 1.1
+"at": 412.84,
+"len": 1.176
 },
 {
 "kind": "list",
 "title": "Move 1.",
 "sub": "ask the dinner question",
-"at": 412.54,
+"at": 412.84,
 "len": 1.8
 },
 {
@@ -1259,8 +1259,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 413.86,
-"len": 1.9
+"at": 414.236,
+"len": 1.704
 },
 {
 "kind": "line",
@@ -1270,8 +1270,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 415.98,
-"len": 10.3
+"at": 416.16,
+"len": 9.024
 },
 {
 "kind": "line",
@@ -1281,8 +1281,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 426.5,
-"len": 3.1
+"at": 425.404,
+"len": 2.904
 },
 {
 "kind": "line",
@@ -1292,8 +1292,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 429.82,
-"len": 1.9
+"at": 428.528,
+"len": 2.28
 },
 {
 "kind": "line",
@@ -1303,8 +1303,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 431.94,
-"len": 1.5
+"at": 431.028,
+"len": 2.112
 },
 {
 "kind": "line",
@@ -1314,8 +1314,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 433.66,
-"len": 2.7
+"at": 433.36,
+"len": 2.976
 },
 {
 "kind": "line",
@@ -1325,14 +1325,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 436.91,
-"len": 1.1
+"at": 436.886,
+"len": 1.44
 },
 {
 "kind": "list",
 "title": "Move 2.",
 "sub": "fail small and often",
-"at": 436.91,
+"at": 436.886,
 "len": 1.8
 },
 {
@@ -1343,8 +1343,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 438.23,
-"len": 2.3
+"at": 438.546,
+"len": 2.712
 },
 {
 "kind": "line",
@@ -1354,8 +1354,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 440.75,
-"len": 3.5
+"at": 441.478,
+"len": 3.048
 },
 {
 "kind": "line",
@@ -1365,8 +1365,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 444.47,
-"len": 1.5
+"at": 444.746,
+"len": 1.608
 },
 {
 "kind": "line",
@@ -1376,8 +1376,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 446.19,
-"len": 1.5
+"at": 446.574,
+"len": 1.44
 },
 {
 "kind": "line",
@@ -1387,8 +1387,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 447.91,
-"len": 1.5
+"at": 448.234,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -1398,8 +1398,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 449.63,
-"len": 2.3
+"at": 449.918,
+"len": 2.856
 },
 {
 "kind": "line",
@@ -1409,8 +1409,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 452.15,
-"len": 3.5
+"at": 452.994,
+"len": 3.816
 },
 {
 "kind": "line",
@@ -1420,8 +1420,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 456.2,
-"len": 2.7
+"at": 457.36,
+"len": 2.832
 },
 {
 "kind": "line",
@@ -1431,8 +1431,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 459.12,
-"len": 6.7
+"at": 460.412,
+"len": 4.968
 },
 {
 "kind": "line",
@@ -1442,14 +1442,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 466.37,
-"len": 1.1
+"at": 465.93,
+"len": 1.416
 },
 {
 "kind": "list",
 "title": "Move 3.",
 "sub": "write the lesson, not the verdict",
-"at": 466.37,
+"at": 465.93,
 "len": 1.8
 },
 {
@@ -1460,8 +1460,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 467.69,
-"len": 3.1
+"at": 467.566,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -1471,8 +1471,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 471.01,
-"len": 2.7
+"at": 470.906,
+"len": 2.04
 },
 {
 "kind": "line",
@@ -1482,8 +1482,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 473.93,
-"len": 6.3
+"at": 473.166,
+"len": 5.16
 },
 {
 "kind": "line",
@@ -1493,8 +1493,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 480.45,
-"len": 1.9
+"at": 478.546,
+"len": 2.52
 },
 {
 "kind": "line",
@@ -1504,8 +1504,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 482.57,
-"len": 1.5
+"at": 481.286,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -1515,14 +1515,14 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 484.62,
-"len": 1.1
+"at": 484.188,
+"len": 1.8
 },
 {
 "kind": "list",
 "title": "Move 4.",
 "sub": "keep the door open",
-"at": 484.62,
+"at": 484.188,
 "len": 1.8
 },
 {
@@ -1533,8 +1533,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 485.94,
-"len": 1.9
+"at": 486.208,
+"len": 1.56
 },
 {
 "kind": "line",
@@ -1544,8 +1544,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 488.06,
-"len": 1.5
+"at": 487.988,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -1555,8 +1555,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 489.78,
-"len": 4.3
+"at": 490.608,
+"len": 3.744
 },
 {
 "kind": "line",
@@ -1566,8 +1566,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 494.3,
-"len": 1.9
+"at": 494.572,
+"len": 1.848
 },
 {
 "kind": "line",
@@ -1577,8 +1577,8 @@
 "acc": null,
 "data": null,
 "chap": 5,
-"at": 496.42,
-"len": 5.5
+"at": 496.64,
+"len": 5.544
 },
 {
 "kind": "line",
@@ -1588,8 +1588,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 502.47,
-"len": 3.5
+"at": 502.734,
+"len": 3.12
 },
 {
 "kind": "line",
@@ -1599,8 +1599,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 506.19,
-"len": 8.3
+"at": 506.074,
+"len": 7.104
 },
 {
 "kind": "line",
@@ -1610,8 +1610,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 515.04,
-"len": 3.5
+"at": 513.728,
+"len": 3.36
 },
 {
 "kind": "line",
@@ -1621,8 +1621,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 519.09,
-"len": 3.1
+"at": 517.638,
+"len": 3.024
 },
 {
 "kind": "line",
@@ -1632,8 +1632,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 522.41,
-"len": 1.9
+"at": 520.882,
+"len": 2.352
 },
 {
 "kind": "line",
@@ -1643,8 +1643,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 524.53,
-"len": 3.1
+"at": 523.454,
+"len": 2.808
 },
 {
 "kind": "line",
@@ -1654,8 +1654,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 527.85,
-"len": 6.7
+"at": 526.482,
+"len": 6.6
 },
 {
 "kind": "line",
@@ -1665,8 +1665,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 535.1,
-"len": 6.3
+"at": 533.632,
+"len": 5.856
 },
 {
 "kind": "line",
@@ -1676,8 +1676,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 541.62,
-"len": 0.7
+"at": 539.708,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -1687,8 +1687,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 542.54,
-"len": 0.7
+"at": 541.392,
+"len": 1.464
 },
 {
 "kind": "line",
@@ -1698,8 +1698,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 543.46,
-"len": 1.9
+"at": 543.076,
+"len": 2.568
 },
 {
 "kind": "line",
@@ -1709,8 +1709,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 545.58,
-"len": 3.5
+"at": 545.864,
+"len": 3.168
 },
 {
 "kind": "line",
@@ -1720,8 +1720,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 549.63,
-"len": 5.9
+"at": 549.582,
+"len": 5.064
 },
 {
 "kind": "line",
@@ -1731,8 +1731,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 555.75,
-"len": 1.5
+"at": 554.866,
+"len": 2.16
 },
 {
 "kind": "line",
@@ -1742,8 +1742,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 557.47,
-"len": 2.3
+"at": 557.246,
+"len": 1.752
 },
 {
 "kind": "line",
@@ -1753,8 +1753,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 560.32,
-"len": 2.3
+"at": 559.548,
+"len": 2.4
 },
 {
 "kind": "line",
@@ -1764,8 +1764,8 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 563.17,
-"len": 3.5
+"at": 562.498,
+"len": 3.072
 },
 {
 "kind": "line",
@@ -1775,104 +1775,104 @@
 "acc": null,
 "data": null,
 "chap": 6,
-"at": 567.22,
-"len": 2.7
+"at": 566.12,
+"len": 3.12
 },
 {
 "kind": "graphic",
 "g": "nearmiss",
-"at": 255.56,
+"at": 254.052,
 "len": 6.5
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "j.k./rowling.",
-"at": 43.75,
-"len": 2.85
+"at": 43.739,
+"len": 1.577
 },
 {
 "kind": "ccard",
 "style": "cream",
 "text": "the solid foundation/on which i rebuilt my life.",
-"at": 52.25,
-"len": 5.65
+"at": 53.078,
+"len": 3.418
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "failure is/a privilege.",
-"at": 100.7,
-"len": 8.12
+"at": 96.876,
+"len": 8.976
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "fail/by default.",
-"at": 147.95,
-"len": 3.65
+"at": 142.677,
+"len": 2.419
 },
 {
 "kind": "ccard",
 "style": "black",
 "text": "what does failure/give you?",
-"at": 306.7,
-"len": 5.25
+"at": 305.088,
+"len": 5.494
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "1/the truth.",
-"at": 311.95,
-"len": 2.05
+"at": 310.582,
+"len": 2.614
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "2/who's really there.",
-"at": 329.61,
-"len": 3.65
+"at": 329.142,
+"len": 3.742
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "3/freedom.",
-"at": 348.87,
-"len": 1.65
+"at": 347.822,
+"len": 2.71
 },
 {
 "kind": "ccard",
 "style": "red",
 "text": "4/it makes you real.",
-"at": 369.62,
-"len": 4.05
+"at": 370.3,
+"len": 3.67
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "how to/fail well.",
-"at": 407.97,
-"len": 4.57
+"at": 407.894,
+"len": 4.946
 },
 {
 "kind": "ccard",
 "style": "black",
 "text": "failure isn't the opposite/of a good life.",
-"at": 563.17,
-"len": 4.05
+"at": 562.498,
+"len": 3.622
 },
 {
 "kind": "ccard",
 "style": "lav",
 "text": "it's the price/of living one.",
-"at": 567.22,
-"len": 2.5
+"at": 566.12,
+"len": 2.92
 },
 {
 "kind": "ccard",
 "style": "cream",
 "text": "fail/forward.",
-"at": 569.72,
+"at": 569.04,
 "len": 4.75
 }
 ],
@@ -1880,704 +1880,722 @@
 {
 "clip": "t00",
 "at": 0.0,
-"len": 6.55,
+"len": 6.114,
 "off": 0.0
 },
 {
 "clip": "t01",
-"at": 6.55,
-"len": 8.17,
+"at": 6.114,
+"len": 8.21,
 "off": 0.0
 },
 {
 "clip": "t02",
-"at": 14.72,
-"len": 4.05,
+"at": 14.324,
+"len": 4.078,
 "off": 0.0
 },
 {
 "clip": "t03",
-"at": 18.77,
-"len": 18.93,
+"at": 18.402,
+"len": 18.158,
 "off": 0.0
 },
 {
 "clip": "t04",
-"at": 37.7,
-"len": 6.05,
+"at": 36.56,
+"len": 5.758,
+"off": 0.0
+},
+{
+"clip": "t05",
+"at": 42.318,
+"len": 1.421,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "j.k./rowling.",
-"at": 43.75,
-"len": 2.85
+"at": 43.739,
+"len": 1.577
 },
 {
 "clip": "t06",
-"at": 46.6,
-"len": 5.65,
+"at": 45.316,
+"len": 5.134,
+"off": 0.0
+},
+{
+"clip": "t07",
+"at": 50.45,
+"len": 2.628,
 "off": 0.0
 },
 {
 "card": "cc-cream",
 "style": "cream",
 "text": "the solid foundation/on which i rebuilt my life.",
-"at": 52.25,
-"len": 5.65
+"at": 53.078,
+"len": 3.418
 },
 {
 "clip": "t08",
-"at": 57.9,
-"len": 2.05,
+"at": 56.496,
+"len": 2.326,
 "off": 0.0
 },
 {
 "clip": "t09",
-"at": 59.95,
-"len": 7.77,
+"at": 58.822,
+"len": 7.346,
 "off": 0.0
 },
 {
 "clip": "t10",
-"at": 67.72,
-"len": 14.01,
+"at": 66.168,
+"len": 12.514,
 "off": 0.0
 },
 {
 "clip": "t11",
-"at": 81.73,
-"len": 14.85,
+"at": 78.682,
+"len": 13.894,
 "off": 0.0
 },
 {
 "clip": "t12",
-"at": 96.58,
-"len": 2.22,
+"at": 92.576,
+"len": 2.4,
 "off": 0.0
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "failure is/a privilege.",
-"at": 100.7,
-"len": 8.12
+"at": 96.876,
+"len": 8.976
 },
 {
 "card": "part-1",
 "title": "failing by default",
-"at": 106.67,
+"at": 103.702,
 "len": 1.9
 },
 {
 "clip": "t13",
-"at": 108.82,
-"len": 4.85,
+"at": 105.852,
+"len": 3.67,
 "off": 0.0
 },
 {
 "clip": "t14",
-"at": 113.67,
-"len": 10.69,
+"at": 109.522,
+"len": 9.39,
 "off": 0.0
 },
 {
 "clip": "t15",
-"at": 124.36,
-"len": 7.77,
+"at": 118.912,
+"len": 7.754,
 "off": 0.0
 },
 {
 "clip": "t16",
-"at": 132.13,
-"len": 5.25,
+"at": 126.666,
+"len": 4.366,
 "off": 0.0
 },
 {
 "clip": "t17",
-"at": 137.38,
-"len": 10.57,
+"at": 131.032,
+"len": 10.25,
+"off": 0.0
+},
+{
+"clip": "t18",
+"at": 141.282,
+"len": 1.395,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "fail/by default.",
-"at": 147.95,
-"len": 3.65
+"at": 142.677,
+"len": 2.419
 },
 {
 "clip": "t18",
-"at": 151.6,
-"len": 2.05,
-"off": 0.0
+"at": 145.096,
+"len": 2.47,
+"off": 1.395
 },
 {
 "clip": "t20",
-"at": 153.65,
-"len": 11.89,
+"at": 147.566,
+"len": 12.87,
 "off": 0.0
 },
 {
 "clip": "t21",
-"at": 165.54,
-"len": 10.29,
+"at": 160.436,
+"len": 9.582,
 "off": 0.0
 },
 {
 "clip": "t22",
-"at": 175.83,
-"len": 7.37,
+"at": 170.018,
+"len": 6.818,
 "off": 0.0
 },
 {
 "clip": "t23",
-"at": 183.2,
-"len": 4.45,
+"at": 176.836,
+"len": 4.414,
 "off": 0.0
 },
 {
 "clip": "t24",
-"at": 187.65,
-"len": 12.09,
+"at": 181.25,
+"len": 12.134,
 "off": 0.0
 },
 {
 "card": "part-2",
 "title": "the near miss",
-"at": 199.74,
+"at": 193.384,
 "len": 1.9
 },
 {
 "clip": "t24",
-"at": 201.64,
+"at": 195.284,
 "len": 0.25,
-"off": 12.09
+"off": 12.134
 },
 {
 "clip": "t25",
-"at": 201.89,
-"len": 7.77,
+"at": 195.534,
+"len": 8.666,
 "off": 0.0
 },
 {
 "clip": "t26",
-"at": 209.66,
-"len": 3.65,
+"at": 204.2,
+"len": 3.934,
 "off": 0.0
 },
 {
 "clip": "t27",
-"at": 213.31,
-"len": 15.85,
+"at": 208.134,
+"len": 17.922,
 "off": 0.0
 },
 {
 "clip": "t28",
-"at": 229.16,
-"len": 5.65,
+"at": 226.056,
+"len": 5.182,
 "off": 0.0
 },
 {
 "clip": "t29",
-"at": 234.81,
-"len": 4.05,
+"at": 231.238,
+"len": 4.054,
 "off": 0.0
 },
 {
 "clip": "t30",
-"at": 238.86,
-"len": 8.81,
+"at": 235.292,
+"len": 9.418,
 "off": 0.0
 },
 {
 "clip": "t31",
-"at": 247.67,
-"len": 7.89,
+"at": 244.71,
+"len": 9.342,
 "off": 0.0
 },
 {
 "graphic": "nearmiss",
-"at": 255.56,
+"at": 254.052,
 "len": 6.5
 },
 {
 "clip": "t31",
-"at": 262.06,
-"len": 6.52,
-"off": 7.89
+"at": 260.552,
+"len": 5.884,
+"off": 9.342
 },
 {
 "clip": "t34",
-"at": 268.58,
-"len": 8.69,
+"at": 266.436,
+"len": 9.87,
 "off": 0.0
 },
 {
 "clip": "t35",
-"at": 277.27,
-"len": 8.69,
+"at": 276.306,
+"len": 8.694,
 "off": 0.0
 },
 {
 "clip": "t36",
-"at": 285.96,
-"len": 6.17,
+"at": 285.0,
+"len": 6.314,
 "off": 0.0
 },
 {
 "clip": "t37",
-"at": 292.13,
-"len": 4.45,
+"at": 291.314,
+"len": 4.078,
 "off": 0.0
 },
 {
 "clip": "t38",
-"at": 296.58,
-"len": 7.97,
+"at": 295.392,
+"len": 7.546,
 "off": 0.0
 },
 {
 "card": "part-3",
 "title": "what failure gives you",
-"at": 304.55,
+"at": 302.938,
 "len": 1.9
 },
 {
 "clip": "t38",
-"at": 306.45,
+"at": 304.838,
 "len": 0.25,
-"off": 7.97
+"off": 7.546
 },
 {
 "card": "cc-black",
 "style": "black",
 "text": "what does failure/give you?",
-"at": 306.7,
-"len": 5.25
+"at": 305.088,
+"len": 5.494
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "1/the truth.",
-"at": 311.95,
-"len": 2.05
+"at": 310.582,
+"len": 2.614
 },
 {
 "clip": "t41",
-"at": 314.0,
-"len": 15.61,
+"at": 313.196,
+"len": 15.946,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "2/who's really there.",
-"at": 329.61,
-"len": 3.65
+"at": 329.142,
+"len": 3.742
 },
 {
 "clip": "t43",
-"at": 333.26,
-"len": 15.61,
+"at": 332.884,
+"len": 14.938,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "3/freedom.",
-"at": 348.87,
-"len": 1.65
+"at": 347.822,
+"len": 2.71
 },
 {
 "clip": "t45",
-"at": 350.52,
-"len": 11.33,
+"at": 350.532,
+"len": 11.87,
 "off": 0.0
 },
 {
 "clip": "t46",
-"at": 361.85,
-"len": 7.77,
+"at": 362.402,
+"len": 7.898,
 "off": 0.0
 },
 {
 "card": "cc-red",
 "style": "red",
 "text": "4/it makes you real.",
-"at": 369.62,
-"len": 4.05
+"at": 370.3,
+"len": 3.67
 },
 {
 "clip": "t48",
-"at": 373.67,
-"len": 14.69,
+"at": 373.97,
+"len": 14.622,
 "off": 0.0
 },
 {
 "clip": "t49",
-"at": 388.36,
-"len": 14.01,
+"at": 388.592,
+"len": 13.618,
 "off": 0.0
 },
 {
 "clip": "t50",
-"at": 402.37,
-"len": 3.45,
+"at": 402.21,
+"len": 3.534,
 "off": 0.0
 },
 {
 "card": "part-4",
 "title": "how to fail well",
-"at": 405.82,
+"at": 405.744,
 "len": 1.9
 },
 {
 "clip": "t50",
-"at": 407.72,
+"at": 407.644,
 "len": 0.25,
-"off": 3.45
+"off": 3.534
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "how to/fail well.",
-"at": 407.97,
-"len": 4.57
+"at": 407.894,
+"len": 4.946
 },
 {
 "card": "step-move1",
 "head": "move 1,",
 "sub": "ask the dinner question",
-"at": 412.54,
+"at": 412.84,
 "len": 1.8
 },
 {
 "clip": "t52",
-"at": 414.34,
-"len": 22.57,
+"at": 414.64,
+"len": 22.246,
 "off": 0.0
 },
 {
 "card": "step-move2",
 "head": "move 2,",
 "sub": "fail small and often",
-"at": 436.91,
+"at": 436.886,
 "len": 1.8
 },
 {
 "clip": "t53",
-"at": 438.71,
-"len": 17.49,
+"at": 438.686,
+"len": 18.674,
 "off": 0.0
 },
 {
 "clip": "t54",
-"at": 456.2,
-"len": 10.17,
+"at": 457.36,
+"len": 8.57,
 "off": 0.0
 },
 {
 "card": "step-move3",
 "head": "move 3,",
 "sub": "write the lesson, not the verdict",
-"at": 466.37,
+"at": 465.93,
 "len": 1.8
 },
 {
 "clip": "t55",
-"at": 468.17,
-"len": 16.45,
+"at": 467.73,
+"len": 16.458,
 "off": 0.0
 },
 {
 "card": "step-move4",
 "head": "move 4,",
 "sub": "keep the door open",
-"at": 484.62,
+"at": 484.188,
 "len": 1.8
 },
 {
 "clip": "t56",
-"at": 486.42,
-"len": 16.05,
+"at": 485.988,
+"len": 16.746,
 "off": 0.0
 },
 {
 "clip": "t57",
-"at": 502.47,
-"len": 12.57,
+"at": 502.734,
+"len": 10.994,
 "off": 0.0
 },
 {
 "clip": "t58",
-"at": 515.04,
-"len": 4.05,
+"at": 513.728,
+"len": 3.91,
 "off": 0.0
 },
 {
 "clip": "t59",
-"at": 519.09,
-"len": 16.01,
+"at": 517.638,
+"len": 15.994,
 "off": 0.0
 },
 {
 "clip": "t60",
-"at": 535.1,
-"len": 14.53,
+"at": 533.632,
+"len": 15.95,
 "off": 0.0
 },
 {
 "clip": "t61",
-"at": 549.63,
-"len": 10.69,
+"at": 549.582,
+"len": 9.966,
 "off": 0.0
 },
 {
 "clip": "t62",
-"at": 560.32,
-"len": 2.85,
+"at": 559.548,
+"len": 2.95,
 "off": 0.0
 },
 {
 "card": "cc-black",
 "style": "black",
 "text": "failure isn't the opposite/of a good life.",
-"at": 563.17,
-"len": 4.05
+"at": 562.498,
+"len": 3.622
 },
 {
 "card": "cc-lav",
 "style": "lav",
 "text": "it's the price/of living one.",
-"at": 567.22,
-"len": 2.5
+"at": 566.12,
+"len": 2.92
 },
 {
 "card": "cc-cream",
 "style": "cream",
 "text": "fail/forward.",
-"at": 569.72,
+"at": 569.04,
 "len": 4.75
 }
 ],
 "uses": {
 "t00": [
 0.0,
-6.55
+6.114
 ],
 "t01": [
 0.0,
-8.17
+8.21
 ],
 "t02": [
 0.0,
-4.05
+4.078
 ],
 "t03": [
 0.0,
-18.93
+18.158
 ],
 "t04": [
 0.0,
-6.05
+5.758
 ],
 "t05": [
 0.0,
-0.0
+1.421
 ],
 "t06": [
 0.0,
-5.65
+5.134
 ],
 "t07": [
 0.0,
-0.0
+2.628
 ],
 "t08": [
 0.0,
-2.05
+2.326
 ],
 "t09": [
 0.0,
-7.77
+7.346
 ],
 "t10": [
 0.0,
-14.01
+12.514
 ],
 "t11": [
 0.0,
-14.85
+13.894
 ],
 "t12": [
 0.0,
-2.22
+2.4
 ],
 "t13": [
 0.0,
-4.85
+3.67
 ],
 "t14": [
 0.0,
-10.69
+9.39
 ],
 "t15": [
 0.0,
-7.77
+7.754
 ],
 "t16": [
 0.0,
-5.25
+4.366
 ],
 "t17": [
 0.0,
-10.57
+10.25
 ],
 "t18": [
 0.0,
-2.05
+3.865
 ],
 "t20": [
 0.0,
-11.89
+12.87
 ],
 "t21": [
 0.0,
-10.29
+9.582
 ],
 "t22": [
 0.0,
-7.37
+6.818
 ],
 "t23": [
 0.0,
-4.45
+4.414
 ],
 "t24": [
 0.0,
-12.34
+12.384
 ],
 "t25": [
 0.0,
-7.77
+8.666
 ],
 "t26": [
 0.0,
-3.65
+3.934
 ],
 "t27": [
 0.0,
-15.85
+17.922
 ],
 "t28": [
 0.0,
-5.65
+5.182
 ],
 "t29": [
 0.0,
-4.05
+4.054
 ],
 "t30": [
 0.0,
-8.81
+9.418
 ],
 "t31": [
 0.0,
-14.41
+15.226
 ],
 "t34": [
 0.0,
-8.69
+9.87
 ],
 "t35": [
 0.0,
-8.69
+8.694
 ],
 "t36": [
 0.0,
-6.17
+6.314
 ],
 "t37": [
 0.0,
-4.45
+4.078
 ],
 "t38": [
 0.0,
-8.22
+7.796
 ],
 "t41": [
 0.0,
-15.61
+15.946
 ],
 "t43": [
 0.0,
-15.61
+14.938
 ],
 "t45": [
 0.0,
-11.33
+11.87
 ],
 "t46": [
 0.0,
-7.77
+7.898
 ],
 "t48": [
 0.0,
-14.69
+14.622
 ],
 "t49": [
 0.0,
-14.01
+13.618
 ],
 "t50": [
 0.0,
-3.7
+3.784
 ],
 "t52": [
 0.0,
-22.57
+22.246
 ],
 "t53": [
 0.0,
-17.49
+18.674
 ],
 "t54": [
 0.0,
-10.17
+8.57
 ],
 "t55": [
 0.0,
-16.45
+16.458
 ],
 "t56": [
 0.0,
-16.05
+16.746
 ],
 "t57": [
 0.0,
-12.57
+10.994
 ],
 "t58": [
 0.0,
-4.05
+3.91
 ],
 "t59": [
 0.0,
-16.01
+15.994
 ],
 "t60": [
 0.0,
-14.53
+15.95
 ],
 "t61": [
 0.0,
-10.69
+9.966
 ],
 "t62": [
 0.0,
-2.85
+2.95
 ]
 },
 "slow": {},
@@ -2585,32 +2603,32 @@
 {
 "name": "long-note-two",
 "at": 0.0,
-"end": 107.67
+"end": 104.702
 },
 {
 "name": "dark-fog",
-"at": 105.67,
-"end": 200.74
+"at": 102.702,
+"end": 194.384
 },
 {
 "name": "expanse",
-"at": 198.74,
-"end": 305.55
+"at": 192.384,
+"end": 303.938
 },
 {
 "name": "bittersweet",
-"at": 303.55,
-"end": 406.82
+"at": 301.938,
+"end": 406.744
 },
 {
 "name": "healing",
-"at": 404.82,
-"end": 503.47
+"at": 404.744,
+"end": 503.734
 },
 {
 "name": "edge-of-hope",
-"at": 501.47,
-"end": 574.47
+"at": 501.734,
+"end": 573.79
 }
 ]
 }

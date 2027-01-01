@@ -78,7 +78,7 @@ for pat, word, kind, txt, ln in CC:
     items.append(dict(kind="ccard", style=kind, text=txt, at=round(at, 3), len=round(ln, 3)))
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) --------------
 SC = [x["scene"] for x in S if "scene" in x]; SC = list(dict.fromkeys(SC))
-STOCK = {"n11": ["m1038"], "n12": ["m21812", "m22999", "m47182"], "n15": ["m42937", "m35903"], "n27": ["m23098", "m4733"],
+STOCK = {"n07": ["m23066"], "n16": ["m22752"], "n11": ["m1038"], "n12": ["m21812", "m22999", "m47182"], "n15": ["m42937", "m35903"], "n27": ["m23098", "m4733"],
          "n28": ["m45926", "m39848", "m13779"], "n59": ["m37045"]}   # scenes 11 and 15: the owner's reels were in videos 18 and 23
 CLIPS = {sc: STOCK.get(sc, [f"s{sc[1:]}"]) for sc in SC}       # scene NN -> the owner's reel sNN (clips.md, 1 Jan), or stock
 CLIPS["n32"] = ["s32", "s34"]                                  # 32-34 share a span: the near-miss graphic sits between the two reels

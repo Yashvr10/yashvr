@@ -13,6 +13,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AREA = json.load(open(os.path.join(HERE, "area.json")))   # clip -> [w, h, x, y] picture area
 TOP = "top"                                              # 16:9 crop from the top of the picture: clears low captions
 OVER = {
+ "s04": ("530:298:55:150", None),    # the picture only: title above, captions below
+ "s06": ("720:405:0:80", None),      # above the TV lower third
+ "s08": ("718:404:0:380", None),     # the picture only: text above and below
+ "s35": ("1680:945:0:0", None),      # clear of the subtitles and the corner logo
+ "s54": ("720:405:0:200", None),     # above the subtitles
 }                    # clip -> (crop "w:h:x:y", or TOP for the 16:9 crop from the top, or None for the centred one; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()                         # shown whole with their own sound and captions
