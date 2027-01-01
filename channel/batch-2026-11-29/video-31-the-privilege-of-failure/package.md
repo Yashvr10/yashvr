@@ -1,6 +1,6 @@
 # Video 31 "Why Failure Is a Privilege" (working title: The Privilege of Failure): package
 
-Status: script APPROVED 1 Jan (v2). Made by the owner in InVideo (narration-only.txt + invideo-prompt.md). Waiting on the export.
+Status: script APPROVED 1 Jan (v2). Clips in 1 Jan (clips.md). Sent to OpenFilm 1 Jan to make in InVideo. Waiting on delivery.
 
 ## Title (FINAL, owner 1 Jan)
 Why Failure Is a Privilege
