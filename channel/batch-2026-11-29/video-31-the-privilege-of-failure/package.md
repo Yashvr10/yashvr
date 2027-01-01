@@ -1,6 +1,6 @@
 # Video 31 "Why Failure Is a Privilege" (working title: The Privilege of Failure): package
 
-Status: script APPROVED 1 Jan (v2). Clips in 1 Jan. OpenFilm is building it in its own editor, NEXTCORE style (owner chose, 1 Jan; InVideo not reachable), in openfilm-films/failure/. Scene 59 gets a new stock spotlight shot (each clip used once). Waiting on delivery.
+Status: DELIVERED 1 Jan by OpenFilm (9:34). 720p: https://raw.githubusercontent.com/yashvr10/yashvr/claude/openfilm-skills-package-sqanbv/openfilm-films/failure/video/why-failure-is-a-privilege-720p.mp4 (commit ff4f43ac). Thumbnail options 1–3 sent 1 Jan; waiting on the owner.
 
 ## Title (FINAL, owner 1 Jan)
 Why Failure Is a Privilege
@@ -14,17 +14,19 @@ Why playing safe is its own kind of failure, what scientists found about people 
 
 In this video:
 0:00 Rock bottom
-?:?? Part one: failing by default
-?:?? Part two: the near miss
-?:?? Part three: what failure gives you
-?:?? Part four: how to fail well
-?:?? Fail forward
+1:43 Part one: failing by default
+3:13 Part two: the near miss
+5:02 Part three: what failure gives you
+6:45 Part four: how to fail well
+8:23 Fail forward
 
 Referenced: J.K. Rowling, "The Fringe Benefits of Failure, and the Importance of Imagination", Harvard commencement speech (2008); Wang, Jones & Wang (2019), "Early-career setback and future career impact", Nature Communications; Sara Blakely on her father's dinner-table question.
 
 What did you fail at this week? Write it in the comments.
 
-[Footage and music credits: from OpenFilm on delivery.]
+Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/): "Long Note Two", "Dark Fog", "Long Note Three", "Bittersweet", "Healing", "Study and Relax".
+Sound effects: Pixabay, Freesound (CC0).
+Footage: film, TV, anime and online excerpts, among them interview footage of J.K. Rowling and her 2008 Harvard commencement address, TODAY (NBC), The Simpsons, The Sixth Sense, Neon Genesis Evangelion, Phantom Thread, Into the Wild, Easy Rider, The Red Balloon, Cowboy Bebop, Hajime no Ippo, and other film, TV and online footage. Stock clips from Mixkit (mixkit.co). Cards and graphics made for this video.
 
 #Mindset #Motivation #Failure
 
