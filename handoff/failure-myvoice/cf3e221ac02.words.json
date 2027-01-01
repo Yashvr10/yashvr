@@ -1,0 +1,62 @@
+[
+{
+"word": "You",
+"start": 0.739,
+"end": 0.919
+},
+{
+"word": "had",
+"start": 0.919,
+"end": 1.08
+},
+{
+"word": "to",
+"start": 1.08,
+"end": 1.2
+},
+{
+"word": "want",
+"start": 1.2,
+"end": 1.46
+},
+{
+"word": "something",
+"start": 1.46,
+"end": 1.881
+},
+{
+"word": "enough",
+"start": 1.881,
+"end": 2.161
+},
+{
+"word": "to",
+"start": 2.161,
+"end": 2.401
+},
+{
+"word": "risk",
+"start": 2.401,
+"end": 2.762
+},
+{
+"word": "being",
+"start": 2.762,
+"end": 3.082
+},
+{
+"word": "seen",
+"start": 3.082,
+"end": 3.423
+},
+{
+"word": "losing",
+"start": 3.423,
+"end": 3.863
+},
+{
+"word": "it.",
+"start": 3.863,
+"end": 3.943
+}
+]
