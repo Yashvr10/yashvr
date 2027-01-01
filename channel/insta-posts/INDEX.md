@@ -12,3 +12,4 @@ Rules (owner, 29 Dec): topics must be DIFFERENT from the YouTube videos (check e
 | 29 Dec | 2026-12-29-their-opinion-was-never-the-cage | caring what people think: Marcus Aurelius (Meditations 12.4), spotlight-effect T-shirt study (Gilovich, Medvec & Savitsky 2000), Epictetus (Enchiridion 13) | owner's manga image (Gojo, "Nah, I'd win.") |
 | 30 Dec | 2026-12-30-comfort-is-making-you-weak | comfort makes you fragile, voluntary discomfort: Seneca (Letters 18), Cato the Younger (Plutarch) | owner's image, waiting |
 | 31 Dec | 2026-12-31-memento-mori | memento mori, year's end: Roman triumph whisper (as a story), Marcus Aurelius (Meditations 2.11) | owner's image, waiting |
+| 1 Jan | 2027-01-01-stop-describing-the-road | stop complaining (your own): Marcus Aurelius (Meditations 8.50, the bitter cucumber), change-or-accept filter | owner's image, waiting |
