@@ -43,10 +43,10 @@ for i, at in enumerate(I['LINES']):
     v = load(f[0]); loud = np.abs(v).max(1) > .02; v *= db(-17) / rms(v[loud] if loud.any() else v); f_ = 240
     v[:f_] *= np.linspace(0, 1, f_)[:, None]; v[-f_:] *= np.linspace(1, 0, f_)[:, None]; add(vo, v, at)
 env = np.sqrt(np.convolve((vo ** 2).mean(1), np.ones(7200) / 7200, 'same')); speaking = env > .03
-# ---- music, well under the voice and a little lower while somebody speaks
+# ---- music, about 19 dB under the voice (owner standing rule: 18-22 dB), and a little lower while somebody speaks
 mu = np.zeros((N, 2), 'f4'); m = glob.glob(P('music.*'))
 if m:
-    x = load(m[0], END); x *= db(-31.5) / rms(x); x = x[:len(mu)]; mu[:len(x)] = x; duck = 1 - .42 * np.clip(env / .06, 0, 1); duck = np.convolve(duck, np.ones(9600) / 9600, 'same')
+    x = load(m[0], END); x *= db(-33.5) / rms(x); x = x[:len(mu)]; mu[:len(x)] = x; duck = 1 - .42 * np.clip(env / .06, 0, 1); duck = np.convolve(duck, np.ones(9600) / 9600, 'same')
     mu *= (duck * np.clip(t / .3, 0, 1) * np.clip((END - t) / 1.6, 0, 1))[:, None]
 fx = np.zeros((N, 2), 'f4'); n = 0
 for k, at, g, *pan in I['CUES']:
@@ -57,7 +57,7 @@ wavfile.write(P('out/mix-raw.wav'), R, (vo + mu + fx).astype('f4'))
 if not speaking.any(): print(f'{n} sounds, no voice files found')
 else:
     d = lambda a, b: 20 * np.log10(rms(a[speaking]) / rms(b[speaking]))
-    print(f'{n} sounds' + (f', voice is {d(vo, mu):.0f} dB above the music (15 to 18 is good)' if m else ', no music file found'))
+    print(f'{n} sounds' + (f', voice is {d(vo, mu):.0f} dB above the music (18 to 22 is the standing rule)' if m else ', no music file found'))
 base = ['ffmpeg', '-hide_banner', '-y', '-i', P('out/mix-raw.wav'), '-af']; aim = 'loudnorm=I=-14:TP=-1.2:LRA=11'
 r = subprocess.run(base + [aim + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 q = dict(re.findall(r'"(input_\w+|target_offset)" : "([-\d.inf]+)"', r))
