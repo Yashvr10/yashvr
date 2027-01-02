@@ -17,6 +17,7 @@ OVER = {
  "p24": (TOP, [(4.1, 17.6)]),        # above the corner watermark; the "Made by" title (2.5-4.0 s) cut out
  "p10": (None, [(0, 7.2)]),          # the "DOS MUNDOS" title (7.3 s on) cut out
  "p27": ("900:506:0:35", None),      # clear of the watermark on the right
+ "p26": (None, [(10.0, 34.6)]),      # film subtitles mid-frame in the first 10 s: cut
 }                    # clip -> (crop "w:h:x:y", or TOP, or None for centred; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()
