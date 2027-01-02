@@ -1,0 +1,82 @@
+[
+{
+"word": "Ask",
+"start": 0.174,
+"end": 0.374
+},
+{
+"word": "an",
+"start": 0.374,
+"end": 0.555
+},
+{
+"word": "old",
+"start": 0.555,
+"end": 0.775
+},
+{
+"word": "person",
+"start": 0.775,
+"end": 1.116
+},
+{
+"word": "to",
+"start": 1.116,
+"end": 1.217
+},
+{
+"word": "tell",
+"start": 1.217,
+"end": 1.397
+},
+{
+"word": "you",
+"start": 1.397,
+"end": 1.497
+},
+{
+"word": "the",
+"start": 1.497,
+"end": 1.638
+},
+{
+"word": "stories",
+"start": 1.638,
+"end": 1.999
+},
+{
+"word": "of",
+"start": 1.999,
+"end": 2.099
+},
+{
+"word": "their",
+"start": 2.099,
+"end": 2.3
+},
+{
+"word": "life,",
+"start": 2.3,
+"end": 2.54
+},
+{
+"word": "and",
+"start": 3.202,
+"end": 3.363
+},
+{
+"word": "something",
+"start": 3.363,
+"end": 3.764
+},
+{
+"word": "strange",
+"start": 3.764,
+"end": 4.205
+},
+{
+"word": "happens.",
+"start": 4.205,
+"end": 4.546
+}
+]
