@@ -31,6 +31,12 @@ SFX = f"{HERE}/sfx"
 def font(p, s): return ImageFont.truetype(p, s)
 
 
+def type_times(title):
+    """when each word of a chapter/title card appears (for the ticks), and when the card completes (the low hit)"""
+    n = len(title.split()); per = min(0.22, 0.9 / max(1, n))
+    return [0.15 + j * per for j in range(n)], 0.15 + (n - 1) * per
+
+
 def read(path, start, n, fps=30):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.3f}", "-i", path, "-frames:v", str(n), "-vf",
                           f"fps={fps},scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
@@ -72,16 +78,16 @@ def word_layer(word, width_frac=0.5, height_frac=0.62, color=RED, glow=True, sca
 
 def card(path, kind, dur, words=(), title=None, num=None, fps=30):
     n = int(round(dur * fps)); frames = []
-    bg = {"chapter": BLACK, "red": CARD_RED, "black": BLACK, "lav": LAV, "cream": CREAM, "slam": BLACK}[kind]
-    if kind == "chapter":
+    bg = {"title": BLACK, "chapter": BLACK, "red": CARD_RED, "black": BLACK, "lav": LAV, "cream": CREAM, "slam": BLACK}[kind]
+    if kind in ("chapter", "title"):
         tw = title.upper().split(); per = min(0.22, 0.9 / max(1, len(tw)))
         lines = [" ".join(tw[: (len(tw) + 1) // 2]), " ".join(tw[(len(tw) + 1) // 2:])] if len(tw) > 2 else [" ".join(tw)]
-        ft = _fit(ANTON, max(lines, key=len), 1300, 260, 260); fn = font(ANTON, 56)
+        ft = _fit(ANTON, max(lines, key=len), 1500 if kind == "title" else 1300, 300 if kind == "title" else 260, 300 if kind == "title" else 260); fn = font(ANTON, 56)
         for i in range(n):
-            t = i / fps; k = int(t / per) + 1 if t >= 0.15 else 0
+            t = i / fps; k = int((t - 0.15) / per) + 1 if t >= 0.15 else 0
             im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
             shown = tw[:max(0, k)]; y0 = H / 2 + 40 - (len(lines) - 1) * 125
-            _center(d, f"CHAPTER {num}", fn, W / 2, y0 - 125 - 70, RED)
+            if num is not None: _center(d, f"CHAPTER {num}", fn, W / 2, y0 - 125 - 70, RED)
             cnt = 0
             for j, ln in enumerate(lines):
                 ws = ln.split(); vis = ws[:max(0, len(shown) - cnt)]; cnt += len(ws)

@@ -1,0 +1,3153 @@
+{
+"fps": 30,
+"end": 584.755,
+"items": [
+{
+"kind": "line",
+"id": "c7bc66e293a",
+"text": "There's someone you still think about.",
+"scene": "n01",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 0.4,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "cb76cc9272a",
+"text": "Maybe it's been months.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 3.614,
+"len": 2.04
+},
+{
+"kind": "line",
+"id": "cdcc1c178c3",
+"text": "Maybe it's been years.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 5.874,
+"len": 2.424
+},
+{
+"kind": "line",
+"id": "c564dcf25dd",
+"text": "You've moved on.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 8.518,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "ca8c7e3dc9a",
+"text": "You've told everyone you're fine.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 10.946,
+"len": 2.832
+},
+{
+"kind": "line",
+"id": "ccc7a92f6be",
+"text": "Maybe you even are.",
+"scene": "n02",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 13.998,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c2fdf88ab3f",
+"text": "And then a song comes on in a shop.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 16.636,
+"len": 2.808
+},
+{
+"kind": "line",
+"id": "cf8837bbda5",
+"text": "Or you smell a certain perfume on a stranger.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 19.664,
+"len": 3.48
+},
+{
+"kind": "line",
+"id": "cd2d72529bd",
+"text": "Or you drive past a street you used to walk down together.",
+"scene": "n03",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 23.364,
+"len": 4.248
+},
+{
+"kind": "line",
+"id": "cf272759804",
+"text": "And for one second, you're back there.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 28.162,
+"len": 2.976
+},
+{
+"kind": "line",
+"id": "cb7387a9c0c",
+"text": "Like no time has passed at all.",
+"scene": "n04",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 31.358,
+"len": 2.712
+},
+{
+"kind": "line",
+"id": "c7623f3e415",
+"text": "You tell yourself it's because they were the one.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 34.62,
+"len": 3.168
+},
+{
+"kind": "line",
+"id": "c2beb1e5c21",
+"text": "That nobody else will ever feel like that.",
+"scene": "n05",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 38.008,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c8056284df2",
+"text": "Here's the twist.",
+"scene": "n06",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 41.966,
+"len": 1.488
+},
+{
+"kind": "line",
+"id": "c38fd1dddac",
+"text": "You can't forget them because your brain was built to hold on.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 44.004,
+"len": 4.44
+},
+{
+"kind": "line",
+"id": "c10fe03c989",
+"text": "And what you really can't let go of isn't them.",
+"scene": "n07",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 48.664,
+"len": 3.576
+},
+{
+"kind": "line",
+"id": "c9670253f91",
+"text": "It's who you were when you loved them.",
+"scene": "n08",
+"acc": "who you were",
+"data": null,
+"chap": 1,
+"at": 52.79,
+"len": 2.688
+},
+{
+"kind": "line",
+"id": "c1cdcbe33db",
+"text": "So in this video: what love and loss actually do to your brain, why the first ones stay forever, why the person you remember doesn't exist anymore, and how to carry it without letting it carry you.",
+"scene": "n09",
+"acc": "doesn't exist anymore",
+"data": null,
+"chap": 1,
+"at": 56.028,
+"len": 13.728
+},
+{
+"kind": "line",
+"id": "c77f543a808",
+"text": "Because you were never supposed to forget.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 70.306,
+"len": 2.568
+},
+{
+"kind": "line",
+"id": "c280291d3db",
+"text": "You were supposed to understand.",
+"scene": "n10",
+"acc": null,
+"data": null,
+"chap": 1,
+"at": 73.094,
+"len": 2.856
+},
+{
+"kind": "title",
+"at": 76.8,
+"len": 2.6
+},
+{
+"kind": "chap",
+"num": 1,
+"chap": 2,
+"title": "your brain on love",
+"at": 79.7,
+"len": 2.1
+},
+{
+"kind": "line",
+"id": "cf760fe47d1",
+"text": "A few years ago, a team of scientists led by the anthropologist Helen Fisher did something cruel, for science.",
+"scene": "n11",
+"acc": null,
+"data": "fisher",
+"chap": 2,
+"at": 82.05,
+"len": 8.064
+},
+{
+"kind": "line",
+"id": "cfe8ef9a7e3",
+"text": "They found people who had just been left.",
+"scene": "n12",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 90.664,
+"len": 3.288
+},
+{
+"kind": "line",
+"id": "c8cc7ca69af",
+"text": "People who were still in love with someone who didn't want them anymore.",
+"scene": "n12",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 94.172,
+"len": 4.896
+},
+{
+"kind": "line",
+"id": "cfd4154b030",
+"text": "Then they put them in a brain scanner, and showed them a photo of the person who left.",
+"scene": "n13",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 99.618,
+"len": 6.216
+},
+{
+"kind": "line",
+"id": "ca8cfc6273e",
+"text": "You'd expect the scans to show sadness.",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 106.384,
+"len": 3.072
+},
+{
+"kind": "line",
+"id": "cf367e7f70e",
+"text": "And they did.",
+"scene": "n14",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 109.676,
+"len": 1.296
+},
+{
+"kind": "line",
+"id": "cb1ae12f697",
+"text": "But they showed something else too.",
+"scene": "n15",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 111.522,
+"len": 2.568
+},
+{
+"kind": "line",
+"id": "ce7aeb516d9",
+"text": "The brain's reward system lit up.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 114.64,
+"len": 2.856
+},
+{
+"kind": "line",
+"id": "cbcc7a9c159",
+"text": "The same system that drives craving.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 117.716,
+"len": 2.952
+},
+{
+"kind": "line",
+"id": "c3c9254bb44",
+"text": "The same regions that show up in addiction.",
+"scene": "n16",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 120.888,
+"len": 3.408
+},
+{
+"kind": "line",
+"id": "c6beacab91b",
+"text": "Read that again.",
+"scene": "n17",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 124.846,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "c702ea3d07b",
+"text": "Being left by someone you love doesn't just hurt.",
+"scene": "n18",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 126.908,
+"len": 3.768
+},
+{
+"kind": "line",
+"id": "ccef35b5790",
+"text": "To your brain, it looks a lot like withdrawal.",
+"scene": "n18",
+"acc": "withdrawal",
+"data": null,
+"chap": 2,
+"at": 130.896,
+"len": 3.504
+},
+{
+"kind": "line",
+"id": "c792190e513",
+"text": "That's why you check their profile at two in the morning, knowing it'll make you feel worse.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 134.95,
+"len": 6.48
+},
+{
+"kind": "line",
+"id": "cc70e362183",
+"text": "That's why one message from them can undo weeks of progress.",
+"scene": "n19",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 141.65,
+"len": 4.464
+},
+{
+"kind": "line",
+"id": "c7c0ceba7e6",
+"text": "It isn't weakness.",
+"scene": "n20",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 146.664,
+"len": 1.704
+},
+{
+"kind": "line",
+"id": "cae2a28a62c",
+"text": "It's wiring.",
+"scene": "n20",
+"acc": "it's wiring",
+"data": null,
+"chap": 2,
+"at": 148.588,
+"len": 1.728
+},
+{
+"kind": "line",
+"id": "cc759e65401",
+"text": "Your brain learned that this person meant reward.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 150.866,
+"len": 3.6
+},
+{
+"kind": "line",
+"id": "cbc43122c45",
+"text": "Safety.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 154.686,
+"len": 1.344
+},
+{
+"kind": "line",
+"id": "cd861c1a4c1",
+"text": "Home.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 156.25,
+"len": 1.68
+},
+{
+"kind": "line",
+"id": "cac82a6ef07",
+"text": "And it doesn't stop looking for them just because the relationship ended.",
+"scene": "n21",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 158.15,
+"len": 5.016
+},
+{
+"kind": "line",
+"id": "c64b1f8d677",
+"text": "It keeps reaching.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 163.716,
+"len": 1.728
+},
+{
+"kind": "line",
+"id": "c4d55086540",
+"text": "Long after you've stopped.",
+"scene": "n22",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 165.664,
+"len": 2.064
+},
+{
+"kind": "line",
+"id": "cc7e23f1dd3",
+"text": "And the strangest part?",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 168.278,
+"len": 1.92
+},
+{
+"kind": "line",
+"id": "c92ba32ddba",
+"text": "The people in that study weren't only sad.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 170.418,
+"len": 3.36
+},
+{
+"kind": "line",
+"id": "ce518b807ff",
+"text": "Some of them were angry.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 173.998,
+"len": 2.016
+},
+{
+"kind": "line",
+"id": "c5e1c07f5d7",
+"text": "Some were still hoping.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 176.234,
+"len": 2.616
+},
+{
+"kind": "line",
+"id": "cd94fbc01af",
+"text": "Love and pain were running in the same circuits at the same time.",
+"scene": "n23",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 179.07,
+"len": 4.704
+},
+{
+"kind": "line",
+"id": "cc50bdab82e",
+"text": "That's why you can hate what someone did and still miss them.",
+"scene": "n24",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 184.324,
+"len": 4.512
+},
+{
+"kind": "line",
+"id": "c43314769ca",
+"text": "Both are true.",
+"scene": "n24",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 189.056,
+"len": 1.416
+},
+{
+"kind": "line",
+"id": "c0dfd918dca",
+"text": "Your brain doesn't pick one.",
+"scene": "n24",
+"acc": null,
+"data": null,
+"chap": 2,
+"at": 190.692,
+"len": 2.52
+},
+{
+"kind": "chap",
+"num": 2,
+"chap": 3,
+"title": "why the first ones stay forever",
+"at": 193.912,
+"len": 2.1
+},
+{
+"kind": "line",
+"id": "ced0611e3e1",
+"text": "Ask an old person to tell you the stories of their life, and something strange happens.",
+"scene": "n25",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 196.262,
+"len": 5.232
+},
+{
+"kind": "line",
+"id": "c694447c906",
+"text": "Memory researchers have found that most of the memories people hold on to come from a short window.",
+"scene": "n26",
+"acc": null,
+"data": "bump",
+"chap": 3,
+"at": 202.044,
+"len": 7.32
+},
+{
+"kind": "line",
+"id": "cd75ea4d531",
+"text": "Roughly the years between ten and thirty.",
+"scene": "n26",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 209.584,
+"len": 3.096
+},
+{
+"kind": "line",
+"id": "c51cd621acb",
+"text": "The first job.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 213.23,
+"len": 1.56
+},
+{
+"kind": "line",
+"id": "c2ea00ed61e",
+"text": "The first flat.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 215.01,
+"len": 1.488
+},
+{
+"kind": "line",
+"id": "c3b38b45ac7",
+"text": "The first time someone chose you.",
+"scene": "n27",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 216.718,
+"len": 2.232
+},
+{
+"kind": "line",
+"id": "c67322afe3b",
+"text": "Because the first time your heart does something, your brain has nothing to compare it to.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 219.5,
+"len": 6.072
+},
+{
+"kind": "line",
+"id": "c6eddd3f109",
+"text": "No pattern.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 225.792,
+"len": 1.44
+},
+{
+"kind": "line",
+"id": "c6bb9653a55",
+"text": "No defence.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 227.452,
+"len": 2.088
+},
+{
+"kind": "line",
+"id": "c11e223fbf9",
+"text": "So it records everything.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 229.76,
+"len": 2.4
+},
+{
+"kind": "line",
+"id": "c1f3c3237cd",
+"text": "The weather.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 232.38,
+"len": 1.176
+},
+{
+"kind": "line",
+"id": "c1715e1770f",
+"text": "The song.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 233.776,
+"len": 1.32
+},
+{
+"kind": "line",
+"id": "c16ec072067",
+"text": "What they were wearing.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 235.316,
+"len": 1.752
+},
+{
+"kind": "line",
+"id": "c2350de61e8",
+"text": "The exact words.",
+"scene": "n28",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 237.288,
+"len": 2.208
+},
+{
+"kind": "line",
+"id": "c96b6222d32",
+"text": "Emotion is how your brain decides what's worth keeping.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 240.046,
+"len": 4.2
+},
+{
+"kind": "line",
+"id": "c7055e3cc36",
+"text": "And nothing carries emotion like a first.",
+"scene": "n29",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 244.466,
+"len": 3.384
+},
+{
+"kind": "line",
+"id": "c9752be146b",
+"text": "That's why the love you had at nineteen can feel bigger than anything since.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 248.4,
+"len": 5.592
+},
+{
+"kind": "line",
+"id": "c6fd8ba77d6",
+"text": "Not because it was better.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 254.212,
+"len": 2.496
+},
+{
+"kind": "line",
+"id": "c03861b4b85",
+"text": "Because you were new.",
+"scene": "n30",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 256.928,
+"len": 1.512
+},
+{
+"kind": "line",
+"id": "c017506aae1",
+"text": "You'd never felt that before, and your brain wrote it down in ink.",
+"scene": "n30",
+"acc": "in ink",
+"data": null,
+"chap": 3,
+"at": 258.66,
+"len": 4.824
+},
+{
+"kind": "line",
+"id": "c51b71deb19",
+"text": "Everything after that, it writes in pencil.",
+"scene": "n31",
+"acc": "in pencil",
+"data": null,
+"chap": 3,
+"at": 264.034,
+"len": 3.624
+},
+{
+"kind": "line",
+"id": "c816996ef4b",
+"text": "And it's not just the person.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 268.208,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c5fb2a9545c",
+"text": "It's everything around them.",
+"scene": "n32",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 271.481,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "c8fead9171e",
+"text": "The songs you played in their car are stitched into the memory.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 274.233,
+"len": 5.606
+},
+{
+"kind": "line",
+"id": "cee420283e3",
+"text": "The caf\u00e9 you always went to.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 280.06,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "ced4902984d",
+"text": "The way the street looked in the rain.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 283.333,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c1aa39bf879",
+"text": "Your brain didn't save them one by one.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 287.457,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "cf9fbf8f813",
+"text": "It saved them together, as one scene.",
+"scene": "n33",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 291.581,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "cf3f55e2d59",
+"text": "So years later, one piece of that scene shows up, a song, a smell, a street, and your brain plays the whole thing back.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 295.61,
+"len": 10.713
+},
+{
+"kind": "line",
+"id": "cb3493cb70b",
+"text": "Without asking you first.",
+"scene": "n34",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 306.543,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "c3f1d945bbb",
+"text": "You didn't choose to think about them.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 309.295,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "ce214e2b877",
+"text": "The song did it for you.",
+"scene": "n35",
+"acc": null,
+"data": null,
+"chap": 3,
+"at": 312.994,
+"len": 3.053
+},
+{
+"kind": "chap",
+"num": 3,
+"chap": 4,
+"title": "the person you remember",
+"at": 316.747,
+"len": 2.1
+},
+{
+"kind": "line",
+"id": "c62e69078a7",
+"text": "Here's the part nobody tells you.",
+"scene": "n36",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 319.097,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c3a2a06e6b5",
+"text": "The person you can't forget doesn't exist anymore.",
+"scene": "n37",
+"acc": "doesn't exist anymore",
+"data": null,
+"chap": 4,
+"at": 322.7,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c736a84b888",
+"text": "Scientists who study memory found something unsettling.",
+"scene": "n38",
+"acc": null,
+"data": "reconsolidation",
+"chap": 4,
+"at": 327.154,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "c384a9b8a7f",
+"text": "A memory isn't a recording you play back.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 330.853,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c05837440ca",
+"text": "Each time you bring a memory back, your brain saves it again.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 334.977,
+"len": 5.606
+},
+{
+"kind": "line",
+"id": "c028abe4732",
+"text": "A little changed.",
+"scene": "n38",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 340.804,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "c33ee4f85b4",
+"text": "Every time you replay that night, that look, that last conversation, you're not watching it.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 343.13,
+"len": 6.883
+},
+{
+"kind": "line",
+"id": "cbe1f19a573",
+"text": "You're rewriting it.",
+"scene": "n39",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 350.233,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "c191d52f0a0",
+"text": "And over time, you edit.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 352.56,
+"len": 2.628
+},
+{
+"kind": "line",
+"id": "cc9c3c43bbc",
+"text": "You soften the arguments.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 355.408,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "cfc21217d90",
+"text": "You forget the silences.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 357.83,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "cea1db6a3e6",
+"text": "You keep the light on their face and cut the nights you cried.",
+"scene": "n40",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 360.252,
+"len": 6.032
+},
+{
+"kind": "line",
+"id": "c8834406276",
+"text": "So the person you miss is partly real, and partly a story you've been polishing for years.",
+"scene": "n41",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 366.834,
+"len": 7.734
+},
+{
+"kind": "line",
+"id": "c4954cad8f4",
+"text": "Meanwhile, the real person kept living.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 375.118,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c7111dc386e",
+"text": "They changed.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 378.391,
+"len": 1.351
+},
+{
+"kind": "line",
+"id": "cb4105b8626",
+"text": "They got older.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 379.962,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "c0642859e3e",
+"text": "They became someone you've never met.",
+"scene": "n42",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 381.959,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "cfd7296349d",
+"text": "You're not in love with them.",
+"scene": "n43",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 385.562,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "cd23f2497f1",
+"text": "You're in love with a memory you've been editing.",
+"scene": "n43",
+"acc": "a memory you've been editing",
+"data": null,
+"chap": 4,
+"at": 388.835,
+"len": 4.33
+},
+{
+"kind": "line",
+"id": "c31cd8b30d6",
+"text": "Think about that for a second.",
+"scene": "n44",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 393.715,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c55465a136c",
+"text": "If you met them today, exactly as they are now, would it feel the same?",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 397.318,
+"len": 6.883
+},
+{
+"kind": "line",
+"id": "cfcee332d9b",
+"text": "Or would you be sitting across from a stranger who happens to have a familiar face?",
+"scene": "n45",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 404.421,
+"len": 7.309
+},
+{
+"kind": "line",
+"id": "c3694c1ca96",
+"text": "That's why going back so rarely works.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 412.279,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "c62926e26d9",
+"text": "You're not returning to them.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 415.978,
+"len": 2.628
+},
+{
+"kind": "line",
+"id": "c5ec816fe17",
+"text": "You're trying to return to a moment.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 418.826,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "c60ce187724",
+"text": "And moments don't wait for anyone.",
+"scene": "n46",
+"acc": null,
+"data": null,
+"chap": 4,
+"at": 422.525,
+"len": 3.053
+},
+{
+"kind": "chap",
+"num": 4,
+"chap": 5,
+"title": "how to carry it",
+"at": 426.278,
+"len": 2.1
+},
+{
+"kind": "line",
+"id": "c71a8fd4134",
+"text": "So if you can't forget them, what do you do?",
+"scene": "n47",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 428.628,
+"len": 4.755
+},
+{
+"kind": "line",
+"id": "c657294ce90",
+"text": "First, stop trying to forget.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 433.933,
+"len": 2.628
+},
+{
+"kind": "list",
+"title": "1.",
+"sub": "stop trying to forget",
+"at": 433.933,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "cfb34f5ffae",
+"text": "Fighting a memory only makes you hold it tighter.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 436.781,
+"len": 4.33
+},
+{
+"kind": "line",
+"id": "cb07645283f",
+"text": "Let it come.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 441.331,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "cfd5f57049c",
+"text": "Let it pass.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 443.327,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "caa3d1197a1",
+"text": "Like weather.",
+"scene": "n48",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 445.324,
+"len": 1.351
+},
+{
+"kind": "line",
+"id": "cf18d625171",
+"text": "Second, cut the cues you control.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 447.225,
+"len": 3.053
+},
+{
+"kind": "list",
+"title": "2.",
+"sub": "cut the cues",
+"at": 447.225,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c69688df68a",
+"text": "You can't control a song in a shop.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 450.498,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "cd4b5079cf1",
+"text": "But you can stop reading old messages at night.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 454.622,
+"len": 4.33
+},
+{
+"kind": "line",
+"id": "c5f7b79be74",
+"text": "Every time you go back, you teach your brain the reward is still there.",
+"scene": "n49",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 459.172,
+"len": 6.457
+},
+{
+"kind": "line",
+"id": "c231f8c822b",
+"text": "Third, write down the whole story.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 466.179,
+"len": 3.053
+},
+{
+"kind": "list",
+"title": "3.",
+"sub": "write the whole story",
+"at": 466.179,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "c8e517babb2",
+"text": "Not the highlight reel.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 469.453,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "cc77d489539",
+"text": "The ending too.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 471.875,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "c13103b2929",
+"text": "Why it really didn't work.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 473.871,
+"len": 2.628
+},
+{
+"kind": "line",
+"id": "c28cab59498",
+"text": "The memory will try to rewrite itself.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 476.719,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "ccd5b56a46f",
+"text": "Give it the truth to come back to.",
+"scene": "n50",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 480.418,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c53162c8968",
+"text": "Fourth, ask what you're actually missing.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 484.872,
+"len": 3.053
+},
+{
+"kind": "list",
+"title": "4.",
+"sub": "what are you missing?",
+"at": 484.872,
+"len": 1.5
+},
+{
+"kind": "line",
+"id": "ce424204f0f",
+"text": "Most of the time it isn't them.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 488.145,
+"len": 3.479
+},
+{
+"kind": "line",
+"id": "cfe484bab11",
+"text": "It's who you were back then.",
+"scene": "n51",
+"acc": "who you were",
+"data": null,
+"chap": 5,
+"at": 491.844,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c2b7beb1812",
+"text": "Open.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 495.117,
+"len": 0.926
+},
+{
+"kind": "line",
+"id": "cf10202e8fe",
+"text": "Brave.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 496.263,
+"len": 0.926
+},
+{
+"kind": "line",
+"id": "c7bf301ada6",
+"text": "Unguarded.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 497.408,
+"len": 0.926
+},
+{
+"kind": "line",
+"id": "cec0a1b4969",
+"text": "Willing to risk everything for someone.",
+"scene": "n51",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 498.554,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "cc2387fcf1d",
+"text": "That person isn't gone.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 502.157,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "ce69406d610",
+"text": "They're still in you.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 504.579,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "c4884963236",
+"text": "You just stopped letting them out.",
+"scene": "n52",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 507.001,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "cbb399e17f1",
+"text": "So the real question isn't how to forget them.",
+"scene": "n53",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 510.604,
+"len": 4.33
+},
+{
+"kind": "line",
+"id": "cbdd901f3c9",
+"text": "It's how to become that open again, without needing them to do it.",
+"scene": "n54",
+"acc": null,
+"data": null,
+"chap": 5,
+"at": 515.484,
+"len": 6.032
+},
+{
+"kind": "line",
+"id": "c822943f5a9",
+"text": "So let's come back to where we started.",
+"scene": "n55",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 522.066,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c7bc66e293a",
+"text": "There's someone you still think about.",
+"scene": "n56",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 526.52,
+"len": 2.664
+},
+{
+"kind": "line",
+"id": "cf7e0e07a7f",
+"text": "Maybe you always will.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 529.734,
+"len": 2.202
+},
+{
+"kind": "line",
+"id": "c1f4f055085",
+"text": "And that's not a failure.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 532.156,
+"len": 2.628
+},
+{
+"kind": "line",
+"id": "c26d86ed602",
+"text": "It's proof that you loved someone for real, with nothing held back.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 535.004,
+"len": 5.606
+},
+{
+"kind": "line",
+"id": "c120d5f4e57",
+"text": "Not everyone gets to say that.",
+"scene": "n57",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 540.831,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "cac91045302",
+"text": "The poet Pablo Neruda wrote it in one line.",
+"scene": "n58",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 544.434,
+"len": 4.33
+},
+{
+"kind": "line",
+"id": "c0c04ef57f2",
+"text": "\"Love is so short, forgetting is so long.\"",
+"scene": "n59",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 549.313,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c1b92fa4dd3",
+"text": "He was right.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 553.768,
+"len": 1.777
+},
+{
+"kind": "line",
+"id": "c9ec6e28dfe",
+"text": "But forgetting was never the goal.",
+"scene": "n60",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 555.764,
+"len": 3.053
+},
+{
+"kind": "line",
+"id": "c3cd86716c4",
+"text": "The goal is to stop going back to find the person you used to be, and start being them again.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 559.368,
+"len": 9.011
+},
+{
+"kind": "line",
+"id": "cadac590138",
+"text": "Now.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 568.598,
+"len": 0.926
+},
+{
+"kind": "line",
+"id": "ce51d8ca91c",
+"text": "With someone who's actually here.",
+"scene": "n61",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 569.744,
+"len": 2.628
+},
+{
+"kind": "line",
+"id": "cd95c38cdbe",
+"text": "You don't forget the people who changed you.",
+"scene": "n62",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 572.921,
+"len": 3.904
+},
+{
+"kind": "line",
+"id": "c873a75f3d8",
+"text": "You just stop living in the moment they left.",
+"scene": "n63",
+"acc": null,
+"data": null,
+"chap": 6,
+"at": 577.376,
+"len": 4.33
+},
+{
+"kind": "graphic",
+"g": "fisher",
+"at": 81.95,
+"len": 8.714
+},
+{
+"kind": "graphic",
+"g": "brain",
+"at": 114.54,
+"len": 10.306
+},
+{
+"kind": "graphic",
+"g": "bump",
+"at": 201.944,
+"len": 6.0
+},
+{
+"kind": "graphic",
+"g": "recon",
+"at": 327.054,
+"len": 6.0
+},
+{
+"kind": "graphic",
+"g": "phone",
+"at": 454.472,
+"len": 6.0
+},
+{
+"kind": "graphic",
+"g": "journal",
+"at": 467.679,
+"len": 8.0
+},
+{
+"kind": "graphic",
+"g": "neruda",
+"at": 544.334,
+"len": 9.434
+},
+{
+"kind": "ccard",
+"style": "black",
+"scene": "n06",
+"at": 41.916,
+"len": 2.088,
+"words": [
+{
+"word": "Here's",
+"t": 0.1
+},
+{
+"word": "the",
+"t": 0.42
+},
+{
+"word": "twist.",
+"t": 0.74
+}
+]
+},
+{
+"kind": "ccard",
+"style": "red",
+"scene": "n08",
+"at": 52.74,
+"len": 3.288,
+"words": [
+{
+"word": "It's",
+"t": 0.1
+},
+{
+"word": "who",
+"t": 0.42
+},
+{
+"word": "you",
+"t": 0.74
+},
+{
+"word": "were",
+"t": 1.06
+},
+{
+"word": "when",
+"t": 1.38
+},
+{
+"word": "you",
+"t": 1.7
+},
+{
+"word": "loved",
+"t": 2.02
+},
+{
+"word": "them.",
+"t": 2.34
+}
+]
+},
+{
+"kind": "ccard",
+"style": "cream",
+"scene": "n10",
+"at": 70.256,
+"len": 6.544,
+"words": [
+{
+"word": "Because",
+"t": 0.1
+},
+{
+"word": "you",
+"t": 0.42
+},
+{
+"word": "were",
+"t": 0.74
+},
+{
+"word": "never",
+"t": 1.06
+},
+{
+"word": "supposed",
+"t": 1.38
+},
+{
+"word": "to",
+"t": 1.7
+},
+{
+"word": "forget.",
+"t": 2.02
+},
+{
+"word": "You",
+"t": 2.34
+},
+{
+"word": "were",
+"t": 2.66
+},
+{
+"word": "supposed",
+"t": 2.98
+},
+{
+"word": "to",
+"t": 3.3
+},
+{
+"word": "understand.",
+"t": 3.62
+}
+]
+},
+{
+"kind": "ccard",
+"style": "black",
+"scene": "n17",
+"at": 124.796,
+"len": 2.112,
+"words": [
+{
+"word": "Read",
+"t": 0.1
+},
+{
+"word": "that",
+"t": 0.42
+},
+{
+"word": "again.",
+"t": 0.74
+}
+]
+},
+{
+"kind": "ccard",
+"style": "red",
+"scene": "n20",
+"at": 146.614,
+"len": 4.252,
+"words": [
+{
+"word": "It",
+"t": 0.1
+},
+{
+"word": "isn't",
+"t": 0.42
+},
+{
+"word": "weakness.",
+"t": 0.74
+},
+{
+"word": "It's",
+"t": 1.06
+},
+{
+"word": "wiring.",
+"t": 1.38
+}
+]
+},
+{
+"kind": "ccard",
+"style": "black",
+"scene": "n43",
+"at": 385.512,
+"len": 8.203,
+"words": [
+{
+"word": "You're",
+"t": 0.1
+},
+{
+"word": "not",
+"t": 0.42
+},
+{
+"word": "in",
+"t": 0.74
+},
+{
+"word": "love",
+"t": 1.06
+},
+{
+"word": "with",
+"t": 1.38
+},
+{
+"word": "them.",
+"t": 1.7
+},
+{
+"word": "You're",
+"t": 2.02
+},
+{
+"word": "in",
+"t": 2.34
+},
+{
+"word": "love",
+"t": 2.66
+},
+{
+"word": "with",
+"t": 2.98
+},
+{
+"word": "a",
+"t": 3.3
+},
+{
+"word": "memory",
+"t": 3.62
+},
+{
+"word": "you've",
+"t": 3.94
+},
+{
+"word": "been",
+"t": 4.26
+},
+{
+"word": "editing.",
+"t": 4.58
+}
+]
+},
+{
+"kind": "ccard",
+"style": "lav",
+"scene": "n47",
+"at": 428.578,
+"len": 5.355,
+"words": [
+{
+"word": "So",
+"t": 0.1
+},
+{
+"word": "if",
+"t": 0.42
+},
+{
+"word": "you",
+"t": 0.74
+},
+{
+"word": "can't",
+"t": 1.06
+},
+{
+"word": "forget",
+"t": 1.38
+},
+{
+"word": "them,",
+"t": 1.7
+},
+{
+"word": "what",
+"t": 2.02
+},
+{
+"word": "do",
+"t": 2.34
+},
+{
+"word": "you",
+"t": 2.66
+},
+{
+"word": "do?",
+"t": 2.98
+}
+]
+},
+{
+"kind": "ccard",
+"style": "black",
+"scene": "n62",
+"at": 572.871,
+"len": 4.505,
+"words": [
+{
+"word": "You",
+"t": 0.1
+},
+{
+"word": "don't",
+"t": 0.42
+},
+{
+"word": "forget",
+"t": 0.74
+},
+{
+"word": "the",
+"t": 1.06
+},
+{
+"word": "people",
+"t": 1.38
+},
+{
+"word": "who",
+"t": 1.7
+},
+{
+"word": "changed",
+"t": 2.02
+},
+{
+"word": "you.",
+"t": 2.34
+}
+]
+},
+{
+"kind": "ccard",
+"style": "red",
+"scene": "n63",
+"at": 577.326,
+"len": 7.429,
+"words": [
+{
+"word": "You",
+"t": 0.1
+},
+{
+"word": "just",
+"t": 0.42
+},
+{
+"word": "stop",
+"t": 0.74
+},
+{
+"word": "living",
+"t": 1.06
+},
+{
+"word": "in",
+"t": 1.38
+},
+{
+"word": "the",
+"t": 1.7
+},
+{
+"word": "moment",
+"t": 2.02
+},
+{
+"word": "they",
+"t": 2.34
+},
+{
+"word": "left.",
+"t": 2.66
+}
+]
+},
+{
+"kind": "slam",
+"text": "PENCIL.",
+"at": 267.058,
+"len": 1.15
+},
+{
+"kind": "land",
+"word": "withdrawal",
+"scene": "n18",
+"at": 132.998,
+"len": 1.3
+},
+{
+"kind": "land",
+"word": "everything",
+"scene": "n28",
+"at": 231.2,
+"len": 1.3
+},
+{
+"kind": "land",
+"word": "ink",
+"scene": "n30",
+"at": 261.554,
+"len": 1.3
+},
+{
+"kind": "land",
+"word": "story",
+"scene": "n41",
+"at": 371.474,
+"len": 1.3
+},
+{
+"kind": "land",
+"word": "real",
+"scene": "n57",
+"at": 538.368,
+"len": 1.3
+}
+],
+"pics": [
+{
+"clip": "s01",
+"at": 0.0,
+"len": 3.614,
+"off": 0.0
+},
+{
+"clip": "s02",
+"at": 3.614,
+"len": 13.022,
+"off": 0.0,
+"tr": "sil"
+},
+{
+"clip": "s03",
+"at": 16.636,
+"len": 25.28,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"card": "cc-n06",
+"style": "black",
+"words": [
+{
+"word": "Here's",
+"t": 0.1
+},
+{
+"word": "the",
+"t": 0.42
+},
+{
+"word": "twist.",
+"t": 0.74
+}
+],
+"at": 41.916,
+"len": 2.088
+},
+{
+"clip": "s07",
+"at": 44.004,
+"len": 8.736,
+"off": 0.0
+},
+{
+"card": "cc-n08",
+"style": "red",
+"words": [
+{
+"word": "It's",
+"t": 0.1
+},
+{
+"word": "who",
+"t": 0.42
+},
+{
+"word": "you",
+"t": 0.74
+},
+{
+"word": "were",
+"t": 1.06
+},
+{
+"word": "when",
+"t": 1.38
+},
+{
+"word": "you",
+"t": 1.7
+},
+{
+"word": "loved",
+"t": 2.02
+},
+{
+"word": "them.",
+"t": 2.34
+}
+],
+"at": 52.74,
+"len": 3.288
+},
+{
+"clip": "p18",
+"at": 56.028,
+"len": 2.416,
+"off": 0.0
+},
+{
+"clip": "p12",
+"at": 58.444,
+"len": 11.812,
+"off": 0.0
+},
+{
+"card": "cc-n10",
+"style": "cream",
+"words": [
+{
+"word": "Because",
+"t": 0.1
+},
+{
+"word": "you",
+"t": 0.42
+},
+{
+"word": "were",
+"t": 0.74
+},
+{
+"word": "never",
+"t": 1.06
+},
+{
+"word": "supposed",
+"t": 1.38
+},
+{
+"word": "to",
+"t": 1.7
+},
+{
+"word": "forget.",
+"t": 2.02
+},
+{
+"word": "You",
+"t": 2.34
+},
+{
+"word": "were",
+"t": 2.66
+},
+{
+"word": "supposed",
+"t": 2.98
+},
+{
+"word": "to",
+"t": 3.3
+},
+{
+"word": "understand.",
+"t": 3.62
+}
+],
+"at": 70.256,
+"len": 6.544
+},
+{
+"card": "title",
+"at": 76.8,
+"len": 2.6
+},
+{
+"card": "chap-1",
+"num": 1,
+"title": "your brain on love",
+"at": 79.7,
+"len": 2.1
+},
+{
+"graphic": "fisher",
+"at": 81.95,
+"len": 8.714
+},
+{
+"clip": "p14",
+"at": 90.664,
+"len": 23.876,
+"off": 0.0
+},
+{
+"graphic": "brain",
+"at": 114.54,
+"len": 10.306
+},
+{
+"card": "cc-n17",
+"style": "black",
+"words": [
+{
+"word": "Read",
+"t": 0.1
+},
+{
+"word": "that",
+"t": 0.42
+},
+{
+"word": "again.",
+"t": 0.74
+}
+],
+"at": 124.796,
+"len": 2.112
+},
+{
+"clip": "p28",
+"at": 126.908,
+"len": 6.09,
+"off": 0.0
+},
+{
+"clip": "p28",
+"at": 132.998,
+"len": 1.3,
+"off": 6.09,
+"land": "withdrawal"
+},
+{
+"clip": "p28",
+"at": 134.298,
+"len": 0.652,
+"off": 7.39
+},
+{
+"clip": "p29",
+"at": 134.95,
+"len": 10.489,
+"off": 0.0
+},
+{
+"card": "cc-n20",
+"style": "red",
+"words": [
+{
+"word": "It",
+"t": 0.1
+},
+{
+"word": "isn't",
+"t": 0.42
+},
+{
+"word": "weakness.",
+"t": 0.74
+},
+{
+"word": "It's",
+"t": 1.06
+},
+{
+"word": "wiring.",
+"t": 1.38
+}
+],
+"at": 146.614,
+"len": 4.252
+},
+{
+"clip": "p25",
+"at": 150.866,
+"len": 12.85,
+"off": 0.0
+},
+{
+"clip": "p06",
+"at": 163.716,
+"len": 4.562,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"clip": "p27",
+"at": 168.278,
+"len": 16.046,
+"off": 0.0
+},
+{
+"clip": "p24",
+"at": 184.324,
+"len": 9.588,
+"off": 0.0
+},
+{
+"card": "chap-2",
+"num": 2,
+"title": "why the first ones stay forever",
+"at": 193.912,
+"len": 2.1
+},
+{
+"clip": "p24",
+"at": 196.012,
+"len": 0.25,
+"off": 9.588
+},
+{
+"clip": "p08",
+"at": 196.262,
+"len": 5.682,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"graphic": "bump",
+"at": 201.944,
+"len": 6.0
+},
+{
+"clip": "p08",
+"at": 207.944,
+"len": 11.556,
+"off": 5.682
+},
+{
+"clip": "p26",
+"at": 219.5,
+"len": 11.7,
+"off": 0.0
+},
+{
+"clip": "p26",
+"at": 231.2,
+"len": 1.3,
+"off": 11.7,
+"land": "everything"
+},
+{
+"clip": "p26",
+"at": 232.5,
+"len": 7.546,
+"off": 13.0
+},
+{
+"clip": "p30",
+"at": 240.046,
+"len": 8.354,
+"off": 0.0
+},
+{
+"clip": "p01",
+"at": 248.4,
+"len": 13.154,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"clip": "p01",
+"at": 261.554,
+"len": 1.3,
+"off": 13.154,
+"land": "ink"
+},
+{
+"clip": "p01",
+"at": 262.854,
+"len": 1.18,
+"off": 14.454
+},
+{
+"card": "slam-pencil",
+"text": "PENCIL.",
+"at": 267.058,
+"len": 1.15
+},
+{
+"clip": "p19",
+"at": 268.208,
+"len": 26.648,
+"off": 0.0
+},
+{
+"clip": "p17",
+"at": 295.61,
+"len": 10.935,
+"off": 0.0
+},
+{
+"clip": "p16",
+"at": 306.545,
+"len": 10.202,
+"off": 0.0
+},
+{
+"card": "chap-3",
+"num": 3,
+"title": "the person you remember",
+"at": 316.747,
+"len": 2.1
+},
+{
+"clip": "p16",
+"at": 318.847,
+"len": 0.25,
+"off": 10.202
+},
+{
+"clip": "p02",
+"at": 319.097,
+"len": 7.957,
+"off": 0.0
+},
+{
+"graphic": "recon",
+"at": 327.054,
+"len": 6.0
+},
+{
+"clip": "p23",
+"at": 327.154,
+"len": 23.977,
+"off": 0.0
+},
+{
+"clip": "p13",
+"at": 352.56,
+"len": 18.914,
+"off": 0.0
+},
+{
+"clip": "p13",
+"at": 371.474,
+"len": 1.3,
+"off": 18.914,
+"land": "story"
+},
+{
+"clip": "p13",
+"at": 372.774,
+"len": 12.738,
+"off": 20.214
+},
+{
+"card": "cc-n43",
+"style": "black",
+"words": [
+{
+"word": "You're",
+"t": 0.1
+},
+{
+"word": "not",
+"t": 0.42
+},
+{
+"word": "in",
+"t": 0.74
+},
+{
+"word": "love",
+"t": 1.06
+},
+{
+"word": "with",
+"t": 1.38
+},
+{
+"word": "them.",
+"t": 1.7
+},
+{
+"word": "You're",
+"t": 2.02
+},
+{
+"word": "in",
+"t": 2.34
+},
+{
+"word": "love",
+"t": 2.66
+},
+{
+"word": "with",
+"t": 2.98
+},
+{
+"word": "a",
+"t": 3.3
+},
+{
+"word": "memory",
+"t": 3.62
+},
+{
+"word": "you've",
+"t": 3.94
+},
+{
+"word": "been",
+"t": 4.26
+},
+{
+"word": "editing.",
+"t": 4.58
+}
+],
+"at": 385.512,
+"len": 8.203
+},
+{
+"clip": "p09",
+"at": 393.715,
+"len": 3.603,
+"off": 0.0
+},
+{
+"clip": "p21",
+"at": 397.318,
+"len": 28.96,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"card": "chap-4",
+"num": 4,
+"title": "how to carry it",
+"at": 426.278,
+"len": 2.1
+},
+{
+"clip": "p21",
+"at": 428.378,
+"len": 0.2,
+"off": 28.96
+},
+{
+"card": "cc-n47",
+"style": "lav",
+"words": [
+{
+"word": "So",
+"t": 0.1
+},
+{
+"word": "if",
+"t": 0.42
+},
+{
+"word": "you",
+"t": 0.74
+},
+{
+"word": "can't",
+"t": 1.06
+},
+{
+"word": "forget",
+"t": 1.38
+},
+{
+"word": "them,",
+"t": 1.7
+},
+{
+"word": "what",
+"t": 2.02
+},
+{
+"word": "do",
+"t": 2.34
+},
+{
+"word": "you",
+"t": 2.66
+},
+{
+"word": "do?",
+"t": 2.98
+}
+],
+"at": 428.578,
+"len": 5.355
+},
+{
+"card": "list-1",
+"head": "1.",
+"sub": "stop trying to forget",
+"at": 433.933,
+"len": 1.5
+},
+{
+"clip": "p03",
+"at": 435.433,
+"len": 11.792,
+"off": 0.0
+},
+{
+"card": "list-2",
+"head": "2.",
+"sub": "cut the cues",
+"at": 447.225,
+"len": 1.5
+},
+{
+"clip": "p20",
+"at": 448.725,
+"len": 5.747,
+"off": 0.0
+},
+{
+"graphic": "phone",
+"at": 454.472,
+"len": 6.0
+},
+{
+"clip": "p20",
+"at": 460.472,
+"len": 5.707,
+"off": 5.747
+},
+{
+"card": "list-3",
+"head": "3.",
+"sub": "write the whole story",
+"at": 466.179,
+"len": 1.5
+},
+{
+"graphic": "journal",
+"at": 467.679,
+"len": 8.0
+},
+{
+"clip": "p15",
+"at": 475.679,
+"len": 9.193,
+"off": 0.0
+},
+{
+"card": "list-4",
+"head": "4.",
+"sub": "what are you missing?",
+"at": 484.872,
+"len": 1.5
+},
+{
+"clip": "p04",
+"at": 486.372,
+"len": 24.232,
+"off": 0.0
+},
+{
+"clip": "p07",
+"at": 510.604,
+"len": 11.462,
+"off": 0.0
+},
+{
+"clip": "p22",
+"at": 522.066,
+"len": 7.668,
+"off": 0.0,
+"tr": "sil"
+},
+{
+"clip": "p10",
+"at": 529.734,
+"len": 8.068,
+"off": 0.0,
+"tr": "flash"
+},
+{
+"clip": "p05",
+"at": 537.802,
+"len": 0.566,
+"off": 0.0
+},
+{
+"clip": "p05",
+"at": 538.368,
+"len": 1.3,
+"off": 0.566,
+"land": "real"
+},
+{
+"clip": "p05",
+"at": 539.668,
+"len": 2.827,
+"off": 1.866
+},
+{
+"graphic": "neruda",
+"at": 544.334,
+"len": 9.434
+},
+{
+"clip": "p11",
+"at": 553.768,
+"len": 19.103,
+"off": 0.0
+},
+{
+"card": "cc-n62",
+"style": "black",
+"words": [
+{
+"word": "You",
+"t": 0.1
+},
+{
+"word": "don't",
+"t": 0.42
+},
+{
+"word": "forget",
+"t": 0.74
+},
+{
+"word": "the",
+"t": 1.06
+},
+{
+"word": "people",
+"t": 1.38
+},
+{
+"word": "who",
+"t": 1.7
+},
+{
+"word": "changed",
+"t": 2.02
+},
+{
+"word": "you.",
+"t": 2.34
+}
+],
+"at": 572.871,
+"len": 4.505
+},
+{
+"card": "cc-n63",
+"style": "red",
+"words": [
+{
+"word": "You",
+"t": 0.1
+},
+{
+"word": "just",
+"t": 0.42
+},
+{
+"word": "stop",
+"t": 0.74
+},
+{
+"word": "living",
+"t": 1.06
+},
+{
+"word": "in",
+"t": 1.38
+},
+{
+"word": "the",
+"t": 1.7
+},
+{
+"word": "moment",
+"t": 2.02
+},
+{
+"word": "they",
+"t": 2.34
+},
+{
+"word": "left.",
+"t": 2.66
+}
+],
+"at": 577.326,
+"len": 7.429
+}
+],
+"uses": {
+"s01": [
+9.902,
+13.516
+],
+"s02": [
+0.05,
+13.072
+],
+"s03": [
+0.05,
+25.33
+],
+"s07": [
+2.366,
+11.102
+],
+"p18": [
+1.15,
+3.566
+],
+"p12": [
+0.05,
+11.862
+],
+"p14": [
+0.05,
+23.926
+],
+"p28": [
+3.731,
+11.773
+],
+"p29": [
+0.057,
+10.545
+],
+"p25": [
+0.05,
+12.9
+],
+"p06": [
+0.05,
+4.612
+],
+"p27": [
+0.05,
+16.096
+],
+"p24": [
+4.15,
+13.988
+],
+"p08": [
+8.774,
+26.012
+],
+"p26": [
+4.997,
+25.543
+],
+"p30": [
+0.05,
+8.404
+],
+"p01": [
+0.05,
+15.684
+],
+"p19": [
+1.023,
+27.67
+],
+"p17": [
+0.05,
+10.985
+],
+"p16": [
+0.05,
+10.502
+],
+"p02": [
+3.234,
+11.191
+],
+"p23": [
+0.398,
+24.375
+],
+"p13": [
+0.054,
+33.006
+],
+"p09": [
+1.823,
+5.426
+],
+"p21": [
+0.05,
+29.21
+],
+"p03": [
+0.05,
+11.842
+],
+"p20": [
+3.995,
+15.449
+],
+"p15": [
+0.42,
+9.613
+],
+"p04": [
+0.05,
+24.282
+],
+"p07": [
+2.957,
+14.419
+],
+"p22": [
+1.989,
+9.658
+],
+"p10": [
+0.057,
+8.125
+],
+"p05": [
+0.057,
+4.75
+],
+"p11": [
+0.05,
+19.153
+]
+},
+"slow": {
+"p29": 0.88,
+"p19": 0.88,
+"p23": 0.88,
+"p13": 0.92,
+"p10": 0.88,
+"p05": 0.88
+},
+"audio": [],
+"music": [
+{
+"name": "interloper",
+"at": 0.0,
+"end": 80.7,
+"off": 0.0
+},
+{
+"name": "lightless-dawn",
+"at": 78.7,
+"end": 194.912,
+"off": 183.0
+},
+{
+"name": "echoes-of-time-v2",
+"at": 192.912,
+"end": 317.747,
+"off": 0.0
+},
+{
+"name": "heartbreaking",
+"at": 315.747,
+"end": 427.278,
+"off": 0.0
+},
+{
+"name": "sincerely",
+"at": 425.278,
+"end": 584.755,
+"off": 0.0
+}
+]
+}
