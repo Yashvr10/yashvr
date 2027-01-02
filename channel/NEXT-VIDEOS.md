@@ -76,4 +76,4 @@ Note (9 Dec): the owner said "Don't use speech clips from now on", so the clip c
 |---|---|---|---|
 | video 26 | You Could Be Brilliant (But You're a Coward) | owner, 26 Dec: Instagram carousel DhYV5gQH0mB (stoicmindset0), read from screenshots | PUBLISHED 27 Dec 07:40 IST: https://youtu.be/G2MEM9hbzmU (post 487593486) |
 | video 29 | DEEP METAMORPHOSIS: The Hidden Psychology of High Functioning Maniacs (script: Why You Feel Like a Fraud) | owner, 27 Dec: X article "DEEP METAMORPHOSIS" by g2 & r3 (PDF) | UPLOAD FAILED 28 Dec 17:00 (Metricool account limit), waiting on the owner |
-| video 32 | Why You Can Never Forget Your First Love | owner, 1 Jan | **script 1 Jan, awaiting approval** |
+| video 32 | Why You Can Never Forget Your First Love | owner, 1 Jan | **script APPROVED 2 Jan; scene list sent, waiting on clips** |
