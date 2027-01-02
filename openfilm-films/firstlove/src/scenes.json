@@ -1,0 +1,1446 @@
+{
+ "scenes": [
+  {
+   "id": "ch1",
+   "card": "part",
+   "num": 1,
+   "title": "intro",
+   "len": 0.0
+  },
+  {
+   "id": "c7bc66e293a",
+   "text": "There's someone you still think about.",
+   "scene": "n01",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cb76cc9272a",
+   "text": "Maybe it's been months.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cdcc1c178c3",
+   "text": "Maybe it's been years.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c564dcf25dd",
+   "text": "You've moved on.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ca8c7e3dc9a",
+   "text": "You've told everyone you're fine.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "ccc7a92f6be",
+   "text": "Maybe you even are.",
+   "scene": "n02",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c2fdf88ab3f",
+   "text": "And then a song comes on in a shop.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cf8837bbda5",
+   "text": "Or you smell a certain perfume on a stranger.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cd2d72529bd",
+   "text": "Or you drive past a street you used to walk down together.",
+   "scene": "n03",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "cf272759804",
+   "text": "And for one second, you're back there.",
+   "scene": "n04",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "cb7387a9c0c",
+   "text": "Like no time has passed at all.",
+   "scene": "n04",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c7623f3e415",
+   "text": "You tell yourself it's because they were the one.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c2beb1e5c21",
+   "text": "That nobody else will ever feel like that.",
+   "scene": "n05",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c8056284df2",
+   "text": "Here's the twist.",
+   "scene": "n06",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c38fd1dddac",
+   "text": "You can't forget them because your brain was built to hold on.",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c10fe03c989",
+   "text": "And what you really can't let go of isn't them.",
+   "scene": "n07",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c9670253f91",
+   "text": "It's who you were when you loved them.",
+   "scene": "n08",
+   "data": null,
+   "acc": "who you were",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c1cdcbe33db",
+   "text": "So in this video: what love and loss actually do to your brain, why the first ones stay forever, why the person you remember doesn't exist anymore, and how to carry it without letting it carry you.",
+   "scene": "n09",
+   "data": null,
+   "acc": "doesn't exist anymore",
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "c77f543a808",
+   "text": "Because you were never supposed to forget.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.22
+  },
+  {
+   "id": "c280291d3db",
+   "text": "You were supposed to understand.",
+   "scene": "n10",
+   "data": null,
+   "acc": null,
+   "chap": 1,
+   "gap": 0.55
+  },
+  {
+   "id": "ch2",
+   "card": "part",
+   "num": 2,
+   "title": "your brain on love",
+   "len": 0.0
+  },
+  {
+   "id": "cf760fe47d1",
+   "text": "A few years ago, a team of scientists led by the anthropologist Helen Fisher did something cruel, for science.",
+   "scene": "n11",
+   "data": "fisher",
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cfe8ef9a7e3",
+   "text": "They found people who had just been left.",
+   "scene": "n12",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c8cc7ca69af",
+   "text": "People who were still in love with someone who didn't want them anymore.",
+   "scene": "n12",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cfd4154b030",
+   "text": "Then they put them in a brain scanner, and showed them a photo of the person who left.",
+   "scene": "n13",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ca8cfc6273e",
+   "text": "You'd expect the scans to show sadness.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cf367e7f70e",
+   "text": "And they did.",
+   "scene": "n14",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cb1ae12f697",
+   "text": "But they showed something else too.",
+   "scene": "n15",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ce7aeb516d9",
+   "text": "The brain's reward system lit up.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbcc7a9c159",
+   "text": "The same system that drives craving.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c3c9254bb44",
+   "text": "The same regions that show up in addiction.",
+   "scene": "n16",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c6beacab91b",
+   "text": "Read that again.",
+   "scene": "n17",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c702ea3d07b",
+   "text": "Being left by someone you love doesn't just hurt.",
+   "scene": "n18",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ccef35b5790",
+   "text": "To your brain, it looks a lot like withdrawal.",
+   "scene": "n18",
+   "data": null,
+   "acc": "withdrawal",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c792190e513",
+   "text": "That's why you check their profile at two in the morning, knowing it'll make you feel worse.",
+   "scene": "n19",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cc70e362183",
+   "text": "That's why one message from them can undo weeks of progress.",
+   "scene": "n19",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c7c0ceba7e6",
+   "text": "It isn't weakness.",
+   "scene": "n20",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cae2a28a62c",
+   "text": "It's wiring.",
+   "scene": "n20",
+   "data": null,
+   "acc": "it's wiring",
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc759e65401",
+   "text": "Your brain learned that this person meant reward.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cbc43122c45",
+   "text": "Safety.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd861c1a4c1",
+   "text": "Home.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cac82a6ef07",
+   "text": "And it doesn't stop looking for them just because the relationship ended.",
+   "scene": "n21",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c64b1f8d677",
+   "text": "It keeps reaching.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c4d55086540",
+   "text": "Long after you've stopped.",
+   "scene": "n22",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc7e23f1dd3",
+   "text": "And the strangest part?",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c92ba32ddba",
+   "text": "The people in that study weren't only sad.",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "ce518b807ff",
+   "text": "Some of them were angry.",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c5e1c07f5d7",
+   "text": "Some were still hoping.",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "cd94fbc01af",
+   "text": "Love and pain were running in the same circuits at the same time.",
+   "scene": "n23",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "cc50bdab82e",
+   "text": "That's why you can hate what someone did and still miss them.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c43314769ca",
+   "text": "Both are true.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.22
+  },
+  {
+   "id": "c0dfd918dca",
+   "text": "Your brain doesn't pick one.",
+   "scene": "n24",
+   "data": null,
+   "acc": null,
+   "chap": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "ch3",
+   "card": "part",
+   "num": 3,
+   "title": "why the first ones stay forever",
+   "len": 0.0
+  },
+  {
+   "id": "ced0611e3e1",
+   "text": "Ask an old person to tell you the stories of their life, and something strange happens.",
+   "scene": "n25",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c694447c906",
+   "text": "Memory researchers have found that most of the memories people hold on to come from a short window.",
+   "scene": "n26",
+   "data": "bump",
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cd75ea4d531",
+   "text": "Roughly the years between ten and thirty.",
+   "scene": "n26",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c51cd621acb",
+   "text": "The first job.",
+   "scene": "n27",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2ea00ed61e",
+   "text": "The first flat.",
+   "scene": "n27",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c3b38b45ac7",
+   "text": "The first time someone chose you.",
+   "scene": "n27",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c67322afe3b",
+   "text": "Because the first time your heart does something, your brain has nothing to compare it to.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6eddd3f109",
+   "text": "No pattern.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6bb9653a55",
+   "text": "No defence.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c11e223fbf9",
+   "text": "So it records everything.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1f3c3237cd",
+   "text": "The weather.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1715e1770f",
+   "text": "The song.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c16ec072067",
+   "text": "What they were wearing.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c2350de61e8",
+   "text": "The exact words.",
+   "scene": "n28",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c96b6222d32",
+   "text": "Emotion is how your brain decides what's worth keeping.",
+   "scene": "n29",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c7055e3cc36",
+   "text": "And nothing carries emotion like a first.",
+   "scene": "n29",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c9752be146b",
+   "text": "That's why the love you had at nineteen can feel bigger than anything since.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c6fd8ba77d6",
+   "text": "Not because it was better.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c03861b4b85",
+   "text": "Because you were new.",
+   "scene": "n30",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c017506aae1",
+   "text": "You'd never felt that before, and your brain wrote it down in ink.",
+   "scene": "n30",
+   "data": null,
+   "acc": "in ink",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c51b71deb19",
+   "text": "Everything after that, it writes in pencil.",
+   "scene": "n31",
+   "data": null,
+   "acc": "in pencil",
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c816996ef4b",
+   "text": "And it's not just the person.",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c5fb2a9545c",
+   "text": "It's everything around them.",
+   "scene": "n32",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c8fead9171e",
+   "text": "The songs you played in their car are stitched into the memory.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cee420283e3",
+   "text": "The café you always went to.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ced4902984d",
+   "text": "The way the street looked in the rain.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "c1aa39bf879",
+   "text": "Your brain didn't save them one by one.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cf9fbf8f813",
+   "text": "It saved them together, as one scene.",
+   "scene": "n33",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "cf3f55e2d59",
+   "text": "So years later, one piece of that scene shows up, a song, a smell, a street, and your brain plays the whole thing back.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "cb3493cb70b",
+   "text": "Without asking you first.",
+   "scene": "n34",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "c3f1d945bbb",
+   "text": "You didn't choose to think about them.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.22
+  },
+  {
+   "id": "ce214e2b877",
+   "text": "The song did it for you.",
+   "scene": "n35",
+   "data": null,
+   "acc": null,
+   "chap": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "ch4",
+   "card": "part",
+   "num": 4,
+   "title": "the person you remember",
+   "len": 0.0
+  },
+  {
+   "id": "c62e69078a7",
+   "text": "Here's the part nobody tells you.",
+   "scene": "n36",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c3a2a06e6b5",
+   "text": "The person you can't forget doesn't exist anymore.",
+   "scene": "n37",
+   "data": null,
+   "acc": "doesn't exist anymore",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c736a84b888",
+   "text": "Scientists who study memory found something unsettling.",
+   "scene": "n38",
+   "data": "reconsolidation",
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c384a9b8a7f",
+   "text": "A memory isn't a recording you play back.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c05837440ca",
+   "text": "Each time you bring a memory back, your brain saves it again.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c028abe4732",
+   "text": "A little changed.",
+   "scene": "n38",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c33ee4f85b4",
+   "text": "Every time you replay that night, that look, that last conversation, you're not watching it.",
+   "scene": "n39",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cbe1f19a573",
+   "text": "You're rewriting it.",
+   "scene": "n39",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c191d52f0a0",
+   "text": "And over time, you edit.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cc9c3c43bbc",
+   "text": "You soften the arguments.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfc21217d90",
+   "text": "You forget the silences.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cea1db6a3e6",
+   "text": "You keep the light on their face and cut the nights you cried.",
+   "scene": "n40",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c8834406276",
+   "text": "So the person you miss is partly real, and partly a story you've been polishing for years.",
+   "scene": "n41",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c4954cad8f4",
+   "text": "Meanwhile, the real person kept living.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c7111dc386e",
+   "text": "They changed.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cb4105b8626",
+   "text": "They got older.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c0642859e3e",
+   "text": "They became someone you've never met.",
+   "scene": "n42",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "cfd7296349d",
+   "text": "You're not in love with them.",
+   "scene": "n43",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cd23f2497f1",
+   "text": "You're in love with a memory you've been editing.",
+   "scene": "n43",
+   "data": null,
+   "acc": "a memory you've been editing",
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c31cd8b30d6",
+   "text": "Think about that for a second.",
+   "scene": "n44",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c55465a136c",
+   "text": "If you met them today, exactly as they are now, would it feel the same?",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "cfcee332d9b",
+   "text": "Or would you be sitting across from a stranger who happens to have a familiar face?",
+   "scene": "n45",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "c3694c1ca96",
+   "text": "That's why going back so rarely works.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c62926e26d9",
+   "text": "You're not returning to them.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c5ec816fe17",
+   "text": "You're trying to return to a moment.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.22
+  },
+  {
+   "id": "c60ce187724",
+   "text": "And moments don't wait for anyone.",
+   "scene": "n46",
+   "data": null,
+   "acc": null,
+   "chap": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "ch5",
+   "card": "part",
+   "num": 5,
+   "title": "how to carry it",
+   "len": 0.0
+  },
+  {
+   "id": "c71a8fd4134",
+   "text": "So if you can't forget them, what do you do?",
+   "scene": "n47",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-1.",
+   "card": "list",
+   "title": "1.",
+   "sub": "stop trying to forget",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c657294ce90",
+   "text": "First, stop trying to forget.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfb34f5ffae",
+   "text": "Fighting a memory only makes you hold it tighter.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cb07645283f",
+   "text": "Let it come.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfd5f57049c",
+   "text": "Let it pass.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "caa3d1197a1",
+   "text": "Like weather.",
+   "scene": "n48",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-2.",
+   "card": "list",
+   "title": "2.",
+   "sub": "cut the cues",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "cf18d625171",
+   "text": "Second, cut the cues you control.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c69688df68a",
+   "text": "You can't control a song in a shop.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cd4b5079cf1",
+   "text": "But you can stop reading old messages at night.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c5f7b79be74",
+   "text": "Every time you go back, you teach your brain the reward is still there.",
+   "scene": "n49",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-3.",
+   "card": "list",
+   "title": "3.",
+   "sub": "write the whole story",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c231f8c822b",
+   "text": "Third, write down the whole story.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c8e517babb2",
+   "text": "Not the highlight reel.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cc77d489539",
+   "text": "The ending too.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c13103b2929",
+   "text": "Why it really didn't work.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c28cab59498",
+   "text": "The memory will try to rewrite itself.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ccd5b56a46f",
+   "text": "Give it the truth to come back to.",
+   "scene": "n50",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "list-4.",
+   "card": "list",
+   "title": "4.",
+   "sub": "what are you missing?",
+   "chap": 5,
+   "len": 1.4
+  },
+  {
+   "id": "c53162c8968",
+   "text": "Fourth, ask what you're actually missing.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce424204f0f",
+   "text": "Most of the time it isn't them.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cfe484bab11",
+   "text": "It's who you were back then.",
+   "scene": "n51",
+   "data": null,
+   "acc": "who you were",
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c2b7beb1812",
+   "text": "Open.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cf10202e8fe",
+   "text": "Brave.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c7bf301ada6",
+   "text": "Unguarded.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "cec0a1b4969",
+   "text": "Willing to risk everything for someone.",
+   "scene": "n51",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cc2387fcf1d",
+   "text": "That person isn't gone.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "ce69406d610",
+   "text": "They're still in you.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.22
+  },
+  {
+   "id": "c4884963236",
+   "text": "You just stopped letting them out.",
+   "scene": "n52",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cbb399e17f1",
+   "text": "So the real question isn't how to forget them.",
+   "scene": "n53",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "cbdd901f3c9",
+   "text": "It's how to become that open again, without needing them to do it.",
+   "scene": "n54",
+   "data": null,
+   "acc": null,
+   "chap": 5,
+   "gap": 0.55
+  },
+  {
+   "id": "ch6",
+   "card": "part",
+   "num": 6,
+   "title": "close",
+   "len": 0.0
+  },
+  {
+   "id": "c822943f5a9",
+   "text": "So let's come back to where we started.",
+   "scene": "n55",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c7bc66e293a",
+   "text": "There's someone you still think about.",
+   "scene": "n56",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cf7e0e07a7f",
+   "text": "Maybe you always will.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c1f4f055085",
+   "text": "And that's not a failure.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c26d86ed602",
+   "text": "It's proof that you loved someone for real, with nothing held back.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c120d5f4e57",
+   "text": "Not everyone gets to say that.",
+   "scene": "n57",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cac91045302",
+   "text": "The poet Pablo Neruda wrote it in one line.",
+   "scene": "n58",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c0c04ef57f2",
+   "text": "\"Love is so short, forgetting is so long.\"",
+   "scene": "n59",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c1b92fa4dd3",
+   "text": "He was right.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "c9ec6e28dfe",
+   "text": "But forgetting was never the goal.",
+   "scene": "n60",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c3cd86716c4",
+   "text": "The goal is to stop going back to find the person you used to be, and start being them again.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "cadac590138",
+   "text": "Now.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.22
+  },
+  {
+   "id": "ce51d8ca91c",
+   "text": "With someone who's actually here.",
+   "scene": "n61",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "cd95c38cdbe",
+   "text": "You don't forget the people who changed you.",
+   "scene": "n62",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  },
+  {
+   "id": "c873a75f3d8",
+   "text": "You just stop living in the moment they left.",
+   "scene": "n63",
+   "data": null,
+   "acc": null,
+   "chap": 6,
+   "gap": 0.55
+  }
+ ]
+}
