@@ -22,8 +22,10 @@ CHAP = 2.1                 # red condensed chapter card, typed on word by word, 
 TITLE = 2.6                # the title card after the intro (reference: "THE COST OF GREATNESS" at 0:51)
 CARD = 1.5                 # numbered cards 1-4 (red), over the start of their line
 TAIL = 2.5                 # hold after the last line
-# original-audio moments: the clip's own sound plays, narration paused (set once the clip audio is checked): scene -> (clip, secs)
-ORIG = {}
+# original-audio moments (greatness point 2): the clip's own sound plays with the narration paused, where its words say the point
+# (words from VoiceStudio's Whisper pass, handoff/firstlove-clipaudio): after the line -> (clip, from, secs)
+ORIG = {r"^The first time someone chose you": ("p27", 0.0, 3.6),          # "Francis, will you marry me?" "Yes ... I will marry you."
+        r"^Fourth, ask what you're actually missing": ("p15", 0.25, 4.6)}   # "I miss being around you, hearing your laugh and holding your hand."
 def build(gs):
     items, t = [], LEAD; pend = None
     for x in S:
@@ -42,9 +44,10 @@ def build(gs):
         items.append(it)
         if pend: items.append(dict(pend, at=it["at"], len=CARD)); pend = None
         t += L + x["gap"] * gs
-        nxt = S[S.index(x) + 1] if S.index(x) + 1 < len(S) else None
-        if x["scene"] in ORIG and (nxt is None or nxt.get("scene") != x["scene"]):
-            k, secs = ORIG[x["scene"]]; items.append(dict(kind="orig", clip=k, scene=x["scene"], at=round(t, 3), len=secs)); t += secs + 0.2
+        o = next((v for pat, v in ORIG.items() if re.search(pat, x["text"])), None)
+        if o:
+            t -= x["gap"] * gs * 0.5; k, a0, secs = o
+            items.append(dict(kind="orig", clip=k, a=a0, scene=x["scene"], at=round(t, 3), len=secs)); t += secs + 0.35
     return items, round(t + TAIL, 3)
 GS = 1.0
 items, END = build(GS)
@@ -89,11 +92,11 @@ for sc, w in LAND:
 # --- the picture: each group of scenes gets its clips in order (each clip once, one unbroken stretch) ----------------
 # the approved clip plan, rebalanced so every stretch is long enough (long reels cover neighbouring scenes)
 CLIPS = {"n01": ["s01"], "n02": ["s02"], "n03": ["s03"], "n07": ["s07"], "n09": ["p18", "p12"],
-         "n12": ["p14"], "n18": ["p28"], "n19": ["p29"], "n21": ["p25"], "n22": ["p06"], "n23": ["p27"], "n24": ["p24"],
+         "n12": ["p14"], "n18": ["p28"], "n21": ["p25"], "n22": ["p06", "p29"], "n24": ["p24"],
          "n25": ["p08"], "n28": ["p26"], "n29": ["p30"], "n30": ["p01"], "n32": ["p19"], "n34": ["p17", "p16"],
          "n36": ["p02"], "n38": ["p23"], "n40": ["p13"], "n44": ["p09"], "n45": ["p21"],
-         "n48": ["p03"], "n49": ["p20"], "n50": ["p15"], "n51": ["p04"], "n53": ["p07"], "n55": ["p22"], "n57": ["p10", "p05"], "n60": ["p11"]}
-MERGE = {"n04", "n05", "n13", "n14", "n15", "n26", "n27", "n33", "n35", "n37", "n39", "n41", "n42", "n46", "n52", "n54", "n56", "n59", "n61"}
+         "n48": ["p03"], "n49": ["p20"], "n51": ["p04"], "n53": ["p07"], "n55": ["p22"], "n57": ["p10", "p05"], "n60": ["p11"]}
+MERGE = {"n19", "n23", "n50", "n04", "n05", "n13", "n14", "n15", "n26", "n27", "n33", "n35", "n37", "n39", "n41", "n42", "n46", "n52", "n54", "n56", "n59", "n61"}
 CARD_ONLY = {"n06", "n08", "n10", "n11", "n16", "n17", "n20", "n31", "n43", "n47", "n58", "n62", "n63"}
 SC = list(dict.fromkeys(i["scene"] for i in lines))
 GROUPS = []
@@ -119,7 +122,7 @@ for (scenes, clips), (a, b) in zip(GROUPS, spans):
     have = {k: longest(k)[1] - longest(k)[0] for k in clips}; tot = sum(have.values())
     sp = 1.0
     if tot < need:
-        sp = max(0.88, tot / need)
+        sp = max(0.85, tot / need)
         if tot / sp < need - 0.05: short.append((scenes, round(need - tot / sp, 1)))
     share = {k: min(have[k] / sp, need * have[k] / tot) if tot / sp > need else have[k] / sp for k in clips}
     cur = a
@@ -135,6 +138,8 @@ for (scenes, clips), (a, b) in zip(GROUPS, spans):
             nh = min([h[0] for h in holes if h[0] > cur] + [b]); d = min(L, nh - cur)
             if d <= 1e-3: break
             pics.append(dict(clip=k, at=round(cur, 3), len=round(d, 3), off=round(off, 3))); cur += d; off += d; L -= d
+    gap_end = min([h[0] for h in holes if h[0] >= cur - 1e-3] + [b])
+    if pics and gap_end - cur > 0.02 and pics[-1]["clip"] in clips: pics[-1]["len"] = round(pics[-1]["len"] + gap_end - cur, 3)   # a short reel holds its last frame
 for g in items:
     if g["kind"] == "graphic": pics.append(dict(graphic=g["g"], at=g["at"], len=g["len"]))
     if g["kind"] == "title": pics.append(dict(card="title", at=g["at"], len=g["len"]))
@@ -142,7 +147,8 @@ for g in items:
     if g["kind"] == "list": pics.append(dict(card="list-" + g["title"].strip("."), head=g["title"], sub=g["sub"], at=g["at"], len=g["len"]))
     if g["kind"] == "ccard": pics.append(dict(card=f"cc-{g['scene']}", style=g["style"], words=g["words"], at=g["at"], len=g["len"]))
     if g["kind"] == "slam": pics.append(dict(card="slam-" + g["text"].lower().strip("."), text=g["text"], at=g["at"], len=g["len"]))
-    if g["kind"] == "orig": pics.append(dict(clip=g["clip"], at=g["at"], len=g["len"], off=0.0, orig=True))
+    if g["kind"] == "orig":
+        pics.append(dict(clip=g["clip"], at=g["at"], len=g["len"], off=0.0, orig=True)); uses[g["clip"]] = [g["a"], round(g["a"] + g["len"] + 0.1, 3)]
 pics.sort(key=lambda p: p["at"])
 # landings: split the clip piece under them; render.py draws the landing into that stretch
 for g in [i for i in items if i["kind"] == "land"]:
@@ -155,7 +161,7 @@ for g in [i for i in items if i["kind"] == "land"]:
 pics = sorted([p for p in pics if p["len"] > 0.03], key=lambda p: p["at"])
 # transitions on cuts between two clips: the white-silhouette cut-out (a few, where the incoming shot has a person;
 # render.py checks and falls back to a flash), otherwise a 2-4 frame flash on some cuts; the rest are hard cuts
-SIL_AT = {"n02", "n12", "n18", "n27", "n39", "n44", "n55"}
+SIL_AT = {"n02", "n07", "n12", "n18", "n21", "n28", "n36", "n40", "n44", "n45"}
 cuts = [(k, pics[k - 1], pics[k]) for k in range(1, len(pics)) if "clip" in pics[k - 1] and "clip" in pics[k] and pics[k - 1]["clip"] != pics[k]["clip"]
         and not pics[k].get("land") and abs(pics[k - 1]["at"] + pics[k - 1]["len"] - pics[k]["at"]) < 0.02]
 scene_of = lambda t: next((i["scene"] for i in reversed(lines) if i["at"] <= t + 0.05), "n01")
