@@ -1,0 +1,131 @@
+{
+ "file": "p14.m4a",
+ "duration": 35.67,
+ "language": "en",
+ "text": "Oh, and there's a woman. Yeah. A woman. Who I love. I got gross. Nearly got fucking everything!",
+ "segments": [
+  {
+   "start": 1.88,
+   "end": 4.7,
+   "text": "Oh, and there's a woman."
+  },
+  {
+   "start": 4.9,
+   "end": 5.36,
+   "text": "Yeah."
+  },
+  {
+   "start": 5.38,
+   "end": 5.98,
+   "text": "A woman."
+  },
+  {
+   "start": 6.0,
+   "end": 6.62,
+   "text": "Who I love."
+  },
+  {
+   "start": 8.46,
+   "end": 9.2,
+   "text": "I got gross."
+  },
+  {
+   "start": 9.42,
+   "end": 12.85,
+   "text": "Nearly got fucking everything!"
+  }
+ ],
+ "words": [
+  {
+   "word": "Oh,",
+   "start": 1.88,
+   "end": 1.94
+  },
+  {
+   "word": "and",
+   "start": 1.96,
+   "end": 2.1
+  },
+  {
+   "word": "there's",
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "word": "a",
+   "start": 2.4,
+   "end": 2.46
+  },
+  {
+   "word": "woman.",
+   "start": 2.52,
+   "end": 4.7
+  },
+  {
+   "word": "Yeah.",
+   "start": 4.9,
+   "end": 5.36
+  },
+  {
+   "word": "A",
+   "start": 5.38,
+   "end": 5.4
+  },
+  {
+   "word": "woman.",
+   "start": 5.46,
+   "end": 5.98
+  },
+  {
+   "word": "Who",
+   "start": 6.0,
+   "end": 6.12
+  },
+  {
+   "word": "I",
+   "start": 6.14,
+   "end": 6.16
+  },
+  {
+   "word": "love.",
+   "start": 6.24,
+   "end": 6.62
+  },
+  {
+   "word": "I",
+   "start": 8.46,
+   "end": 8.62
+  },
+  {
+   "word": "got",
+   "start": 8.68,
+   "end": 8.94
+  },
+  {
+   "word": "gross.",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "word": "Nearly",
+   "start": 9.42,
+   "end": 9.74
+  },
+  {
+   "word": "got",
+   "start": 9.84,
+   "end": 10.06
+  },
+  {
+   "word": "fucking",
+   "start": 10.12,
+   "end": 10.72
+  },
+  {
+   "word": "everything!",
+   "start": 10.78,
+   "end": 12.85
+  }
+ ],
+ "note": "spoken; contains a swear word (\"fucking\") at the end"
+}

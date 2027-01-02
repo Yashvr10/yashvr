@@ -1,0 +1,216 @@
+{
+ "file": "p15.m4a",
+ "duration": 14.4,
+ "language": "en",
+ "text": "I miss being around you, hearing your laugh and holding your hand. I think of you every day. I hope and I wish that you're doing okay. I want us to go back to the old days.",
+ "segments": [
+  {
+   "start": 0.38,
+   "end": 4.58,
+   "text": "I miss being around you, hearing your laugh and holding your hand."
+  },
+  {
+   "start": 4.6,
+   "end": 7.7,
+   "text": "I think of you every day."
+  },
+  {
+   "start": 7.72,
+   "end": 11.36,
+   "text": "I hope and I wish that you're doing okay."
+  },
+  {
+   "start": 11.82,
+   "end": 13.36,
+   "text": "I want us to go back to the old days."
+  }
+ ],
+ "words": [
+  {
+   "word": "I",
+   "start": 0.38,
+   "end": 0.46
+  },
+  {
+   "word": "miss",
+   "start": 0.47,
+   "end": 0.64
+  },
+  {
+   "word": "being",
+   "start": 0.68,
+   "end": 0.9
+  },
+  {
+   "word": "around",
+   "start": 0.94,
+   "end": 1.26
+  },
+  {
+   "word": "you,",
+   "start": 1.32,
+   "end": 1.54
+  },
+  {
+   "word": "hearing",
+   "start": 2.64,
+   "end": 2.92
+  },
+  {
+   "word": "your",
+   "start": 2.94,
+   "end": 3.1
+  },
+  {
+   "word": "laugh",
+   "start": 3.14,
+   "end": 3.46
+  },
+  {
+   "word": "and",
+   "start": 3.52,
+   "end": 3.62
+  },
+  {
+   "word": "holding",
+   "start": 3.68,
+   "end": 3.98
+  },
+  {
+   "word": "your",
+   "start": 4.02,
+   "end": 4.14
+  },
+  {
+   "word": "hand.",
+   "start": 4.18,
+   "end": 4.58
+  },
+  {
+   "word": "I",
+   "start": 4.6,
+   "end": 4.62
+  },
+  {
+   "word": "think",
+   "start": 6.58,
+   "end": 6.76
+  },
+  {
+   "word": "of",
+   "start": 6.82,
+   "end": 6.88
+  },
+  {
+   "word": "you",
+   "start": 6.9,
+   "end": 7.04
+  },
+  {
+   "word": "every",
+   "start": 7.08,
+   "end": 7.3
+  },
+  {
+   "word": "day.",
+   "start": 7.36,
+   "end": 7.7
+  },
+  {
+   "word": "I",
+   "start": 7.72,
+   "end": 9.12
+  },
+  {
+   "word": "hope",
+   "start": 9.24,
+   "end": 9.56
+  },
+  {
+   "word": "and",
+   "start": 9.72,
+   "end": 9.82
+  },
+  {
+   "word": "I",
+   "start": 9.86,
+   "end": 9.92
+  },
+  {
+   "word": "wish",
+   "start": 9.98,
+   "end": 10.2
+  },
+  {
+   "word": "that",
+   "start": 10.26,
+   "end": 10.36
+  },
+  {
+   "word": "you're",
+   "start": 10.38,
+   "end": 10.5
+  },
+  {
+   "word": "doing",
+   "start": 10.52,
+   "end": 10.76
+  },
+  {
+   "word": "okay.",
+   "start": 10.84,
+   "end": 11.36
+  },
+  {
+   "word": "I",
+   "start": 11.82,
+   "end": 11.9
+  },
+  {
+   "word": "want",
+   "start": 11.92,
+   "end": 12.06
+  },
+  {
+   "word": "us",
+   "start": 12.08,
+   "end": 12.12
+  },
+  {
+   "word": "to",
+   "start": 12.14,
+   "end": 12.24
+  },
+  {
+   "word": "go",
+   "start": 12.26,
+   "end": 12.36
+  },
+  {
+   "word": "back",
+   "start": 12.38,
+   "end": 12.56
+  },
+  {
+   "word": "to",
+   "start": 12.58,
+   "end": 12.7
+  },
+  {
+   "word": "the",
+   "start": 12.72,
+   "end": 12.84
+  },
+  {
+   "word": "old",
+   "start": 12.9,
+   "end": 13.02
+  },
+  {
+   "word": "days.",
+   "start": 13.08,
+   "end": 13.36
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

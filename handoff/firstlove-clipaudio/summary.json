@@ -1,0 +1,233 @@
+{
+ "p01": {
+  "duration": 25.03,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p02": {
+  "duration": 21.32,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+ },
+ "p03": {
+  "duration": 16.21,
+  "language": "en",
+  "words": 10,
+  "text": "I would love to go back to the old house.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p04": {
+  "duration": 43.51,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p05": {
+  "duration": 7.99,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p06": {
+  "duration": 7.38,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+ },
+ "p07": {
+  "duration": 19.5,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p08": {
+  "duration": 58.28,
+  "language": "en",
+  "words": 24,
+  "text": "I will be king And you You will be queen Though nothing Will drive them away We can be them Just for one day",
+  "note": "sung; song: \"Heroes\" by David Bowie"
+ },
+ "p09": {
+  "duration": 11.94,
+  "language": "en",
+  "words": 3,
+  "text": "Bye. Bye. Bye.",
+  "note": "\"Bye. Bye. Bye.\" — short, could be real speech or a mishearing over music"
+ },
+ "p10": {
+  "duration": 8.87,
+  "language": "es",
+  "words": 10,
+  "text": "Tanto tiempo disfrutamos de este amor, nuestras almas se acercan.",
+  "note": "sung or spoken in Spanish; song not recognised"
+ },
+ "p11": {
+  "duration": 24.75,
+  "language": "en",
+  "words": 13,
+  "text": "He's on the run and your daddy's here. Beautiful, beautiful, beautiful, beautiful boy.",
+  "note": "sung; song: \"Beautiful Boy (Darling Boy)\" by John Lennon (\"He's on the run\" is likely a mishearing)"
+ },
+ "p12": {
+  "duration": 26.52,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+ },
+ "p13": {
+  "duration": 30.98,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p14": {
+  "duration": 35.67,
+  "language": "en",
+  "words": 18,
+  "text": "Oh, and there's a woman. Yeah. A woman. Who I love. I got gross. Nearly got fucking everything!",
+  "note": "spoken; contains a swear word (\"fucking\") at the end"
+ },
+ "p15": {
+  "duration": 14.4,
+  "language": "en",
+  "words": 37,
+  "text": "I miss being around you, hearing your laugh and holding your hand. I think of you every day. I hope and I wish that you're doing okay. I want us to go back to the old days.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p16": {
+  "duration": 14.4,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p18": {
+  "duration": 8.54,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p19": {
+  "duration": 27.05,
+  "language": "hi",
+  "words": 29,
+  "text": "है जो इरादे बता दू तुमको शर्मा ही जाओगी तुम खड़कने जो सुना दू तुमको घबरा ही जाओगी तुम हमको आता नहीं है छुपाना होना है तुझ में फना",
+  "note": "sung in Hindi; song not recognised"
+ },
+ "p20": {
+  "duration": 26.42,
+  "language": "en",
+  "words": 34,
+  "text": "I didn't want to have to do it. I didn't want to have to break your heart. I didn't want to have to do it. I tried to stop it from the very start.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p21": {
+  "duration": 35.99,
+  "language": "en",
+  "words": 3,
+  "text": "Welcome to Serbs.",
+  "note": "uncertain: 3 words (\"Welcome to Serbs.\") at 9.3-11.8 s, possibly a mishearing; listen before using"
+ },
+ "p22": {
+  "duration": 13.05,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p23": {
+  "duration": 22.15,
+  "language": "en",
+  "words": 17,
+  "text": "Hi Peter, it's me. I got into Oxford. Woohoo! It's very exciting. I came by your house.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p24": {
+  "duration": 17.65,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+ },
+ "p25": {
+  "duration": 15.42,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p26": {
+  "duration": 34.69,
+  "language": "en",
+  "words": 20,
+  "text": "Mama, look, the governor's coming. He better. Let me see. Oh, boy. La, la, la, la, la. La la la",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p27": {
+  "duration": 16.44,
+  "language": "en",
+  "words": 12,
+  "text": "Francis, will you marry me? Yes, Reggie Cray, I will marry you.",
+  "note": "spoken English dialogue (auto-detect said Russian; re-run with language=en)"
+ },
+ "p28": {
+  "duration": 24.66,
+  "language": "en",
+  "words": 48,
+  "text": "Look at me! There's nothing in my heart! I don't feel pain any longer. She decided to die at the hands of someone she loved, to protect the Hidden Leaf. No matter what words you say, to me, the you who could not protect Rean is an imposter.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "p29": {
+  "duration": 24.02,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "p30": {
+  "duration": 10.08,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "s01": {
+  "duration": 65.81,
+  "language": "en",
+  "words": 84,
+  "text": "We'll begin at MIT. We should live together. Yeah, sure. Yeah, I'd love that. Be a fresh start. And we'll all be together. Yeah, no, you're right. Yeah, fresh start. You're gonna forget who I am. Forget who you are? What are you talking about? It's okay. I'm gonna come and find you. And I'll explain everything. I love you, sweetie. Wait, tell me... Will you see me again? My name is Peter Parker. And I... like a coffee. Is there anything else? Now.",
+  "note": "spoken or sung; song not recognised"
+ },
+ "s02": {
+  "duration": 15.51,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "s03": {
+  "duration": 30.93,
+  "language": null,
+  "words": 0,
+  "text": "",
+  "note": "no words"
+ },
+ "s07": {
+  "duration": 15.56,
+  "language": "en",
+  "words": 7,
+  "text": "I've seen the world, done it all",
+  "note": "spoken or sung; song not recognised"
+ }
+}

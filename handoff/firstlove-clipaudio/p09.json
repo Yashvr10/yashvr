@@ -1,0 +1,41 @@
+{
+ "file": "p09.m4a",
+ "duration": 11.94,
+ "language": "en",
+ "text": "Bye. Bye. Bye.",
+ "segments": [
+  {
+   "start": 0.33,
+   "end": 0.61,
+   "text": "Bye."
+  },
+  {
+   "start": 0.69,
+   "end": 1.66,
+   "text": "Bye."
+  },
+  {
+   "start": 1.84,
+   "end": 2.38,
+   "text": "Bye."
+  }
+ ],
+ "words": [
+  {
+   "word": "Bye.",
+   "start": 0.33,
+   "end": 0.61
+  },
+  {
+   "word": "Bye.",
+   "start": 0.69,
+   "end": 1.66
+  },
+  {
+   "word": "Bye.",
+   "start": 1.84,
+   "end": 2.38
+  }
+ ],
+ "note": "\"Bye. Bye. Bye.\" — short, could be real speech or a mishearing over music"
+}

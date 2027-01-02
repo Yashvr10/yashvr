@@ -1,0 +1,276 @@
+{
+ "file": "p28.m4a",
+ "duration": 24.66,
+ "language": "en",
+ "text": "Look at me! There's nothing in my heart! I don't feel pain any longer. She decided to die at the hands of someone she loved, to protect the Hidden Leaf. No matter what words you say, to me, the you who could not protect Rean is an imposter.",
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 2.68,
+   "text": "Look at me!"
+  },
+  {
+   "start": 2.72,
+   "end": 4.2,
+   "text": "There's nothing in my heart!"
+  },
+  {
+   "start": 4.26,
+   "end": 7.88,
+   "text": "I don't feel pain any longer."
+  },
+  {
+   "start": 8.6,
+   "end": 13.97,
+   "text": "She decided to die at the hands of someone she loved, to protect the Hidden Leaf."
+  },
+  {
+   "start": 15.55,
+   "end": 22.27,
+   "text": "No matter what words you say, to me, the you who could not protect Rean is an imposter."
+  }
+ ],
+ "words": [
+  {
+   "word": "Look",
+   "start": 0.46,
+   "end": 0.68
+  },
+  {
+   "word": "at",
+   "start": 0.76,
+   "end": 0.84
+  },
+  {
+   "word": "me!",
+   "start": 0.92,
+   "end": 2.68
+  },
+  {
+   "word": "There's",
+   "start": 2.72,
+   "end": 3.02
+  },
+  {
+   "word": "nothing",
+   "start": 3.1,
+   "end": 3.42
+  },
+  {
+   "word": "in",
+   "start": 3.48,
+   "end": 3.58
+  },
+  {
+   "word": "my",
+   "start": 3.62,
+   "end": 3.78
+  },
+  {
+   "word": "heart!",
+   "start": 3.84,
+   "end": 4.2
+  },
+  {
+   "word": "I",
+   "start": 4.26,
+   "end": 5.48
+  },
+  {
+   "word": "don't",
+   "start": 5.64,
+   "end": 6.06
+  },
+  {
+   "word": "feel",
+   "start": 6.26,
+   "end": 6.54
+  },
+  {
+   "word": "pain",
+   "start": 6.62,
+   "end": 7.0
+  },
+  {
+   "word": "any",
+   "start": 7.06,
+   "end": 7.22
+  },
+  {
+   "word": "longer.",
+   "start": 7.3,
+   "end": 7.88
+  },
+  {
+   "word": "She",
+   "start": 8.6,
+   "end": 8.76
+  },
+  {
+   "word": "decided",
+   "start": 8.8,
+   "end": 9.32
+  },
+  {
+   "word": "to",
+   "start": 9.38,
+   "end": 9.48
+  },
+  {
+   "word": "die",
+   "start": 9.56,
+   "end": 9.87
+  },
+  {
+   "word": "at",
+   "start": 9.88,
+   "end": 9.96
+  },
+  {
+   "word": "the",
+   "start": 10.01,
+   "end": 10.12
+  },
+  {
+   "word": "hands",
+   "start": 10.14,
+   "end": 10.43
+  },
+  {
+   "word": "of",
+   "start": 10.51,
+   "end": 10.56
+  },
+  {
+   "word": "someone",
+   "start": 10.62,
+   "end": 10.97
+  },
+  {
+   "word": "she",
+   "start": 11.05,
+   "end": 11.23
+  },
+  {
+   "word": "loved,",
+   "start": 11.33,
+   "end": 11.77
+  },
+  {
+   "word": "to",
+   "start": 12.41,
+   "end": 12.53
+  },
+  {
+   "word": "protect",
+   "start": 12.57,
+   "end": 13.03
+  },
+  {
+   "word": "the",
+   "start": 13.09,
+   "end": 13.25
+  },
+  {
+   "word": "Hidden",
+   "start": 13.31,
+   "end": 13.75
+  },
+  {
+   "word": "Leaf.",
+   "start": 13.79,
+   "end": 13.97
+  },
+  {
+   "word": "No",
+   "start": 15.55,
+   "end": 15.73
+  },
+  {
+   "word": "matter",
+   "start": 15.79,
+   "end": 16.11
+  },
+  {
+   "word": "what",
+   "start": 16.17,
+   "end": 16.39
+  },
+  {
+   "word": "words",
+   "start": 16.45,
+   "end": 16.75
+  },
+  {
+   "word": "you",
+   "start": 16.81,
+   "end": 17.03
+  },
+  {
+   "word": "say,",
+   "start": 17.13,
+   "end": 17.37
+  },
+  {
+   "word": "to",
+   "start": 17.99,
+   "end": 18.13
+  },
+  {
+   "word": "me,",
+   "start": 18.19,
+   "end": 18.55
+  },
+  {
+   "word": "the",
+   "start": 18.59,
+   "end": 18.73
+  },
+  {
+   "word": "you",
+   "start": 18.79,
+   "end": 19.03
+  },
+  {
+   "word": "who",
+   "start": 19.11,
+   "end": 19.23
+  },
+  {
+   "word": "could",
+   "start": 19.31,
+   "end": 19.47
+  },
+  {
+   "word": "not",
+   "start": 19.51,
+   "end": 19.69
+  },
+  {
+   "word": "protect",
+   "start": 19.73,
+   "end": 20.17
+  },
+  {
+   "word": "Rean",
+   "start": 20.23,
+   "end": 20.57
+  },
+  {
+   "word": "is",
+   "start": 20.83,
+   "end": 20.97
+  },
+  {
+   "word": "an",
+   "start": 21.31,
+   "end": 21.41
+  },
+  {
+   "word": "imposter.",
+   "start": 21.49,
+   "end": 22.27
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

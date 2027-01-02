@@ -1,0 +1,66 @@
+{
+ "file": "p10.m4a",
+ "duration": 8.87,
+ "language": "es",
+ "text": "Tanto tiempo disfrutamos de este amor, nuestras almas se acercan.",
+ "segments": [
+  {
+   "start": 1.36,
+   "end": 8.85,
+   "text": "Tanto tiempo disfrutamos de este amor, nuestras almas se acercan."
+  }
+ ],
+ "words": [
+  {
+   "word": "Tanto",
+   "start": 1.36,
+   "end": 2.18
+  },
+  {
+   "word": "tiempo",
+   "start": 2.22,
+   "end": 2.93
+  },
+  {
+   "word": "disfrutamos",
+   "start": 2.97,
+   "end": 4.25
+  },
+  {
+   "word": "de",
+   "start": 4.29,
+   "end": 4.37
+  },
+  {
+   "word": "este",
+   "start": 4.41,
+   "end": 4.67
+  },
+  {
+   "word": "amor,",
+   "start": 4.97,
+   "end": 6.6
+  },
+  {
+   "word": "nuestras",
+   "start": 6.62,
+   "end": 7.02
+  },
+  {
+   "word": "almas",
+   "start": 7.3,
+   "end": 7.81
+  },
+  {
+   "word": "se",
+   "start": 8.09,
+   "end": 8.21
+  },
+  {
+   "word": "acercan.",
+   "start": 8.29,
+   "end": 8.85
+  }
+ ],
+ "note": "sung or spoken in Spanish; song not recognised"
+}

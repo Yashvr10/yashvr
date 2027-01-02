@@ -1,0 +1,66 @@
+{
+ "file": "p03.m4a",
+ "duration": 16.21,
+ "language": "en",
+ "text": "I would love to go back to the old house.",
+ "segments": [
+  {
+   "start": 1.03,
+   "end": 7.83,
+   "text": "I would love to go back to the old house."
+  }
+ ],
+ "words": [
+  {
+   "word": "I",
+   "start": 1.03,
+   "end": 1.19
+  },
+  {
+   "word": "would",
+   "start": 1.37,
+   "end": 1.77
+  },
+  {
+   "word": "love",
+   "start": 2.11,
+   "end": 2.45
+  },
+  {
+   "word": "to",
+   "start": 2.49,
+   "end": 2.67
+  },
+  {
+   "word": "go",
+   "start": 2.71,
+   "end": 3.77
+  },
+  {
+   "word": "back",
+   "start": 4.99,
+   "end": 6.01
+  },
+  {
+   "word": "to",
+   "start": 6.13,
+   "end": 6.47
+  },
+  {
+   "word": "the",
+   "start": 6.57,
+   "end": 6.69
+  },
+  {
+   "word": "old",
+   "start": 6.75,
+   "end": 6.95
+  },
+  {
+   "word": "house.",
+   "start": 7.01,
+   "end": 7.83
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

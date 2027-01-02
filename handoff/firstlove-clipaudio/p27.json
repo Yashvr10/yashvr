@@ -1,0 +1,81 @@
+{
+ "file": "p27.m4a",
+ "duration": 16.44,
+ "language": "en",
+ "text": "Francis, will you marry me? Yes, Reggie Cray, I will marry you.",
+ "segments": [
+  {
+   "start": 0.09,
+   "end": 1.13,
+   "text": "Francis, will you marry me?"
+  },
+  {
+   "start": 1.15,
+   "end": 3.28,
+   "text": "Yes, Reggie Cray, I will marry you."
+  }
+ ],
+ "words": [
+  {
+   "word": "Francis,",
+   "start": 0.09,
+   "end": 0.37
+  },
+  {
+   "word": "will",
+   "start": 0.39,
+   "end": 0.51
+  },
+  {
+   "word": "you",
+   "start": 0.55,
+   "end": 0.65
+  },
+  {
+   "word": "marry",
+   "start": 0.69,
+   "end": 1.05
+  },
+  {
+   "word": "me?",
+   "start": 1.07,
+   "end": 1.13
+  },
+  {
+   "word": "Yes,",
+   "start": 1.15,
+   "end": 1.27
+  },
+  {
+   "word": "Reggie",
+   "start": 1.33,
+   "end": 2.0
+  },
+  {
+   "word": "Cray,",
+   "start": 2.04,
+   "end": 2.22
+  },
+  {
+   "word": "I",
+   "start": 2.3,
+   "end": 2.44
+  },
+  {
+   "word": "will",
+   "start": 2.5,
+   "end": 2.74
+  },
+  {
+   "word": "marry",
+   "start": 2.78,
+   "end": 3.14
+  },
+  {
+   "word": "you.",
+   "start": 3.16,
+   "end": 3.28
+  }
+ ],
+ "note": "spoken English dialogue (auto-detect said Russian; re-run with language=en)"
+}

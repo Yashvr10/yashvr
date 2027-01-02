@@ -1,0 +1,9 @@
+{
+ "file": "p12.m4a",
+ "duration": 26.52,
+ "language": "en",
+ "text": "",
+ "segments": [],
+ "words": [],
+ "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+}

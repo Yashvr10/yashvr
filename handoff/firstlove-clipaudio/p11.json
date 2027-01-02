@@ -1,0 +1,86 @@
+{
+ "file": "p11.m4a",
+ "duration": 24.75,
+ "language": "en",
+ "text": "He's on the run and your daddy's here. Beautiful, beautiful, beautiful, beautiful boy.",
+ "segments": [
+  {
+   "start": 10.89,
+   "end": 14.58,
+   "text": "He's on the run and your daddy's here."
+  },
+  {
+   "start": 16.03,
+   "end": 21.12,
+   "text": "Beautiful, beautiful, beautiful, beautiful boy."
+  }
+ ],
+ "words": [
+  {
+   "word": "He's",
+   "start": 10.89,
+   "end": 11.13
+  },
+  {
+   "word": "on",
+   "start": 11.23,
+   "end": 11.62
+  },
+  {
+   "word": "the",
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "word": "run",
+   "start": 11.94,
+   "end": 12.24
+  },
+  {
+   "word": "and",
+   "start": 12.64,
+   "end": 12.76
+  },
+  {
+   "word": "your",
+   "start": 12.96,
+   "end": 13.22
+  },
+  {
+   "word": "daddy's",
+   "start": 13.28,
+   "end": 13.96
+  },
+  {
+   "word": "here.",
+   "start": 14.12,
+   "end": 14.58
+  },
+  {
+   "word": "Beautiful,",
+   "start": 16.03,
+   "end": 17.85
+  },
+  {
+   "word": "beautiful,",
+   "start": 17.87,
+   "end": 18.61
+  },
+  {
+   "word": "beautiful,",
+   "start": 18.69,
+   "end": 19.72
+  },
+  {
+   "word": "beautiful",
+   "start": 19.8,
+   "end": 20.9
+  },
+  {
+   "word": "boy.",
+   "start": 20.94,
+   "end": 21.12
+  }
+ ],
+ "note": "sung; song: \"Beautiful Boy (Darling Boy)\" by John Lennon (\"He's on the run\" is likely a mishearing)"
+}

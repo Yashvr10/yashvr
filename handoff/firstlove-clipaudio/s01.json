@@ -1,0 +1,531 @@
+{
+ "file": "s01.m4a",
+ "duration": 65.81,
+ "language": "en",
+ "text": "We'll begin at MIT. We should live together. Yeah, sure. Yeah, I'd love that. Be a fresh start. And we'll all be together. Yeah, no, you're right. Yeah, fresh start. You're gonna forget who I am. Forget who you are? What are you talking about? It's okay. I'm gonna come and find you. And I'll explain everything. I love you, sweetie. Wait, tell me... Will you see me again? My name is Peter Parker. And I... like a coffee. Is there anything else? Now.",
+ "segments": [
+  {
+   "start": 0.03,
+   "end": 4.13,
+   "text": "We'll begin at MIT."
+  },
+  {
+   "start": 4.17,
+   "end": 8.44,
+   "text": "We should live together."
+  },
+  {
+   "start": 8.56,
+   "end": 10.0,
+   "text": "Yeah, sure."
+  },
+  {
+   "start": 10.32,
+   "end": 15.04,
+   "text": "Yeah, I'd love that."
+  },
+  {
+   "start": 15.14,
+   "end": 17.67,
+   "text": "Be a fresh start."
+  },
+  {
+   "start": 17.73,
+   "end": 19.47,
+   "text": "And we'll all be together."
+  },
+  {
+   "start": 19.59,
+   "end": 23.49,
+   "text": "Yeah, no, you're right."
+  },
+  {
+   "start": 23.75,
+   "end": 25.19,
+   "text": "Yeah, fresh start."
+  },
+  {
+   "start": 27.56,
+   "end": 30.18,
+   "text": "You're gonna forget who I am."
+  },
+  {
+   "start": 30.38,
+   "end": 31.66,
+   "text": "Forget who you are?"
+  },
+  {
+   "start": 31.7,
+   "end": 35.45,
+   "text": "What are you talking about?"
+  },
+  {
+   "start": 36.31,
+   "end": 36.83,
+   "text": "It's okay."
+  },
+  {
+   "start": 36.87,
+   "end": 39.79,
+   "text": "I'm gonna come and find you."
+  },
+  {
+   "start": 40.03,
+   "end": 42.17,
+   "text": "And I'll explain everything."
+  },
+  {
+   "start": 42.25,
+   "end": 46.15,
+   "text": "I love you, sweetie."
+  },
+  {
+   "start": 46.19,
+   "end": 48.83,
+   "text": "Wait, tell me... Will you see me again?"
+  },
+  {
+   "start": 48.95,
+   "end": 51.16,
+   "text": "My name is Peter Parker."
+  },
+  {
+   "start": 51.31,
+   "end": 53.46,
+   "text": "And I... like a coffee."
+  },
+  {
+   "start": 53.48,
+   "end": 55.04,
+   "text": "Is there anything else?"
+  },
+  {
+   "start": 56.3,
+   "end": 56.38,
+   "text": "Now."
+  }
+ ],
+ "words": [
+  {
+   "word": "We'll",
+   "start": 0.03,
+   "end": 1.49
+  },
+  {
+   "word": "begin",
+   "start": 1.53,
+   "end": 2.15
+  },
+  {
+   "word": "at",
+   "start": 2.29,
+   "end": 3.07
+  },
+  {
+   "word": "MIT.",
+   "start": 3.39,
+   "end": 4.13
+  },
+  {
+   "word": "We",
+   "start": 4.17,
+   "end": 4.32
+  },
+  {
+   "word": "should",
+   "start": 4.33,
+   "end": 6.66
+  },
+  {
+   "word": "live",
+   "start": 6.98,
+   "end": 7.26
+  },
+  {
+   "word": "together.",
+   "start": 7.28,
+   "end": 8.44
+  },
+  {
+   "word": "Yeah,",
+   "start": 8.56,
+   "end": 9.84
+  },
+  {
+   "word": "sure.",
+   "start": 9.86,
+   "end": 10.0
+  },
+  {
+   "word": "Yeah,",
+   "start": 10.32,
+   "end": 13.08
+  },
+  {
+   "word": "I'd",
+   "start": 13.28,
+   "end": 13.38
+  },
+  {
+   "word": "love",
+   "start": 13.46,
+   "end": 13.76
+  },
+  {
+   "word": "that.",
+   "start": 13.82,
+   "end": 15.04
+  },
+  {
+   "word": "Be",
+   "start": 15.14,
+   "end": 15.32
+  },
+  {
+   "word": "a",
+   "start": 15.52,
+   "end": 15.6
+  },
+  {
+   "word": "fresh",
+   "start": 15.62,
+   "end": 17.32
+  },
+  {
+   "word": "start.",
+   "start": 17.36,
+   "end": 17.67
+  },
+  {
+   "word": "And",
+   "start": 17.73,
+   "end": 17.79
+  },
+  {
+   "word": "we'll",
+   "start": 17.83,
+   "end": 18.07
+  },
+  {
+   "word": "all",
+   "start": 18.17,
+   "end": 18.29
+  },
+  {
+   "word": "be",
+   "start": 18.89,
+   "end": 19.01
+  },
+  {
+   "word": "together.",
+   "start": 19.05,
+   "end": 19.47
+  },
+  {
+   "word": "Yeah,",
+   "start": 19.59,
+   "end": 20.75
+  },
+  {
+   "word": "no,",
+   "start": 20.95,
+   "end": 21.15
+  },
+  {
+   "word": "you're",
+   "start": 21.17,
+   "end": 21.31
+  },
+  {
+   "word": "right.",
+   "start": 21.41,
+   "end": 23.49
+  },
+  {
+   "word": "Yeah,",
+   "start": 23.75,
+   "end": 24.23
+  },
+  {
+   "word": "fresh",
+   "start": 24.31,
+   "end": 24.95
+  },
+  {
+   "word": "start.",
+   "start": 24.97,
+   "end": 25.19
+  },
+  {
+   "word": "You're",
+   "start": 27.56,
+   "end": 28.74
+  },
+  {
+   "word": "gonna",
+   "start": 28.92,
+   "end": 29.1
+  },
+  {
+   "word": "forget",
+   "start": 29.12,
+   "end": 29.44
+  },
+  {
+   "word": "who",
+   "start": 29.48,
+   "end": 29.56
+  },
+  {
+   "word": "I",
+   "start": 29.68,
+   "end": 29.78
+  },
+  {
+   "word": "am.",
+   "start": 29.8,
+   "end": 30.18
+  },
+  {
+   "word": "Forget",
+   "start": 30.38,
+   "end": 30.7
+  },
+  {
+   "word": "who",
+   "start": 31.25,
+   "end": 31.39
+  },
+  {
+   "word": "you",
+   "start": 31.43,
+   "end": 31.52
+  },
+  {
+   "word": "are?",
+   "start": 31.57,
+   "end": 31.66
+  },
+  {
+   "word": "What",
+   "start": 31.7,
+   "end": 31.89
+  },
+  {
+   "word": "are",
+   "start": 31.98,
+   "end": 32.19
+  },
+  {
+   "word": "you",
+   "start": 32.23,
+   "end": 32.55
+  },
+  {
+   "word": "talking",
+   "start": 32.59,
+   "end": 33.23
+  },
+  {
+   "word": "about?",
+   "start": 33.31,
+   "end": 35.45
+  },
+  {
+   "word": "It's",
+   "start": 36.31,
+   "end": 36.47
+  },
+  {
+   "word": "okay.",
+   "start": 36.53,
+   "end": 36.83
+  },
+  {
+   "word": "I'm",
+   "start": 36.87,
+   "end": 36.95
+  },
+  {
+   "word": "gonna",
+   "start": 37.49,
+   "end": 38.27
+  },
+  {
+   "word": "come",
+   "start": 38.37,
+   "end": 38.57
+  },
+  {
+   "word": "and",
+   "start": 38.71,
+   "end": 38.89
+  },
+  {
+   "word": "find",
+   "start": 39.05,
+   "end": 39.33
+  },
+  {
+   "word": "you.",
+   "start": 39.57,
+   "end": 39.79
+  },
+  {
+   "word": "And",
+   "start": 40.03,
+   "end": 40.17
+  },
+  {
+   "word": "I'll",
+   "start": 40.23,
+   "end": 40.37
+  },
+  {
+   "word": "explain",
+   "start": 40.73,
+   "end": 41.27
+  },
+  {
+   "word": "everything.",
+   "start": 41.41,
+   "end": 42.17
+  },
+  {
+   "word": "I",
+   "start": 42.25,
+   "end": 42.31
+  },
+  {
+   "word": "love",
+   "start": 42.33,
+   "end": 42.65
+  },
+  {
+   "word": "you,",
+   "start": 42.67,
+   "end": 42.97
+  },
+  {
+   "word": "sweetie.",
+   "start": 43.01,
+   "end": 46.15
+  },
+  {
+   "word": "Wait,",
+   "start": 46.19,
+   "end": 46.55
+  },
+  {
+   "word": "tell",
+   "start": 46.69,
+   "end": 46.97
+  },
+  {
+   "word": "me...",
+   "start": 47.03,
+   "end": 47.35
+  },
+  {
+   "word": "Will",
+   "start": 47.55,
+   "end": 47.85
+  },
+  {
+   "word": "you",
+   "start": 47.89,
+   "end": 48.09
+  },
+  {
+   "word": "see",
+   "start": 48.13,
+   "end": 48.31
+  },
+  {
+   "word": "me",
+   "start": 48.33,
+   "end": 48.57
+  },
+  {
+   "word": "again?",
+   "start": 48.59,
+   "end": 48.83
+  },
+  {
+   "word": "My",
+   "start": 48.95,
+   "end": 49.05
+  },
+  {
+   "word": "name",
+   "start": 49.07,
+   "end": 49.23
+  },
+  {
+   "word": "is",
+   "start": 49.47,
+   "end": 49.63
+  },
+  {
+   "word": "Peter",
+   "start": 49.71,
+   "end": 50.37
+  },
+  {
+   "word": "Parker.",
+   "start": 50.41,
+   "end": 51.16
+  },
+  {
+   "word": "And",
+   "start": 51.31,
+   "end": 51.48
+  },
+  {
+   "word": "I...",
+   "start": 51.67,
+   "end": 51.9
+  },
+  {
+   "word": "like",
+   "start": 52.48,
+   "end": 52.67
+  },
+  {
+   "word": "a",
+   "start": 52.7,
+   "end": 52.72
+  },
+  {
+   "word": "coffee.",
+   "start": 52.76,
+   "end": 53.46
+  },
+  {
+   "word": "Is",
+   "start": 53.48,
+   "end": 53.56
+  },
+  {
+   "word": "there",
+   "start": 53.86,
+   "end": 54.22
+  },
+  {
+   "word": "anything",
+   "start": 54.24,
+   "end": 54.5
+  },
+  {
+   "word": "else?",
+   "start": 54.74,
+   "end": 55.04
+  },
+  {
+   "word": "Now.",
+   "start": 56.3,
+   "end": 56.38
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

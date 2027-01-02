@@ -1,0 +1,51 @@
+{
+ "file": "s07.m4a",
+ "duration": 15.56,
+ "language": "en",
+ "text": "I've seen the world, done it all",
+ "segments": [
+  {
+   "start": 7.84,
+   "end": 11.55,
+   "text": "I've seen the world, done it all"
+  }
+ ],
+ "words": [
+  {
+   "word": "I've",
+   "start": 7.84,
+   "end": 7.96
+  },
+  {
+   "word": "seen",
+   "start": 7.99,
+   "end": 8.51
+  },
+  {
+   "word": "the",
+   "start": 8.59,
+   "end": 8.85
+  },
+  {
+   "word": "world,",
+   "start": 8.89,
+   "end": 10.01
+  },
+  {
+   "word": "done",
+   "start": 10.13,
+   "end": 10.73
+  },
+  {
+   "word": "it",
+   "start": 10.91,
+   "end": 11.01
+  },
+  {
+   "word": "all",
+   "start": 11.43,
+   "end": 11.55
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

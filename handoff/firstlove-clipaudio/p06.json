@@ -1,0 +1,9 @@
+{
+ "file": "p06.m4a",
+ "duration": 7.38,
+ "language": "en",
+ "text": "",
+ "segments": [],
+ "words": [],
+ "note": "no words (Whisper returned \"Thank you.\", a known hallucination on music)"
+}

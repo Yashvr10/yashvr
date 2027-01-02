@@ -1,0 +1,136 @@
+{
+ "file": "p08.m4a",
+ "duration": 58.28,
+ "language": "en",
+ "text": "I will be king And you You will be queen Though nothing Will drive them away We can be them Just for one day",
+ "segments": [
+  {
+   "start": 23.66,
+   "end": 50.08,
+   "text": "I will be king And you You will be queen Though nothing Will drive them away We can be them Just for one day"
+  }
+ ],
+ "words": [
+  {
+   "word": "I",
+   "start": 23.66,
+   "end": 23.74
+  },
+  {
+   "word": "will",
+   "start": 23.78,
+   "end": 23.94
+  },
+  {
+   "word": "be",
+   "start": 23.98,
+   "end": 24.14
+  },
+  {
+   "word": "king",
+   "start": 24.3,
+   "end": 24.48
+  },
+  {
+   "word": "And",
+   "start": 24.6,
+   "end": 25.02
+  },
+  {
+   "word": "you",
+   "start": 25.14,
+   "end": 25.6
+  },
+  {
+   "word": "You",
+   "start": 26.62,
+   "end": 28.48
+  },
+  {
+   "word": "will",
+   "start": 28.56,
+   "end": 29.26
+  },
+  {
+   "word": "be",
+   "start": 29.84,
+   "end": 30.34
+  },
+  {
+   "word": "queen",
+   "start": 30.38,
+   "end": 31.4
+  },
+  {
+   "word": "Though",
+   "start": 31.44,
+   "end": 32.44
+  },
+  {
+   "word": "nothing",
+   "start": 32.62,
+   "end": 37.5
+  },
+  {
+   "word": "Will",
+   "start": 37.62,
+   "end": 37.8
+  },
+  {
+   "word": "drive",
+   "start": 37.96,
+   "end": 41.04
+  },
+  {
+   "word": "them",
+   "start": 41.08,
+   "end": 41.88
+  },
+  {
+   "word": "away",
+   "start": 43.26,
+   "end": 43.68
+  },
+  {
+   "word": "We",
+   "start": 44.56,
+   "end": 44.76
+  },
+  {
+   "word": "can",
+   "start": 45.36,
+   "end": 45.82
+  },
+  {
+   "word": "be",
+   "start": 45.86,
+   "end": 46.1
+  },
+  {
+   "word": "them",
+   "start": 46.16,
+   "end": 46.68
+  },
+  {
+   "word": "Just",
+   "start": 49.1,
+   "end": 49.24
+  },
+  {
+   "word": "for",
+   "start": 49.38,
+   "end": 49.52
+  },
+  {
+   "word": "one",
+   "start": 49.68,
+   "end": 49.9
+  },
+  {
+   "word": "day",
+   "start": 49.96,
+   "end": 50.08
+  }
+ ],
+ "note": "sung; song: \"Heroes\" by David Bowie"
+}

@@ -1,0 +1,31 @@
+{
+ "file": "p21.m4a",
+ "duration": 35.99,
+ "language": "en",
+ "text": "Welcome to Serbs.",
+ "segments": [
+  {
+   "start": 9.32,
+   "end": 11.82,
+   "text": "Welcome to Serbs."
+  }
+ ],
+ "words": [
+  {
+   "word": "Welcome",
+   "start": 9.32,
+   "end": 9.68
+  },
+  {
+   "word": "to",
+   "start": 9.82,
+   "end": 10.02
+  },
+  {
+   "word": "Serbs.",
+   "start": 10.1,
+   "end": 11.82
+  }
+ ],
+ "note": "uncertain: 3 words (\"Welcome to Serbs.\") at 9.3-11.8 s, possibly a mishearing; listen before using"
+}

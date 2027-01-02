@@ -1,0 +1,141 @@
+{
+ "file": "p26.m4a",
+ "duration": 34.69,
+ "language": "en",
+ "text": "Mama, look, the governor's coming. He better. Let me see. Oh, boy. La, la, la, la, la. La la la",
+ "segments": [
+  {
+   "start": 4.03,
+   "end": 5.53,
+   "text": "Mama, look, the governor's coming."
+  },
+  {
+   "start": 5.57,
+   "end": 6.23,
+   "text": "He better."
+  },
+  {
+   "start": 6.29,
+   "end": 7.57,
+   "text": "Let me see."
+  },
+  {
+   "start": 7.63,
+   "end": 8.83,
+   "text": "Oh, boy."
+  },
+  {
+   "start": 8.89,
+   "end": 11.96,
+   "text": "La, la, la, la, la."
+  },
+  {
+   "start": 32.96,
+   "end": 33.85,
+   "text": "La la la"
+  }
+ ],
+ "words": [
+  {
+   "word": "Mama,",
+   "start": 4.03,
+   "end": 4.37
+  },
+  {
+   "word": "look,",
+   "start": 4.43,
+   "end": 4.65
+  },
+  {
+   "word": "the",
+   "start": 4.67,
+   "end": 4.83
+  },
+  {
+   "word": "governor's",
+   "start": 4.87,
+   "end": 5.27
+  },
+  {
+   "word": "coming.",
+   "start": 5.31,
+   "end": 5.53
+  },
+  {
+   "word": "He",
+   "start": 5.57,
+   "end": 5.77
+  },
+  {
+   "word": "better.",
+   "start": 5.81,
+   "end": 6.23
+  },
+  {
+   "word": "Let",
+   "start": 6.29,
+   "end": 6.43
+  },
+  {
+   "word": "me",
+   "start": 6.45,
+   "end": 6.59
+  },
+  {
+   "word": "see.",
+   "start": 6.65,
+   "end": 7.57
+  },
+  {
+   "word": "Oh,",
+   "start": 7.63,
+   "end": 7.77
+  },
+  {
+   "word": "boy.",
+   "start": 7.79,
+   "end": 8.83
+  },
+  {
+   "word": "La,",
+   "start": 8.89,
+   "end": 9.79
+  },
+  {
+   "word": "la,",
+   "start": 9.88,
+   "end": 10.9
+  },
+  {
+   "word": "la,",
+   "start": 10.98,
+   "end": 11.18
+  },
+  {
+   "word": "la,",
+   "start": 11.24,
+   "end": 11.64
+  },
+  {
+   "word": "la.",
+   "start": 11.76,
+   "end": 11.96
+  },
+  {
+   "word": "La",
+   "start": 32.96,
+   "end": 33.42
+  },
+  {
+   "word": "la",
+   "start": 33.46,
+   "end": 33.71
+  },
+  {
+   "word": "la",
+   "start": 33.81,
+   "end": 33.85
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}

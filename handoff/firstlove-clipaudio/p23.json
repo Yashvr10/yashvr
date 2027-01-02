@@ -1,0 +1,121 @@
+{
+ "file": "p23.m4a",
+ "duration": 22.15,
+ "language": "en",
+ "text": "Hi Peter, it's me. I got into Oxford. Woohoo! It's very exciting. I came by your house.",
+ "segments": [
+  {
+   "start": 0.39,
+   "end": 2.27,
+   "text": "Hi Peter, it's me."
+  },
+  {
+   "start": 3.15,
+   "end": 6.18,
+   "text": "I got into Oxford."
+  },
+  {
+   "start": 7.02,
+   "end": 7.7,
+   "text": "Woohoo!"
+  },
+  {
+   "start": 9.44,
+   "end": 10.76,
+   "text": "It's very exciting."
+  },
+  {
+   "start": 10.82,
+   "end": 12.71,
+   "text": "I came by your house."
+  }
+ ],
+ "words": [
+  {
+   "word": "Hi",
+   "start": 0.39,
+   "end": 0.61
+  },
+  {
+   "word": "Peter,",
+   "start": 0.63,
+   "end": 1.13
+  },
+  {
+   "word": "it's",
+   "start": 1.67,
+   "end": 1.81
+  },
+  {
+   "word": "me.",
+   "start": 1.87,
+   "end": 2.27
+  },
+  {
+   "word": "I",
+   "start": 3.15,
+   "end": 3.42
+  },
+  {
+   "word": "got",
+   "start": 3.46,
+   "end": 4.08
+  },
+  {
+   "word": "into",
+   "start": 4.48,
+   "end": 5.06
+  },
+  {
+   "word": "Oxford.",
+   "start": 5.26,
+   "end": 6.18
+  },
+  {
+   "word": "Woohoo!",
+   "start": 7.02,
+   "end": 7.7
+  },
+  {
+   "word": "It's",
+   "start": 9.44,
+   "end": 9.62
+  },
+  {
+   "word": "very",
+   "start": 9.68,
+   "end": 10.04
+  },
+  {
+   "word": "exciting.",
+   "start": 10.06,
+   "end": 10.76
+  },
+  {
+   "word": "I",
+   "start": 10.82,
+   "end": 11.22
+  },
+  {
+   "word": "came",
+   "start": 11.24,
+   "end": 11.32
+  },
+  {
+   "word": "by",
+   "start": 11.66,
+   "end": 12.06
+  },
+  {
+   "word": "your",
+   "start": 12.08,
+   "end": 12.36
+  },
+  {
+   "word": "house.",
+   "start": 12.42,
+   "end": 12.71
+  }
+ ],
+ "note": "spoken or sung; song not recognised"
+}
