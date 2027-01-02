@@ -13,6 +13,10 @@ TOP = "top"                                              # 16:9 crop from the to
 OVER = {
  "p11": (TOP, None),                 # above the song-lyric subtitles
  "p28": (TOP, None),                 # above the subtitles
+ "s01": (TOP, None),                 # above the film's subtitles (low, all through)
+ "p24": (TOP, [(4.1, 17.6)]),        # above the corner watermark; the "Made by" title (2.5-4.0 s) cut out
+ "p10": (None, [(0, 7.2)]),          # the "DOS MUNDOS" title (7.3 s on) cut out
+ "p27": ("900:506:0:35", None),      # clear of the watermark on the right
 }                    # clip -> (crop "w:h:x:y", or TOP, or None for centred; [(keep_from, keep_to), ...] or None)
 MERGE = set()                                           # brief dips to black inside the reel's own edit: kept (one stretch)
 SPEECH = ()
