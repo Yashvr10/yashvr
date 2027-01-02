@@ -29,3 +29,4 @@ def build(out,text,ph=640,px=None,ty=28,tw=1200):
     c.paste(p,(x,H-ph+2),q); c.save(out,quality=94)
 caps=[('still them',640),('can’t forget',640),('the one',640),('never over',640),('still you',640),('it was you',640)]
 for i,(t,x) in enumerate(caps,1): build(f'../thumb-cap-{i}.jpg',t,px=x)
+build('../thumb-cap-2q.jpg','can’t forget?',px=640)
